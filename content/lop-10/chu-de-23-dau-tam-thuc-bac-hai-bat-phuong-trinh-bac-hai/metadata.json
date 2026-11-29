@@ -1,0 +1,35 @@
+{
+  "id": "toan10-chu-de-23",
+  "grade": 10,
+  "topicNumber": 23,
+  "slug": "dau-tam-thuc-bac-hai-bat-phuong-trinh-bac-hai",
+  "title": "Dấu tam thức bậc hai – Bất phương trình bậc hai",
+  "description": "Kiến thức cần nhớ, bài tập tự luận theo dạng, trắc nghiệm nhiều lựa chọn, trắc nghiệm đúng sai và trả lời ngắn: Dấu tam thức bậc hai – Bất phương trình bậc hai.",
+  "subject": "Toán học",
+  "chapter": "Chương 7. Bất phương trình bậc hai",
+  "type": "chuyen-de",
+  "level": [
+    "Cơ bản",
+    "Vận dụng",
+    "Nâng cao"
+  ],
+  "sections": [
+    "A. KIẾN THỨC CẦN NHỚ",
+    "B. TỰ LUẬN",
+    "C. TRẮC NGHIỆM KHÁCH QUAN",
+    "D. TRẮC NGHIỆM ĐÚNG SAI",
+    "E. TRẢ LỜI NGẮN"
+  ],
+  "cover": "",
+  "order": 23,
+  "status": "published",
+  "featured": false,
+  "updatedAt": "2026-11-29",
+  "source": {
+    "file": "Toán 10.pdf",
+    "pages": [
+      563,
+      607
+    ]
+  }
+}

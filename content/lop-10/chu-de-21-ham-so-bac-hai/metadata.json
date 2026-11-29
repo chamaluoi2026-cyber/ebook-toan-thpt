@@ -1,0 +1,35 @@
+{
+  "id": "toan10-chu-de-21",
+  "grade": 10,
+  "topicNumber": 21,
+  "slug": "ham-so-bac-hai",
+  "title": "Hàm số bậc hai",
+  "description": "Kiến thức cần nhớ, bài tập tự luận theo dạng, trắc nghiệm nhiều lựa chọn, trắc nghiệm đúng sai và trả lời ngắn: Hàm số bậc hai.",
+  "subject": "Toán học",
+  "chapter": "Chương 6. Hàm số và đồ thị",
+  "type": "chuyen-de",
+  "level": [
+    "Cơ bản",
+    "Vận dụng",
+    "Nâng cao"
+  ],
+  "sections": [
+    "A. KIẾN THỨC CẦN NHỚ",
+    "B. TỰ LUẬN",
+    "C. BÀI TẬP TRẮC NGHIỆM",
+    "D. TRẮC NGHIỆM KHÁCH QUAN",
+    "E. TRẢ LỜI NGẮN"
+  ],
+  "cover": "",
+  "order": 21,
+  "status": "published",
+  "featured": true,
+  "updatedAt": "2026-11-29",
+  "source": {
+    "file": "Toán 10.pdf",
+    "pages": [
+      521,
+      554
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "toan10-chu-de-29",
+  "grade": 10,
+  "topicNumber": 29,
+  "slug": "on-tap-chuong-toa-do-trong-mat-phang",
+  "title": "Ôn tập chương Phương pháp tọa độ trong mặt phẳng",
+  "description": "Đề kiểm tra ôn tập theo cấu trúc mới (trắc nghiệm, đúng sai, trả lời ngắn, tự luận) — chương Phương pháp tọa độ trong mặt phẳng.",
+  "subject": "Toán học",
+  "chapter": "Chương 8. Phương pháp tọa độ trong mặt phẳng",
+  "type": "de-on-tap",
+  "level": [
+    "Ôn tập"
+  ],
+  "sections": [
+    "Đề số 1",
+    "Đề số 2"
+  ],
+  "cover": "",
+  "order": 29,
+  "status": "published",
+  "featured": false,
+  "updatedAt": "2026-11-29",
+  "source": {
+    "file": "Toán 10.pdf",
+    "pages": [
+      766,
+      773
+    ]
+  }
+}

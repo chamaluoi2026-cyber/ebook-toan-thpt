@@ -1,0 +1,141 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Be Vietnam Pro", ui-sans-serif, system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-serif: "Noto Serif", Georgia, "Times New Roman", serif;
+
+  --color-paper: #faf7f1;
+  --color-paper-2: #f2ede3;
+  --color-ink: #17233a;
+  --color-ink-soft: #4a5568;
+  --color-line: #e3dccd;
+  --color-brand: #1d4ed8;
+  --color-brand-dark: #1e3a8a;
+  --color-accent: #d97706;
+}
+
+:root {
+  --bg: var(--color-paper);
+  --bg-2: var(--color-paper-2);
+  --fg: var(--color-ink);
+  --fg-soft: var(--color-ink-soft);
+  --line: var(--color-line);
+  --card: #ffffff;
+  color-scheme: light;
+}
+
+.dark {
+  --bg: #0f1522;
+  --bg-2: #161e2e;
+  --fg: #e6e9ef;
+  --fg-soft: #a3adbf;
+  --line: #263248;
+  --card: #141c2b;
+  color-scheme: dark;
+}
+
+html {
+  scroll-padding-top: 5rem;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.bg-surface { background: var(--bg); }
+.bg-surface-2 { background: var(--bg-2); }
+.bg-card { background: var(--card); }
+.text-soft { color: var(--fg-soft); }
+.border-line { border-color: var(--line); }
+
+/* Nền giấy kẻ ô cho banner */
+.grid-paper {
+  background-image:
+    linear-gradient(to right, color-mix(in oklab, var(--fg) 7%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in oklab, var(--fg) 7%, transparent) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Chuyển động lơ lửng nhẹ cho ký hiệu Toán học trên trang chủ */
+@keyframes mathFloatSlow {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(4deg);
+  }
+}
+
+.math-bg-symbol {
+  animation: mathFloatSlow 7s ease-in-out infinite;
+}
+
+.math-float-badge {
+  transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s ease;
+}
+
+/* ===== Trình đọc ảnh trang ===== */
+.book-page img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #fff;
+}
+.dark .book-page.invert-dark img {
+  filter: invert(0.9) hue-rotate(180deg) contrast(0.95);
+}
+
+/* ===== Bản văn bản (MDX) ===== */
+.ebook-text {
+  font-family: var(--font-serif);
+  font-size: var(--reader-size, 1.0625rem);
+  line-height: 1.75;
+}
+.ebook-text h1, .ebook-text h2, .ebook-text h3, .ebook-text h4 {
+  font-family: var(--font-sans);
+  scroll-margin-top: 6rem;
+}
+.ebook-text .katex { font-size: 1.05em; }
+/* Công thức dạng khối: cuộn ngang trên điện thoại thay vì tràn khung */
+.ebook-text .katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.25rem 0;
+  -webkit-overflow-scrolling: touch;
+}
+.ebook-text .katex-display > .katex { white-space: nowrap; }
+.ebook-text table { display: block; overflow-x: auto; }
+
+mark.hit {
+  background: color-mix(in oklab, var(--color-accent) 35%, transparent);
+  color: inherit;
+  border-radius: 2px;
+  padding: 0 1px;
+}
+
+@media print {
+  header, footer, .no-print { display: none !important; }
+  body { background: #fff; color: #000; }
+  .book-page { break-inside: avoid; break-after: page; box-shadow: none !important; margin: 0 !important; }
+  .print-full { max-width: none !important; width: 100% !important; padding: 0 !important; }
+  .dark .book-page.invert-dark img { filter: none; }
+}
+
+@layer components {
+/* Nút trên thanh công cụ đọc */
+.tool {
+  display: inline-flex; align-items: center; justify-content: center;
+  height: 2.25rem; width: 2.25rem; border-radius: 0.5rem;
+  border: 1px solid var(--line); background: var(--card);
+}
+.tool:hover:not(:disabled) { background: var(--bg-2); }
+.tool:disabled { opacity: 0.4; }
+.seg { display: inline-flex; align-items: center; gap: 0.35rem; border-radius: 0.375rem; padding: 0.4rem 0.6rem; color: var(--fg-soft); }
+.seg-on { background: var(--color-brand); color: #fff; }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "toan10-chu-de-16",
+  "grade": 10,
+  "topicNumber": 16,
+  "slug": "sai-so",
+  "title": "Số gần đúng và sai số",
+  "description": "Kiến thức cần nhớ, bài tập tự luận theo dạng, trắc nghiệm nhiều lựa chọn, trắc nghiệm đúng sai và trả lời ngắn: Số gần đúng và sai số.",
+  "subject": "Toán học",
+  "chapter": "Chương 5. Thống kê",
+  "type": "chuyen-de",
+  "level": [
+    "Cơ bản",
+    "Vận dụng",
+    "Nâng cao"
+  ],
+  "sections": [
+    "A. KIẾN THỨC CẦN NHỚ",
+    "A. SAI SỐ TUYỆT ĐỐI",
+    "B. SAI SỐ TƯƠNG ĐỐI",
+    "B. BÀI TẬP TỰ LUẬN",
+    "C. BÀI TẬP TRẮC NGHIỆM",
+    "D. TRẮC NGHIỆM ĐÚNG SAI",
+    "E. TRẢ LỜI NGẮN"
+  ],
+  "cover": "",
+  "order": 16,
+  "status": "published",
+  "featured": false,
+  "updatedAt": "2026-11-29",
+  "source": {
+    "file": "Toán 10.pdf",
+    "pages": [
+      387,
+      410
+    ]
+  }
+}

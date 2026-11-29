@@ -1,0 +1,30 @@
+{
+  "id": "toan10-chu-de-33",
+  "grade": 10,
+  "topicNumber": 33,
+  "slug": "on-tap-chuong-dai-so-to-hop",
+  "title": "Ôn tập chương Đại số tổ hợp",
+  "description": "Đề kiểm tra ôn tập theo cấu trúc mới (trắc nghiệm, đúng sai, trả lời ngắn, tự luận) — chương Đại số tổ hợp.",
+  "subject": "Toán học",
+  "chapter": "Chương 9. Đại số tổ hợp",
+  "type": "de-on-tap",
+  "level": [
+    "Ôn tập"
+  ],
+  "sections": [
+    "Đề số 1",
+    "Đề số 2"
+  ],
+  "cover": "",
+  "order": 33,
+  "status": "published",
+  "featured": false,
+  "updatedAt": "2026-11-29",
+  "source": {
+    "file": "Toán 10.pdf",
+    "pages": [
+      844,
+      849
+    ]
+  }
+}

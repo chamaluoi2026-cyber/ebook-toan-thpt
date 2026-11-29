@@ -1,0 +1,30 @@
+{
+  "id": "toan10-chu-de-06",
+  "grade": 10,
+  "topicNumber": 6,
+  "slug": "de-on-tap-chuong-he-bat-phuong-trinh",
+  "title": "2 đề ôn tập chương Hệ bất phương trình bậc nhất hai ẩn",
+  "description": "Đề kiểm tra ôn tập theo cấu trúc mới (trắc nghiệm, đúng sai, trả lời ngắn, tự luận) — chương Hệ bất phương trình bậc nhất hai ẩn.",
+  "subject": "Toán học",
+  "chapter": "Chương 2. Bất phương trình và hệ bất phương trình bậc nhất hai ẩn",
+  "type": "de-on-tap",
+  "level": [
+    "Ôn tập"
+  ],
+  "sections": [
+    "Đề số 1",
+    "Đề số 2"
+  ],
+  "cover": "",
+  "order": 6,
+  "status": "published",
+  "featured": false,
+  "updatedAt": "2026-11-29",
+  "source": {
+    "file": "Toán 10.pdf",
+    "pages": [
+      142,
+      158
+    ]
+  }
+}

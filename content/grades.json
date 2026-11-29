@@ -1,0 +1,20 @@
+[
+  {
+    "grade": 10,
+    "title": "Toán lớp 10",
+    "description": "Mệnh đề – tập hợp, bất phương trình, hệ thức lượng, vectơ, thống kê, hàm số bậc hai, tọa độ trong mặt phẳng, đại số tổ hợp và xác suất.",
+    "color": "#1d4ed8"
+  },
+  {
+    "grade": 11,
+    "title": "Toán lớp 11",
+    "description": "Hàm số lượng giác, dãy số – cấp số, giới hạn, hàm số liên tục, đạo hàm, quan hệ song song và vuông góc trong không gian.",
+    "color": "#0f766e"
+  },
+  {
+    "grade": 12,
+    "title": "Toán lớp 12",
+    "description": "Ứng dụng đạo hàm, nguyên hàm – tích phân, vectơ và tọa độ trong không gian, thống kê và xác suất có điều kiện.",
+    "color": "#b45309"
+  }
+]

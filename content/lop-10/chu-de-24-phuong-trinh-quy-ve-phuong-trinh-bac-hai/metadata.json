@@ -1,0 +1,36 @@
+{
+  "id": "toan10-chu-de-24",
+  "grade": 10,
+  "topicNumber": 24,
+  "slug": "phuong-trinh-quy-ve-phuong-trinh-bac-hai",
+  "title": "Phương trình quy về phương trình bậc hai",
+  "description": "Kiến thức cần nhớ, bài tập tự luận theo dạng, trắc nghiệm nhiều lựa chọn, trắc nghiệm đúng sai và trả lời ngắn: Phương trình quy về phương trình bậc hai.",
+  "subject": "Toán học",
+  "chapter": "Chương 7. Bất phương trình bậc hai",
+  "type": "chuyen-de",
+  "level": [
+    "Cơ bản",
+    "Vận dụng",
+    "Nâng cao"
+  ],
+  "sections": [
+    "A. KIẾN THỨC CẦN NHỚ",
+    "B. TỰ LUẬN",
+    "C. TRẮC NGHIỆM KHÁCH QUAN",
+    "D. TRẮC NGHIỆM KHÁCH QUAN",
+    "E. TRẢ LỜI NGẮN",
+    "F. BÀI TẬP NÂNG CAO"
+  ],
+  "cover": "",
+  "order": 24,
+  "status": "published",
+  "featured": false,
+  "updatedAt": "2026-11-29",
+  "source": {
+    "file": "Toán 10.pdf",
+    "pages": [
+      608,
+      631
+    ]
+  }
+}

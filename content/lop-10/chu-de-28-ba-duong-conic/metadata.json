@@ -1,0 +1,35 @@
+{
+  "id": "toan10-chu-de-28",
+  "grade": 10,
+  "topicNumber": 28,
+  "slug": "ba-duong-conic",
+  "title": "Ba đường conic",
+  "description": "Kiến thức cần nhớ, bài tập tự luận theo dạng, trắc nghiệm nhiều lựa chọn, trắc nghiệm đúng sai và trả lời ngắn: Ba đường conic.",
+  "subject": "Toán học",
+  "chapter": "Chương 8. Phương pháp tọa độ trong mặt phẳng",
+  "type": "chuyen-de",
+  "level": [
+    "Cơ bản",
+    "Vận dụng",
+    "Nâng cao"
+  ],
+  "sections": [
+    "A. KIẾN THỨC CẦN NHỚ",
+    "B. TỰ LUẬN",
+    "C. TRẮC NGHIỆM KHÁCH QUAN",
+    "D. TRẮC NGHIỆM KHÁCH QUAN",
+    "E. TRẢ LỜI NGẮN"
+  ],
+  "cover": "",
+  "order": 28,
+  "status": "published",
+  "featured": false,
+  "updatedAt": "2026-11-29",
+  "source": {
+    "file": "Toán 10.pdf",
+    "pages": [
+      730,
+      765
+    ]
+  }
+}

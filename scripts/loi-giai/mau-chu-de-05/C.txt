@@ -1,0 +1,68 @@
+1|B|$(6; 8)$: $12 - 8 = 4 \ge 4$ và $6 - 8 + 1 = -1 < 0$. Các cặp còn lại vi phạm ít nhất một bất phương trình.
+2|D|A có $x^3$, $y^2$; B có $\tfrac{2}{x}$; C có $y^2$. Chỉ D gồm hai bất phương trình bậc nhất hai ẩn.
+3|B|A có $y^2$; C có $xz$, $yz^3$ (ba ẩn); D có $xy$.
+4|A|Bờ $2x - y + 2 = 0$ qua $(-1; 0)$, $(0; 2)$: $O$ không thỏa ⇒ lấy nửa mặt phẳng không chứa $O$. Bờ $2x + 3y - 6 = 0$ qua $(3; 0)$, $(0; 2)$: $O$ thỏa ⇒ lấy nửa mặt phẳng chứa $O$. Phần không bị gạch ứng với Hình 1.
+5|D|Hai bờ $2x - y + 1 = 0$ và $3x + y - 6 = 0$; phần không tô màu chứa $O$: $1 > 0$ và $-6 < 0$ ⇒ $\begin{cases}2x - y + 1 > 0\\3x + y - 6 < 0\end{cases}$.
+6|D|$(-2; 1)$: $-4 + 3 + 4 = 3 > 0$ và $-2 - 2 + 3 = -1 \le 0$.
+7|B|$(4; -4)$: $-16 - 4 - 4 < 0$; $12 + 8 - 2 = 18 > 0$; $4 - 12 + 3 = -5 < 0$.
+8|D|Bờ $AB$ qua $(0; 4)$, $(2; 0)$: $2x + y = 4$; miền không gạch nằm trong góc phần tư thứ nhất và chứa $O$ ⇒ $x \ge 0$, $y \ge 0$, $2x + y \le 4$.
+9|B|Hệ B gồm hai **phương trình** chứ không phải bất phương trình.
+10|C|$(1; 2)$: $1 - 8 = -7 \le 0$ và $1 + 12 - 10 = 3 > 0$. (A: $-2 + 4 = 2 > 0$ không thỏa.)
+11|C|$(1; 6)$: $3 \cdot 1 + 4 \cdot 6 = 27 > 5$ nên không thỏa $3x + 4y < 5$.
+12|A|Theo hình, điểm $A(-1; 1)$ nằm trong phần bị gạch chéo; các điểm $B$, $C$, $D$ nằm ngoài phần bị gạch.
+13|D|$(1; 2)$: $1 - 2 + 2 = 1 > 0$ và $2 + 2 = 4 > 3$.
+14|A|Hai bờ $x - 2y = 0$, $x + 3y + 2 = 0$. Phần không gạch chứa $(0; 1)$: $0 - 2 = -2 < 0$ và $0 + 3 + 2 = 5 > 0$ ⇒ $\begin{cases}x - 2y < 0\\x + 3y + 2 > 0\end{cases}$.
+15|C|$M(1; -2)$: $m - 4 \ge -3 \Rightarrow m \ge 1$; $1 - 2m > -5 \Rightarrow m < 3$. Vậy $S = \{1; 2\}$, số tập con là $2^2 = 4$.
+16|A|Bờ $y = \tfrac{x}{2}$ và $y = x + 3$ cắt nhau tại $(-6; -3)$. Miền nghiệm nằm trên $y = \tfrac x2$, dưới $y = x + 3$ và chứa $(0; 1)$ — đó là phần không tô đậm ở hình A.
+17|A|$(2)$: $2x - \tfrac52 y < 3 \Leftrightarrow 4x - 5y < 6$. Nếu $4x - 5y < 4$ thì $4x - 5y < 6$ nên $S_1 \subset S_2$ (và $S = S_1 \cap S_2 = S_1$).
+18|B|Hệ B gồm hai phương trình.
+19|C|A có $x^2$ (trong $2x^2$); B có $y^2$; D có ba ẩn.
+20|C|$(3; -4)$: $-1 \le 2$; $3 + 8 = 11 \ge 4$; $3 > 0$.
+21|B|$(0; 0)$: $-1 > 0$ sai.
+22|A|Bờ qua $(0; 3)$, $(2; 0)$: $3x + 2y = 6$. Phần không gạch nằm trên trục $Ox$ ($y > 0$) và chứa điểm gần $O$ ⇒ $3x + 2y < 6$.
+23|B|Hai bờ $4x + y = 0$ (qua $O$, $(1; -4)$) và $x - y - 2 = 0$ (qua $(0;-2)$, $(2;0)$). Phần không tô màu là góc phía trên bên trái, chứa $(-1; 0)$: $-4 < 0$ và $-3 < 0$ ⇒ hệ B.
+24|A|Miền nghiệm nằm trên $y = \tfrac x2$, trên $x + 3y = -2$, dưới $y = x + 3$, chứa $(0;1)$, không bị chặn về phía trên bên phải — ứng với phần không tô đậm của hình A.
+25|C|Hai bờ $x + 4y = 0$ (qua $O$, $(-4; 1)$) và $2x + y + 3 = 0$ (qua $(0; -3)$, $(-2; 1)$). Phần không tô màu chứa điểm $(-2{,}5; 0{,}9)$: $x + 4y = 1{,}1 > 0$, $2x + y + 3 = -1{,}1 < 0$ ⇒ hệ C.
+26|D|A có ẩn $z$; B, C có số hạng bậc hai.
+27|B|$1 + 2(-2) + 1 = -2 < 0$.
+28|B|$(3; 0)$: $9 > 6$.
+29|C|$(1; -1)$: $1 + 1 + 1 = 3 > 0$ và $-1 - 3 = -4 < 0$.
+30|A|Miền nghiệm là tứ giác $O(0;0)$, $(2;0)$, $\left(\tfrac54;\tfrac32\right)$, $(0;2)$ (không kể biên) — phần trắng ở hình A.
+31|A|$M(0; -3)$: $3 \le 3$ và $-15 \le 8$.
+32|B|$2025x - 2024y \le 0$ và $x > 8$ đều bậc nhất hai ẩn. (C có ẩn $z$; A, D có bậc hai.)
+33|D|$-2x + y < 9$ và $16x + 3y < 1$ đều bậc nhất. A, B có bậc hai; C có ba ẩn.
+34|D|$(0; 2)$: $0 - 4 = -4 \ge 1$ sai.
+35|C|$(0; 0)$: $-1 > 0$ sai.
+36|A|Giống câu 22: $\begin{cases} y > 0 \\ 3x + 2y < 6 \end{cases}$.
+37|C|$d_1: 2x - y + 4 = 0$ (qua $(-2;0)$, $(0;4)$), $d_2: x + y - 1 = 0$ (qua $(1;0)$, $(0;1)$). Miền không gạch chứa $O$, kể cả bờ ⇒ $x + y - 1 \le 0$, $2x - y + 4 \ge 0$.
+38|C|Hệ: $3x - 2y \ge 6$; $4x + 3y \le 12$; $x \ge 0$. $C(1; -1)$: $3 + 2 = 5 < 6$ nên không thuộc.
+39|D|$\left(0; \tfrac12\right)$: $1 \le 1$ và $\tfrac12 > 0$.
+40|D|Giống câu 34: $(0; 2)$ không thỏa $x - 2y \ge 1$.
+41|D|Chỉ $A(1; -2)$ và $D(1; -1)$ thỏa ($-3 \le -1$; $-1 \le -1$). $B$ cho $1 > -1$; $C$ có $x < 0$.
+42|B|Hệ B: $-3x + y \ge -1$ và $\sqrt5 x - 64y > 5$ đều bậc nhất.
+43|B|$(1; -4)$: $-3 \le 4$; $1 + 8 = 9 \ge 8$; $1 > 0$.
+44|D|D chứa số hạng $-3xy$.
+45|C|$(6; 5)$: $1 > 0$; $6 - 15 = -9 \le -3$; $11 > 5$.
+46|A|$(-3; -2)$: $-3 + 6 = 3 < 0$ sai.
+47|D|$2x - 3y \le 5$ và $-3x > 2$ đều bậc nhất.
+48|A|$(2; 2)$: $4 - 6 = -2 \le 5$ và $4 > 3$.
+49|B|Bờ $2x + y = 3$ (qua $(0;3)$, $(1{,}5;0)$) và $x - y = -1$ (qua $(-1;0)$, $(0;1)$). Phần không tô chứa $(2; 0)$: $4 > 3$ và $2 > -1$.
+50|B|Bờ $3x - y = 2$ (qua $(0;-2)$, $(1;1)$) và $x + y = 0$. Phần không tô chứa $(0; 2)$: $-2 < 2$ và $2 > 0$.
+51|B|$N(-1; 1)$: $-1 + 3 - 2 = 0 \ge 0$ và $-2 + 1 + 1 = 0 \le 0$.
+52|A|$M(0; -3)$: $3 \le 3$ và $15 \ge -8$.
+53|D|$(6; 0)$: $6 \le 2$ sai.
+54|A|$(1; 2)$: $3 \ge 2$ và $7 \le 7$.<CanKiemTra>Cặp $(3; 0)$ (đáp án B) cũng thỏa: $3 \ge 2$ và $3 \le 7$. Đề có hai đáp án đúng (A và B), cần kiểm tra lại đề gốc.</CanKiemTra>
+55|B|$(1; -5)$: $6 > 5$ và $-3 < 3$.
+56|B|Hệ 1, 3, 4 là hệ bậc nhất hai ẩn; hệ 2 có $x^2$.
+57|A|$x^2 \ge 0$ không phải bất phương trình bậc nhất.
+58|D|$ax + by < 0$ là bất phương trình bậc nhất hai ẩn khi $a$, $b$ không đồng thời bằng 0, tức $a^2 + b^2 \ne 0$.
+59|A|$M(2; 3)$: $2 + 9 = 11 \ge 1$ và $2 - 3 = -1 < 0$.
+60|C|$P(4; 1)$: $y - 1 = 0 > 0$ sai.
+61|D|Cùng hai bờ như câu 49. Phần không tô là tam giác chứa $O$: $0 < 3$ và $0 > -1$ ⇒ $\begin{cases}2x + y < 3\\x - y > -1\end{cases}$.
+62|A|Cùng hai bờ như câu 50. Phần không tô chứa $(-1; -2)$: $-1 < 2$ và $-3 < 0$ ⇒ $\begin{cases}3x - y < 2\\x + y < 0\end{cases}$.
+63|D|$(2; y_0)$ là nghiệm ⇔ $y_0 < 8$ và $2 - 2y_0 - 4 > 0 \Leftrightarrow y_0 < -1$. Vậy D sai.
+64|D|Hệ ⇔ $x + y = 1$. Khi đó $x_0^2 + y_0^2 \ge \tfrac{(x_0 + y_0)^2}{2} = \tfrac12 > \tfrac14$, nên D sai.
+65|B|$x$, $y$ (ha) cà phê, tiêu: $x + y \le 8$, $20x + 30y \le 180$. Tiền thu $F = 120x + 170y$; đỉnh $(8;0)$: 960, $(6;2)$: 1060, $(0;6)$: 1020. Max tại $(6; 2)$.
+66|B|Đa giác là tam giác với đỉnh $(0; 2)$, $\left(0; -\tfrac13\right)$, $\left(\tfrac74; \tfrac56\right)$: $S = \tfrac12 \cdot \tfrac73 \cdot \tfrac74 = \tfrac{49}{24}$.
+67|D|$0 \le x \le 600$, $0 \le y \le 500$, $400 \le x + y \le 1000$; vitamin B nhiều hơn $\tfrac12$ vitamin A ⇒ $y > \tfrac x2$; không nhiều hơn ba lần ⇒ $y \le 3x$.
+68|B|$x$ bánh chưng, $y$ bánh tét: gạo $2x + 3y \le 50$; thịt $2x + 3y \le 40$; đậu $2x + 3y \le 50$ ⇒ $2x + 3y \le 40$. $F = 6x + 8y = 3(2x + 3y) - y \le 120$, đạt tại $(20; 0)$.

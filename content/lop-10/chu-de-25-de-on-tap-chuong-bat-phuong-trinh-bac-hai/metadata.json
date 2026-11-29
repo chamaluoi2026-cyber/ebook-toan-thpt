@@ -1,0 +1,30 @@
+{
+  "id": "toan10-chu-de-25",
+  "grade": 10,
+  "topicNumber": 25,
+  "slug": "de-on-tap-chuong-bat-phuong-trinh-bac-hai",
+  "title": "2 đề ôn tập chương Bất phương trình bậc hai",
+  "description": "Đề kiểm tra ôn tập theo cấu trúc mới (trắc nghiệm, đúng sai, trả lời ngắn, tự luận) — chương Bất phương trình bậc hai.",
+  "subject": "Toán học",
+  "chapter": "Chương 7. Bất phương trình bậc hai",
+  "type": "de-on-tap",
+  "level": [
+    "Ôn tập"
+  ],
+  "sections": [
+    "Đề số 1",
+    "Đề số 2"
+  ],
+  "cover": "",
+  "order": 25,
+  "status": "published",
+  "featured": false,
+  "updatedAt": "2026-11-29",
+  "source": {
+    "file": "Toán 10.pdf",
+    "pages": [
+      632,
+      639
+    ]
+  }
+}

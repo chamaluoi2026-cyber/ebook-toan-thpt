@@ -1,0 +1,19 @@
+node_modules/
+.next/
+out/
+# Sinh tự động khi build từ thư mục content/
+public/content/
+public/search-index.json
+*.tsbuildinfo
+next-env.d.ts
+.env*
+.vercel
+# File nguồn PDF/EPUB lớn không đưa lên GitHub
+nguon/
+*.pdf
+*.epub
+__pycache__/
+# Gói ảnh tạm khi chép dự án về máy
+anh-trang-sach-*.zip
+GIAI-NEN-ANH.bat
+.work/

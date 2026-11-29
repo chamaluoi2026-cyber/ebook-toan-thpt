@@ -1,0 +1,30 @@
+{
+  "id": "toan10-chu-de-03",
+  "grade": 10,
+  "topicNumber": 3,
+  "slug": "de-on-tap-chuong-menh-de-tap-hop",
+  "title": "2 đề ôn tập chương Mệnh đề – Tập hợp",
+  "description": "Đề kiểm tra ôn tập theo cấu trúc mới (trắc nghiệm, đúng sai, trả lời ngắn, tự luận) — chương Mệnh đề – Tập hợp.",
+  "subject": "Toán học",
+  "chapter": "Chương 1. Mệnh đề và tập hợp",
+  "type": "de-on-tap",
+  "level": [
+    "Ôn tập"
+  ],
+  "sections": [
+    "Đề số 1",
+    "Đề số 2"
+  ],
+  "cover": "",
+  "order": 3,
+  "status": "published",
+  "featured": false,
+  "updatedAt": "2026-11-29",
+  "source": {
+    "file": "Toán 10.pdf",
+    "pages": [
+      69,
+      77
+    ]
+  }
+}

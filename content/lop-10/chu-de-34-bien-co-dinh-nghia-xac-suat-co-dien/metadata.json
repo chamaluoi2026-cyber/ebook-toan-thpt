@@ -1,0 +1,35 @@
+{
+  "id": "toan10-chu-de-34",
+  "grade": 10,
+  "topicNumber": 34,
+  "slug": "bien-co-dinh-nghia-xac-suat-co-dien",
+  "title": "Biến cố – Định nghĩa cổ điển của xác suất",
+  "description": "Kiến thức cần nhớ, bài tập tự luận theo dạng, trắc nghiệm nhiều lựa chọn, trắc nghiệm đúng sai và trả lời ngắn: Biến cố – Định nghĩa cổ điển của xác suất.",
+  "subject": "Toán học",
+  "chapter": "Chương 10. Xác suất",
+  "type": "chuyen-de",
+  "level": [
+    "Cơ bản",
+    "Vận dụng",
+    "Nâng cao"
+  ],
+  "sections": [
+    "A. Kiến thức cần nhớ",
+    "B. TỰ LUẬN",
+    "C. TRẮC NGHIỆM KHÁCH QUAN",
+    "D. TRẮC NGHIỆM ĐÚNG SAI",
+    "E. TRẢ LỜI NGẮN"
+  ],
+  "cover": "",
+  "order": 34,
+  "status": "published",
+  "featured": false,
+  "updatedAt": "2026-11-29",
+  "source": {
+    "file": "Toán 10.pdf",
+    "pages": [
+      850,
+      873
+    ]
+  }
+}

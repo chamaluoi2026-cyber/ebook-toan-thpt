@@ -1,0 +1,36 @@
+{
+  "id": "toan10-chu-de-17",
+  "grade": 10,
+  "topicNumber": 17,
+  "slug": "so-dac-trung-do-xu-the-trung-tam",
+  "title": "Số đặc trưng đo xu thế trung tâm",
+  "description": "Kiến thức cần nhớ, bài tập tự luận theo dạng, trắc nghiệm nhiều lựa chọn, trắc nghiệm đúng sai và trả lời ngắn: Số đặc trưng đo xu thế trung tâm.",
+  "subject": "Toán học",
+  "chapter": "Chương 5. Thống kê",
+  "type": "chuyen-de",
+  "level": [
+    "Cơ bản",
+    "Vận dụng",
+    "Nâng cao"
+  ],
+  "sections": [
+    "A. KIẾN THỨC CẦN NHỚ",
+    "A. SỐ TRUNG BÌNH",
+    "B. BÀI TẬP TỰ LUẬN",
+    "C. TRẮC NGHIỆM KHÁC QUAN",
+    "D. TRẮC NGHIỆM KHÁCH QUAN",
+    "E. TRẢ LỜI NGẮN"
+  ],
+  "cover": "",
+  "order": 17,
+  "status": "published",
+  "featured": false,
+  "updatedAt": "2026-11-29",
+  "source": {
+    "file": "Toán 10.pdf",
+    "pages": [
+      411,
+      451
+    ]
+  }
+}

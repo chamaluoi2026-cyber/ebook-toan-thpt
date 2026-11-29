@@ -1,0 +1,30 @@
+{
+  "id": "toan10-chu-de-36",
+  "grade": 10,
+  "topicNumber": 36,
+  "slug": "de-on-tap-chuong-xac-suat",
+  "title": "2 đề ôn tập chương Xác suất",
+  "description": "Đề kiểm tra ôn tập theo cấu trúc mới (trắc nghiệm, đúng sai, trả lời ngắn, tự luận) — chương Xác suất.",
+  "subject": "Toán học",
+  "chapter": "Chương 10. Xác suất",
+  "type": "de-on-tap",
+  "level": [
+    "Ôn tập"
+  ],
+  "sections": [
+    "Đề số 1",
+    "Đề số 2"
+  ],
+  "cover": "",
+  "order": 36,
+  "status": "published",
+  "featured": false,
+  "updatedAt": "2026-11-29",
+  "source": {
+    "file": "Toán 10.pdf",
+    "pages": [
+      907,
+      914
+    ]
+  }
+}

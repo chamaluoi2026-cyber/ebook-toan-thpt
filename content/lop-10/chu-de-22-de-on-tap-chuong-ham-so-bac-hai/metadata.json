@@ -1,0 +1,30 @@
+{
+  "id": "toan10-chu-de-22",
+  "grade": 10,
+  "topicNumber": 22,
+  "slug": "de-on-tap-chuong-ham-so-bac-hai",
+  "title": "2 đề ôn tập chương Hàm số và đồ thị, hàm số bậc hai",
+  "description": "Đề kiểm tra ôn tập theo cấu trúc mới (trắc nghiệm, đúng sai, trả lời ngắn, tự luận) — chương Hàm số và đồ thị, hàm số bậc hai.",
+  "subject": "Toán học",
+  "chapter": "Chương 6. Hàm số và đồ thị",
+  "type": "de-on-tap",
+  "level": [
+    "Ôn tập"
+  ],
+  "sections": [
+    "Đề số 1",
+    "Đề số 2"
+  ],
+  "cover": "",
+  "order": 22,
+  "status": "published",
+  "featured": false,
+  "updatedAt": "2026-11-29",
+  "source": {
+    "file": "Toán 10.pdf",
+    "pages": [
+      555,
+      562
+    ]
+  }
+}
