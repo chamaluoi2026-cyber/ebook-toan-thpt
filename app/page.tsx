@@ -4,6 +4,7 @@ import { getAllEbooks, getEbooksByGrade, getGrades } from "@/lib/content";
 import { EbookCard } from "@/components/ebook/EbookCard";
 import { InteractiveMathHero } from "@/components/home/InteractiveMathHero";
 import { MathematicianQuote } from "@/components/home/MathematicianQuote";
+import { MathFormulaTicker, MathMotionLab } from "@/components/home/MathMotionLab";
 
 const FLOATING_SYMBOLS = [
   { char: "∫", top: "12%", left: "6%", size: "text-3xl", delay: "0s" },
@@ -11,6 +12,9 @@ const FLOATING_SYMBOLS = [
   { char: "π", top: "74%", left: "9%", size: "text-2xl", delay: "2.8s" },
   { char: "√x", top: "82%", left: "44%", size: "text-xl", delay: "0.9s" },
   { char: "∞", top: "14%", left: "92%", size: "text-2xl", delay: "2.1s" },
+  { char: "Δ = b² - 4ac", top: "64%", left: "28%", size: "text-sm", delay: "1.8s" },
+  { char: "lim f(x)", top: "10%", left: "34%", size: "text-base", delay: "3.2s" },
+  { char: "sin²α + cos²α = 1", top: "88%", left: "78%", size: "text-xs", delay: "0.5s" },
 ];
 
 export default function HomePage() {
@@ -28,8 +32,41 @@ export default function HomePage() {
       <section className="relative overflow-hidden border-b border-line">
         <div className="grid-paper absolute inset-0 opacity-75" aria-hidden />
 
-        {/* Các ký hiệu Toán học trôi nổi nhẹ nhàng trên nền giấy kẻ ô */}
+        {/* Các ký hiệu Toán học & hình học tọa độ chuyển động trên nền giấy kẻ ô */}
         <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden>
+          {/* Vòng tròn lượng giác lớn xoay chậm ở góc trái */}
+          <div className="math-orbit-ccw absolute -left-24 -top-24 h-80 w-80 rounded-full border border-dashed border-brand/15 dark:border-blue-400/15" />
+          <div className="math-orbit-cw absolute -bottom-28 right-1/4 h-72 w-72 rounded-full border border-dashed border-accent/15" />
+
+          {/* Vectơ hình học & hệ trục tọa độ mờ */}
+          <svg
+            viewBox="0 0 800 400"
+            className="absolute inset-0 h-full w-full opacity-[0.08] dark:opacity-[0.11]"
+          >
+            <defs>
+              <marker id="hero-vec-arrow" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="currentColor" />
+              </marker>
+            </defs>
+            <path
+              d="M 60 320 Q 240 120 420 260 T 760 110"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeDasharray="6 6"
+            />
+            <line
+              x1="120"
+              y1="290"
+              x2="260"
+              y2="190"
+              stroke="currentColor"
+              strokeWidth="2"
+              markerEnd="url(#hero-vec-arrow)"
+            />
+            <polygon points="480,95 535,175 430,175" fill="none" stroke="currentColor" strokeWidth="1.5" />
+          </svg>
+
           {FLOATING_SYMBOLS.map((item, idx) => (
             <span
               key={idx}
@@ -107,6 +144,9 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* Dải băng chuyền Công thức Toán học THPT chuyển động liên tục */}
+      <MathFormulaTicker />
+
       {/* Chọn lớp */}
       <section className="mx-auto max-w-7xl px-4 py-14 sm:px-6">
         <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-end">
@@ -131,6 +171,35 @@ export default function HomePage() {
                 >
                   {g.grade}
                 </div>
+
+                {/* Đồ họa hình học mini động theo từng khối lớp */}
+                <svg
+                  viewBox="0 0 120 48"
+                  className="pointer-events-none absolute bottom-12 right-4 h-11 w-28 opacity-25 transition-all duration-500 group-hover:scale-110 group-hover:opacity-55"
+                  aria-hidden
+                >
+                  {g.grade === 10 && (
+                    <>
+                      <path d="M 8 40 Q 60 -12 112 40" fill="none" stroke={g.color} strokeWidth="2.2" />
+                      <circle cx="60" cy="14" r="3.5" fill={g.color} />
+                    </>
+                  )}
+                  {g.grade === 11 && (
+                    <path
+                      d="M 6 24 C 24 4, 42 4, 60 24 C 78 44, 96 44, 114 24"
+                      fill="none"
+                      stroke={g.color}
+                      strokeWidth="2.2"
+                    />
+                  )}
+                  {g.grade === 12 && (
+                    <>
+                      <path d="M 10 38 C 35 36, 55 8, 110 10 L 110 42 L 10 42 Z" fill={g.color} fillOpacity="0.18" />
+                      <path d="M 10 38 C 35 36, 55 8, 110 10" fill="none" stroke={g.color} strokeWidth="2.2" />
+                    </>
+                  )}
+                </svg>
+
                 <div className="flex items-center justify-between">
                   <div
                     className="inline-flex h-12 w-12 items-center justify-center rounded-xl text-lg font-bold text-white shadow-md transition-transform duration-300 group-hover:scale-110"
@@ -160,6 +229,9 @@ export default function HomePage() {
           })}
         </div>
       </section>
+
+      {/* Phòng thí nghiệm chuyển động Toán học trực quan */}
+      <MathMotionLab />
 
       {/* Góc Truyền cảm hứng & Trích dẫn của Nhà Toán học nổi tiếng */}
       <MathematicianQuote />
