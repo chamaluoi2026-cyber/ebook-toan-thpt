@@ -1,0 +1,35 @@
+{
+  "id": "toan12-chu-de-08",
+  "grade": 12,
+  "topicNumber": 8,
+  "slug": "vecto-va-cac-phep-toan-vecto-trong-khong-gian",
+  "title": "Vectơ và các phép toán vectơ trong không gian",
+  "description": "Kiến thức cần nhớ, bài tập tự luận theo dạng, trắc nghiệm nhiều lựa chọn, trắc nghiệm đúng sai và trả lời ngắn: Vectơ và các phép toán vectơ trong không gian.",
+  "subject": "Toán học",
+  "chapter": "Chương 2. Vectơ và hệ trục tọa độ trong không gian",
+  "type": "chuyen-de",
+  "level": [
+    "Cơ bản",
+    "Vận dụng",
+    "Nâng cao"
+  ],
+  "sections": [
+    "A. LÝ THUYẾT VÀ VÍ DỤ",
+    "B. TỰ LUẬN",
+    "C. BÀI TẬP TRẮC NGHIỆM",
+    "D. TRẮC NGHIỆM ĐÚNG SAI",
+    "E. TRẢ LỜI NGẮN"
+  ],
+  "source": {
+    "file": "Toán 12.pdf",
+    "pages": [
+      300,
+      348
+    ]
+  },
+  "cover": "",
+  "order": 8,
+  "status": "published",
+  "featured": false,
+  "updatedAt": "2026-11-30"
+}

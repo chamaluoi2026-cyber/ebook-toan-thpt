@@ -1,0 +1,36 @@
+{
+  "id": "toan11-chu-de-36",
+  "grade": 11,
+  "topicNumber": 36,
+  "slug": "quy-tac-cong-xac-suat",
+  "title": "Biến cố hợp – Quy tắc cộng xác suất",
+  "description": "Kiến thức cần nhớ, bài tập tự luận theo dạng, trắc nghiệm nhiều lựa chọn, trắc nghiệm đúng sai và trả lời ngắn: Biến cố hợp – Quy tắc cộng xác suất.",
+  "subject": "Toán học",
+  "chapter": "Chương 8. Các quy tắc tính xác suất",
+  "type": "chuyen-de",
+  "level": [
+    "Cơ bản",
+    "Vận dụng",
+    "Nâng cao"
+  ],
+  "sections": [
+    "A. KIẾN THỨC CẦN NHỚ",
+    "B. TỰ LUẬN",
+    "C. TRẮC NGHIỆM KHÁC QUAN",
+    "D. TRẮC NGHIỆM ĐÚNG SAI",
+    "E. TRẢ LỜI NGẮN",
+    "F. BÀI TẬP NÂNG CAO"
+  ],
+  "source": {
+    "file": "Toán 11.pdf",
+    "pages": [
+      1071,
+      1093
+    ]
+  },
+  "cover": "",
+  "order": 36,
+  "status": "published",
+  "featured": false,
+  "updatedAt": "2026-11-30"
+}

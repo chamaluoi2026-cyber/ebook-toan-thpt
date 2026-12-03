@@ -1,0 +1,36 @@
+{
+  "id": "toan11-chu-de-20",
+  "grade": 11,
+  "topicNumber": 20,
+  "slug": "ham-so-lien-tuc",
+  "title": "Hàm số liên tục",
+  "description": "Kiến thức cần nhớ, bài tập tự luận theo dạng, trắc nghiệm nhiều lựa chọn, trắc nghiệm đúng sai và trả lời ngắn: Hàm số liên tục.",
+  "subject": "Toán học",
+  "chapter": "Chương 5. Giới hạn – Hàm số liên tục",
+  "type": "chuyen-de",
+  "level": [
+    "Cơ bản",
+    "Vận dụng",
+    "Nâng cao"
+  ],
+  "sections": [
+    "A. KIẾN THỨC CẦN NHỚ",
+    "B. TỰ LUẬN",
+    "C. TRẮC NGHIỆM KHÁCH QUAN",
+    "D. TRẮC NGHIỆM ĐÚNG SAI",
+    "E. TRẢ LỜI NGẮN",
+    "F. BÀI TẬP NÂNG CAO"
+  ],
+  "source": {
+    "file": "Toán 11.pdf",
+    "pages": [
+      598,
+      638
+    ]
+  },
+  "cover": "",
+  "order": 20,
+  "status": "published",
+  "featured": false,
+  "updatedAt": "2026-11-30"
+}

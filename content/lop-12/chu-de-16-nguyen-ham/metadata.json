@@ -1,0 +1,35 @@
+{
+  "id": "toan12-chu-de-16",
+  "grade": 12,
+  "topicNumber": 16,
+  "slug": "nguyen-ham",
+  "title": "Nguyên hàm",
+  "description": "Kiến thức cần nhớ, bài tập tự luận theo dạng, trắc nghiệm nhiều lựa chọn, trắc nghiệm đúng sai và trả lời ngắn: Nguyên hàm.",
+  "subject": "Toán học",
+  "chapter": "Chương 4. Nguyên hàm và tích phân",
+  "type": "chuyen-de",
+  "level": [
+    "Cơ bản",
+    "Vận dụng",
+    "Nâng cao"
+  ],
+  "sections": [
+    "A. KIẾN THỨC CẦN NHỚ",
+    "B. TỰ LUẬN",
+    "C. TRẮC NGHIỆM KHÁCH QUAN",
+    "D. TRẮC NGHIỆM ĐÚNG SAI",
+    "E. TRẢ LỜI NGẮN"
+  ],
+  "source": {
+    "file": "Toán 12.pdf",
+    "pages": [
+      648,
+      687
+    ]
+  },
+  "cover": "",
+  "order": 16,
+  "status": "published",
+  "featured": false,
+  "updatedAt": "2026-11-30"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "toan11-chu-de-12",
+  "grade": 11,
+  "topicNumber": 12,
+  "slug": "duong-thang-mat-phang-diem-trong-khong-gian",
+  "title": "Đường thẳng – Mặt phẳng – Điểm trong không gian",
+  "description": "Kiến thức cần nhớ, bài tập tự luận theo dạng, trắc nghiệm nhiều lựa chọn, trắc nghiệm đúng sai và trả lời ngắn: Đường thẳng – Mặt phẳng – Điểm trong không gian.",
+  "subject": "Toán học",
+  "chapter": "Chương 4. Quan hệ song song trong không gian",
+  "type": "chuyen-de",
+  "level": [
+    "Cơ bản",
+    "Vận dụng",
+    "Nâng cao"
+  ],
+  "sections": [
+    "A. KIẾN THỨC CẦN NHỚ",
+    "B. TỰ LUẬN",
+    "C. BÀI TẬP TRẮC NGHIỆM",
+    "D. TRẮC NGHIỆM ĐÚNG SAI",
+    "E. TRẢ LỜI NGẮN",
+    "F. BÀI TẬP NÂNG CAO"
+  ],
+  "source": {
+    "file": "Toán 11.pdf",
+    "pages": [
+      378,
+      405
+    ]
+  },
+  "cover": "",
+  "order": 12,
+  "status": "published",
+  "featured": false,
+  "updatedAt": "2026-11-30"
+}

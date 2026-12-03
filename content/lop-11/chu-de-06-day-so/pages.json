@@ -1,0 +1,336 @@
+{
+  "outline": [
+    {
+      "level": 1,
+      "title": "A. KIẾN THỨC CẦN NHỚ",
+      "page": 1
+    },
+    {
+      "level": 1,
+      "title": "B. TỰ LUẬN",
+      "page": 2
+    },
+    {
+      "level": 2,
+      "title": "Dạng 1. Xác định các số hạng của dãy số",
+      "page": 2
+    },
+    {
+      "level": 2,
+      "title": "Dạng 2. Xét tính tăng, giảm của dãy số",
+      "page": 3
+    },
+    {
+      "level": 2,
+      "title": "Dạng 3. Xét tính bị chặn của dãy số",
+      "page": 4
+    },
+    {
+      "level": 2,
+      "title": "Dạng 4. Ứng dụng",
+      "page": 6
+    },
+    {
+      "level": 1,
+      "title": "C. BÀI TẬP TRẮC NGHIỆM (PHÂN MỨC ĐỘ)",
+      "page": 8
+    },
+    {
+      "level": 1,
+      "title": "D. TRẮC NGHIỆM ĐÚNG SAI",
+      "page": 25
+    },
+    {
+      "level": 1,
+      "title": "E. TRẢ LỜI NGẮN",
+      "page": 29
+    },
+    {
+      "level": 1,
+      "title": "F. BÀI TẬP NÂNG CAO",
+      "page": 32
+    }
+  ],
+  "pages": [
+    {
+      "n": 1,
+      "bookPage": 214,
+      "image": "pages/001.webp",
+      "width": 1075,
+      "height": 1521,
+      "text": "A. KIẾN THỨC CẦN NHỚ 1. Khái niệm dãy số - Hàm số u xác định trên tập hợp các số nguyên dương * được gọi là một dãy số vô hạn (hay gọi tắt là dãy số), nghĩa là * : ( ). n u n u u n → = Dãy số trên được kí hiệu là (un ) . Dạng khai triển của dãy số (un ) là: 12 ; ; ; ; u u u ……n - Hàm số u xác định trên tập hợp Mm =… {1;2;3; ; } thì được gọi là một dãy số hữu hạn. Dạng khai triển của dãy số này là 12 , , , u u u … m , trong đó 1 u là số hạng đầu và mu là số hạng cuối. 2. Cách xác định dãy số Thông thường một dãy số có thể được cho bằng các cách sau: Cách 1: Liệt kê các số hạng (với các dãy số hữu hạn). Cách 2: Cho công thức của số hạng tổng quát n u . Cách 3: Cho hệ thức truy hồi, nghĩa là - Cho số hạng thứ nhất 1 u (hoặc một vài số hạng đầu tiên); - Cho một công thức tính n u theo un−1 (hoặc theo vài số hạng đứng ngay trước nó). Cách 4: Cho bằng cách mô tả. 3. Dãy số tăng, dãy số giảm Cho dãy số (un ) . Dãy số (un ) được gọi là dãy số tăng nếu * 1 , u u n nn + > ∀ ∈ . Dãy số (un ) được gọi là dãy số giảm nếu * 1 , u u n nn + < ∀ ∈ 4. Dãy số bị chặn - Dãy số (un ) được gọi là dãy số bị chặn trên nếu tồn tại một số M sao cho * , u M n n ≤ ∀ ∈ . - Dãy số (un ) được gọi là dãy số bị chặn dưới nếu tồn tại một số m sao cho * , u m n n ≥ ∀ ∈ . - Dãy số (un ) được gọi là dãy số bị chặn nếu nó vừa bị chặn trên vừa bị chặn dưới, nghĩa là tồn tại các số M và m sao cho * , m u M n ≤ ≤ ∀ ∈ n . 214 214"
+    },
+    {
+      "n": 2,
+      "bookPage": 215,
+      "image": "pages/002.webp",
+      "width": 1075,
+      "height": 1521,
+      "text": "B. TỰ LUẬN Dạng 1. Xác định các số hạng của dãy số Câu 1. (CD11) Viết năm số hạng đầu của mỗi dãy số có số hạng tổng quát un cho bởi công thức sau: a) ( 1) 21 n un n − = − b) 2 n un n = Câu 2. (CD11) Tính tổng 6 số hạng đầu của dãy số (un ) , biết 31 n un =− . Câu 3. (CD11) Cho dãy số (un ) biết 1 u = 2 và 2 uu nn =+2 −1 với mọi n ≥ 2 . Viết năm số hạng đầu của dãy số và dự đoán công thức của số hạng tổng quát un . Câu 4. (CD11) Cho dãy số (un ) , biết sin (2 1) 4 un n π =− . a) Viết bốn số hạng đầu của dãy số. b) Chứng minh rằng uu nn +4 = với mọi n ≥1. c) Tính tổng 12 số hạng đầu của dãy số. Câu 5. (CTST11) Gọi n u là tổng diện tích các hình vuông có ở hàng thứ n trong Hình (mỗi ô vuông nhỏ là 1 đơn vị diện tích). a) Tính 1 2 3 4 u u u u , , , . b) Dự đoán công thức tính số hạng tổng quát của dãy số (un ) . Câu 6. (CTST11) Cho dãy số (un ) với 2 37 1 n nn u n ++ = + . Viết năm số hạng đầu tiên của dãy số đó. Câu 7. (CTST11) Cho dãy số (un ) có năm số hạng đầu tiên lần lượt là: −−− 1;1; 1;1; 1 . Hãy dự đoán công thức số hạng tổng quát của dãy số (un ) . Câu 8. (CTST11) Cho dãy số (un ) với 1 21 n n u n + = + . Số 8 15 là số hạng thứ bao nhiêu của dãy số? Câu 9. (CTST11) Dự đoán công thức số hạng tổng quát của dãy số (un ) , biết 1 1 2 1 n 2 n u u u + =− = − − 215 215"
+    },
+    {
+      "n": 3,
+      "bookPage": 216,
+      "image": "pages/003.webp",
+      "width": 1075,
+      "height": 1521,
+      "text": "Câu 10. (CTST11) Cho dãy số (un ) xác định bởi 1 1 4 ( 1) nn u n u u n + = ≥ =+ . Tìm số hạng thứ năm của dãy số đó. Câu 11. (KNTT11) Viết năm số hạng đầu tiên của mỗi dãy số (un ) sau: a) 12 ( 1)n un n + =− b) 1 2 1 2 1, 2, ( 3) u u u u u n = = = · ≥ n n n −− . Câu 12. (KNTT11) Viết năm số hạng đầu tiên của mỗi dãy số (un ) sau: a) 1 ( 1) 21 n n n u n − =− − b) 11 1, ( 2) u u n u n = = − ≥ nn− . Câu 13. (KNTT11) Để tính xấp xỉ giá trị p , người ta có thể dùng dãy số cho bởi hệ thức truy hồi sau: 11 1 1 , , 2, 2 nn n p u k u u n u − − = = + ∀ ≥ ở đó k là một giá trị dự đoán ban đầu của p . Sử dụng hệ thức truy hồi này, hãy tính xấp xỉ các giá trị sau bằng cách tính 5 u và tính sai số tuyệt đối khi so với giá trị tính bằng máy tính cầm tay (làm tròn kết quả đến chữ số thập phân thứ năm). a) 5 (lấy k = 3 ); b) 8 (lấy k = 3 ). Câu 14. (KNTT11) Cho dãy số (un ) xác định bằng hệ thức truy hồi 11 1, ( 1). u u u n = = + + nn + a) Mỗi số hạng của dãy số này gọi là một số tam giác. Viết bảy số tam giác đầu. b) Biết rằng ( 1) 12 2 nn n + + +…+ = . Hãy chứng tỏ công thức của số hạng tổng quát là 1 ( 1)( 2) 2 n nn u + ++ = . c) Chứng minh rằng 2 1 ( 1) u u n nn + + = + , tức là tổng của hai số tam giác liên tiếp là một số chính phương. Dạng 2. Xét tính tăng, giảm của dãy số Phương pháp: Cách 1: Xét hiệu: H u u =− nn +1 với * n∈ . - Nếu H > 0 với mọi * n∈ thì dãy số (un ) là dãy số tăng. - Nếu H < 0 với mọi * n∈ thì dãy số (un ) là dãy số giảm. Cách 2: Nếu 0 n u > với mọi * n∈ thì ta xét thương: n 1 n u T u + = với * n∈ . 216 216"
+    },
+    {
+      "n": 4,
+      "bookPage": 217,
+      "image": "pages/004.webp",
+      "width": 1075,
+      "height": 1521,
+      "text": "- Nếu T >1 với mọi * n∈ thì dãy số (un ) là dãy số tăng. - Nếu T <1 với mọi * n∈ thì dãy số (un ) là dãy số giảm. Câu 15. (CD11) Xét tính tăng, giảm của mỗi dãy số (un ) , biết: a) 3 2 n n u n − = + b) 3 2! n n n u n = · c) ( 1) 2 1 ( ) nn un = − · + . Câu 16. (CD11) Xét tính tăng, giảm của mỗi dãy số (un ) , biết: a) un n =+ 23 ; b) 3 n un n =− ; c) 2 n n n u = d) sin n un = . Câu 17. (CD11) Cho dãy số (un ) biết 2 1 n an u n + = + với a là số thực. Tìm a để dãy số (un ) là dãy số tăng. Câu 18. (CTST11) Xét tính tăng, giảm của các dãy số (un ) cho bởi số hạng tổng quát n u sau: a) 2 u n n n = − −1 b) 2 ( 1)n n n u n +− = c) 31 2 n n n u − = . Câu 19. (KNTT11) Xét tính tăng, giảm của mỗi dãy số sau: a) 2 u n n n = + +1 b) 25 2 n n u n + = + c) 1 2 ( 1) 1 n un n − − = + Dạng 3. Xét tính bị chặn của dãy số Phương pháp 1: Chứng minh trực tiếp bằng các phương pháp chứng minh bất đẳng thức Cách 1: Dãy số () n u có () n u f n = là hàm số đơn giản. Ta chứng minh trực tiếp bất đẳng thức * ( ) , u f n M n n = ≤ ∀ ∈ hoặc * ( ) , u f n m n n = ≥ ∀ ∈ Cách 2: Dãy số () n u có 12 ... ... u v v v v n k n = + + + + + (tổng hữu hạn) 217 217"
+    },
+    {
+      "n": 5,
+      "bookPage": 218,
+      "image": "pages/005.webp",
+      "width": 1075,
+      "height": 1521,
+      "text": "Ta làm trội k k k 1 v a a ≤− + Lúc đó u a a a a a a n n n ≤ − + − + − ( 1 2 2 3 1 ) ( ) ...( + ) Suy ra * 11 , u a a M n nn ≤ − ≤ ∀ ∈ + Cách 3: Dãy số () n u có 1 2 3 . ... u v v v v nn = với * 0, n vn > ∀ ∈ (tích hữu hạn) Ta làm trội k 1 k k a v a + ≤ Lúc đó 2 31 12 . ... n n n a aa u a a a + ≤ Suy ra 1 * 1 , n n a u M n a + ≤ ≤ ∀ ∈ Phương pháp 2: Dự đoán và chứng minh bằng phương pháp quy nạp. Nếu dãy số () n u được cho bởi một hệ thức truy hồi thì ta có thể sử dụng phương pháp quy nạp để chứng minh Chú ý: Nếu dãy số () n u giảm thì bị chặn trên, dãy số () n u tăng thì bị chặn Câu 20. (CD11) Chứng minh rằng dãy số (un ) với 2 1 un nn = + bị chặn. Câu 21. (CD11) Chứng minh rằng: a) Dãy số (un ) với 2 un n =+1 bị chặn dưới; b) Dãy số (un ) với 2 u n n n = − − bị chặn trên; c) Dãy số (un ) với 21 2 n n u n + = + bị chặn. Câu 22. (CTST11) Xét tính bị chặn của dãy số (un ) với 21 2 n n u n + = + . Câu 23. (CTST11) Xét tính tăng, giảm và bị chặn của dãy số (un ) với 1 2 n n u n + = + . Câu 24. (CTST11) Xét tính bị chặn của dãy số (un ) với ( 1)n un =− . Câu 25. (CTST11) Xét tính tăng, giảm và bị chặn của dãy số (un ) cho bởi số hạng tổng quát n u sau: a) 2 13 32 n n u n − = − b) 2 31 1 n nn u n ++ = + c) 2 1 1 un nn = ++ Câu 26. (CTST11) Xét tính tăng, giảm và bị chặn của dãy số (un ) với 2 2 2 1 1 1 1 23 un n = + + +…+ . 218 218"
+    },
+    {
+      "n": 6,
+      "bookPage": 219,
+      "image": "pages/006.webp",
+      "width": 1075,
+      "height": 1521,
+      "text": "Câu 27. (KNTT11) Xét tính tăng, giảm và tính bị chặn của dãy số (un ) với 1 1 n n u n − = + . Câu 28. (KNTT11) Xét tính bị chặn của các dãy số sau: a) 21 n n u n = + b) 2 u n n n = + −1 ; c) 2 un n = − +1. Dạng 4. Ứng dụng Câu 29. (CD11) Chị Mai gửi tiền tiết kiệm vào ngân hàng theo hình thức lãi kép như sau: Lần đầu chị gửi 100 triệu đồng. Sau đó, cứ hết 1 tháng chị lại gửi thêm vào ngân hàng 6 triệu đồng. Biết lãi suất của ngân hàng là 0,5% một tháng. Gọi Pn (triệu đồng) là số tiền chị có trong ngân hàng sau n tháng. a) Tính số tiền chị có trong ngân hàng sau 1 tháng. b) Tính số tiền chị có trong ngân hàng sau 3 tháng. c) Dự đoán công thức của Pn . Câu 30. (CD11) Với mỗi số nguyên dương n , lấy n + 6 điểm cách đều nhau trên đường tròn. Nối mỗi điểm với điểm cách nó hai điểm trên đường tròn đó để tạo thành các ngôi sao như Hình 1. Gọi un là số đo góc ở đỉnh tính theo đơn vị độ của mỗi ngôi sao thì ta được dãy số (un ) . Tìm công thức của số hạng tổng quát un . Câu 31. (KNTT11) Bác Hưng để 10 triệu đồng trong tài khoản ngân hàng. Vào cuối mỗi năm, ngân hàng trả lãi 3% vào tài khoản của bác ấy, nhưng sau đó sẽ tính phí duy trì tài khoản hằng năm là 120 nghìn đồng. a) Gọi A0 là số tiền bác Hưng đã gửi. Viết công thức tính lần lượt 12 AA, , A3 . Từ đó dự đoán hệ thức truy hồi cho số dư An (tính theo đơn vị đồng) trong tài khoản của bác Hưng vào cuối năm thứ n . b) Tìm số dư trong tài khoản của bác Hưng sau 4 năm. Câu 32. (KNTT11) Giá của một chiếc máy photocopy lúc mới mua là 50 triệu đồng. Biết rằng giá trị của nó sau mỗi năm sử dụng chỉ còn 75% giá trị trong năm liền trước đó. Tính giá trị còn lại của chiếc máy photocopy đó sau mỗi năm, trong khoảng thời gian 5 năm kể từ khi mua. 219 219"
+    },
+    {
+      "n": 7,
+      "bookPage": 220,
+      "image": "pages/007.webp",
+      "width": 1075,
+      "height": 1521,
+      "text": "Câu 33. (KNTT11) Nếu tỉ lệ lạm phát là 3,5% mỗi năm và giá trung bình của một căn hộ chung cư mới tại thời điểm hiện tại là 2,5 tỉ đồng thì giá trung bình của một căn hộ chung cư mới sau n năm nữa được cho bởi công thức 2,5 (1,035)n An =· (tỉ đồng) Tìm giá trung bình của một căn hộ chung cư mới sau 5 năm nữa. Câu 34. (KNTT11) Bác An gửi tiết kiệm 200 triệu đồng kì hạn 3 tháng, với lãi suất 3% một năm. Số tiền (triệu đồng) cả vốn lẫn lãi mà bác An nhận được sau n quý (mối quý là 3 tháng) sẽ là 0,03 200 1 , 0,1,2, 4 n An n = + = … a) Viết ba số hạng đầu của dãy số. b) Tìm số tiền bác An nhận được sau 2 năm. Câu 35. (KNTT11) Vi khuẩn E.Coli sinh sản thông qua một quá trình gọi là quá trình phân đôi. Vi khuẩn E.Coli phân chia làm đôi cứ sau 20 phút. Giả sử tốc độ phân chia này được duy trì trong 12 giờ kể từ khi vi khuẩn ban đầu xâm nhập vào cơ thể. Hỏi sau 12 giờ sẽ có bao nhiêu vi khuẩn E.Coli trong cơ thể? Giả sử có một nguồn dinh dưỡng vô hạn để vi khuẩn E.Coli duy trì tốc độ phân chia như cũ trong 48 giờ kể từ khi vi khuẩn ban đầu xâm nhập vào cơ thể. Hỏi sau 48 giờ sẽ có bao nhiêu vi khuẩn E.Coli trong cơ thể? Câu 36. (KNTT11) Một công ty dược phẩm đang thử nghiệm một loại thuốc mới. Một thí nghiệm bắt đầu với 9 1,0 10 × vi khuẩn. Một liều thuốc được sử dụng sau mỗi bốn giờ có thể tiêu diệt 8 4,0 10 × vi khuẩn. Giữa các liều thuốc, số lượng vi khuẩn tăng lên 25% . a) Viết hệ thức truy hồi cho số lượng vi khuẩn sống trước mỗi lần sử dụng thuốc. b) Tìm số vi khuẩn còn sống trước lần sử dụng thuốc thứ năm. 220 220"
+    },
+    {
+      "n": 8,
+      "bookPage": 221,
+      "image": "pages/008.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Trang 1 PHẦN C. BÀI TẬP TRẮC NGHIỆM (PHÂN MỨC ĐỘ) 1. Câu hỏi dành cho đối tượng học sinh trung bình – khá Câu 1. Cho dãy số ( ), n u biết 2 2 2 1 . 3 n n u n − = + Tìm số hạng 5 u . A. 5 1 . 4 u = B. 5 17 . 12 u = C. 5 7 . 4 u = D. 5 71 . 39 u = Câu 2. Cho dãy số ( ), n u biết ( ) n n u n = −1 .2 . Mệnh đề nào sau đây sai? A. 1 u = −2. B. 2 u = 4. C. 3 u = −6. D. 4 u = −8. Câu 3. Cho dãy số ( ), n u biết ( ) 2 1 . . n n n u n = − Tìm số hạng 3 u . A. 3 8 . 3 u = B. 3 u = 2. C. 3 u = −2. D. 3 8 . 3 u = − Câu 4. Cho dãy số ( ), n u biết 2 n n n u = . Chọn đáp án đúng. A. 4 1 . 4 u = B. 5 1 . 16 u = C. 5 1 . 32 u = D. 3 1 . 8 u = Câu 5. Cho dãy số ( ), n u biết ( 1) sin( ) 2 n n n u n π = − . Số hạng thứ 9 của dãy số đó là: A. 0. B. 9. C. −1. D. −9. Câu 6. Cho dãy số ( ), n u biết 1 1 n u n = + . Ba số hạng đầu tiên của dãy số đó lần lượt là những số nào dưới đây? A. 1 1 1 ; ; . 2 3 4 B. 1 1 1; ; . 2 3 C. 1 1 1 ; ; . 2 4 6 D. 1 1 1; ; . 3 5 Câu 7. Cho dãy số ( ), n u biết 2 1 2 n n u n + = + . Viết năm số hạng đầu của dãy số. A. 1 2 3 4 5 3 7 3 11 1, , , , 4 5 2 7 u u u u u = = = = = . B. 1 2 3 4 5 5 7 3 11 1, , , , 4 5 2 7 u u u u u = = = = = . C. 1 2 3 4 5 5 8 3 11 1, , , , 4 5 2 7 u u u u u = = = = = D. 1 2 3 4 5 5 7 7 11 1, , , , 4 5 2 3 u u u u u = = = = = . Câu 8. Cho dãy số ( ), n u biết 3 1 n n n u = − . Ba số hạng đầu tiên của dãy số đó là A. 1 1 1 ; ; . 2 4 8 B. 1 1 3 ; ; . 2 4 26 C. 1 1 1 ; ; . 2 4 16 D. 1 2 3 ; ; . 2 3 4 Câu 9. Cho dãy số ( ), n u biết 1 2 1 n n u n + = + . Số 8 15 là số hạng thứ mấy của dãy số? A. 8. B. 6. C. 5. D. 7. Câu 10. Cho dãy số ( ), n u biết 2 5 . 5 4 n n u n + = − Số 7 12 là số hạng thứ mấy của dãy số? A. 6. B. 8. C. 9. D. 10. 221 221"
+    },
+    {
+      "n": 9,
+      "bookPage": 222,
+      "image": "pages/009.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Trang 2 Câu 11. Cho dãy số ( ), n u biết 2 1 . 1 n n u n − = + Số 2 13 là số hạng thứ mấy của dãy số? A. Thứ 3. B. Thứ tư. C. Thứ năm. D. Thứ 6. Câu 12. Cho dãy số ( ), n u biết 3 2 8 5 7. n u n n n = − − + Số −33 là số hạng thứ mấy của dãy số? A. 5. B. 6. C. 8. D. 9. Câu 13. Cho dãy số ( )n u với 3 .n n u = Tìm số hạng 2 1. n u − A. 2 2 1 3 .3 1. n n u − = − B. 1 2 1 3 .3 . n n n u − − = C. 2 2 1 3 1. n n u − = − D. 2 1 ( ) 2 1 3 . n n u − − = Câu 14. Cho dãy số ( )n u với 3 .n n u = Số hạng n 1 u + bằng: A. 3 1 n + . B. 3 3 n + . C. 3 .3n . D. 3( 1) n + . Câu 15. Cho dãy ( un) với 1 1 1 1 ... 1 2 3 2 n u n n n n = + + + + + + + . Số hạng thứ 4 của dãy (un) là: A. + + + + + + + 1 1 1 1 n n n n 1 2 3 4 . B. 533 840 . C. 1 8 . D. Một kết quả khác. Câu 16. Cho dãy số (un ) với 1 n n u n + = . Tính 5 u . A. 5. B. 6 . 5 C. 5 . 6 D. 1. Câu 17. Cho dãy số (un ) với 2 1 n an u n = + ( a hằng số). Tìm số hạng thứ n 1 u + . A. ( )2 1 . 1 . 1 n a n u n + + = + B. ( )2 1 . 1 . 2 n a n u n + + = + C. 2 1 . 1 . 1 n a n u n + + = + D. 2 1 . 2 n an u n + = + Câu 18. Xét dãy các số tự nhiên lẻ. Số 2017 là số hạng thứ mấy? A. 2017 . B. 1008 . C. 1009 . D. 2015 . Câu 19. Số 9 41 là số hạng thứ bao nhiêu của dãy số 2 2 1 n n u n = + ? A. 7. B. 8. C. 9. D. 10. Câu 20. Cho dãy số (un ) biết 2 1 1 n n u n − = + . Số 3 2 là số hạng thứ mấy của dãy số trên. A. 3. B. 4. C. 5. D. 6. Câu 21. Cho dãy số (un ) , biết . 1 n n u n − = + Năm số hạng đầu tiên của dãy số đó lần lượt là những số nào dưới đây? A. 1 2 3 4 5 ; ; ; ; . 2 3 4 5 6 − − − − − B. 2 3 4 5 6 ; ; ; ; . 3 4 5 6 7 − − − − − C. 1 2 3 4 5 ; ; ; ; . 2 3 4 5 6 D. 2 3 4 5 6 ; ; ; ; . 3 4 5 6 7 Câu 22. Cho dãy số (un ) , biết 3 1 n n n u = − . Ba số hạng đầu tiên của dãy số đó lần lượt là những số nào dưới đây? 222 222"
+    },
+    {
+      "n": 10,
+      "bookPage": 223,
+      "image": "pages/010.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Trang 3 A. 1 1 1 ; ; . 2 4 8 B. 1 1 3 ; ; . 2 4 26 C. 1 1 1 ; ; . 2 4 16 D. 1 2 3 ; ; . 2 3 4 Câu 23. Cho dãy số ( ), n u biết 2 .n n u = Tìm số hạng 1 . n u + A. 1 2 .2. n n u + = B. 1 2 1. n n u + = + C. u n n+1 = + 2 1 . ( ) D. 1 2 2. n n u + = + Câu 24. Cho dãy số ( ), n u với 1 5 . n n u + = Tìm số hạng 1 . n u − A. 1 1 5 . n n u − − = B. 1 5 .n n u − = C. 1 1 5.5 . n n u + − = D. 1 1 5.5 . n n u − − = Câu 25. Cho dãy số ( ), n u với 2 3 1 . 1 n n n u n + − = + Tìm số hạng 1 . n u + A. 2 1 3 ( ) 1 1 . 1 n n n u n + + + − = + B. 2 1 3 ( ) 1 1 . 1 n n n u n − + + − = + C. 2 3 1 . 2 n n n u n + + = + D. 2 5 1 . 2 n n n u n + + = + Câu 26. Cho dãy số (un ) , biết 2 1 n n n u = − . Ba số hạng đầu tiên của dãy số là A. 1 2 3 ; ; 2 3 4 . B. 1 1 1; ; 2 16 C. 1 1 1; ; 4 8 D. 2 3 1; ; 3 7 . Câu 27. Cho dãy số (un ) có số hạng tổng quát 2 1 1 n n u n = − + (với * n∈∞ ). Số hạng đầu tiên của dãy là: A. 2 . B. 3 5 . C. 0 . D. 1 2 . Câu 28. Cho dãy số (un ) có 2 1 n u n n = − + + . Số −19 là số hạng thứ mấy của dãy? A. 5. B. 7 . C. 6 . D. 4 . Câu 29. Cho dãy số ( )n u xác định bởi ( 1 cos ) ( ) n n u n = − π . Giá trị 99 u bằng A. 99. B. −1. C. 1. D. −99. Câu 30. Cho dãy số (un ) với 2 1 n u n = + số hạng thứ 2019 của dãy là A. 4039 . B. 4390 . C. 4930 . D. 4093. Câu 31. Cho dãy số (un ) với 1 2 .n n u = + Khi đó số hạng 2018 u bằng A. 2018 2 . B. 2017 2017 2 + . C. 2018 1 2 + . D. 2018 2018 2 + . Câu 32. Cho dãy số (un ) với 2 , n 1. 3 1 n n u n − = ≥ + Tìm khẳng định sai. A. 3 1 . 10 u = B. 10 8 . 31 u = C. 21 19 . 64 u = D. 50 47 . 150 u = Câu 33. Cho dãy số 2 2 1 1 n n n u n + − = + . Tính 11 u . A. 11 182 12 u = . B. 11 1142 12 u = . C. 11 1422 12 u = . D. 11 71 6 u = . Câu 34. Cho dãy số (un ) có số hạng tổng quát là 2 2 1 1 n n u n + = + . Khi đó 39 362 là số hạng thứ mấy của dãy số? A. 20 . B. 19. C. 22 . D. 21. 223 223"
+    },
+    {
+      "n": 11,
+      "bookPage": 224,
+      "image": "pages/011.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Trang 4 Câu 35. Cho dãy số viết dưới dạng khai triển là 1, 4,9,16,25, Trong các công thức sau, công thức nào là công thức tổng quát của dãy số trên. A. 3 2. n u n = − B. 3. n u n = + C. 2 . n u n = D. 2 2 1. n u n = − Câu 36. Cho dãy số có các số hạng đầu là: 8,15, 22, 29, 36,....Tìm số hạng tổng quát của dãy số đã cho. A. 7 7. n u n = + B. 7 . n u n = C. 7 1. n u n = + D. 7 3. n u n = + Câu 37. Cho dãy số 1 3 2 5 , , , ,... 2 5 3 7 . Công thức tổng quát n u nào là của dãy số đã cho? A. * 1 n n u n n = ∀ ∈ + ∞ . B. * 2 n n n u n = ∀ ∈ ∞ . C. 1 * 3 n n u n n + = ∀ ∈ + ∞ . D. 2 * 2 1 n n u n n = ∀ ∈ + ∞ . Câu 38. Cho dãy số có các số hạng đầu là: 5;10;15;20;25;... Số hạng tổng quát của dãy số này là: A. 5( 1) n u n = − . B. 5 n u n = . C. 5 n u n = + . D. 5. 1 n u n = + . Câu 39. Cho dãy số có các số hạng đầu là: ;... 5 4 ; 4 3 ; 3 2 ; 2 1 0; .Số hạng tổng quát của dãy số này là: A. 1 n n u n + = . B. 1 n n u n = + . C. 1 n n u n − = . D. 2 1 n n n u n − = + . Câu 40. Cho dãy số có các số hạng đầu là: − − − 1;1; 1;1; 1;....Số hạng tổng quát của dãy số này có dạng A. = 1 n u . B. = −1 n u . C. n un = (−1) . D. ( ) 1 1 n n u + = − . Câu 41. Cho dãy số có các số hạng đầu là: −2;0;2;4;6;....Số hạng tổng quát của dãy số này có dạng? A. u n n = −2 . B. u ( ) n n = − 2 + . C. u = (− 2)(n +1) n . D. u n n = − + − ( 2 2 1 ) ( ). Câu 42. Cho dãy số có các số hạng đầu là: ; 3 1 ; 3 1 ; 3 1 ; 3 1 ; 3 1 2 3 4 5 ….Số hạng tổng quát của dãy số này là? A. 1 3 1 3 1 + = n n u . B. 1 3 1 + = n n u . C. n n u 3 1 = . D. 1 3 1 − = n n u . Câu 43. Cho dãy số ( )n u biết 3 6 n u n = + . Mệnh đề nào sau đây đúng? A. Dãy số tăng B. Dãy số giảm C. Dãy số không tăng, không giảm D. Cả A, B, C đều sai Câu 44. Cho dãy số ( )n u biết 5 2 n n u n + = + . Mệnh đề nào sau đây đúng? A. Dãy số tăng B. Dãy số giảm C. Dãy số không tăng, không giảm D. Có số hạng 1 5 1 2 n n u n + + = + + Câu 45. Cho dãy số ( )n u biết 2 5 n n u n = . Mệnh đề nào sau đây đúng? A. Dãy số tăng B. Dãy số giảm C. Dãy số không tăng, không giảm D. Dãy số là dãy hữu hạn Câu 46. Trong các dãy số (un ) cho bởi số hạng tổng quát n u sau, dãy số nào tăng? A. . 2 n n n u = B. 2 . 2 1 n n u n = + C. 2 1 . 3 2 n n u n + = + D. 2 ( 2) 1. n n u n = − − Câu 47. Cho dãy số ( )n u biết 5 2 n u n = + . Mệnh đề nào sau đây đúng? 224 224"
+    },
+    {
+      "n": 12,
+      "bookPage": 225,
+      "image": "pages/012.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Trang 5 A. Dãy số tăng B. Dãy số giảm C. Dãy số không tăng, không giảm D. Cả A, B, C đều sai Câu 48. Cho dãy số ( )n u biết 1 3 2 n u n = + . Mệnh đề nào sau đây đúng? A. Dãy số tăng B. Dãy số giảm C. Dãy số không tăng, không giảm D. Cả A, B, C đều đúng Câu 49. Cho dãy số ( )n u biết 10 3 n n u = . Mệnh đề nào sau đây đúng? A. Dãy số tăng B. Dãy số giảm C. Dãy số không tăng, không giảm D. 1 10 3 1 n n u − = − Câu 50. Cho dãy số ( )n u biết 2 2 3 1 n u n n = + + . Mệnh đề nào sau đây đúng? A. Dãy số tăng B. Dãy số giảm C. Dãy số không tăng, không giảm D. ( ) ( ) 2 1 2 1 3 1 1 n u n n + = + + + + Câu 51. Cho dãy số ( )n u biết ( ) ( ) 2 1 1 n n u n = − + . Mệnh đề nào sau đây đúng? A. Dãy số tăng B. Dãy số giảm C. Dãy số không tăng, không giảm D. Dãy số là dãy hữu hạn Câu 52. Cho dãy số ( )n u biết 2 400 n u n n = − . Mệnh đề nào sau đây đúng? A. Dãy số tăng B. Dãy số giảm C. Dãy số không tăng, không giảm D. Mọi số hạng đều âm Câu 53. Trong các dãy số (un ) cho bởi số hạng tổng quát n u sau, dãy số nào tăng? A. 1 . 3 n n u = B. 1 . 2 1 n u n = + C. 1 . 3 2 n n u n + = + D. 4 2 . 3 n n u n − = + Câu 54. Trong các dãy số (un ) cho bởi số hạng tổng quát n u sau, dãy số nào giảm? A. 4 . 3 n n u = B. ( ) 1 5 1 . ( ) n n n u = − − C. 3 .n n u = − D. 4. n u n = + Câu 55. Trong các dãy số (un ) cho bởi số hạng tổng quát n u sau, dãy số nào không tăng, không giảm? A. 1 . n u n n = + B. 5 3 . n n u n = + C. 3 .n n u = − D. ( ) 2 3 . 1 n n u n = − + Câu 56. Cho dãy số ( )n u biết 5 4 n n n u = − . Mệnh đề nào sau đây đúng? A. Dãy số tăng B. Dãy số giảm C. Dãy số không tăng, không giảm D. Dãy số có số hạng thứ 100 bé hơn 1 Câu 57. Cho dãy số ( )n u biết 2 3 1 n an u n + = + . Tìm tất cả các giá trị của a để dãy số tăng. A. a = 6 B. a > 6 C. a < 6 D. a ≥ 6 Câu 58. Cho dãy số ( )n u biết 2 n n u an = − . Tìm tất cả các giá trị của a để dãy số tăng. A. a = 2 B. a > 2 C. a < 2 D. a ≥ 2 Câu 59. Cho dãy số ( )n u biết 3 n n u an = . Tìm tất cả các giá trị của a để dãy số tăng. 225 225"
+    },
+    {
+      "n": 13,
+      "bookPage": 226,
+      "image": "pages/013.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Trang 6 A. ∀ < a 0 B. Không tồn tại a C. * ∀ ∈a D. a > 0 Câu 60. Cho dãy số ( )n u biết 3 2 3 1 n u n n = + − + . Mệnh đề nào sau đây đúng? A. Dãy số tăng B. Dãy số giảm C. Dãy số không tăng, không giảm D. Cả A, B, C đều đúng Câu 61. Cho dãy số ( )n u biết 2 1 n u n n = − + . Mệnh đề nào sau đây đúng? A. Dãy số tăng B. Dãy số giảm C. Dãy số không tăng, không giảm D. Các số hạng đều dương Câu 62. Cho dãy số ( )n u biết 2 2 1 2 n n n u n − − = + . Mệnh đề nào sau đây đúng? A. Dãy số tăng B. Dãy số giảm C. Dãy số không tăng, không giảm D. Có số hạng âm Câu 63. Trong các dãy số có công thức tổng quát sau, dãy số nào là dãy số tăng? A. 1 2 n n u = − B. 2 1 n u n = + C. 2 1 5 2 n n u n + = + D. ( 1 .3 ) n n n u = − Câu 64. Trong các dãy số (un ) cho bởi số hạng tổng quát n u sau, dãy số nào là dãy số giảm? A. 1 2 n n u = . B. 3 1 1 n n u n − = + . C. 2 n u n = . D. 2 n u n = + . Câu 65. Trong các dãy số sau, dãy số nào là dãy số giảm A. 3 1 n n u n − = + . B. 2 n n u = . C. 2 2 n u n = . D. ( ) 1 3 n n n u − = . Câu 66. Dãy số nào sau đây là dãy số giảm? A. ( ) 5 3 , * 2 3 n n u n n − = ∈ + ∞ . B. ( ) 5 , * 4 1 n n u n n − = ∈ + ∞ . C. ( ) 3 2 3, * n u n n = + ∈ ∞ . D. u n n n = + ∈ cos 2 1 , * ( ) ( ∞ ). Câu 67. Cho các dãy số sau. Dãy số nào là dãy số tăng? A. 1; 1; 1; 1; 1; 1; B. 1 1 1 1 1; ; ; ; ; 2 4 8 16 − − C. 1; 3; 5; 7; 9; D. 1 1 1 1 1; ; ; ; ; 2 4 8 16 Câu 68. Trong các dãy số (un ) cho bởi số hạng tổng quát n u sau, dãy số nào là dãy số tăng? A. 1 . 2 n n u = B. 1 . n u n = C. 5 . 3 1 n n u n + = + D. 2 1 . 1 n n u n − = + Câu 69. Trong các dãy số (un ) cho bởi số hạng tổng quát n u sau, dãy số nào là dãy số tăng? A. 2 . 3 n n u = B. 3 . n u n = C. 2 .n n u = D. ( ) 2 . n n u = − Câu 70. Trong các dãy số sau, dãy số nào là dãy số giảm? A. 2 n u n = . B. 2 n u n = . C. 3 1 n u n = − . D. 1 2. 2 1 , n n u n n + − = ≥ . Câu 71. Trong các dãy số (un ) cho bởi số hạng tổng quát n u sau, dãy số nào là dãy số giảm? 226 226"
+    },
+    {
+      "n": 14,
+      "bookPage": 227,
+      "image": "pages/014.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Trang 7 A. sin . n u n = B. 2 1 . n n u n + = C. 1. n u n n = − − D. ( ) 1 . 2 1 . ( ) n n n u = − + Câu 72. Mệnh đề nào sau đây đúng? A. Dãy số 1 2 n u n = − là dãy tăng. B. Dãy số ( ) 1 2 1 ( ) n n n u = − + là dãy giảm. C. Dãu số 1 1 n n u n − = + là dãy giảm. D. Dãy số 1 2 cos n u n n = + là dãy tăng. Câu 73. Mệnh đề nào sau đây sai? A. Dãy số 1 n n u n − = là dãy giảm. B. Dãy số 2 2 5 n u n = − là dãy tăng. C. Dãy số 1 1 n n u n = + là dãy giảm. D. Dãy số 2 sin n u n n = + là dãy tăng. Câu 74. Cho dãy số ( )n u biết 1 2 3 n u n − = + . Mệnh đề nào sau đây đúng ? A. Dãy số bị chặn. B. Dãy số bị chặn trên. C. Dãy số bị chặn dưới. D. Không bị chặn Câu 75. Cho dãy số ( )n u biết 4 5 1 n n u n + = + . Mệnh đề nào sau đây đúng ? A. Dãy số bị chặn. B. Dãy số bị chặn trên. C. Dãy số bị chặn dưới. D. Không bị chặn Câu 76. Cho dãy số ( )n u biết 3 2 1 n n u n = + . Mệnh đề nào sau đây đúng ? A. Dãy số bị chặn. B. Dãy số bị chặn trên. C. Dãy số bị chặn dưới. D. Không bị chặn Câu 77. Trong các dãy số sau dãy số nào bị chặn ? A. Dãy (an ), với 3 , * n a n n n = + ∀ ∈∞ . B. Dãy (bn ) , với 2 1 , * 2 n b n n n = + ∀ ∈ ∞ . C. Dãy (cn ) , với ( 2) 3, * n n c n = − + ∀ ∈ ∞ . D. Dãy (dn ), với 3 3 , * 2 n n d n n = ∀ ∈ + ∞ . Câu 78. Cho dãy số ( )n u biết sin cos n u a n b n = + . Mệnh đề nào sau đây đúng ? A. Dãy số không bị chặn. B. Dãy số bị chặn. C. Dãy số bị chặn dưới. D. Dãy số bị chặn trên Câu 79. Xét tính bị chặn của các dãy số sau: = −( 1)n n u A. Bị chặn. B. Không bị chặn. C. Bị chặn trên. D. Bị chặn dưới. Câu 80. Xét tính bị chặn của các dãy số sau: = − 3 1 n u n A. Bị chặn. B. Bị chặn trên. C. Bị chặn dưới. D. Không bị chặn dưới. Câu 81. Trong các dãy số ( )n u cho bởi số hạng tổng quát ( )n u sau, dãy số nào bị chặn? 227 227"
+    },
+    {
+      "n": 15,
+      "bookPage": 228,
+      "image": "pages/015.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Trang 8 A. 2 . n u n = B. 2 .n n u = C. 1 . n u n = D. 1. n u n = + Câu 82. Trong các dãy số (un ) cho bởi số hạng tổng quát n u sau, dãy số nào bị chặn? A. 1 . 2 n n u = B. 3 .n n u = C. 1. n u n = + D. 2 1. n u n = + Câu 83. Xét tính bị chặn của các dãy số sau: 2 1 2 + = + n n u n A. Bị chặn. B. Không bị chặn. C. Bị chặn trên. D. Bị chặn dưới. Câu 84. Xét tính tăng, giảm và bị chặn của dãy số ( )n u , biết: 2 13 3 2 − = − n n u n A. Dãy số tăng, bị chặn. B. Dãy số giảm, bị chặn. C. Dãy số không tăng không giảm, không bị chặn. D. Cả A, B, C đều sai. Câu 85. Xét tính bị chặn của các dãy số sau: 2 1 1 + = + n n u n A. Bị chặn. B. Không bị chặn. C. Bị chặn trên. D. Bị chặn dưới. Câu 86. Xét tính bị chặn của các dãy số sau: 2 = − − 4 3 n u n n A. Bị chặn. B. Không bị chặn. C. Bị chặn trên. D. Bị chặn dưới. Câu 87. Trong các dãy số ( )n u sau, dãy số nào bị chặn? A. 1 . n u n n = + B. 1 n u n = + . C. 2 2 1 n n u n = + . D. 2 1 n u n n = + + . Câu 88. Trong các dãy số ( )n u sau, dãy số nào bị chặn? A. sin 3 n u n n = − B. 2 1 n n u n + = . C. ( ) 1 1 n u n n = + . D. u n n n = − .sin 3 1 ( ). Câu 89. Trong các dãy số (un ) cho dưới đây dãy số nào là dãy số bị chặn ? A. 3 2 . 1 n n u n = + B. 2 2017. n u n = + C. ( 1) ( 2). n n u n = − + D. 2 . 1 n n u n = + Câu 90. Xét tính tăng giảm và bị chặn của dãy số sau: 1 ( ) : 2 + = + n n n u u n A. Tăng, bị chặn. B. Giảm, bị chặn. C. Tăng, chặn dưới. D. Giảm, chặn trên. Câu 91. Xét tính tăng, giảm và bị chặn của dãy số ( )n u , biết: 3 ( ) : 2 1 u u n n n n = + + A. Tăng, bị chặn. B. Giảm, bị chặn. C. Tăng, chặn dưới. D. Giảm, chặn trên. Câu 92. Cho dãy số 3 1 ( ) : 3 1 n n n u u n − = + . Dãy số ( )n u bị chặn trên bởi số nào dưới đây? A. 1 3 . B. 1. C. 1 2 . D. 0. Câu 93. Khẳng định nào sau đây là sai? A. Mỗi dãy số tăng là một dãy số bị chặn dưới. B. Mỗi dãy số giảm là một dãy số bị chặn trên. C. Mỗi hàm số là một dãy số. D. Mọi dãy số hữu hạn đều bị chặn. 228 228"
+    },
+    {
+      "n": 16,
+      "bookPage": 229,
+      "image": "pages/016.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Trang 9 Câu 94. Trong các dãy số ( ) n u sau, dãy số nào bị chặn? A. 2 1 n u n = + . B. = − 2 3 n u n n . C. sin n u n n = + . D. 2 sin n u n = . Câu 95. Xét tính bị chặn của dãy số sau 2 2 1 1 n n n u n n + + = − + A. Bị chặn B. Không bị chặn C. Bị chặn trên D. Bị chặn dưới Câu 96. Cho dãy số (un ) với 1 n n u n − = + . Khẳng định nào sau đây đúng? A. Là dãy số không bị chặn. B. Năm số hạng đầu của dãy là: 1 2 − ; 2 3 − ; 3 4 − ; 5 5 − ; 5 6 − . C. Là dãy số tăng. D. Năm số hạng đầu của dãy là: 1 2 − ; 2 3 − ; 3 4 − ; 4 5 − ; 5 6 − . Câu 97. Trong các dãy số sau, dãy nào là dãy số bị chặn? A. 2 1 1 n n u n + = + . B. u n n n = + 2 sin ( ) . C. 2 n u n = . D. 3 1 n u n = − . Câu 98. Chọn kết luận sai: A. Dãy số (2 1 n− ) tăng và bị chặn trên. B. Dãy số 1 n 1 + giảm và bị chặn dưới. C. Dãy số 1 n − tăng và bị chặn trên. D. Dãy số 1 3.2n giảm và bị chặn dưới. Câu 99. Cho dãy số (un ) , biết cos sin . n u n n = + Dãy số (un ) bị chặn trên bởi số nào dưới đây? A. 0. B. 1. C. 2. D. Không bị chặn trên. Câu 100. Cho dãy số (un ) , biết sin cos . n u n n = − Dãy số (un ) bị chặn dưới bởi số nào dưới đây? A. 0. B. −1. C. − 2. D. Không bị chặn dưới. Câu 101. Cho dãy số (un ) , biết 3 cos sin . n u n n = − Dãy số (un ) bị chặn dưới và chặn trên lần lượt bởi các số m và M nào dưới đây? A. m M = − = 2; 2. B. 1 ; 3 1. 2 m M = − = + C. m M = − + = − 3 1; 3 1. D. 1 1 ; . 2 2 m M = − = Câu 102. Cho dãy số ( ), n u biết ( ) 2 5 1 .5 . n n n u + = − Mệnh đề nào sau đây đúng? A. Dãy số (un ) bị chặn trên và không bị chặn dưới. B. Dãy số (un ) bị chặn dưới và không bị chặn trên. C. Dãy số (un ) bị chặn. D. Dãy số (un ) không bị chặn. 229 229"
+    },
+    {
+      "n": 17,
+      "bookPage": 230,
+      "image": "pages/017.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Trang 10 Câu 103. Cho dãy số ( ), n u với ( ) 1 1 1 ... , 1; 2; 3 . 1.4 2.5 3 n u n n n = + + + ∀ = + Mệnh đề nào sau đây đúng? A. Dãy số (un ) bị chặn trên và không bị chặn dưới. B. Dãy số (un ) bị chặn dưới và không bị chặn trên. C. Dãy số (un ) bị chặn. D. Dãy số (un ) không bị chặn. Câu 104. Cho dãy số ( ), n u với 2 2 2 1 1 1 ... , 2; 3; 4; . 2 3 n u n n = + + + ∀ = Mệnh đề nào sau đây đúng? A. Dãy số (un ) bị chặn trên và không bị chặn dưới. B. Dãy số (un ) bị chặn dưới và không bị chặn trên. C. Dãy số (un ) bị chặn. D. Dãy số (un ) không bị chặn. Câu 105. Trong các dãy số (un ) sau đây, dãy số nào là dãy số bị chặn? A. 2 1. n u n = + B. 1 . n u n n = + C. 2 1. n n u = + D. . 1 n n u n = + Câu 106. Cho dãy số ( ), n u xác định bởi 1 * 1 6 . 6 , n n u u u n + = = + ∀ ∈∞ Mệnh đề nào sau đây đúng? A. 5 6 . 2 n ≤ < u B. 6 3. n ≤ < u C. 6 2. n ≤ < u D. 3 6 n < ≤ u Câu 107. Cho dãy số ( ), n u với sin 1 n u n π = + . Khẳng định nào sau đây là đúng? A. Số hạng thứ n +1 của dãy là 1 sin . 1 n u n π + = + B. Dãy số (un ) là dãy số bị chặn. C. Dãy số (un ) là một dãy số tăng. D. Dãy số (un ) không tăng không giảm. 2. Câu hỏi dành cho đối tượng học sinh khá-giỏi Câu 108. Cho dãy số ( )n u với + + = + 2 3 7 1 n n n u n . Hỏi dãy số trên có bao nhiêu số hạng nhận giá trị nguyên. A. 2. B. 4. C. 1. D. Không có. Câu 109. Cho dãy số ( )n u xác định bởi ( ) 1 1 2 1 . 1 3 n n u u u + = = + Tìm số hạng 4 u . A. 4 5 . 9 u = B. 4 u =1. C. 4 2 . 3 u = D. 4 14 . 27 u = 230 230"
+    },
+    {
+      "n": 18,
+      "bookPage": 231,
+      "image": "pages/018.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Trang 11 Câu 110. Cho dãy số ( )n u xác định bởi 1 1 3 . 2 2 n n u u u + = = + Mệnh đề nào sau đây sai? A. 2 5 . 2 u = B. 3 15 . 4 u = C. 4 31 . 8 u = D. 5 63 . 16 u = Câu 111. Cho dãy số ( )n u xác định bởi 1 1 7 2 3 n n u u u + = = + khi đó 5 u bằng: A. 317. B. 157. C. 77. D. 112. Câu 112. Cho dãy số ( )n u xác định bởi 1 1 1 3 n n u u u + = − = + . Ba số hạng đầu tiên của dãy số đó là A. −1; 2; 5. B. 1; 4; 7. C. 4; 7;10 D. 1; 3; 7. − Câu 113. Cho dãy số ( )n u xác định bởi + = = + 1 1 3 n n 5 u u u . Ba số hạng đầu tiên của dãy số đó là A. −3; 6; 9. B. 3; 2; 7. − − C. 3; 8;13 . D. 3; 5; 7. Câu 114. Cho dãy số ( )n u xác định bởi − = − ≥ = + 1 2 1 2 ( 2) 2 n n u n u u n . Số hạng thứ tư của dãy số đó bằng A. 0. B. 93. C. 9. D. 34. Câu 115. Cho dãy số ( ) 1 2 1 0 : 2 2 1 n n n u u u khi n u − = = ≥ + . Tính tổng số hạng thứ ba và thứ tư của dãy số đã cho A. 308 . 145 B. 12 . 5 C. 64 . 35 D. 2. Câu 116. Cho dãy số (un ) biết 2 1 1 2 n n n u n + − = + . Tìm số hạng 1 . n u + A. 2 3 1 1 . 2 n n n u n + + − = + B. 2 3 1 . 3 n n n u n + + = + C. 2 1 1 . 3 n n n u n + + = + D. 2 2 1 . 3 n n n u n + + = + Câu 117. Cho dãy số (un ) xác định bởi 2017sin 2018cos 2 3 n n n u π π = + . Mệnh đề nào dưới đây đúng? A. * 9 , n n u u n + = ∀ ∈∞ . B. * 15 , n n u u n + = ∀ ∈∞ . C. * 12 , n n u u n + = ∀ ∈ ∞ . D. * 6 , n n u u n + = ∀ ∈ ∞ . Câu 118. Cho dãy số (un ) có 1 2 u u = =1 và 2 1 , * n n n u u u n + + = + ∀ ∈∞ . Tính 4 u . A. 5. B. 3. C. 2 . D. 4 . Câu 119. Cho dãy số ( ) 1 1 5 : n n n u u u u n + = = + . Số 20 là số hạng thứ mấy trong dãy? A. 5 . B. 6 . C. 9 . D. 10. Câu 120. Cho dãy số 1 1 4 n n u u u n + = = + . Tìm số hạng thứ 5 của dãy số. A. 16. B. 12. C. 15. D. 14. 231 231"
+    },
+    {
+      "n": 19,
+      "bookPage": 232,
+      "image": "pages/019.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Trang 12 Câu 121. Cho dãy số (un ) xác định bởi ( ) 1 1 1 1 3 n n u n u u + = ≥ = . Tìm công thức số hạng tổng quát của dãy số trên. A. = 3 n n u . B. 1 3 − = n n u . C. 1 3 2 + = − n n u . D. = − 3 2 n n u . Câu 122. Cho dãy số có các số hạng đầu là: 0.1;0.01;0.001;0.0001... . Số hạng tổng quát của dãy số này có dạng? A. = 0 0.00...01 n n sè u . B. − = 1 0 0.00...01 n n sè u . C. 1 1 10 n n u − = . D. 1 1 10 n n u + = . Câu 123. Cho dãy số có 4 số hạng đầu là: −1,3,19,53. Hãy tìm một quy luật của dãy số trên và viết số hạng thứ 10 của dãy với quy luật vừa tìm. A. 10 u = 97 B. 10 u = 71 C. 10 u =1414 D. 10 u = 971 Câu 124. Cho dãy số ( ) n u với = + = + u u n u n 1 n 1 5 .Số hạng tổng quát n u của dãy số là số hạng nào dưới đây? A. 2 (n 1)n un − = . B. 2 ( 1) 5 n n un − = + . C. 2 ( 1) 5 n n un + = + . D. 2 ( 1)( 2) 5 + + = + n n un . Câu 125. Cho dãy số (un ) với ( ) 1 2 1 1 1 n n n u u u + = = + − . Số hạng tổng quát n u của dãy số là số hạng nào dưới đây? A. 1 n u n = + . B. 1 n u n = − . C. ( )2 1 1 n n u = + − . D. n u n = . Câu 126. Cho dãy số (un ) với ( ) 1 2 1 1 1 1 n n n u u u + + = = + − . Số hạng tổng quát n u của dãy số là số hạng nào dưới đây? A. 2 n u n = − . B. n u không xác định. C. 1 n u n = − . D. n u n = − với mọi n . Câu 127. Cho dãy số (un ) với 1 2 1 1 n n u u u n + = = + . Số hạng tổng quát n u của dãy số là số hạng nào dưới đây? A. ( 1 2 1 )( ) 1 6 n n n n u + + = + . B. ( 1 2 2 )( ) 1 6 n n n n u − + = + . C. ( 1 2 1 )( ) 1 6 n n n n u − − = + . D. ( 1 2 2 )( ) 1 6 n n n n u + − = + . Câu 128. Cho dãy số (un ) với 1 1 2 2 1 n n u u u n + = − = − . Số hạng tổng quát n u của dãy số là số hạng nào dưới đây? A. ( )2 2 1 n u n = + − . B. 2 2 n u n = + . C. ( )2 2 1 n u n = + + . D. ( )2 2 1 n u n = − − . 232 232"
+    },
+    {
+      "n": 20,
+      "bookPage": 233,
+      "image": "pages/020.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Trang 13 Câu 129. Cho dãy số (un ) với 1 1 2 1 2 n n u u u + = − = − − . Công thức số hạng tổng quát của dãy số này là: A. 1 n n u n − = − . B. 1 n n u n + = . C. 1 n n u n + = − . D. 1 n n u n = − + . Câu 130. Cho dãy số (un ) với 1 1 1 2 2 n n u u u + = = − . Công thức số hạng tổng quát của dãy số này là: A. ( ) 1 2 1 2 n u n = + − . B. ( ) 1 2 1 2 n u n = − − . C. 1 2 2 n u n = − . D. 1 2 2 n u n = + . Câu 131. Cho dãy số (un ) với 1 1 1 2 n n u u u + = − = . Công thức số hạng tổng quát của dãy số này là: A. ( ) 1 1 . 2 n n u = − . B. ( ) 1 1 1 . 2 n n u + = − . C. 1 1 2 n n u − = . D. ( ) 1 1 1 . 2 n n u − = − . Câu 132. Cho dãy số (un ) với 1 1 2 2 n n u u u + = = . Công thức số hạng tổng quát của dãy số này: A. n 1 n u n − = . B. 2 n n u = . C. 1 2 n n u + = . D. 2 n u = . Câu 133. Cho dãy số (un ) với 1 1 1 2 2 n n u u u + = = . Công thức số hạng tổng quát của dãy số này: A. 1 2 n n u − = − . B. 1 1 2 n n u − − = . C. 1 2 n n u − = . D. 2 2 n n u − = . Câu 134. Cho dãy số ( ) n u xác định bởi * 1 3 1 1 , n n u u u n n + = = + ∀ ∈ ∞ . Tìm số nguyên dương n nhỏ nhất sao cho 1 2039190 n u − ≥ . A. n = 2017 . B. n = 2019 . C. n = 2020 . D. n = 2018 . Câu 135. Cho dãy số (un ) xác định bởi 1 1 1 2 1, 1 n n u u u n n + = = + + ≥ . Giá trị của n để 2017 2018 0 n − + + = u n là A. Không có n . B. 1009 . C. 2018 . D. 2017 . Câu 136. Cho dãy số (un ) xác định bởi: ( ) 1 1 1 1 2 n n u n u u + = ≥ = + . Xác định công thức của số hạng tổng quát. A. 2 1 n u n = − . B. 3 2 n u n = − . C. 4 3 n u n = − . D. 8 7 n u n = − . Câu 137. Cho dãy số (un ) với ( ) 1 1 n u n n = + và dãy số (vn ) xác định bởi ( ) 1 1 1 1 1 n n n v u n v v u + + = ≥ = + . Xác định công thức tổng quát của dãy (vn ) . 233 233"
+    },
+    {
+      "n": 21,
+      "bookPage": 234,
+      "image": "pages/021.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Trang 14 A. 1 3 n n v n + = + . B. 2 3 1 n n v n = + . C. 2 4 n n v n + = + . D. 1 n n v n = + . Câu 138. Cho dãy số ( ) n u xác định bởi ( ) 1 2 1 2 1 3 2 2 n n n u u n u u u − − = = ≥ − + = . Tìm công thức số hạng tổng quát của dãy số đó. A. 2 3 2 n u n n = + − . B. 2 4 3 n u n n = − + . C. 2 3 2 n u n n = − − . D. 2 3 3 n u n n = − + . Câu 139. Tìm công thức tổng quát của dãy số cho bởi 1 1 5 2 3 3 n n u u u n + = = + − A. 2 3 n u n = + . B. 3 2 n u n = + . C. 3 2 n n u = + . D. 2 3 n n u n = + . Câu 140. Tìm số hạng tổng quát của dãy số cho bởi công thức truy hồi sau 1 1 3 1 2 2 n u u n + = = + A. 1 4 2 n n u = − . B. 2 4 2 n n u = − . C. 2 1 4 2 n n u − = − . D. 1 1 4 2 n n u − = + . Câu 141. Cho dãy số ( ) n u xác định bởi 1 1 2 1 n n n u u u u + = − = − . Đặt 1 n n n u v u + = . Tìm công thức số hạng tổng quát của dãy số (vn ) . A. 6 11 n v n = + . B. 2 1 3 n v n = + . C. 2 1 2 n v n = − . D. 3 2 n v n = − . Câu 142. Xác định công thức tính số hạng tổng quát theo n của dãy số sau: . A. . B. . C. . D. . Câu 143. Xác định công thức tính số hạng tổng quát theo n của dãy số sau: A. . B. . C. . D. . n u 1 1 3 2 n n u u u + = = + 2 1 n u n = + 2 1 n u n = − 2 1 n n u = + 2 1 n n u = − n u 1 3 1 1 1. n n u n u u n + = ∀ ≥ = + ( )2 2 1 4 n n n u − = ( )2 2 1 1 4 n n n u − = + ( )2 2 1 4 n n n u + = ( )2 2 1 1 4 n n n u − = − 234 234"
+    },
+    {
+      "n": 22,
+      "bookPage": 235,
+      "image": "pages/022.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Trang 15 Câu 144. Cho dãy số ( )n u biết 1 1 2 ( ) : 3 1 2 4 n n n u u u u n − = + = ∀ ≥ . Mệnh đề nào sau đây đúng? A. Dãy số tăng B. Dãy số giảm C. Dãy số không tăng, không giảm D. Cả A, B đều đúng Câu 145. Trong các dãy số (un ) cho bởi số hạng tổng quát n u sau, dãy số nào tăng? A. sin . n n u n = B. 2 1 . 2 1 n n u n + = + C. 2 3 . n n u n = D. 3 2 4 3 1. n u n n = − + Câu 146. Cho dãy số ( )n u biết 1 1 1 1 5 3 3 n n u u u − = = + . Mệnh đề nào sau đây đúng? A. Dãy số tăng B. Dãy số giảm C. Dãy số không tăng, không giảm D. Cả A, B, C đều sai Câu 147. Cho dãy số ( )n u biết 1 2 1 1 3, n n u u u n + = = + ∀ ∈∞ . Mệnh đề nào sau đây đúng? A. Dãy số tăng B. Dãy số giảm C. Dãy số không tăng, không giảm D. Cả A, B, C đều đúng Câu 148. Cho dãy số ( )n u biết 1 1 3 3 3 n n n u u u u + = = + . Mệnh đề nào sau đây đúng? A. Dãy số tăng B. Dãy số giảm C. Dãy số không tăng, không giảm D. Có 10 u = 2 Câu 149. Cho dãy số ( )n u biết 1 1 1 ... 1 2 n u n n n n = + + + + + + . Mệnh đề nào sau đây đúng? A. Dãy số tăng B. Dãy số giảm C. Dãy số không tăng, không giảm D. Có hữu hạn số hạng Câu 150. Cho dãy số ( )n u biết ( ) 1 2 * 2 1 1, 2 1 n n n u u u au a u n + + = = = + − ∀ ∈∞ . Tìm tất cả các giá trị của a để ( ) n u tăng? A. a > 0. B. 0 1. < < a C. a <1. D. a >1. Câu 151. Cho ( ) n u biết n an b u cn d + = + và c d > > 0, 0. Khi đó điều kiện đủ để dãy số ( )n u tăng là? A. a b < < 0, 0. B. a b > > 0, 0. C. a b > < 0, 0. D. a b < > 0, 0. Câu 152. Cho dãy số ( )n u biết 1 2 * 1 2 1 4 n n u u u n + = + = ∀ ∈ ∞ Mệnh đề nào sau đây đúng? A. Dãy số tăng B. Dãy số giảm C. Dãy số không tăng, không giảm D. Là dãy số không đổi Câu 153. Với giá trị nào của a thì dãy số (un ), với 2 1 n na u n + = + , là dãy số tăng? A. a ≥ 2 . B. a < 2 . C. a ≤ 2 . D. a > 2 . 235 235"
+    },
+    {
+      "n": 23,
+      "bookPage": 236,
+      "image": "pages/023.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Trang 16 Câu 154. Gọi A là tập hợp tất cả các giá trị nguyên của a thuộc đoạn − 5; 5 sao cho dãy số ( ) n u với 2 2 1 2 3 n an u n + = + là một dãy số tăng. Hỏi tập hợp A có bao nhiêu phần tử? A. 6 . B. 11 . C. 5 . D. Vô số. Câu 155. Cho dãy số (un ) với 1 3 n n n u + = . Biết hiệu 1 3 n n n a b n c c u u + + − = trong đó , a b c c là các phân số tối giản. Tính tổng a b c c + . A. 1. B. -1. C. 1 3 − . D. −3. Câu 156. Cho dãy số tăng (un ) với 3 1 n an u bn + = + , với a, b là hai số thực dương. Mệnh đề nào dưới đây đúng? A. 3 0 b a − < . B. a b < 3 . C. a b + > 3 0. D. a b − + > 3 6 0 . Câu 157. dãy số ( ) n u xác định bởi 2010 2010 ... 2010 n u = + + + (n dấu căn)Khẳng định nào sau đây là đúng? A. Tăng B. Giảm C. Không tăng, không giảm D. Không bị chặn Câu 158. Cho dãy số ( )n u biết 1 1 1 1 1 2 n n u u u + = = − . Mệnh đề nào sau đây đúng ? A. Dãy số bị chặn. B. Dãy số bị chặn trên. C. Dãy số bị chặn dưới. D. Không bị chặn Câu 159. Xét tính bị chặn của các dãy số sau 1 1 1 ... 1.3 2.4 .( 2) n u n n = + + + + A. Bị chặn B. Không bị chặn C. Bị chặn trên D. Bị chặn dưới Câu 160. Xét tính bị chặn của các dãy số sau ( ) ( ) 1 1 1 ... 1.3 3.5 2 1 2 1 n u n n = + + + − + A. Bị chặn B. Không bị chặn C. Bị chặn trên D. Bị chặn dưới Câu 161. Cho dãy số ( )n u biết ( − ) n = 1.3.5... 2n 1 u 2.4.6.2n . Mệnh đề nào sau đây đúng ? A. Dãy số bị chặn dưới. B. Dãy số bị chặn trên. C. Dãy số không bị chặn. D. Dãy số bị chặn Câu 162. Xét tính tăng, giảm và bị chặn của dãy số ( )n u , biết: 2 3 1 1 + + = + n n n u n A. Tăng, bị chặn trên. B. Tăng, bị chặn dưới. C. Giảm, bị chặn trên. D. Cả A, B, C đều sai. Câu 163. Xét tính tăng, giảm và bị chặn của dãy số ( ) n u , biết: 2 1 1 = + + n u n n A. Tăng, bị chặn trên. B. Tăng, bị chặn dưới. C. Giảm, bị chặn. D. Cả A, B, C đều sai. Câu 164. Xét tính tăng, giảm và bị chặn của dãy số ( ) n u , biết 2 ! n n u n = , với n ≥ 2 . 236 236"
+    },
+    {
+      "n": 24,
+      "bookPage": 237,
+      "image": "pages/024.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Trang 17 A. Tăng, bị chặn trên. B. Tăng, bị chặn dưới. C. Giảm, bị chặn. D. Cả A, B, C đều sai. Câu 165. Cho dãy số ( )n u , biết = + cos sin . n u n n Dãy số ( )n u bị chặn dưới bởi số nào dưới đây? A. 0. B. −1. C. − 2 . D. Không bị chặn dưới. Câu 166. Cho dãy số ( )n u , biết 3 cos sin . n u n n = − Dãy số ( )n u bị chặn dưới và chặn trên lần lượt bởi các số m và M nào dưới đây? A. m M = − = 2; 2. B. 1 ; 3 1. 2 m M =− = + C. m M = − + = − 3 1; 3 1. D. 1 1 ; . 2 2 m M =− = Câu 167. Xét tính tăng, giảm và bị chặn của dãy số ( )n u , biết: 2 2 2 1 1 1 1 ... 2 3 un = + + + + n . A. Dãy số tăng, bị chặn. B. Dãy số tăng, bị chặn dưới. C. Dãy số giảm, bị chặn trên. D. Cả A, B, C đều sai. Câu 168. Xét tính tăng giảm và bị chặn của dãy số sau: 1 1 2 ( ) : 1 , 2 2 + = + = ∀ ≥ n n n u u u u n A. Tăng, bị chặn. B. Giảm, bị chặn. C. Tăng, chặn dưới, không bị chặn trên. D. Giảm, chặn trên, không bị chặn dưới. Câu 169. Cho hai dãy số ( ); ( ) n n x y xác định: 1 1 3 3 x y = = và 2 1 1 1 2 1 1 1 1 n n n n n n x x x y y y − − − − = + + = + + , ∀ ≥ n 2 . Mệnh đề nào sau đây đúng? A. 1 2, 2. n n < < ∀ ≥ x y n B. 3 4, 2. n n < < ∀ ≥ x y n C. 4 5, 2. n n < < ∀ ≥ x y n D. 2 3, 2. n n < < ∀ ≥ x y n 237 237"
+    },
+    {
+      "n": 25,
+      "bookPage": 238,
+      "image": "pages/025.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "D. TRẮC NGHIỆM ĐÚNG SAI Câu 1. Cho dãy số (un ) , biết 1 1 1 3 n n u u u + = − = + với n ≥ 1 . a) Bốn số hạng đầu tiên của dãy số lần lượt là −1;2;5;8; b) Số hạng thứ năm của dãy là 13 c) Công thức số hạng tổng quát của dãy số là: 2 3 n u n = − . d) 101 là số hạng thứ 35 của dãy số đã cho. Câu 2. Cho dãy số ( ) 1 1 2 : 2 9 n n n u u u u − = = − ∀ ∈ ≥ n n ∞, 2 . Các mệnh đề sau đúng hay sai? a) Dãy số (un ) có số hạng thứ 3 là 3 u =10 b) Dãy số (un ) có n n 1 u u + − luôn là một hằng số. c) Dãy số (un ) là dãy tăng d) Dãy số (un ) bị chặn trên Câu 3. Cho hai dãy số ( ) n u với 2024 2025 n u n = − + và ( ) n v với 3 2 1 n n v n − = + . Xét tính đúng, sai của các khẳng định sau: a) Dãy số ( ) n u là dãy số giảm. b) Dãy số ( )n v là dãy số tăng. c) Dãy số ( )n v là dãy số bị chặn. d) Dãy số ( ) n u là dãy số bị chặn dưới. Câu 4. Cho dãy số ( ) n u , biết 2 1, * n u n n = − ∀ ∈∞ . Các mệnh đề sau đúng hay sai? a) Số hạng đầu tiên của dãy số là 1 u =1. b) Số 49 50 − là số hạng thứ 50. c) Dãy số (un ) là một dãy số tăng. d) Dãy số (un ) bị chặn dưới. Câu 5. Cho dãy số ( ) ( ) 1 1 1 ... 1.3 3.5 2 1 2 1 n u n n = + + + − + , * ∀ ∈n ∞ . Xét tính Đúng, Sai của các mệnh đề sau: a) 2 1 15 u = . 238 238"
+    },
+    {
+      "n": 26,
+      "bookPage": 239,
+      "image": "pages/026.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "b) Dãy số bị chặn dưới. c) Dãy số tăng. d) Dãy số bị chặn. Câu 6. Cho dãy số ( ) n u được xác định bởi 2 3 7 1 n n n u n + + = + a) Số hạng đầu tiên của dãy là 1 11 2 u = b) Số hạng thứ 3 của dãy là 3 25 4 u = c) Tổng 5 số hạng đầu của dãy bằng 127 4 d) Dãy số có duy nhất một số hạng nguyên Câu 7. Cho dãy số ( ) n u xác định bởi: 1 1 1 2 3 2 n n u u u n − = = + ∀ ≥ . a) Số hạng thứ 3 của dãy là 13 b) Tổng 5 số hạng đầu của dãy bằng 100 c) Số hạng tổng quát của dãy là 1 2 3 n n u + = − d) Số hạng thứ 2012 2012 của dãy số chia hết cho 7 Câu 8. Cho hai dãy số ( ),( ) n n u v được xác định như sau 1 1 u v = = 3, 2 và 2 2 1 1 2 2 . n n n n n n u u v v u v + + = + = với n ≥ 1. a) 2 2 2 1 n n u v − = với ∀ ≥ n 1 ; b) ( ) 2 2 2 1 n n n u v − = − với ∀ ≥ n 1 c) Công thức tổng quát của dãy ( ) n u là ( ) ( ) 1 2 2 2 1 2 1 4 n n n u = + + − d) Công thức tổng quát của dãy ( )n v là ( ) ( ) 1 2 2 2 1 2 1 2 n n n v = + − − Câu 9. Cho dãy số ( ) n u có số hạng tổng quát 2 1 2 n n u n + = + . a) Tổng của năm số hạng đầu của dãy là 941 140 . b) Số hạng thứ 100: 100 67 34 u = . Số hạng thứ 200: 200 401 202 u = c) Số 167 84 là số hạng thứ 230 d) Dãy số có duy nhất một số hạng là số nguyên Câu 10. Cho dãy số ( ) n a xác định bởi: 1 2 1 1 1, 3 5 6 2 n n n u u u u u n + − = − = = − ∀ ≥ . a) Số hạng thứ 3 của dãy là 21 b) Số 3261 là số hạng thứ 6 c) Tổng 5 số hạng đầu của dãy là 419 239 239"
+    },
+    {
+      "n": 27,
+      "bookPage": 240,
+      "image": "pages/027.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "d) Số hạng tổng quát của dãy là 1 1 5.3 6.2 n n n u − − = − , ∀ ≥ n 1 . Câu 11. Cho dãy số ( ) n u có số hạng tổng quát: 2 2 4 n u n n = + + a) Số hạng thứ 6 của dãy là 12 10 + b) Số hạng 20 u = + 40 2 101 c) Số hạng 2 2010 u = + + 4020 2010 8 d) Dãy số đã cho có 1 số hạng là số nguyên Câu 12. Cho dãy số ( ) n u được xác định bởi 1 1 2 2 3, 2 n n u u u n − = = + ≥ . a) Số hạng thứ 3 của dãy là 17 b) Tổng 6 số hạng đầu của dãy là 297 c) Ta có 1 5.2 3 n n u − = − với ∀ ≥ n 2 ; d) Số hạng có 3 chữ số lớn nhất của dãy là 11 u Câu 13. Cho dãy số 2 ( ) : , 1 2 1 n n an u u n n + = ≥ − a) Khi a = 4 , số hạng thứ 3 của dãy là 14 5 b) Khi a = 4 , số hạng thứ 5 của dãy là 22 9 c) Dãy số ( ) n u tăng khi và chỉ khi: a > −4 d) Dãy số ( ) n u giảm khi và chỉ khi: a < −4 Câu 14. Bà Hoa gửi vào một ngân hàng số tiền 200 triệu đồng với lãi suất 5% một năm theo hình thức lãi kép, kì hạn 1 tháng. Số tiền (triệu đồng) của bà Hoa sau n tháng được tính theo công thức 0,05 200 1 12 n Tn = + . Khi đó: a) Sau 1 tháng, số tiền bà Hoa nhận được là khoảng 200,83 (triệu đồng) b) Sau 2 tháng, số tiền bà nhận được là khoảng 201,67 (triệu đồng); c) Sau 14 tháng, số tiền bà nhận được là khoảng 211,99 (triệu đồng). d) Sau 17 tháng, số tiền bà nhận được là khoảng 215,65 (triệu đồng). Câu 15. Trong năm 2024 , diện tích rừng trồng mới của tỉnh A là P = 900 ha. Giả sử diện tích rừng trồng mới của tỉnh A mỗi năm tiếp theo đều tăng r = 6% so với diện tích rừng trồng mới của năm liền trước. Gọi Pn (đơn vị ha) là diện tích rừng trồng mới sau n năm kể từ năm 2024 . a) Diện tích rừng năm 2025 là 954 ha. b) Diện tích rừng trồng mới của tỉnh A năm 2026 hơn năm 2025 là 57, 24 ha. c) Diện tích rừng sau 2 năm kể từ năm 2025 là 1071,8 ha (làm tròn đến chữ số thập phân thứ nhất). d) Diện tích rừng trồng mới sau n năm kể từ năm 2024 là (1 ) n P P r n = + . 240 240"
+    },
+    {
+      "n": 28,
+      "bookPage": 241,
+      "image": "pages/028.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Câu 16. Để mua ô tô, chị Nga vay trả góp ngân hàng một khoản tiền 400 triệu đồng và đồng ý trả dần 10 triệu đồng mỗi tháng với lãi suất 1, 2% số tiền còn lại của mỗi tháng. Biết rằng sau đúng một tháng kể từ ngày mua, chị Nga bắt đầu trả nợ, hai lần trả nợ liên tiếp cách nhau đúng một tháng, số tiền trả nợ ở mỗi lần như nhau. Gọi A n n ( ∈ ) là số tiền còn nợ (triệu đồng) của chị Nga sau n tháng. a) Số tiền còn nợ của chị Nga sau 1 tháng là 390 triệu đồng. b) Số tiền còn nợ của chị Nga sau 6 tháng gần bằng 368 triệu đồng. c) Hệ thức truy hồi của dãy số ( An ) là 1 1,012 10 A A n n = − − . d) Nếu chị Nga muốn trả xong nợ sau 3 năm thì mỗi tháng chị Nga phải trả cho ngân hàng 13 triệu đồng. 241 241"
+    },
+    {
+      "n": 29,
+      "bookPage": 242,
+      "image": "pages/029.webp",
+      "width": 1075,
+      "height": 1521,
+      "text": "E. TRẢ LỜI NGẮN Câu 1. Cho dãy số (un ) xác định bởi 12 11 1, 3 n n n 2 uu u u u +− = − = =+ với n ≥ 2 . Tìm số hạng thứ 5 của dãy. Câu 2. Anh Thanh vừa được tuyển dụng vào một công ty công nghệ, được cam kết lương năm đầu sẽ là 200 triệu đồng và lương mỗi năm tiếp theo sẽ được tăng thêm 25 triệu đồng. Gọi 𝑠𝑛 (triệu đồng) là lương vào năm thứ n mà anh Thanh làm việc cho công ty đó. Tính lương (triệu đồng) của anh Thanh vào năm thứ 5 làm việc cho công ty. Câu 3. Năm 2020, một hãng xe máy niêm yết giá bán xe X là 42 triệu đồng và dự định trong 10 năm tiếp theo mỗi năm giảm 2% giá bán so với năm liền trước. Theo dự định đó, năm 2025 hãng xe máy niêm yết giá bán xe X là bao nhiêu triệu đồng (kết quả làm tròn đến đơn vị)? Câu 4. Một người vay ngân hàng số tiền 500 triệu đồng, mỗi tháng trả góp 10 triệu đồng và chịu lãi suất cho số tiền chưa trả là 0,8% một tháng. Kỳ trả đầu tiên là cuối tháng thứ nhất. Sau ít nhất bao nhiêu tháng thì người đó trả hết nợ? Câu 5. Cho dãy số (un ) xác định bởi công thức truy hồi 1 2 1 3 nn 6 2 , 2 u u u n n n − = = + − ≥ . Biết 10 2024 ua = .10 . Tìm a . (làm tròn kết quả đến hàng phần trăm) Câu 6. Cho dãy số (un ) với 1 1 2 nn 2 u uu + = = . Công thức số hạng tổng quát của dãy số này là ,( ) n u a a n =∈ . Khi đó 21 a + bằng bao nhiêu? Câu 7. Cho dãy số (un ) với 1 1 1 nn 2 u uu + = =− . Số hạng tổng quát n u của dãy số có dạng u a bn a b n = + ∈ ,, ( ) . Tính ab + ? Câu 8. Qui luật sinh sản của một đôi thỏ, được tuân thủ theo dãy số Fibonacci có hệ thức truy hồi là: 1 2 12 1 1 n n n F F F F F −− = = =+ , n ≥ 3 , Fn là số lượng đôi thỏ được sinh ra ở tháng thứ n. Một người nông dân A, nuôi một đôi thỏ (gồm 1 thỏ đực và 1 thỏ cái) trong một chuồng. Hỏi sau một năm người nông dân A đó sẽ thu được bao nhiêu con thỏ (giả sử thỏ con không chết trong 1 năm)? Câu 9. Một sinh viên được gia đình gửi vào sổ tiết kiệm ngân hàng là 200 triệu đồng với lãi suất 0,5% /tháng. Nếu mỗi tháng sinh viên đó đều rút ra một số tiền như nhau vào ngày ngân hàng trả lãi thì hàng tháng anh ta rút ra bao nhiêu tiền (đơn vị nghìn đồng) để đúng sau 4 năm đại học sẽ vừa hết số tiền cả vốn lẫn lãi (kết quả làm tròn đến hàng đơn vị). 242 242"
+    },
+    {
+      "n": 30,
+      "bookPage": 243,
+      "image": "pages/030.webp",
+      "width": 1075,
+      "height": 1521,
+      "text": "Câu 10. Định luât Moore: \"Số lượng transistor trên mỗi đơn vị inch vuông của chíp máy tính sẽ tăng lên gấp đôi sau mỗi 24 tháng.\" (một inch vuông xấp xỉ 2 6,45 cm ). Biết năm 2000 số lượng transistor trên mỗi inch vuông là khoảng 10 triệu. Ước lượng số lượng transistor trên mỗi inch vuông vào năm 2010 khoảng bao nhiêu triệu (làm tròn kết quả đến hàng đơn vị) Câu 11. Cho dãy số (un ) biết 1 * , ( 1) 1 un n n n n n =∈ + + + . Với mỗi số nguyên dương n , đặt S u u u nn = + +…+ 12 . Tìm n để 1 1 2024 Sn += . Câu 12. John đang có số dư 3000 đô trên thẻ Discover, với lãi suất 1% mỗi tháng áp dụng trên số dư chưa thanh toán. Mỗi tháng John có thể trả 100 đô cho số dư. Số dư sau mỗi tháng, ngay sau khi thanh toán 100 đô, được cho bởi dãy truy hồi 0 1 3000 nn 1,01 100 B BB − = =− Hãy xác định số dư của John sau lần thanh toán đầu tiên, tức là tìm B1 . Câu 13. Một ao hiện có 2000 con cá hồi. Mỗi tháng, một trại giống thả thêm 20 con cá hồi, và biết rằng quần thể cá hồi tăng trưởng 3% mỗi tháng. Kích thước quần thể sau n tháng được cho bởi dãy truy hồi 0 1 2000 nn 1,03 20 p pp − = =+ Hỏi sau hai tháng, ao có bao nhiêu con cá hồi? (Tức là tìm 2 p .) Câu 14. Cơ quan Bảo vệ Môi trường Hoa Kỳ (EPA) xác định rằng hồ Maple chứa 250 tấn chất ô nhiễm do chất thải công nghiệp, và 10% lượng chất ô nhiễm này bị trung hòa nhờ quá trình oxy hóa dưới ánh sáng mặt trời mỗi năm. EPA ban hành các quy định kiểm soát ô nhiễm mới, theo đó mỗi năm có thêm 15 tấn chất ô nhiễm xâm nhập vào hồ. Lượng chất ô nhiễm trong hồ sau n năm được cho bởi dãy truy hồi 0 1 250 nn 0,9 15 p pp − = =+ 243 243"
+    },
+    {
+      "n": 31,
+      "bookPage": 244,
+      "image": "pages/031.webp",
+      "width": 1075,
+      "height": 1521,
+      "text": "Xác định lượng chất ô nhiễm trong hồ sau 2 năm, tức là tìm 2 p . Câu 15. Một quần thể thỏ bắt đầu với một cặp thỏ trưởng thành, và mỗi tháng cặp thỏ trưởng thành sẽ sinh ra một cặp con (một đực, một cái). Giả sử mọi con thỏ con cần 2 tháng để trưởng thành và sau đó (tức từ tháng thứ 3 trở đi) mỗi tháng lại sinh thêm một cặp con. Nếu không có con thỏ nào chết, hỏi sau 7 tháng sẽ có bao nhiêu cặp thỏ trưởng thành? Gợi ý: Dãy Fibonacci mô hình hóa sự tăng trưởng của quần thể này. Câu 16. Một cửa hàng kinh doanh, ban đầu bán mặt hàng A với giá 100 (đơn vị nghìn đồng). Sau đó, cửa hàng tăng giá mặt hàng A lên 10% . Nhưng sau một thời gian, cửa hàng lại tiếp tục tăng giá mặt hàng lên 10% . Hỏi giá (đơn vị nghìn đồng) của mặt hàng A sau hai lần tăng giá là bao nhiêu? Câu 17. Ông Hùng gửi tiết kiệm 200 triệu đồng kì hạn 1 tháng với lãi suất 6% một năm theo hình thức tính lãi kép. Số tiền (triệu đồng) của ông Hùng thu được sau n tháng được cho bởi công thức 0,06 200 1 . 12 n Tn =+ Số tiền ông Hùng nhận được sau 1 năm bằng bao nhiêu? (làm tròn kết quả đến hàng đơn vị) Câu 18. Dân số Việt Nam năm 2020 là 97,6 triệu người. Nếu trung bình mỗi năm tăng 1,14% thì dân số Việt Nam sau n năm, kể từ năm 2020 , được tính theo công thức 97,6 1 0,0114 ( ) n Pn =+ (triệu người). Ước tính dân số Việt Nam vào năm 2030 khoảng bao nhiêu triệu người ? (làm tròn kết quả đến hàng đơn vị) Câu 19. Một người sử dụng xe có giá trị ban đầu là 80 triệu. Sau mỗi năm, giá trị xe giảm 10% so với năm trước đó. Hỏi sau 5 năm thì giá trị của xe còn lại bao nhiêu triệu đồng (làm tròn kết quả đến hàng phần mười) Câu 20. Anh Hùng vừa được tuyển dụng vào một công ty, được cam kết lương năm đầu sẽ là 150 triệu đồng và lương mỗi năm tiếp theo sẽ được tăng thêm 18 triệu đồng. Gọi T n (triệu đồng) là lương năm thứ n mà anh Hùng làm việc cho công ty đó. Khi đó ta có: 1 T 150 , 1 18 TT nn , * n , n 2 . Tính lương của anh Hùng vào năm thứ 3 làm việc cho công ty. 244 244"
+    },
+    {
+      "n": 32,
+      "bookPage": 245,
+      "image": "pages/032.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "F. BÀI TẬP NÂNG CAO Câu 1. Cho dãy số ( )n u biết 1 1 5 1 5 5 2 2 n n n u + − = − . Tìm số hạng 6 u . Câu 2. Cho dãy số ( ) n u có số hạng tổng quát 2 1 2 n n u n + = + . Số 167 84 là số hạng thứ mấy? Câu 3. Cho dãy số ( )n u biết 1 1 1 2 1 n n n u u u u + = + = + . Tìm số hạng 10 u . Câu 4. Cho dãy số ( )n u được xác định như sau: 1 1 1 2 n n u u u + = = + . Tìm số hạng 50 u . Câu 5. Cho dãy số ( )n u được xác định như sau: 1 2 2 1 1; 2 2 3 5 n n n u u u u u + + = = = + + . Tìm số hạng 8 u . Câu 6. Cho dãy số ( )n u được xác định như sau: ( ) 1 1 0 1 1 n n u n u u n + = = + + . Tìm số hạng 11 u . Câu 7. Cho dãy số ( )n u được xác định bởi: 1 1 1 2 2 n n u u u n + = = + . Tìm số hạng 50 u . Câu 8. Tìm 5 số hạng đầu và tìm công thức tính số hạng tổng quát n u theo n của các dãy số sau : a). 1 1 3 2 n n u u u + = = + b). 1 1 2 2 . n n u u u + = = Câu 9. Dãy số (un ) được xác định bằng cộng thức: 1 3 1 1 1. n n u n u u n + = ∀ ≥ = + a). Tìm công thức của số hạng tổng quát. b). Tính số hạng thứ 100 của dãy số. Câu 10. Cho dãy số (un ) xác định bởi: 1 u = 2 và 1 5 n n u u + = với mọi n ≥1. a). Hãy tính 2 4 u u, và 6 u . b). Chứng minh rằng 1 2.5n n u − = với mọi n ≥1. Câu 11. Cho dãy số (un ) xác định bởi: 1 u =1 và 1 7 n n u u + = + với mọi n ≥ 1 a) Hãy tính 2 4 u u, và 6 u . b) Chứng minh rằng: u n n = − 7 6 1( ) với mọi n ≥ 1 Câu 12. Cho dãy số (un ) với 1 u =1 và 1 3 10 n n u u + = + với mọi n ≥1. Chứng minh rằng: 2.3 5 1. n n u n = − ∀ ≥ 245 245"
+    },
+    {
+      "n": 33,
+      "bookPage": 246,
+      "image": "pages/033.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Câu 13. Cho dãy số (un ) , biết 2 1 1 3, 1 n n u u u = = + + với n n ≥ ∈ 1, ∞ a). Viết năm số hạng đầu tiên của dãy số. b). Dự đoán công thức số hạng tổng quát n u và chứng minh bằng phương pháp quy nạp. Câu 14. Tìm 5 số hạng đầu và tìm công thức tính số hạng tổng quát n u theo n của các dãy số sau : a). 1 1 1 , * 1 n n n u u n u u + = ∀ ∈ = + ∞ b). 1 1 1 3 n n u u u + = − = + với n n ≥ ∈ 1, ∞ Câu 15. Cho dãy số ( )n u xác định bởi: 1 1 1 2 3 2 n n u u u n − = = + ∀ ≥ . 1. Viết năm số hạng đầu của dãy; 2. Chứng minh rằng 1 2 3 n n u + = − ; Câu 16. Xét tính tăng giảm của các dãy số sau: 1). Dãy số (un ) với 3 2 5 1 n u n n = − + 2). Dãy số (un ) với 3 . n n u n = − 3). Dãy số (un ) với 2 1 n n u n = + . 4). Dãy số (un ) với 2 n n n u = 5). Dãy số (un ) : Với 2 3 2 1 1 n n n u n − + = + 6). Dãy số (un ) với 2 2 1 2 1 n n n u n + + = + 7). Dãy số (un ) với 2 1 n u n n = − − 8). Dãy số (un ) với 1 1 n n u n + − = Câu 17. Xét tính tăng giảm của dãy số (un ) được cho bởi hệ thức truy hồi sau: 1 1 3 2 3 n n n u u u u + = = + Câu 18. Cho dãy số (un ) xác định bởi: 1 1 5 3 2. n n u u u n + = = + − a). Tìm công thức của số hạng tổng quát. b). Chứng minh dãy số tăng. 246 246"
+    },
+    {
+      "n": 34,
+      "bookPage": 247,
+      "image": "pages/034.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Câu 19. Cho dãy số (an ) định bởi: 1 ( ) 0 1; * 1 1 ; * 4 n n n a n N a a n N + < < ∀ ∈ − ≥ ∀ ∈ a). Chứng minh: ( ) 1 1 , * 1 2 2 n a n N n > − ∀ ∈ b). Xét tính đơn điệu của dãy số (an ) . Câu 20. Cho a > 2 . Xét dãy (Un ) xác định bởi ( ) 2 1 2 1 * n n u a u u a n N + = = − ∀ ∈ . Xét tính đơn điệu của dãy (Un ) Câu 21. Cho dãy số ( ) n u định bởi: 4 4 . 2 ; * 2 5 n a n u n N n + = ∈ + . Định a để dãy số ( ) n u tăng. Câu 22. Xét tính tăng hay giảm và bị chặn của dãy số: 2 1; * 3 n n u n N n − = ∈ + Câu 23. Cho dãy số (un ) với 1 1 .2 ( ) n n u n = + − a). Viết 5 số hạng đầu của dãy số. b). Tìm công thức truy hồi. c). Chứng minh dãy số tăng và bị chặn dưới. Câu 24. Cho dãy số (un ) xác định bởi 1 2 1 2 , 1, 2 1 n n n u u u n n u + = = ≥ ∈ − ∞ 1) Chứng minh rằng dãy số (un ) giảm và bị chặn. 2) Hãy xác định số hạng tổng quát của dãy số (un ) . Câu 25. Chứng minh rằng dãy số (un ) , với 2 2 1 2 3 n n u n + = − là một dãy số bị chặn. Câu 26. Chứng minh dãy số (un ) , với 7 5 5 7 n n u n + = + là một dãy số tăng và bị chặn. Câu 27. Cho dãy số (un ) với 2 4 3. n u n n = − + a). Viết công thức truy hồi của dãy số. b). Chứng minh dãy số bị chặn dưới. c). Tính tổng n số hạng đầu của dãy số đã cho. Câu 28. Xét tính bị chặn của dãy số: 1 1 ; * n n u n N n = + ∈ Câu 29. Cho 5 5 5 1 1 1 1 ... *. 2 3 U n N n n = + + + + ∀ ∈ Chứng minh (Un ) bị chặn trên. 247 247"
+    },
+    {
+      "n": 35,
+      "bookPage": 248,
+      "image": "pages/035.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Câu 30. Cho dãy số (un ) định bởi 1 1 1 2 5 3 n n u u u + = = + * ∀ ∈n N a). Chứng minh 15, * n u n N < ∀ ∈ . b). Chứng minh dãy số (un ) tăng và bị chặn dưới Câu 31. Xét tính bị chặn của các dãy số sau: a). ( ) 1 1 1 ... 1.2 2.3 1 n u n n = + + + + b). 2 2 2 2 1 1 1 1 ... 1 2 3 n u n = + + + + c). ( ) ( ) 1 1 1 ... 1.3 2.5 2 1 2 1 n u n n = + + + − + d). ( ) 1 1 1 ... 1.4 2.5 3 n u n n = + + + + 248 248"
+    }
+  ]
+}

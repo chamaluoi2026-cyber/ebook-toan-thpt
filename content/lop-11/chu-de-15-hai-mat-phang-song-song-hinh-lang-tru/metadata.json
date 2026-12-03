@@ -1,0 +1,36 @@
+{
+  "id": "toan11-chu-de-15",
+  "grade": 11,
+  "topicNumber": 15,
+  "slug": "hai-mat-phang-song-song-hinh-lang-tru",
+  "title": "Hai mặt phẳng song song – Hình lăng trụ",
+  "description": "Kiến thức cần nhớ, bài tập tự luận theo dạng, trắc nghiệm nhiều lựa chọn, trắc nghiệm đúng sai và trả lời ngắn: Hai mặt phẳng song song – Hình lăng trụ.",
+  "subject": "Toán học",
+  "chapter": "Chương 4. Quan hệ song song trong không gian",
+  "type": "chuyen-de",
+  "level": [
+    "Cơ bản",
+    "Vận dụng",
+    "Nâng cao"
+  ],
+  "sections": [
+    "A. KIẾN THỨC CẦN NHỚ",
+    "B. TỰ LUẬN",
+    "C. TRẮC NGHIỆM KHÁCH QUAN",
+    "D. TRẮC NGHIỆM ĐÚNG SAI",
+    "E. TRẢ LỜI NGẮN",
+    "F. BÀI TẬP NÂNG CAO"
+  ],
+  "source": {
+    "file": "Toán 11.pdf",
+    "pages": [
+      466,
+      503
+    ]
+  },
+  "cover": "",
+  "order": 15,
+  "status": "published",
+  "featured": false,
+  "updatedAt": "2026-11-30"
+}

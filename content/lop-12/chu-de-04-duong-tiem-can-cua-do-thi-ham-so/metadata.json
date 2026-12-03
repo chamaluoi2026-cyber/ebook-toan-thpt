@@ -1,0 +1,36 @@
+{
+  "id": "toan12-chu-de-04",
+  "grade": 12,
+  "topicNumber": 4,
+  "slug": "duong-tiem-can-cua-do-thi-ham-so",
+  "title": "Đường tiệm cận của đồ thị hàm số",
+  "description": "Kiến thức cần nhớ, bài tập tự luận theo dạng, trắc nghiệm nhiều lựa chọn, trắc nghiệm đúng sai và trả lời ngắn: Đường tiệm cận của đồ thị hàm số.",
+  "subject": "Toán học",
+  "chapter": "Chương 1. Ứng dụng đạo hàm để khảo sát và vẽ đồ thị của hàm số",
+  "type": "chuyen-de",
+  "level": [
+    "Cơ bản",
+    "Vận dụng",
+    "Nâng cao"
+  ],
+  "sections": [
+    "A. LÝ THUYẾT VÀ VÍ DỤ SÁCH GIÁO KHOA",
+    "B. BÀI TẬP TỰ LUẬN",
+    "C. BÀI TẬP TRẮC NGHIỆM",
+    "D. TRẮC NGHIỆM ĐÚNG SAI",
+    "E. TRẢ LỜI NGẮN",
+    "F. BÀI TẬP NÂNG CAO"
+  ],
+  "source": {
+    "file": "Toán 12.pdf",
+    "pages": [
+      133,
+      174
+    ]
+  },
+  "cover": "",
+  "order": 4,
+  "status": "published",
+  "featured": false,
+  "updatedAt": "2026-11-30"
+}

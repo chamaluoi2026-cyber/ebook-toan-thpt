@@ -1,0 +1,36 @@
+{
+  "id": "toan12-chu-de-26",
+  "grade": 12,
+  "topicNumber": 26,
+  "slug": "cac-quy-tac-tinh-xac-suat",
+  "title": "Ôn tập các quy tắc tính xác suất",
+  "description": "Kiến thức cần nhớ, bài tập tự luận theo dạng, trắc nghiệm nhiều lựa chọn, trắc nghiệm đúng sai và trả lời ngắn: Ôn tập các quy tắc tính xác suất.",
+  "subject": "Toán học",
+  "chapter": "Chương 6. Xác suất có điều kiện",
+  "type": "chuyen-de",
+  "level": [
+    "Cơ bản",
+    "Vận dụng",
+    "Nâng cao"
+  ],
+  "sections": [
+    "A. KIẾN THỨC CẦN NHỚ",
+    "B. TỰ LUẬN",
+    "C. TRẮC NGHIỆM KHÁCH QUAN",
+    "D. TRẮC NGHIỆM ĐÚNG SAI",
+    "E. TRẢ LỜI NGẮN",
+    "F. BÀI TẬP NÂNG CAO"
+  ],
+  "source": {
+    "file": "Toán 12.pdf",
+    "pages": [
+      1196,
+      1253
+    ]
+  },
+  "cover": "",
+  "order": 26,
+  "status": "published",
+  "featured": false,
+  "updatedAt": "2026-11-30"
+}

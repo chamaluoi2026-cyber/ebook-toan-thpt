@@ -1,0 +1,35 @@
+{
+  "id": "toan11-chu-de-28",
+  "grade": 11,
+  "topicNumber": 28,
+  "slug": "duong-thang-vuong-goc-voi-mat-phang",
+  "title": "Đường thẳng vuông góc với mặt phẳng – Phép chiếu vuông góc",
+  "description": "Kiến thức cần nhớ, bài tập tự luận theo dạng, trắc nghiệm nhiều lựa chọn, trắc nghiệm đúng sai và trả lời ngắn: Đường thẳng vuông góc với mặt phẳng – Phép chiếu vuông góc.",
+  "subject": "Toán học",
+  "chapter": "Chương 7. Quan hệ vuông góc trong không gian",
+  "type": "chuyen-de",
+  "level": [
+    "Cơ bản",
+    "Vận dụng",
+    "Nâng cao"
+  ],
+  "sections": [
+    "A. KIẾN THỨC CẦN NHỚ",
+    "B. TỰ LUẬN",
+    "C. TRẮC NGHIỆM KHÁCH QUAN",
+    "D. TRẮC NGHIỆM ĐÚNG SAI",
+    "E. TRẢ LỜI NGẮN"
+  ],
+  "source": {
+    "file": "Toán 11.pdf",
+    "pages": [
+      810,
+      841
+    ]
+  },
+  "cover": "",
+  "order": 28,
+  "status": "published",
+  "featured": false,
+  "updatedAt": "2026-11-30"
+}

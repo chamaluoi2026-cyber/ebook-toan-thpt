@@ -1,0 +1,36 @@
+{
+  "id": "toan12-chu-de-28",
+  "grade": 12,
+  "topicNumber": 28,
+  "slug": "cong-thuc-xac-suat-toan-phan-va-cong-thuc-bayes",
+  "title": "Công thức xác suất toàn phần và công thức Bayes",
+  "description": "Kiến thức cần nhớ, bài tập tự luận theo dạng, trắc nghiệm nhiều lựa chọn, trắc nghiệm đúng sai và trả lời ngắn: Công thức xác suất toàn phần và công thức Bayes.",
+  "subject": "Toán học",
+  "chapter": "Chương 6. Xác suất có điều kiện",
+  "type": "chuyen-de",
+  "level": [
+    "Cơ bản",
+    "Vận dụng",
+    "Nâng cao"
+  ],
+  "sections": [
+    "A. KIẾN THỨC CẦN NHỚ",
+    "B. BÀI TẬP TỰ LUẬN",
+    "C. TRẮC NGHIỆM KHÁCH QUAN",
+    "D. TRẮC NGHIỆM ĐÚNG SAI",
+    "E. TRẢ LỜI NGẮN",
+    "F. BÀI TẬP NÂNG CAO"
+  ],
+  "source": {
+    "file": "Toán 12.pdf",
+    "pages": [
+      1293,
+      1353
+    ]
+  },
+  "cover": "",
+  "order": 28,
+  "status": "published",
+  "featured": false,
+  "updatedAt": "2026-11-30"
+}

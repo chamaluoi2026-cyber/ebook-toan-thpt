@@ -1,0 +1,1362 @@
+<ChuY>
+**Lời giải tham khảo.** Đề bài xem ở tab **Đề bài** (bản gốc). Số thứ tự câu theo đúng từng phần của tài liệu. Quy ước: $\mathbb{N} = \{0; 1; 2; \ldots\}$, $\mathbb{N}^* = \{1; 2; 3; \ldots\}$. Chỗ đề có thể in nhầm hoặc có nhiều cách hiểu được đánh dấu <CanKiemTra>Cần kiểm tra</CanKiemTra>.
+</ChuY>
+
+## B. Tự luận
+
+<DeBai trang="4" />
+
+<Cau so="1">
+
+Với $x \ne 3$, ta có $f(x) = \dfrac{(x-3)(x+3)}{x-3} = x + 3$. Do đó $\lim_{x\to 3} f(x) = \lim_{x\to 3}(x + 3) = 6$.
+</Cau>
+
+<Cau so="2">
+
+Áp dụng tính chất giới hạn hữu hạn của hàm số: $\lim_{x\to 1} \dfrac{f(x)}{2} = \dfrac{1}{2} \lim_{x\to 1} f(x) = \dfrac{2}{2} = 1$.
+</Cau>
+
+<Cau so="3">
+
+**a)** Ta có $\lim_{x\to 1} [f(x) - 4] = \lim_{x\to 1}\left[\dfrac{f(x)-4}{x-1} \cdot (x-1)\right] = 2 \cdot 0 = 0$, suy ra $\lim_{x\to 1} f(x) = 4$. **b)** $\lim_{x\to 1} 3f(x) = 3 \cdot 4 = 12$.
+</Cau>
+
+<Cau so="4">
+
+Ta có $\lim_{x\to 1^+} f(x) = \lim_{x\to 1^+} x = 1$ và $\lim_{x\to 1^-} f(x) = \lim_{x\to 1^-} 1 = 1$. Vì $\lim_{x\to 1^+} f(x) = \lim_{x\to 1^-} f(x) = 1$ nên hàm số có giới hạn khi $x \to 1$ và $\lim_{x\to 1} f(x) = 1$.
+</Cau>
+
+<Cau so="5">
+
+**a)** $\lim_{x\to 3}(-x^2 + x + 2) = -9 + 3 + 2 = -4$. **b)** $\lim_{x\to -1} \dfrac{3x^2 - 2x + 1}{3x - 2} = \dfrac{3 + 2 + 1}{-3 - 2} = -\dfrac{6}{5}$. **c)** $\lim_{x\to 2} \sqrt{5x^2 + x + 4} = \sqrt{20 + 2 + 4} = \sqrt{26}$.
+</Cau>
+
+<Cau so="6">
+
+**a)** $\lim_{x\to +\infty} \dfrac{1}{x^2 + 2} = 0$. **b)** $\lim_{x\to 3^+} \dfrac{1}{x - 3} = +\infty$. **c)** $\lim_{x\to +\infty} \dfrac{3x + 2}{4x - 5} = \dfrac{3}{4}$. **d)** $\lim_{x\to 1} \dfrac{3x^2 - 4x + 1}{x - 1} = \lim_{x\to 1} \dfrac{(x-1)(3x-1)}{x-1} = \lim_{x\to 1}(3x - 1) = 2$.
+</Cau>
+
+<Cau so="7">
+
+Ta có $\lim_{x\to 2}[f(x) - 5] = \lim_{x\to 2}\left[\dfrac{f(x)-5}{x-2} \cdot (x-2)\right] = 3 \cdot 0 = 0$, suy ra $\lim_{x\to 2} f(x) = 5$.
+</Cau>
+
+<Cau so="8">
+
+**a)** Với mọi dãy $(x_n)$ thỏa mãn $x_n \to -2$, ta có $\lim x_n^3 = (-2)^3 = -8$, nên $\lim_{x\to -2} x^3 = -8$. **b)** Với mọi dãy $(x_n)$ ($x_n \ne -2$) thỏa mãn $x_n \to -2$, ta có $\dfrac{x_n^2 - 4}{x_n + 2} = x_n - 2 \to -4$, nên $\lim_{x\to -2} \dfrac{x^2 - 4}{x + 2} = -4$.
+</Cau>
+
+<Cau so="9">
+
+**a)** $\lim_{x\to 3} 3f(x) = 3 \lim_{x\to 3} f(x) = 12$. **b)** $\lim_{x\to 3} \dfrac{f(x)}{4} = \dfrac{4}{4} = 1$. **c)** $\lim_{x\to 3} \sqrt{f(x)} = \sqrt{\lim_{x\to 3} f(x)} = \sqrt{4} = 2$.
+</Cau>
+
+<Cau so="10">
+
+**a)** $\lim_{x\to -\infty} \dfrac{-5x + 2}{3x + 1} = -\dfrac{5}{3}$. **b)** $\lim_{x\to -\infty} \dfrac{-2x + 3}{3x^2 + 2x + 5} = 0$. **c)** $\lim_{x\to +\infty} \dfrac{\sqrt{9x^2 + 3}}{x + 1} = \lim_{x\to +\infty} \dfrac{\sqrt{9 + \frac{3}{x^2}}}{1 + \frac{1}{x}} = 3$. **d)** $\lim_{x\to -\infty} \dfrac{\sqrt{9x^2 + 3}}{x + 1} = \lim_{x\to -\infty} \dfrac{-\sqrt{9 + \frac{3}{x^2}}}{1 + \frac{1}{x}} = -3$. **e)** $\lim_{x\to 1} \dfrac{2(x-1)(x-3)}{(x-1)(x+1)} = \lim_{x\to 1} \dfrac{2(x-3)}{x+1} = -2$. **g)** $\lim_{x\to -3} \dfrac{-(x+3)(x-5)}{(x+3)(x+1)} = \lim_{x\to -3} \dfrac{5 - x}{x + 1} = \dfrac{8}{-2} = -4$.
+</Cau>
+
+<Cau so="11">
+
+$\lim_{x\to +\infty} \dfrac{x f(x)}{x + 1} = \lim_{x\to +\infty} \dfrac{f(x)}{1 + \frac{1}{x}} = 2022$.
+</Cau>
+
+<Cau so="12">
+
+Chia cả tử và mẫu cho $f(x)$ (với $f(x) \ne 0$ khi $x \to a$): $\lim_{x\to a} \dfrac{f(x) - 3}{2f(x) + 1} = \lim_{x\to a} \dfrac{1 - \frac{3}{f(x)}}{2 + \frac{1}{f(x)}} = \dfrac{1 - 0}{2 + 0} = \dfrac{1}{2}$ (vì $\lim_{x\to a} \dfrac{1}{f(x)} = 0$).
+</Cau>
+
+<Cau so="13">
+
+$\lim_{x\to 4} \dfrac{\sqrt{x} - 2}{x - 4} = \lim_{x\to 4} \dfrac{1}{\sqrt{x} + 2} = \dfrac{1}{4}$.
+</Cau>
+
+<Cau so="14">
+
+**a)** $\lim_{x\to +\infty} \dfrac{\sqrt{x^2 - x + 2}}{x} = \lim_{x\to +\infty} \sqrt{1 - \dfrac{1}{x} + \dfrac{2}{x^2}} = 1$. **b)** $\lim_{x\to -\infty} \dfrac{\sqrt{x^2 - x + 2}}{x} = \lim_{x\to -\infty} \left(-\sqrt{1 - \dfrac{1}{x} + \dfrac{2}{x^2}}\right) = -1$.
+</Cau>
+
+<Cau so="15">
+
+**a)** Với mọi dãy $x_n \to 3$ ($x_n \ne -1$), ta có $\lim \dfrac{x_n^2 - x_n}{x_n + 1} = \dfrac{9 - 3}{3 + 1} = \dfrac{3}{2}$. **b)** Với mọi dãy $x_n \to +\infty$, ta có $\lim \dfrac{2x_n^2 - 5x_n}{x_n^2 + 2} = \lim \dfrac{2 - \frac{5}{x_n}}{1 + \frac{2}{x_n^2}} = 2$.
+</Cau>
+
+<Cau so="16">
+
+**a)** $\lim_{x\to 3} [(3x + 1)(2 - x^2)] = 10 \cdot (-7) = -70$. **b)** $\lim_{x\to -2} \dfrac{(4x + 10)^2}{\sqrt{x^2 - 6x}} = \dfrac{2^2}{\sqrt{4 + 12}} = \dfrac{4}{4} = 1$.
+</Cau>
+
+<Cau so="17">
+
+**a)** $\lim_{x\to -1} \dfrac{(x+1)(x-5)}{x+1} = \lim_{x\to -1}(x - 5) = -6$. **b)** $\lim_{x\to 2} \dfrac{\sqrt{x-1} - 1}{x - 2} = \lim_{x\to 2} \dfrac{1}{\sqrt{x-1} + 1} = \dfrac{1}{2}$.
+</Cau>
+
+<Cau so="18">
+
+Ta có $\lim_{x\to 1^+} f(x) = \lim_{x\to 1^+} \dfrac{x^2 - 1}{x - 1} = \lim_{x\to 1^+}(x + 1) = 2$; $\lim_{x\to 1^-} f(x) = \lim_{x\to 1^-} \dfrac{x^2 - 1}{-(x - 1)} = \lim_{x\to 1^-}(-x - 1) = -2$. Vì $\lim_{x\to 1^+} f(x) \ne \lim_{x\to 1^-} f(x)$ nên không tồn tại $\lim_{x\to 1} f(x)$.
+</Cau>
+
+<Cau so="19">
+
+**a)** $\lim_{x\to +\infty} \dfrac{x^2 - x + 3}{2x^2 + 4} = \dfrac{1}{2}$. **b)** $\lim_{x\to -\infty} \dfrac{\sqrt{4x^2 + x}}{x + 1} = \lim_{x\to -\infty} \dfrac{-\sqrt{4 + \frac{1}{x}}}{1 + \frac{1}{x}} = -2$. **c)** $\lim_{x\to +\infty} (\sqrt{x^2 + 6x} - x) = \lim_{x\to +\infty} \dfrac{6x}{\sqrt{x^2 + 6x} + x} = 3$.
+</Cau>
+
+<Cau so="20">
+
+**a)** $\lim_{x\to -2}(x - 2) = -4$. **b)** $\lim_{x\to 1} (-x^2 - x - 1) = -3$. **c)** $\lim_{x\to 3}(x - 1) = 2$. **d)** $\lim_{x\to -2} \dfrac{-(x+2)}{(x+2)(2 + \sqrt{x+6})} = -\dfrac{1}{4}$. **e)** $\lim_{x\to 0}(\sqrt{x+1} + 1) = 2$. **g)** $\lim_{x\to 2} \dfrac{(x-2)^2}{(x-2)(x+2)} = \lim_{x\to 2} \dfrac{x-2}{x+2} = 0$.
+</Cau>
+
+<Cau so="21">
+
+Từ giả thiết suy ra $\lim_{x\to +\infty} g(x) = \dfrac{7 - 3}{2} = 2$. Vậy $\lim_{x\to +\infty} \dfrac{2f(x) + g(x)}{2f(x) - g(x)} = \dfrac{6 + 2}{6 - 2} = 2$.
+</Cau>
+
+<Cau so="22">
+
+Ta có $\lim_{x\to -1^+} f(x) = \lim_{x\to -1^+}(3 - 2x^2) = 1$ và $\lim_{x\to -1^-} f(x) = \lim_{x\to -1^-}(3x + 4) = 1$. Vì giới hạn trái và giới hạn phải đều bằng $1$ nên tồn tại $\lim_{x\to -1} f(x) = 1$.
+</Cau>
+
+<Cau so="23">
+
+**a)** Với $x \ne 0$, $\dfrac{x^2}{|x|} = |x|$, suy ra $\lim_{x\to 0} \dfrac{x^2}{|x|} = 0$. **b)** Ta có $\lim_{x\to 2^+} \dfrac{x(x-2)}{x-2} = 2$ và $\lim_{x\to 2^-} \dfrac{x(x-2)}{-(x-2)} = -2$. Vì giới hạn hai phía khác nhau nên không tồn tại $\lim_{x\to 2} \dfrac{x^2 - 2x}{|x - 2|}$.
+</Cau>
+
+<Cau so="24">
+
+**a)** $\lim_{x\to +\infty} \dfrac{x}{x + 4} = 1$. **b)** $\lim_{x\to -\infty} \dfrac{2x^2 + 1}{(2x + 1)^2} = \dfrac{2}{4} = \dfrac{1}{2}$. **c)** $\lim_{x\to -\infty} \dfrac{3x + 1}{\sqrt{x^2 - 2x}} = \lim_{x\to -\infty} \dfrac{3 + \frac{1}{x}}{-\sqrt{1 - \frac{2}{x}}} = -3$. **d)** $\lim_{x\to +\infty}(x - \sqrt{x^2 + 2x}) = \lim_{x\to +\infty} \dfrac{-2x}{x + \sqrt{x^2 + 2x}} = -1$.
+</Cau>
+
+<Cau so="25">
+
+Với mọi $x \ne 0$, ta có $0 \le \dfrac{\sin^2 x}{x^2} \le \dfrac{1}{x^2}$. Vì $\lim_{x\to +\infty} \dfrac{1}{x^2} = 0$ nên theo định lí kẹp, $\lim_{x\to +\infty} f(x) = 0$.
+</Cau>
+
+<Cau so="26">
+
+Với $x \to 1^-$ (xét $-1 < x < 1$), ta có $(x - 1)\sqrt{\dfrac{x+2}{1-x^2}} = -\sqrt{\dfrac{(1-x)^2(x+2)}{(1-x)(1+x)}} = -\sqrt{\dfrac{(1-x)(x+2)}{1+x}} \to 0$.
+</Cau>
+
+<Cau so="27">
+
+$\lim_{x\to +\infty}(\sqrt{x^2 + 1} - x - 1) = \lim_{x\to +\infty}\left(\dfrac{1}{\sqrt{x^2+1}+x} - 1\right) = 0 - 1 = -1$.
+</Cau>
+
+<Cau so="28">
+
+Từ đồ thị Hình 1: $\lim_{x\to -\infty} f(x) = 1$; $\lim_{x\to +\infty} f(x) = 1$; $\lim_{x\to 0^-} f(x) = -\infty$; $\lim_{x\to 0^+} f(x) = +\infty$.
+</Cau>
+
+<Cau so="29">
+
+Từ đồ thị Hình 2: $\lim_{x\to +\infty} f(x) = 1$; $\lim_{x\to -\infty} f(x) = 1$; $\lim_{x\to (-2)^+} f(x) = -\infty$; $\lim_{x\to (-2)^-} f(x) = +\infty$.
+</Cau>
+
+<Cau so="30">
+
+Vì $\lim_{x\to 1} f(x) = 2 > 0$, $\lim_{x\to 1}(x - 1)^2 = 0$ và $(x - 1)^2 > 0$ với mọi $x \ne 1$, nên $\lim_{x\to 1} \dfrac{f(x)}{(x-1)^2} = +\infty$.
+</Cau>
+
+<Cau so="31">
+
+Vì $\lim_{x\to -\infty}(x^2 - 1) = +\infty$ và $\lim_{x\to -\infty} g(x) = 1 > 0$, nên $\lim_{x\to -\infty}(x^2 - 1)g(x) = +\infty$.
+</Cau>
+
+<Cau so="32">
+
+**a)** $\lim_{x\to 2} \dfrac{4x - 8}{(x-2)(\sqrt{4x+1}+3)} = \lim_{x\to 2} \dfrac{4}{\sqrt{4x+1}+3} = \dfrac{4}{6} = \dfrac{2}{3}$. **b)** $\lim_{x\to 1} \dfrac{(x-1)(x^2+2x+3)}{(x-1)(x^2+x+1)} = \dfrac{6}{3} = 2$. **c)** $\lim_{x\to 2^+} \dfrac{(x-2)(x-3)}{(x-2)^2} = \lim_{x\to 2^+} \dfrac{x-3}{x-2} = -\infty$. **d)** $\lim_{x\to 0^-} \dfrac{x^2 + x - 2}{x} = +\infty$ (vì tử tiến tới $-2 < 0$ và mẫu tiến tới $0^-$).
+</Cau>
+
+<Cau so="33">
+
+$\lim_{x\to +\infty}(1-x)(1-x^2)(1-x^3) = \lim_{x\to +\infty}(-x^6)\left(1-\dfrac{1}{x}\right)\left(1-\dfrac{1}{x^2}\right)\left(1-\dfrac{1}{x^3}\right) = -\infty$.
+</Cau>
+
+<Cau so="34">
+
+**a)** $\lim_{x\to +\infty}(-x^2 + 2x - 4) = -\infty$. **b)** $\lim_{x\to -\infty} \dfrac{x^2 + 3x + 1}{2x - 1} = \lim_{x\to -\infty} x \cdot \dfrac{1 + \frac{3}{x} + \frac{1}{x^2}}{2 - \frac{1}{x}} = -\infty$.
+</Cau>
+
+<Cau so="35">
+
+**a)** $\lim_{x\to -\infty}(x^3 + 2x^2 - 1) = -\infty$. **b)** $\lim_{x\to +\infty} \dfrac{x^3 + 2x^2}{3x^2 + 1} = +\infty$. **c)** $\lim_{x\to -\infty} \sqrt{x^2 - 2x + 3} = +\infty$.
+</Cau>
+
+<Cau so="36">
+
+Ta có $\lim_{x\to 0^-} f(x) = m$ và $\lim_{x\to 0^+} f(x) = -1$. Để tồn tại giới hạn khi $x \to 0$ thì $m = -1$.
+</Cau>
+
+<Cau so="37">
+
+Ta có $\lim_{x\to 3^+} f(x) = 9 + 3a$ và $\lim_{x\to 3^-} f(x) = 3 \cdot 3^2 + 1 = 28$. Để tồn tại giới hạn khi $x \to 3$ thì $9 + 3a = 28 \Leftrightarrow a = \dfrac{19}{3}$.
+</Cau>
+
+<Cau so="38">
+
+Vì mẫu tiến tới $0$ khi $x \to 1$, để giới hạn hữu hạn thì $x = 1$ phải là nghiệm của tử thức: $2 - a + 1 = 0 \Leftrightarrow a = 3$. Khi đó $\lim_{x\to 1} \dfrac{2x^2 - 3x + 1}{x^2 - 3x + 2} = \lim_{x\to 1} \dfrac{(x-1)(2x-1)}{(x-1)(x-2)} = \dfrac{1}{-1} = -1$, suy ra $b = -1$.
+</Cau>
+
+<Cau so="39">
+
+$\lim_{x\to +\infty} g(x) = \lim_{x\to +\infty}\left(\dfrac{2x}{\sqrt{x^2+2x}+x} - 0\right) - 2m = 1 - 2m$. Để $\lim_{x\to +\infty} g(x) = 0$ thì $1 - 2m = 0 \Leftrightarrow m = \dfrac{1}{2}$.
+</Cau>
+
+<Cau so="40">
+
+Khai triển $(m - x)(mx + 1) = -mx^2 + (m^2 - 1)x + m$. Nếu $m = 0$ thì biểu thức là $-x \to +\infty$ khi $x \to -\infty$ (loại). Để $\lim_{x\to -\infty} (-mx^2 + (m^2-1)x + m) = -\infty$ thì hệ số của $x^2$ phải âm: $-m < 0 \Leftrightarrow m > 0$.
+</Cau>
+
+<Cau so="41">
+
+Để giới hạn hữu hạn khi $x \to 1$, ta cần $1 + a + b = 0 \Leftrightarrow b = -a - 1$. Khi đó $\lim_{x\to 1} \dfrac{(x-1)(x + a + 1)}{x - 1} = a + 2 = 4 \Leftrightarrow a = 2$, suy ra $b = -3$.
+</Cau>
+
+<Cau so="42">
+
+Ta có $\lim_{x\to 1^-} f(x) = 3$ và $\lim_{x\to 1^+} f(x) = \sqrt{1 + a}$ (cần $1 + a \ge 0$). Để tồn tại $\lim_{x\to 1} f(x)$ thì $\sqrt{1 + a} = 3 \Leftrightarrow a = 8$.
+</Cau>
+
+<Cau so="43">
+
+**a)** Để giới hạn hữu hạn thì $2a + b = 0 \Leftrightarrow b = -2a$. Khi đó $\lim_{x\to 2} \dfrac{a(x-2)}{x-2} = a = 5$, suy ra $b = -10$. **b)** Để giới hạn hữu hạn thì $a + b = 0 \Leftrightarrow b = -a$. Khi đó $\lim_{x\to 1} \dfrac{a(\sqrt{x}-1)}{x-1} = \dfrac{a}{2} = 3 \Rightarrow a = 6$, suy ra $b = -6$.
+</Cau>
+
+<Cau so="44">
+
+$\lim_{v\to 20} f(v) = \dfrac{290{,}4 \cdot 20}{0{,}36 \cdot 400 + 13{,}2 \cdot 20 + 264} = \dfrac{5808}{672} \approx 9$ (xe). Ý nghĩa: khi vận tốc trung bình của các xe vào đường hầm tiến dần đến $20\text{ m/s}$ thì số lượng xe vào đường hầm tiến dần đến khoảng $9$ xe.
+</Cau>
+
+<Cau so="45">
+
+$\lim_{t\to 10} \dfrac{45t^2 - t^3 - 3500}{t - 10} = \lim_{t\to 10} \dfrac{-(t - 10)(t^2 - 35t - 350)}{t - 10} = -(100 - 350 - 350) = 600$ (người/ngày). Ý nghĩa: tại ngày thứ $10$, tốc độ gia tăng tức thời của số người nhiễm bệnh là $600$ người/ngày.
+</Cau>
+
+<Cau so="46">
+
+**a)** Chi phí trung bình cho mỗi đơn vị sản phẩm là $f(x) = \dfrac{C(x)}{x} = \dfrac{2x + 55}{x} = 2 + \dfrac{55}{x}$ (triệu đồng). **b)** $\lim_{x\to +\infty} f(x) = 2$. Ý nghĩa: khi số lượng sản phẩm sản xuất ra càng lớn thì chi phí trung bình để sản xuất một đơn vị sản phẩm tiến dần về $2$ triệu đồng.
+</Cau>
+
+<Cau so="47">
+
+Phương trình tiếp tuyến của $(C): x^2 + y^2 = 1$ tại $M(t; \sqrt{1-t^2})$ là $tx + \sqrt{1-t^2}y = 1$. Giao điểm với $Ox$ là $K\left(\dfrac{1}{t}; 0\right)$, còn $H(t; 0)$ và $A(1; 0)$. Do $0 < t < 1$, ta có $HK = \dfrac{1}{t} - t = \dfrac{1 - t^2}{t}$ và $HA = 1 - t$. Vậy $\lim_{t\to 1^-} \dfrac{HK}{HA} = \lim_{t\to 1^-} \dfrac{1 + t}{t} = 2$.
+</Cau>
+
+<Cau so="48">
+
+Trung điểm của $OM$ là $I\left(\dfrac{t}{2}; \dfrac{t^2}{2}\right)$ và $\overrightarrow{OM} = (t; t^2)$. Phương trình đường trung trực của $OM$ là $tx + t^2 y = \dfrac{t^2 + t^4}{2}$. Cho $x = 0$, ta được $y_N = \dfrac{1 + t^2}{2}$. Khi $M \to O$ ($t \to 0^+$), ta có $\lim_{t\to 0^+} y_N = \dfrac{1}{2}$, nên điểm $N$ dần đến điểm $\left(0; \dfrac{1}{2}\right)$.
+</Cau>
+
+## C. Trắc nghiệm khách quan
+
+<DeBai trang="11" />
+
+<Cau so="1">
+
+**Chọn C.** $\lim_{x\to 1} (5x^2 - 2)^{2023} = (5 \cdot 1^2 - 2)^{2023} = 3^{2023}$.
+</Cau>
+
+<Cau so="2">
+
+**Chọn A.** Vì $f(x), g(x)$ liên tục tại $x = -1$ nên $f(-1) - 3g(-1) = -2 \Rightarrow f(-1) = -2 + 3 \cdot 3 = 7$.
+</Cau>
+
+<Cau so="3">
+
+**Chọn A.** Khi $x \to 3^-$, tử thức $2x - 1 \to 5 > 0$ và mẫu thức $x - 3 \to 0^-$, nên giới hạn là $-\infty$.
+</Cau>
+
+<Cau so="4">
+
+**Chọn D.** $L = \lim_{x\to 3} \dfrac{2x + 2}{x - 2} = \dfrac{2 \cdot 3 + 2}{3 - 2} = 8$.
+</Cau>
+
+<Cau so="5">
+
+**Chọn A.** $\lim_{x\to 2} [f(x) \cdot g(x)] = 7 \cdot 3 = 21$.
+</Cau>
+
+<Cau so="6">
+
+**Chọn B.** Khi $x \to 2^+$, tử thức $x - 3 \to -1 < 0$ và mẫu thức $x - 2 \to 0^+$, nên giới hạn là $-\infty$.
+</Cau>
+
+<Cau so="7">
+
+**Chọn B.** $A = \lim_{x\to 2} \dfrac{(x-2)(x+2)}{x-2} = \lim_{x\to 2}(x + 2) = 4$.
+</Cau>
+
+<Cau so="8">
+
+**Chọn D.** $\lim_{x\to 1} \dfrac{(x-1)(4x-1)}{(x-1)(2x-3)} = \dfrac{4 - 1}{2 - 3} = -3$.
+</Cau>
+
+<Cau so="9">
+
+**Chọn A.** (1) Đúng; (2) Đúng; (3) Sai vì với $k$ chẵn $\lim_{x\to +\infty} x^k = +\infty$ (thực tế $\lim_{x\to +\infty} x^k = +\infty$ với mọi $k$ nguyên dương). Vậy chỉ có (1) và (2) đúng.
+</Cau>
+
+<Cau so="10">
+
+**Chọn A.** $\lim_{x\to 3} [f(x) + 4x - 1] = -2 + 12 - 1 = 9$.
+</Cau>
+
+<Cau so="11">
+
+**Chọn A.** Vì $a > 0$ và $x^4 \to +\infty$ khi $x \to -\infty$ nên $\lim_{x\to -\infty} (ax^4 + 2023x) = +\infty$.
+</Cau>
+
+<Cau so="12">
+
+**Chọn A.** Khi $x \to (-1)^-$, tử $f(x) \to 4 > 0$ và mẫu $(x+1)^2 \to 0^+$, nên giới hạn là $+\infty$.
+</Cau>
+
+<Cau so="13">
+
+**Chọn A.** $\lim_{x\to -11} \dfrac{(x-11)(x+11)}{x+11} = -11 - 11 = -22$.
+</Cau>
+
+<Cau so="14">
+
+**Chọn D.** $\lim_{x\to 1}(2x^2 - 3x + 1) = 2 - 3 + 1 = 0$.
+</Cau>
+
+<Cau so="15">
+
+**Chọn D.** $\lim_{x\to 1}[f(x) + g(x)] = 2 + 3 = 5$.
+</Cau>
+
+<Cau so="16">
+
+**Chọn C.** Khi $x \to 2^+$, tử $x - 15 \to -13 < 0$ và mẫu $x - 2 \to 0^+$, nên giới hạn là $-\infty$.
+</Cau>
+
+<Cau so="17">
+
+**Chọn D.** $\lim_{x\to 5} \dfrac{(x-5)(x-7)}{-5(x-5)} = \dfrac{5 - 7}{-5} = \dfrac{2}{5}$.
+</Cau>
+
+<Cau so="18">
+
+**Chọn A.** $\lim_{x\to -2}[f(x) \cdot g(x)] = 9 \cdot (-3) = -27$.
+</Cau>
+
+<Cau so="19">
+
+**Chọn D.** Khi $x \to 3^+$, tử $2x - 1 \to 5 > 0$ và mẫu $x - 3 \to 0^+$, nên giới hạn là $+\infty$.
+</Cau>
+
+<Cau so="20">
+
+**Chọn B.** $\lim_{x\to -\infty} \dfrac{x + 2}{5x^2 - 1} = 0$.
+</Cau>
+
+<Cau so="21">
+
+**Chọn D.** Với $x < 0$, $\dfrac{|x|}{x} = -1$, nên $\lim_{x\to -\infty} \dfrac{|x|}{x} = -1$.
+</Cau>
+
+<Cau so="22">
+
+**Chọn D.** $\lim_{x\to -\infty} [-2(x + 3)] = +\infty$.
+</Cau>
+
+<Cau so="23">
+
+**Chọn D.** $\lim_{x\to 5} \dfrac{x - 5}{x - 2} = \dfrac{0}{3} = 0$.
+</Cau>
+
+<Cau so="24">
+
+**Chọn C.** Khi $x \to 2^-$, tử $1 + x \to 3 > 0$ và mẫu $x - 2 \to 0^-$, nên giới hạn là $-\infty$.
+</Cau>
+
+<Cau so="25">
+
+**Chọn B.** $\lim_{x\to 1}(3x^3 + x + 1) = 3 + 1 + 1 = 5$.
+</Cau>
+
+<Cau so="26">
+
+**Chọn D.** $\lim_{x\to x_0}[f(x) + g(x)] = 3 + 5 = 8$.
+</Cau>
+
+<Cau so="27">
+
+**Chọn C.** $\lim_{x\to 4} \dfrac{x(x - 4)}{x - 4} = 4$.
+</Cau>
+
+<Cau so="28">
+
+**Chọn B.** Khi $x \to 0^+$, $\dfrac{1}{x} \to +\infty$, không phải $-\infty$.
+</Cau>
+
+<Cau so="29">
+
+**Chọn C.** $\lim_{x\to -\infty} \dfrac{\sqrt{9x^2 + 1}}{x + 1} = \lim_{x\to -\infty} \dfrac{-\sqrt{9 + \frac{1}{x^2}}}{1 + \frac{1}{x}} = -3$.
+</Cau>
+
+<Cau so="30">
+
+**Chọn D.** Khi $x \to 2^+$, tử $-2 < 0$ và mẫu $x - 2 \to 0^+$, nên giới hạn là $-\infty$.
+</Cau>
+
+<Cau so="31">
+
+**Chọn C.** $\lim_{x\to -2}[13 - 4f(x)] = 13 - 4 \cdot 5 = -7$.
+</Cau>
+
+<Cau so="32">
+
+**Chọn B.** $\lim_{x\to 2}(x - 3) = 2 - 3 = -1$.
+</Cau>
+
+<Cau so="33">
+
+**Chọn D.** $\lim_{x\to +\infty} \dfrac{x^2 - 2}{ax^2 - 1} = \dfrac{1}{a} = 3 \Rightarrow a = \dfrac{1}{3}$.
+</Cau>
+
+<Cau so="34">
+
+**Chọn A.** $\lim_{x\to 2} \dfrac{(x-2)(x-1)}{(x-2)(x+1)} = \dfrac{2 - 1}{2 + 1} = \dfrac{1}{3}$.
+</Cau>
+
+<Cau so="35">
+
+**Chọn A.** Từ hệ $\begin{cases} 3\lim f(x) - 2\lim g(x) = 4 \\ \lim f(x) + 3\lim g(x) = 5 \end{cases} \Rightarrow \lim_{x\to 2} f(x) = 2, \lim_{x\to 2} g(x) = 1$. Vậy $L = 4 \cdot 2 + 5 \cdot 1 = 13$.
+</Cau>
+
+<Cau so="36">
+
+**Chọn A.** $\lim_{x\to 0} \dfrac{x^2 + 2kx}{x} = \lim_{x\to 0}(x + 2k) = 2k$.
+</Cau>
+
+<Cau so="37">
+
+**Chọn A.** $\lim_{x\to -\infty} \dfrac{3x - 2023}{x + 2024} = 3$.
+</Cau>
+
+<Cau so="38">
+
+**Chọn C.** $\lim_{x\to x_0}[3f(x) - 4g(x)] = 3 \cdot 2 - 4 \cdot (-1) = 10$.
+</Cau>
+
+<Cau so="39">
+
+**Chọn D.** Khi $x \to 1^-$, mẫu $x - 1 \to 0^-$, nên giới hạn là $-\infty$.
+</Cau>
+
+<Cau so="40">
+
+**Chọn A.** $\lim_{x\to -\infty} \dfrac{\sqrt{4x^2 + 5}}{3x} = -\dfrac{2}{3}$, nên $a = -2, b = 3$ và $a + b = 1$.
+</Cau>
+
+<Cau so="41">
+
+**Chọn B.** $\lim_{x\to 3} \dfrac{\sqrt{x+1} - 2}{x - 3} = \lim_{x\to 3} \dfrac{1}{\sqrt{x+1} + 2} = \dfrac{1}{4}$, nên $a = 1, b = 2$ và $28a + 12b = 52$.
+</Cau>
+
+<Cau so="42">
+
+**Chọn D.** $\lim_{x\to 1}(x^{2023} + 1) = 1 + 1 = 2$.
+</Cau>
+
+<Cau so="43">
+
+**Chọn D.** $\lim_{x\to +\infty} \dfrac{ax^2 + x - 1}{2x^2 + 1} = \dfrac{a}{2} = 1 \Rightarrow a = 2$.
+</Cau>
+
+<Cau so="44">
+
+**Chọn B.** $\lim_{x\to 0} \dfrac{\sqrt{2x+9} - 3}{x} = \lim_{x\to 0} \dfrac{2}{\sqrt{2x+9} + 3} = \dfrac{2}{6} = \dfrac{1}{3}$.
+</Cau>
+
+<Cau so="45">
+
+**Chọn C.** $\lim_{x\to 0}[f(x) + g(x)] = 1 + 2 = 3$.
+</Cau>
+
+<Cau so="46">
+
+**Chọn D.** $\lim_{x\to 1}(x^2 - x + 1) = 1 - 1 + 1 = 1$.
+</Cau>
+
+<Cau so="47">
+
+**Chọn D.** $\lim_{x\to +\infty} \dfrac{\sqrt[3]{27x^3 - 4x^2 + 5}}{x - 6} = 3$.
+</Cau>
+
+<Cau so="48">
+
+**Chọn B.** $\lim_{x\to 2}(3x - 1) = 6 - 1 = 5$.
+</Cau>
+
+<Cau so="49">
+
+**Chọn B.** $\lim_{n\to +\infty} \dfrac{1}{n^k} = 0$ với $k \in \mathbb{N}^*$.
+</Cau>
+
+<Cau so="50">
+
+**Chọn B.** $C = \lim_{x\to 3} \dfrac{2x + 3 - x^2}{(x-3)(x-1)(\sqrt{2x+3}+x)} = \lim_{x\to 3} \dfrac{-(x+1)}{(x-1)(\sqrt{2x+3}+x)} = \dfrac{-4}{2 \cdot 6} = -\dfrac{1}{3}$.
+</Cau>
+
+<Cau so="51">
+
+**Chọn D.** Khi $x \to 1^+$, tử $x^2 - x + 1 \to 1 > 0$ và mẫu $x^2 - 1 \to 0^+$, nên $K = +\infty$.
+</Cau>
+
+<Cau so="52">
+
+**Chọn D.** $\lim_{x\to -2} \dfrac{(x+2)(2x-1)}{(x+2)(x-2)} = \dfrac{-5}{-4} = \dfrac{5}{4}$.
+</Cau>
+
+<Cau so="53">
+
+**Chọn B.** $A = \lim_{x\to -2} \dfrac{x + 1}{x^2 + x + 4} = \dfrac{-1}{4 - 2 + 4} = -\dfrac{1}{6}$.
+</Cau>
+
+<Cau so="54">
+
+**Chọn A.** $\lim_{x\to -\infty} \dfrac{5x + 2}{2023x - 1} = \dfrac{5}{2023}$.
+</Cau>
+
+<Cau so="55">
+
+**Chọn C.** Khi $x \to (-2)^-$, tử $3x^2 - x + 1 \to 15 > 0$ và mẫu $x + 2 \to 0^-$, nên giới hạn là $-\infty$.
+</Cau>
+
+<Cau so="56">
+
+**Chọn C.** $\lim_{x\to 3}[f(x) + 4x - 1] = -2 + 12 - 1 = 9$.
+</Cau>
+
+<Cau so="57">
+
+**Chọn D.** $\lim_{x\to 1} \dfrac{(x-1)(x + 1 - a)}{x - 1} = 2 - a = 1 \Rightarrow a = 1$. Suy ra $M = 1^2 + 2 \cdot 1 = 3$.
+</Cau>
+
+<Cau so="58">
+
+**Chọn A.** $\lim_{x\to 2}(x^2 + x + a) = 4 + 2 + a = 6 + a$.
+</Cau>
+
+<Cau so="59">
+
+**Chọn C.** $\lim_{x\to 0^+} \dfrac{\sqrt{x^2 + x} - \sqrt{x}}{x^2} = \lim_{x\to 0^+} \dfrac{1}{\sqrt{x^2 + x} + \sqrt{x}} = +\infty$.
+</Cau>
+
+<Cau so="60">
+
+**Chọn A.** Khi $x \to -1$, tử $f(x) \to 4 > 0$ và mẫu $(x+1)^4 \to 0^+$, nên giới hạn là $+\infty$.
+</Cau>
+
+<Cau so="61">
+
+**Chọn D.** $\lim_{x\to -\infty}(\sqrt{x^2 + ax + 5} + x) = -\dfrac{a}{2} = 5 \Rightarrow a = -10$, là nghiệm của phương trình $x^2 + 9x - 10 = 0$.
+</Cau>
+
+<Cau so="62">
+
+**Chọn D.** $\lim_{x\to 4} \dfrac{\sqrt{3x + 4} - 4}{x - 4} = \lim_{x\to 4} \dfrac{3}{\sqrt{3x + 4} + 4} = \dfrac{3}{8}$, suy ra $a = 3, b = 8$ và $2a + b^2 = 6 + 64 = 70$.
+</Cau>
+
+<Cau so="63">
+
+**Chọn B.** Khi $x \to 1^-$, tử $x + 1 \to 2 > 0$ và mẫu $x - 1 \to 0^-$, nên giới hạn là $-\infty$.
+</Cau>
+
+<Cau so="64">
+
+**Chọn A.** $\lim_{x\to 3}[f(x) + 4x - 1] = -2 + 12 - 1 = 9$.
+</Cau>
+
+<Cau so="65">
+
+**Chọn C.** $\lim_{x\to -1}(x^2 - x + 7) = 1 + 1 + 7 = 9$.
+</Cau>
+
+<Cau so="66">
+
+**Chọn B.** Khi $x \to 2^+$, tử $x - 15 \to -13 < 0$ và mẫu $x - 2 \to 0^+$, nên giới hạn là $-\infty$.
+</Cau>
+
+<Cau so="67">
+
+**Chọn B.** $\lim_{x\to 1}(x^2 - x + 7) = 1 - 1 + 7 = 7$.
+</Cau>
+
+<Cau so="68">
+
+**Chọn D.** $\lim_{x\to \sqrt{3}} \dfrac{2(x - \sqrt{3})(x + \sqrt{3})}{x - \sqrt{3}} = 4\sqrt{3} \Rightarrow a = 4$.
+</Cau>
+
+<Cau so="69">
+
+**Chọn C.** $\lim_{x\to 1}[f(x) \cdot g(x)] = 2 \cdot 3 = 6$.
+</Cau>
+
+<Cau so="70">
+
+**Chọn A.** $\lim_{x\to 0}[2 + f(x)] = 2 + 3 = 5$.
+</Cau>
+
+<Cau so="71">
+
+**Chọn A.** Khi $x \to 2^-$, tử $-2 < 0$ và mẫu $x - 2 \to 0^-$, nên giới hạn là $+\infty$.
+</Cau>
+
+<Cau so="72">
+
+**Chọn C.** $\lim_{x\to 5} \dfrac{(x-5)(x-7)}{x - 5} = 5 - 7 = -2$.
+</Cau>
+
+<Cau so="73">
+
+**Chọn D.** $\lim_{x\to 2} \dfrac{\sqrt{x + 7} - 2}{x + 2} = \dfrac{3 - 2}{4} = \dfrac{1}{4}$.
+</Cau>
+
+<Cau so="74">
+
+**Chọn D.** $\lim_{x\to +\infty} \dfrac{2023}{x^k} = 0$ với $k \in \mathbb{N}^*$.
+</Cau>
+
+<Cau so="75">
+
+**Chọn D.** $\lim_{x\to +\infty}(x - x^3 + 1) = -\infty$.
+</Cau>
+
+<Cau so="76">
+
+**Chọn D.** $\lim_{x\to x_0}[f(x) - g(x)] = L - M$, không phải $M - L$.
+</Cau>
+
+<Cau so="77">
+
+**Chọn D.** Khi $x \to 2^+$, tử $-3x + 4 \to -2 < 0$ và mẫu $x - 2 \to 0^+$, nên $\lim_{x\to 2^+} \dfrac{-3x + 4}{x - 2} = -\infty$.
+</Cau>
+
+<Cau so="78">
+
+**Chọn C.** Để giới hạn hữu hạn khi $x \to 1$, ta cần $2 - a + 3 = 0 \Leftrightarrow a = 5$. Khi đó $\lim_{x\to 1} \dfrac{(x-1)(2x-3)}{(x-1)(x-4)} = \dfrac{-1}{-3} = \dfrac{1}{3} = b$, suy ra $ab = \dfrac{5}{3}$.
+</Cau>
+
+<Cau so="79">
+
+**Chọn A.** $\lim_{x\to +\infty}(\sqrt{x^2 + 4x} - \sqrt{x^2 - 1}) = \lim_{x\to +\infty} \dfrac{4x + 1}{\sqrt{x^2 + 4x} + \sqrt{x^2 - 1}} = \dfrac{4}{2} = 2$.
+</Cau>
+
+<Cau so="80">
+
+**Chọn B.** Khi $x \to 2^+$, tử $x^2 - 5 \to -1 < 0$ và mẫu $2 - x \to 0^-$, nên giới hạn là $+\infty$.
+</Cau>
+
+<Cau so="81">
+
+**Chọn C.** $\lim_{x\to -2}[13 - 4f(x)] = 13 - 20 = -7$.
+</Cau>
+
+<Cau so="82">
+
+**Chọn D.** $\lim_{x\to x_0}\left[f(x) - \dfrac{1}{3}g(x)\right] = 2 - \dfrac{1}{3} \cdot 3 = 1$.
+</Cau>
+
+<Cau so="83">
+
+**Chọn C.** $\lim_{x\to -\infty} \dfrac{\sqrt{4x^2 + x}}{x + 2} = -2 \in (-3; -1)$.
+</Cau>
+
+<Cau so="84">
+
+**Chọn B.** Từ $\lim_{x\to 2}[g(x) + 1] = -1 \Rightarrow \lim_{x\to 2} g(x) = -2$. Vậy $\lim_{x\to 2} \dfrac{2f(x)}{3g(x)} = \dfrac{10}{-6} = -\dfrac{5}{3}$.
+</Cau>
+
+
+<DapAnNhanh title="Đáp án nhanh – Phần C">
+
+| Câu | Đáp án | Câu | Đáp án | Câu | Đáp án | Câu | Đáp án | Câu | Đáp án |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | **C** | 2 | **A** | 3 | **A** | 4 | **D** | 5 | **A** |
+| 6 | **B** | 7 | **B** | 8 | **D** | 9 | **A** | 10 | **A** |
+| 11 | **A** | 12 | **A** | 13 | **A** | 14 | **D** | 15 | **D** |
+| 16 | **C** | 17 | **D** | 18 | **A** | 19 | **D** | 20 | **B** |
+| 21 | **D** | 22 | **D** | 23 | **D** | 24 | **C** | 25 | **B** |
+| 26 | **D** | 27 | **C** | 28 | **B** | 29 | **C** | 30 | **D** |
+| 31 | **C** | 32 | **B** | 33 | **D** | 34 | **A** | 35 | **A** |
+| 36 | **A** | 37 | **A** | 38 | **C** | 39 | **D** | 40 | **A** |
+| 41 | **B** | 42 | **D** | 43 | **D** | 44 | **B** | 45 | **C** |
+| 46 | **D** | 47 | **D** | 48 | **B** | 49 | **B** | 50 | **B** |
+| 51 | **D** | 52 | **D** | 53 | **B** | 54 | **A** | 55 | **C** |
+| 56 | **C** | 57 | **D** | 58 | **A** | 59 | **C** | 60 | **A** |
+| 61 | **D** | 62 | **D** | 63 | **B** | 64 | **A** | 65 | **C** |
+| 66 | **B** | 67 | **B** | 68 | **D** | 69 | **C** | 70 | **A** |
+| 71 | **A** | 72 | **C** | 73 | **D** | 74 | **D** | 75 | **D** |
+| 76 | **D** | 77 | **D** | 78 | **C** | 79 | **A** | 80 | **B** |
+| 81 | **C** | 82 | **D** | 83 | **C** | 84 | **B** |  |  |
+
+</DapAnNhanh>
+
+## D. Trắc nghiệm đúng sai
+
+<DeBai trang="18" />
+
+<Cau so="1">
+
+**a)** Đúng. Nhìn đồ thị, khi $x \to +\infty$ thì $f(x)$ tiến tới đường tiệm cận ngang $y = 2$. **b)** Sai. Khi $x \to -\infty$ thì $f(x) \to 2$. **c)** Sai. Khi $x \to 1^-$ thì $f(x) \to 0$. **d)** Đúng. Khi $x \to (-1)^+$ thì $f(x) \to +\infty$.
+</Cau>
+
+<Cau so="2">
+
+**a)** Sai. $\lim_{x\to 1}(x - 1) = 0$. **b)** Đúng. $\lim_{x\to 1} x^3 = 1$. **c)** Đúng. $\lim_{x\to 1}[3f(x) - g(x)] = 3 \cdot 0 - 1 = -1$. **d)** Sai. $\lim_{x\to 1} \dfrac{[f(x)]^2}{g(x)} = \dfrac{0^2}{1} = 0$.
+</Cau>
+
+<Cau so="3">
+
+**a)** Sai. Phân tích đúng phải là $3x^2 - 10x + 3 = 3(x-3)\left(x - \dfrac{1}{3}\right)$ (thiếu hệ số $3$). **b)** Đúng. $\lim_{x\to 3} \dfrac{3x - 1}{x - 2} = \dfrac{8}{1} = 8$. **c)** Sai. $\lim_{x\to +\infty} f(x) = 3$. **d)** Sai. $\lim_{x\to 2^+} f(x) = +\infty$.
+</Cau>
+
+<Cau so="4">
+
+**a)** Đúng. $(-2)^2 - (-2) + 3 = 9$. **b)** Sai. $\sqrt{\dfrac{1}{6 + 3}} = \dfrac{1}{3} \ne 3$. **c)** Đúng. $\lim_{x\to 2}(x - 1) = 1$. **d)** Sai. $\lim_{x\to -1} \dfrac{(x+1)(2x+1)}{(x+1)(x-1)} = \dfrac{-1}{-2} = \dfrac{1}{2} \ne \dfrac{1}{3}$.
+</Cau>
+
+<Cau so="5">
+
+**a)** Sai. $\lim_{x\to -2} f(x) = -2 - 2 = -4$. **b)** Đúng. $\lim_{x\to -1^-} f(x) = -1 - 2 = -3$. **c)** Đúng. $\lim_{x\to -1^+} f(x) = \sqrt{(-1)^2 + 1} = \sqrt{2}$. **d)** Sai. Vì $\lim_{x\to -1^-} f(x) \ne \lim_{x\to -1^+} f(x)$ nên không tồn tại giới hạn khi $x \to -1$.
+</Cau>
+
+<Cau so="6">
+
+Với $x \ne 1$, $f(x) = x - 3$. **a)** Sai. $\lim_{x\to 2} f(x) = -1$. **b)** Sai. $\lim_{x\to 3} f(x) = 0$. **c)** Đúng. $\lim_{x\to 1} f(x) = 1 - 3 = -2$. **d)** Đúng. $\lim_{x\to +\infty}(x - 3) = +\infty$.
+</Cau>
+
+<Cau so="7">
+
+Với $x \ne 1$, $f(x) = 3 - x$. **a)** Đúng. $\lim_{x\to 2} f(x) = 1$. **b)** Sai. $\lim_{x\to 3} f(x) = 0$. **c)** Đúng. $\lim_{x\to 1} f(x) = 2$. **d)** Sai. $\lim_{x\to +\infty}(3 - x) = -\infty$.
+</Cau>
+
+<Cau so="8">
+
+**a)** Sai. $\lim_{x\to -2} f(x) = -4$. **b)** Đúng. $\lim_{x\to -1^-} f(x) = -3$. **c)** Đúng. $\lim_{x\to -1^+} f(x) = \sqrt{2}$. **d)** Sai. Hai giới hạn một bên khác nhau.
+</Cau>
+
+<Cau so="9">
+
+Ta có $f(x) = (x - 1)(x - 2)$. **a)** Đúng. $\lim_{x\to 1}(x - 2) = -1$. **b)** Sai. $\lim_{x\to 1} \dfrac{x - 2}{x + 1} = -\dfrac{1}{2}$. **c)** Sai. $\lim_{x\to 1} \dfrac{x - 2}{x^2 + 1} = -\dfrac{1}{2} < 0$. **d)** Đúng. Để giới hạn bằng $2$ thì $a + b = 0$ và $\dfrac{-1}{a} = 2 \Rightarrow a = -\dfrac{1}{2}, b = \dfrac{1}{2}$, suy ra $a + 3b = 1$.
+</Cau>
+
+<Cau so="10">
+
+**a)** Đúng. $\lim_{x\to 0} f(x) = \sqrt{5}$. **b)** Đúng. $\lim_{x\to -2} f(x) = \sqrt{9 - 2a} - 2 = 1 \Leftrightarrow a = 0$. **c)** Sai. Khi $a = 0$, $\lim_{x\to -\infty}(\sqrt{x^2 + 5} + x) = 0$. **d)** Đúng. $\lim_{x\to -\infty}(\sqrt{x^2 + ax + 5} + x) = -\dfrac{a}{2} = -1 \Leftrightarrow a = 2$.
+</Cau>
+
+<Cau so="11">
+
+Từ $\lim_{x\to 1} f(x) = 7 \Rightarrow \begin{cases} a + b - 5 = 0 \\ 2a + b = 7 \end{cases} \Rightarrow a = 2, b = 3$. **a)** Sai. $f(0) = 5$. **b)** Đúng. $\lim_{x\to 2} f(x) = 4a + 2b - 5$. **c)** Sai. $b = 3 \ne 5 + a = 7$. **d)** Đúng. $S = 2^2 + 3^2 + 2 + 3 = 18$.
+</Cau>
+
+<Cau so="12">
+
+**a)** Đúng. **b)** Đúng. **c)** Đúng. **d)** Sai. Vì tử tiến tới $1 > 0$ và mẫu tiến tới $0^+$ nên $\lim_{x\to 2^+} f(x) = +\infty$.
+</Cau>
+
+<Cau so="13">
+
+**a)** Đúng. Nhân lượng liên hợp được $\dfrac{8x + 7}{\sqrt{9x^2+8x+7} - 3x}$. **b)** Đúng. Chia tử và mẫu cho $x < 0$. **c)** Sai. Giới hạn bằng $\dfrac{8}{-3 - 3} = -\dfrac{4}{3}$. **d)** Sai. $\lim_{x\to -\infty} f(x) = -\dfrac{4}{3}$.
+</Cau>
+
+<Cau so="14">
+
+**a)** Đúng. Trong $\Delta ABC$ vuông tại $C$, $AC = 15\cos\alpha$; góc ở tâm $\widehat{BOC} = 2\alpha$ nên độ dài cung $CB$ là $\dfrac{15}{2} \cdot 2\alpha = 15\alpha$, suy ra $S(\alpha) = 15(\alpha + \cos\alpha)$. **b)** Sai. $S\left(\dfrac{\pi}{3}\right) = 15\left(\dfrac{\pi}{3} + \dfrac{1}{2}\right) \ne 15$. **c)** Đúng. $\lim_{\alpha\to 0^+} S(\alpha) = 15$. **d)** Sai. $\lim_{\alpha\to (\frac{\pi}{2})^-} S(\alpha) = \dfrac{15\pi}{2}$.
+</Cau>
+
+<Cau so="15">
+
+**a)** Đúng. $C(t) = \dfrac{35 \cdot 20t}{1000 + 20t} = \dfrac{35t}{50 + t}$. **b)** Sai. $C(10) = \dfrac{350}{60} \approx 5{,}83\text{ g/l}$. **c)** Sai. $\dfrac{35t}{50+t} = 30 \Leftrightarrow t = 300$ phút $= 5$ giờ. **d)** Đúng. $\lim_{t\to +\infty} C(t) = 35\text{ g/l}$.
+</Cau>
+
+<Cau so="16">
+
+**a)** Đúng. **b)** Đúng. **c)** Sai. Thiếu điều kiện $b \ne 0$. **d)** Sai. Giới hạn bằng $\dfrac{a + 2b}{a} = 1 + \dfrac{2b}{a}$.
+</Cau>
+
+<Cau so="17">
+
+**a)** Đúng. $f(0) = 1$. **b)** Đúng. Khi $x < 0$, $\sqrt{4x^2 + ax + 1} = -x\sqrt{4 + \frac{a}{x} + \frac{1}{x^2}}$. **c)** Sai. Khi $b = 2$, $\lim_{x\to -\infty} f(x) = -\dfrac{a}{4}$. **d)** Đúng. Để giới hạn hữu hạn bằng $-1$ thì $b = 2$ và $-\dfrac{a}{4} = -1 \Rightarrow a = 4$, suy ra $P = 4^2 - 2 \cdot 2^3 = 0$.
+</Cau>
+
+<Cau so="18">
+
+**a)** Sai. $\lim_{x\to -1} \dfrac{2x - 3x^2}{4x + 1} = \dfrac{-5}{-3} = \dfrac{5}{3}$. **b)** Sai. $\lim \dfrac{2n^2 + 1}{3n^3 - 3n + 3} = 0$. **c)** Đúng. $\lim_{x\to 3} \dfrac{2(x-3)(\sqrt{x+1}+2)}{(x-3)(\sqrt{2x+3}+3)} = \dfrac{2 \cdot 4}{6} = \dfrac{4}{3}$. **d)** Sai. $\lim_{x\to 1} \dfrac{\sqrt[3]{x+7} - 2}{x^2 - 3x + 2} = \dfrac{1/12}{-1} = -\dfrac{1}{12}$.
+</Cau>
+
+<Cau so="19">
+
+**a)** Đúng. $\lim_{x\to 0} \dfrac{3}{4(\sqrt{4+3x}+2)} = \dfrac{3}{16}$. **b)** Đúng. **c)** Đúng. **d)** Sai. Giới hạn bằng $-\dfrac{1}{12}$.
+</Cau>
+
+<Cau so="20">
+
+**a)** Đúng. **b)** Đúng. $\lim_{x\to +\infty} f(x) = a = 2$. **c)** Đúng. Để giới hạn tại $0$ hữu hạn thì $c = 0$. **d)** Sai. Có $a + b + c = 0$, $c = 0$ và $-b = 3 \Rightarrow b = -3, a = 3$, suy ra $a + 2b + 3c = -3 \ne 0$.
+</Cau>
+
+<Cau so="21">
+
+**a)** Đúng. $3^2 - 3 + 3 = 9$. **b)** Sai. $3 \cdot 2 - 5 \cdot 4 = -14$. **c)** Sai. $\lim_{x\to 2} \dfrac{4}{4(\sqrt{4x+1}+3)} = \dfrac{1}{6}$. **d)** Đúng. $8 - 2a + 4 = 0 \Rightarrow a = 6$, khi đó $b = \lim_{x\to 2} \dfrac{2(x-2)(x-1)}{(x-2)(x-1)} = 2$, suy ra $a^2 + b^2 = 40$.
+</Cau>
+
+<Cau so="22">
+
+**a)** Đúng. **b)** Đúng. Hệ số $3 - 4 = -1 < 0$ nên giới hạn là $-\infty$. **c)** Sai. $\lim_{x\to +\infty}(\sqrt{9x^2 - 4x + 1} - 3x) = \dfrac{-4}{6} = -\dfrac{2}{3}$. **d)** Đúng. Để giới hạn hữu hạn bằng $\dfrac{10}{3}$ thì $a = 3$ và $-\dfrac{2}{3} - b = \dfrac{10}{3} \Rightarrow b = -4$, suy ra $a^2 + b^2 = 25$.
+</Cau>
+
+
+<DapAnNhanh title="Đáp án nhanh – Phần D (theo thứ tự a, b, c, d)">
+
+| Câu | Đáp án | Câu | Đáp án | Câu | Đáp án |
+|---|---|---|---|---|---|
+| 1 | **Đ S S Đ** | 2 | **S Đ Đ S** | 3 | **S Đ S S** |
+| 4 | **Đ S Đ S** | 5 | **S Đ Đ S** | 6 | **S S Đ Đ** |
+| 7 | **Đ S Đ S** | 8 | **S Đ Đ S** | 9 | **Đ S S Đ** |
+| 10 | **Đ Đ S Đ** | 11 | **S Đ S Đ** | 12 | **Đ Đ Đ S** |
+| 13 | **Đ Đ S S** | 14 | **Đ S Đ S** | 15 | **Đ S S Đ** |
+| 16 | **Đ Đ S S** | 17 | **Đ Đ S Đ** | 18 | **S S Đ S** |
+| 19 | **Đ Đ Đ S** | 20 | **Đ Đ Đ S** | 21 | **Đ S S Đ** |
+| 22 | **Đ Đ S Đ** |  |  |  |  |
+
+</DapAnNhanh>
+
+## E. Trả lời ngắn
+
+<DeBai trang="24" />
+
+<Cau so="1">
+
+**Đáp số: -0,25.** Chia cả tử và mẫu cho $\sqrt{x}$: $\lim_{x\to 0^+} \dfrac{2\sqrt{x} + 1}{5\sqrt{x} - 4} = -\dfrac{1}{4} = -0{,}25$.
+</Cau>
+
+<Cau so="2">
+
+**Đáp số: -250.** $\lim_{x\to +\infty} \dfrac{1000x^4 + x^3 - 2x^2 - 3}{x - 4x^4} = \dfrac{1000}{-4} = -250$.
+</Cau>
+
+<Cau so="3">
+
+**Đáp số: -100.** Ta có $\lim_{x\to 1} \dfrac{\sqrt[3]{x+7} - 2 - (\sqrt{x+3} - 2)}{(x-1)(x-2)} = \dfrac{\frac{1}{12} - \frac{1}{4}}{-1} = \dfrac{1}{6}$, suy ra $a = 1, b = 6$ và $-106a + b = -100$.
+</Cau>
+
+<Cau so="4">
+
+**Đáp số: 7.** Chia tử và mẫu cho $x$: $\lim_{x\to 0} \dfrac{1 + 2\frac{f(x)}{x}}{\frac{f(x)}{x} - 2} = \dfrac{1 + 2 \cdot 3}{3 - 2} = 7$.
+</Cau>
+
+<Cau so="5">
+
+**Đáp số: 12.** $\lim_{x\to 2} \dfrac{2x}{x + 3} \cdot \dfrac{f(x-2)}{x - 2} = \dfrac{4}{5} \cdot 15 = 12$.
+</Cau>
+
+<Cau so="6">
+
+**Đáp số: 30.** Từ $\lim_{x\to 1}(x+1)f(x) = 1 \Rightarrow \lim_{x\to 1} f(x) = \dfrac{1}{2}$. Khi đó $a = \lim_{x\to 1}(2x^2+1)f(x) = 3 \cdot \dfrac{1}{2} = \dfrac{3}{2}$, suy ra $20a = 30$.
+</Cau>
+
+<Cau so="7">
+
+**Đáp số: 18.** $L = \lim_{x\to 1} \dfrac{\frac{f(x)}{x-1}}{\frac{g(x)}{x^2-1}} = \dfrac{9}{1/2} = 18$.
+</Cau>
+
+<Cau so="8">
+
+**Đáp số: 6.** Từ $\alpha + \beta = 1, \alpha\beta = -12$ và $\alpha > \beta$ suy ra $\alpha = 4, \beta = -3$. Vậy $\lim_{x\to 1} \dfrac{f(x) + 2}{2g(x) + 7} = \dfrac{4 + 2}{2(-3) + 7} = 6$.
+</Cau>
+
+<Cau so="9">
+
+**Đáp số: 9.** Ta có $f(-x) = ax^2 + 2ax + a + 1$ và $f(x) = ax^2 - 2ax + a + 1$. Khi đó $\lim_{x\to +\infty}(\sqrt{f(-x)} - \sqrt{f(x)}) = \dfrac{4a}{2\sqrt{a}} = 2\sqrt{a} = 6 \Rightarrow a = 9$.
+</Cau>
+
+<Cau so="10">
+
+**Đáp số: -600.** Khi $x \to 0$, $\sqrt{2x+1} - 1 \sim x$, $\sqrt[3]{x^2+1} - 1 \sim \dfrac{x^2}{3}$ nên tử tương đương $x$; mẫu $\sqrt[3]{8-x} - 2 - (\sqrt[3]{8+x} - 2) \sim -\dfrac{x}{12} - \dfrac{x}{12} = -\dfrac{x}{6}$. Do đó $I = -6$ và $100I = -600$.
+</Cau>
+
+<Cau so="11">
+
+**Đáp số: 2.** Ta có $\lim_{x\to 2^+} f(x) = 3$ và $\lim_{x\to 2^-} f(x) = 2a - 1$. Để tồn tại giới hạn thì $2a - 1 = 3 \Leftrightarrow a = 2$.
+</Cau>
+
+<Cau so="12">
+
+**Đáp số: -2.** Ta có $\dfrac{a}{1-x} - \dfrac{b}{1-x^3} = \dfrac{a(1+x+x^2) - b}{1-x^3}$. Để giới hạn hữu hạn khi $x \to 1$ thì $3a - b = 0$. Kết hợp $a + b = 4 \Rightarrow a = 1, b = 3$, nên $a - b = -2$.
+</Cau>
+
+<Cau so="13">
+
+**Đáp số: -1.** $\lim_{x\to -\infty}(\sqrt{5x^2 + 2x} + x\sqrt{5}) = \lim_{x\to -\infty} \dfrac{2x}{\sqrt{5x^2 + 2x} - x\sqrt{5}} = \dfrac{2}{-2\sqrt{5}} = -\dfrac{1}{5}\sqrt{5}$. Suy ra $a = -\dfrac{1}{5}, b = 0$ và $S = 5a + b = -1$.
+</Cau>
+
+<Cau so="14">
+
+**Đáp số: -3.** $\lim_{x\to +\infty}\left(4x - 11 + \dfrac{23}{x+2} - ax - b\right) = 0 \Rightarrow a = 4, b = -11$. Vậy $2a + b = 8 - 11 = -3$.
+</Cau>
+
+<Cau so="15">
+
+**Đáp số: 0,12.** Chi phí trung bình $\overline{C}(x) = \dfrac{3 + 0{,}12x}{x} = 0{,}12 + \dfrac{3}{x}$, nên $\lim_{x\to +\infty} \overline{C}(x) = 0{,}12$.
+</Cau>
+
+<Cau so="16">
+
+**Đáp số: 1,25.** Để giới hạn hữu hạn khi $x \to 1$ thì $a + b - 2 = 0$, và $\lim_{x\to 1} \dfrac{ax^2 + bx - a - b}{x - 1} = 2a + b = 3$. Giải hệ được $a = 1, b = 1$, suy ra $S = 1 + \dfrac{1}{4} = 1{,}25$.
+</Cau>
+
+<Cau so="17">
+
+**Đáp số: 2.** $\lim_{x\to +\infty} \overline{C}(x) = \lim_{x\to +\infty} \dfrac{2x + 55}{x} = 2$ (triệu đồng).
+</Cau>
+
+<Cau so="18">
+
+**Đáp số: 84.** Vì $\lim_{x\to 2} f(x) = 2$, nhân lượng liên hợp được $\lim_{x\to 2} \dfrac{f(x) - 2}{x - 2} \cdot \dfrac{1}{(x + 4)(\sqrt{f(x)+2} + 2)} = \dfrac{2025}{6 \cdot 4} = \dfrac{675}{8} \approx 84$.
+</Cau>
+
+<Cau so="19">
+
+**Đáp số: 13.** $\lim_{t\to 3} \dfrac{2t^2 + t + 3 - 24}{t - 3} = \lim_{t\to 3}(2t + 7) = 13$.
+</Cau>
+
+<Cau so="20">
+
+**Đáp số: -1.** $\lim_{x\to -\infty} \dfrac{5x + \sqrt{9x^2 + 2023x + 1}}{5x - 1} = \dfrac{5 - 3}{5} = \dfrac{2}{5}$. Suy ra $a = 2, b = 5$ và $2a - b = -1$.
+</Cau>
+
+<Cau so="21">
+
+**Đáp số: 4.** Ta có $\lim_{x\to 2} f(x) = 20$. Nhân lượng liên hợp bậc ba: $T = \lim_{x\to 2} \dfrac{6(f(x) - 20)}{(x-2)(x+3)(\sqrt[3]{(6f(x)+5)^2} + 5\sqrt[3]{6f(x)+5} + 25)} = \dfrac{6 \cdot 10}{5 \cdot 75} = \dfrac{4}{25}$, suy ra $25T = 4$.
+</Cau>
+
+<Cau so="22">
+
+**Đáp số: 1.** $\overline{C}(x) = 100000(\sqrt{9x^2 + 18x + 12} - 3x)$, nên $L = 100000 \cdot \dfrac{18}{6} = 300000$. Vậy $\dfrac{L}{300000} = 1$.
+</Cau>
+
+<Cau so="23">
+
+**Đáp số: -5.** Vì $\lim_{x\to 1} f(x) = 5$, tách hạng tử $-3$: $T = \lim_{x\to 1} \dfrac{(\sqrt[3]{4f(x)+7} - 3) - (\sqrt{f(x)+4} - 3)}{(x-1)(x+2)} = \dfrac{\frac{4 \cdot 10}{27} - \frac{10}{6}}{3} = -\dfrac{5}{81}$, suy ra $81T = -5$.
+</Cau>
+
+<Cau so="24">
+
+**Đáp số: 3.** $\lim_{x\to -\infty}(\sqrt{2x^2 + x} + x\sqrt{2}) = \dfrac{-1}{2\sqrt{2}} = -\dfrac{\sqrt{2}}{4}$, suy ra $a = 1, b = 2$ và $S = 3$.
+</Cau>
+
+<Cau so="25">
+
+**Đáp số: -0,75.** $\lim_{x\to -\infty}(\sqrt{4x^2 - x + 2} + 2x - 1) = \dfrac{1}{4} - 1 = -\dfrac{3}{4} = -0{,}75$.
+</Cau>
+
+<Cau so="26">
+
+**Đáp số: 2.** Để giới hạn hữu hạn khi $x \to +\infty$ thì $b = -1$, và giới hạn bằng $\dfrac{a}{2} = 2 \Rightarrow a = 4$. Vậy $P = 4 + 2(-1) = 2$.
+</Cau>
+
+<Cau so="27">
+
+**Đáp số: 0.** Nồng độ muối sau $t$ phút là $C(t) = \dfrac{300 \cdot 15}{300 + 3t} = \dfrac{4500}{300 + 3t}$, nên $\lim_{t\to +\infty} C(t) = 0$.
+</Cau>
+
+<Cau so="28">
+
+**Đáp số: 30.** Nồng độ muối sau $t$ phút là $C(t) = \dfrac{450t}{6000 + 15t}$, nên $\lim_{t\to +\infty} C(t) = 30\text{ gam/lít}$.
+</Cau>
+
+<Cau so="29">
+
+**Đáp số: 0,16.** Tương tự Câu 21, $T = \dfrac{4}{25} = 0{,}16$.
+</Cau>
+
+<Cau so="30">
+
+**Đáp số: -4.** Từ $\begin{cases} 4a + 2b - 2 = 0 \\ 4a + b = 5 \end{cases} \Rightarrow a = 2, b = -3$. Vậy $S = 2 + 2(-3) = -4$.
+</Cau>
+
+<Cau so="31">
+
+**Đáp số: 0.** Để giới hạn hữu hạn khi $x \to 2$ thì $3 + a = 0 \Leftrightarrow a = -3$. Khi đó giới hạn bằng $\dfrac{3}{6} = \dfrac{1}{2}$, nên $b = 1, c = 2$ và $a + b + c = 0$.
+</Cau>
+
+<Cau so="32">
+
+**Đáp số: -1.** $L = \lim_{x\to 0} \dfrac{x(3 + \sqrt{2x+9})}{(\sqrt{x+1}+1)(-2x)} = -\dfrac{6}{4} = -\dfrac{3}{2}$, suy ra $a = -3, b = 2$ và $a + b = -1$.
+</Cau>
+
+<Cau so="33">
+
+**Đáp số: 0.** $\lim_{x\to +\infty}(\sqrt{x^2 + x + 2} - \sqrt{x^2 + 2x}) = \dfrac{1 - 2}{2} = -\dfrac{1}{2}$, suy ra $a = -1, b = 2$ và $2a + b = 0$.
+</Cau>
+
+<Cau so="34">
+
+**Đáp số: 13.** Tách hạng tử $-2$: $\lim_{x\to 1} \dfrac{(\sqrt{x^2+x+2} - 2) - (\sqrt[3]{7x+1} - 2)}{\sqrt{2}(x-1)} = \dfrac{\frac{3}{4} - \frac{7}{12}}{\sqrt{2}} = \dfrac{\sqrt{2}}{12}$, suy ra $a = 1, b = 12, c = 0$ và $a + b + c = 13$.
+</Cau>
+
+<Cau so="35">
+
+**Đáp số: 19.** $\lim_{x\to 3} \dfrac{x^2 + x - 12}{(x-3)(\sqrt{x^2+x} + 2\sqrt{3})} = \dfrac{7}{4\sqrt{3}} = \dfrac{7\sqrt{3}}{12}$, suy ra $a = 7, b = 12$ và $T = 19$.
+</Cau>
+
+<Cau so="36">
+
+**Đáp số: -1.** $\lim_{x\to -\infty} \dfrac{\sqrt{x^2+2x+3} + 4x + 1}{\sqrt{4x^2+1} - x + 2} = \dfrac{-1 + 4}{-2 - 1} = -1$.
+</Cau>
+
+<Cau so="37">
+
+**Đáp số: 0.** $\lim_{x\to 1} \dfrac{(\sqrt{2x-1}-1) - (\sqrt[3]{3x-2}-1)}{x - 1} = \dfrac{2}{2} - \dfrac{3}{3} = 0$.
+</Cau>
+
+<Cau so="38">
+
+**Đáp số: 50.** $\lim_{t\to +\infty} N(t) = \lim_{t\to +\infty} \dfrac{50t}{t + 4} = 50$.
+</Cau>
+
+<Cau so="39">
+
+**Đáp số: 600.** $\lim_{t\to 10} \dfrac{45t^2 - t^3 - 3500}{t - 10} = 600$.
+</Cau>
+
+<Cau so="40">
+
+**Đáp số: 3.** Từ $\begin{cases} a + b - 2 = 0 \\ 2a + b = 3 \end{cases} \Rightarrow a = 1, b = 1$. Vậy $P = 1 + 2 = 3$.
+</Cau>
+
+<Cau so="41">
+
+**Đáp số: -2.** Ta có $\dfrac{x^2+3x+1}{x+1} + ax + b = (a+1)x + (b+2) - \dfrac{1}{x+1}$. Để giới hạn khi $x \to +\infty$ bằng $1$ thì $a = -1$ và $b + 2 = 1 \Rightarrow b = -1$. Vậy $T = a + b = -2$.
+</Cau>
+
+<Cau so="42">
+
+**Đáp số: -2.** $\lim_{x\to -\infty} \dfrac{ax - 1}{\sqrt{x^2+1} - 1} = -a = 2 \Rightarrow a = -2$.
+</Cau>
+
+<Cau so="43">
+
+**Đáp số: -119.** $\lim_{x\to -\infty}(\sqrt{2x^2+5x} + \sqrt{2}x) = \dfrac{5}{-2\sqrt{2}} = \dfrac{-5\sqrt{2}}{4}$, suy ra $a = -5, b = 2, c = 4$ và $a^3 + b + c = -125 + 2 + 4 = -119$.
+</Cau>
+
+<Cau so="44">
+
+**Đáp số: -12.** Khai triển tại $x \to 0$: tử tương đương $2024\left(1 + \dfrac{a}{3}x - 1 - \dfrac{b}{2}x\right) = 2024\left(\dfrac{a}{3} - \dfrac{b}{2}\right)x$, nên giới hạn là $2024\left(\dfrac{a}{3} - \dfrac{b}{2}\right) = 4048 \Leftrightarrow 2a - 3b = 12 \Leftrightarrow -2a + 3b = -12$.
+</Cau>
+
+<Cau so="45">
+
+**Đáp số: -20.** Ta có $\dfrac{7x^2+4x+1}{2x-3} = \dfrac{7}{2}x + \dfrac{29}{4} + \dfrac{91}{4(2x-3)}$. Để giới hạn bằng $4$ thì $m = -\dfrac{7}{2}$ và $\dfrac{29}{4} + n = 4 \Rightarrow n = -\dfrac{13}{4}$. Vậy $2m + 4n = -7 - 13 = -20$.
+</Cau>
+
+<Cau so="46">
+
+**Đáp số: 0,5.** Tương tự Câu 48 Phần B, tung độ điểm $N$ là $\dfrac{1 + t^2}{2} \to \dfrac{1}{2} = 0{,}5$ khi $t \to 0^+$.
+</Cau>
+
+<Cau so="47">
+
+**Đáp số: 33.** Nồng độ muối sau thời gian rất dài tiến tới nồng độ nước biển bơm vào là $33\text{ gam/lít}$.
+</Cau>
+
+<Cau so="48">
+
+**Đáp số: 800.** Khi $t \to +\infty$, $e^{-0{,}2t} \to 0$, nên $\lim_{t\to +\infty} p(t) = 800$.
+</Cau>
+
+<Cau so="49">
+
+**Đáp số: 1.** $\lim_{x\to +\infty} \dfrac{OP}{OQ} = \lim_{x\to +\infty} \dfrac{\sqrt{x^2 + 2x}}{x} = 1$.
+</Cau>
+
+<Cau so="50">
+
+**Đáp số: 1,41.** Ta có $M\left(\dfrac{t}{2}; \dfrac{t^2}{2}\right)$, đường thẳng $y = \dfrac{t^2}{2}$ cắt $y = x^2$ tại $x = \pm \dfrac{t}{\sqrt{2}}$, suy ra $AB = t\sqrt{2}$. Khi đó $\lim_{t\to 0^+} \dfrac{AB}{OP} = \lim_{t\to 0^+} \dfrac{t\sqrt{2}}{t\sqrt{1+t^2}} = \sqrt{2} \approx 1{,}41$.
+</Cau>
+
+<Cau so="51">
+
+**Đáp số: 0,2.** Giao điểm $A(2;2)$, nên $PQ = 2 - a$ và $PR = -a^2 + 6 - a = (2 - a)(a + 3)$. Vậy $\lim_{a\to 2^-} \dfrac{PQ}{PR} = \lim_{a\to 2^-} \dfrac{1}{a + 3} = \dfrac{1}{5} = 0{,}2$.
+</Cau>
+
+<Cau so="52">
+
+**Đáp số: 0,58.** Đường thẳng qua $A_n(n; n^2)$ hệ số góc $-\sqrt{3}$ cắt $Ox$ tại $B_n\left(n + \dfrac{n^2}{\sqrt{3}}; 0\right)$. Ta có $\lim_{n\to \infty} \dfrac{OB_n}{OA_n} = \lim_{n\to \infty} \dfrac{n + \frac{n^2}{\sqrt{3}}}{\sqrt{n^2 + n^4}} = \dfrac{1}{\sqrt{3}} \approx 0{,}58$.
+</Cau>
+
+<Cau so="53">
+
+**Đáp số: 1.** Trừ hai phương trình đường tròn: $x^2 - (x-1)^2 = 1 - r^2 \Leftrightarrow 2x - 1 = 1 - r^2 \Leftrightarrow x = 1 - \dfrac{r^2}{2} = f(r)$. Do đó $L = \lim_{r\to \sqrt{2}} \dfrac{1 - \frac{r^2}{2}}{(2 - r^2)(2 + r^2)} = \dfrac{1}{2 \cdot 4} = \dfrac{1}{8}$, suy ra $8L = 1$.
+</Cau>
+
+<Cau so="54">
+
+**Đáp số: 1.** Đường thẳng $l$ qua $P(t; \sqrt{t})$ vuông góc $OP$ có phương trình $t(x - t) + \sqrt{t}(y - \sqrt{t}) = 0 \Leftrightarrow tx + \sqrt{t}y = t^2 + t$. Suy ra $f(t) = t + 1$ và $g(t) = \sqrt{t}(t + 1)$. Vậy $\lim_{t\to \infty} \dfrac{\sqrt{t} - 1}{\sqrt{t} + 1} = 1$.
+</Cau>
+
+<Cau so="55">
+
+**Đáp số: 0,44.** Với $0 < t < 3$, phương trình $\left|\dfrac{2}{x} - 3\right| = t$ cho $x_1 = \dfrac{2}{3 + t}$ và $x_2 = \dfrac{2}{3 - t}$. Suy ra $f(t) = x_2 - x_1 = \dfrac{4t}{9 - t^2}$. Vậy $\lim_{t\to 0^+} \dfrac{f(t)}{t} = \dfrac{4}{9} \approx 0{,}44$.
+</Cau>
+
+<Cau so="56">
+
+**Đáp số: 0,25.** Ta có $P(t; \sqrt{1 - t^2})$ và $Q(t; \sqrt{t + 1})$, nên $S(t) = \dfrac{1}{2}t(\sqrt{t + 1} - \sqrt{1 - t^2})$. Vậy $\lim_{t\to 0^+} \dfrac{S(t)}{t^2} = \lim_{t\to 0^+} \dfrac{1}{2}\left(\dfrac{\sqrt{t+1}-1}{t} + \dfrac{1-\sqrt{1-t^2}}{t}\right) = \dfrac{1}{2}\left(\dfrac{1}{2} + 0\right) = \dfrac{1}{4} = 0{,}25$.
+</Cau>
+
+<Cau so="57">
+
+**Đáp số: 2,67.** Đường thẳng $y = t$ ($t > 1$) cắt hai đồ thị tại $B\left(\dfrac{1}{t}; t\right)$ và $C(t^2; t)$, suy ra $D\left(t^2; \dfrac{1}{t^2}\right)$. Ta có $f(t) = \dfrac{1}{2}\left(t^2 - \dfrac{1}{t}\right)(t - 1)$ và $g(t) = \dfrac{1}{2}\left(t^2 - \dfrac{1}{t^2}\right)(t^2 - 1)$. Vậy $\lim_{t\to 1^+} \dfrac{g(t)}{f(t)} = \lim_{t\to 1^+} \dfrac{t(t^4-1)(t+1)}{t^2(t^3-1)} = \dfrac{4 \cdot 2}{3} = \dfrac{8}{3} \approx 2{,}67$.
+</Cau>
+
+<Cau so="58">
+
+**Đáp số: 15.** Đặt $u = 1 - t \to 0^+$. Đường thẳng $y = tx$ cắt $x^2 + y^2 = 2$ tại $P$ có $x_P = \sqrt{\dfrac{2}{1+t^2}} \approx 1 + \dfrac{u}{2}$, $y_P = t x_P \approx 1 - \dfrac{u}{2}$, và cắt $y = x^2$ tại $Q(t; t^2)$ có $x_Q = 1 - u, y_Q \approx 1 - 2u$. Khi đó $S(t) = \dfrac{1}{2}|(x_P - 1)(y_Q - 1) - (x_Q - 1)(y_P - 1)| \sim \dfrac{3}{4}u^2$. Suy ra $k = \dfrac{3}{4}$ và $20k = 15$.
+</Cau>
+
+<Cau so="59">
+
+**Đáp số: 0,5.** Áp dụng công thức Heron với $a^2 = x + \dfrac{1}{x}, b^2 = 1 + x, c^2 = 1 + \dfrac{1}{x}$: $16S^2(x) = 2(a^2b^2 + b^2c^2 + c^2a^2) - (a^4 + b^4 + c^4) = 4x + O(1)$. Do đó $S(x) \sim \dfrac{\sqrt{x}}{2}$, suy ra $\lim_{x\to +\infty} \dfrac{S(x)}{\sqrt{x}} = \dfrac{1}{2} = 0{,}5$.
+</Cau>
+
+
+<DapAnNhanh title="Đáp án nhanh – Phần E">
+
+| Câu | Đáp án | Câu | Đáp án | Câu | Đáp án | Câu | Đáp án | Câu | Đáp án |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | **-0,25** | 2 | **-250** | 3 | **-100** | 4 | **7** | 5 | **12** |
+| 6 | **30** | 7 | **18** | 8 | **6** | 9 | **9** | 10 | **-600** |
+| 11 | **2** | 12 | **-2** | 13 | **-1** | 14 | **-3** | 15 | **0,12** |
+| 16 | **1,25** | 17 | **2** | 18 | **84** | 19 | **13** | 20 | **-1** |
+| 21 | **4** | 22 | **1** | 23 | **-5** | 24 | **3** | 25 | **-0,75** |
+| 26 | **2** | 27 | **0** | 28 | **30** | 29 | **0,16** | 30 | **-4** |
+| 31 | **0** | 32 | **-1** | 33 | **0** | 34 | **13** | 35 | **19** |
+| 36 | **-1** | 37 | **0** | 38 | **50** | 39 | **600** | 40 | **3** |
+| 41 | **-2** | 42 | **-2** | 43 | **-119** | 44 | **-12** | 45 | **-20** |
+| 46 | **0,5** | 47 | **33** | 48 | **800** | 49 | **1** | 50 | **1,41** |
+| 51 | **0,2** | 52 | **0,58** | 53 | **1** | 54 | **1** | 55 | **0,44** |
+| 56 | **0,25** | 57 | **2,67** | 58 | **15** | 59 | **0,5** |  |  |
+
+</DapAnNhanh>
+
+## F. Bài tập nâng cao
+
+<DeBai trang="31" />
+
+<Cau so="1">
+
+**a)** $\lim_{x\to -3} \left|\dfrac{(x+1)(2-x)}{x-1}\right| = \left|\dfrac{(-2)\cdot 5}{-4}\right| = \dfrac{5}{2}$.
+**b)** $\lim_{x\to 1} \dfrac{\sqrt{2x^2 + x - 1}}{|x + 1|} = \dfrac{\sqrt{2}}{2}$.
+
+</Cau>
+
+<Cau so="2">
+
+**a)** $\lim_{x\to -2} \dfrac{(x+2)(x-2)(x^2+4)}{x^2(x+2)} = \dfrac{(-4)\cdot 8}{4} = -8$.
+**b)** $\lim_{x\to -4} \dfrac{(x+4)(x-1)}{x(x+4)} = \dfrac{-5}{-4} = \dfrac{5}{4}$.
+**c)** $\lim_{x\to 1} \dfrac{(x-1)(x^2+x+1)}{(x-1)(x+6)} = \dfrac{3}{7}$.
+**d)** $\lim_{x\to -5} \dfrac{(x+5)(x-3)}{x+5} = -8$.
+**e)** $\lim_{x\to 1} \dfrac{(x-1) + (x^2-1) + \cdots + (x^n-1)}{x-1} = 1 + 2 + \cdots + n = \dfrac{n(n+1)}{2}$.
+</Cau>
+
+<Cau so="3">
+
+**a)** $\lim_{x\to 0} \dfrac{x}{4x(\sqrt{4+x}+2)} = \dfrac{1}{16}$.
+**b)** $\lim_{x\to 1} \dfrac{x-1}{(x-1)(\sqrt[3]{(x+7)^2} + 2\sqrt[3]{x+7} + 4)} = \dfrac{1}{12}$.
+</Cau>
+
+<Cau so="4">
+
+**a)** $\lim_{x\to 2} \dfrac{2(x-2)(\sqrt{x+2}+2)}{(x-2)(\sqrt{2x+5}+3)} = \dfrac{2 \cdot 4}{6} = \dfrac{4}{3}$.
+**b)** $\lim_{x\to 1} \dfrac{(x^3 - 1) - (\sqrt{3x-2} - 1)}{x - 1} = 3 - \dfrac{3}{2} = \dfrac{3}{2}$.
+
+</Cau>
+
+<Cau so="5">
+
+**a)** Đặt $t = \sqrt[12]{x+2}$, khi $x \to -1$ thì $t \to 1$. Giới hạn bằng $\lim_{t\to 1} \dfrac{t^3 - 1}{t^4 - 1} = \dfrac{3}{4}$.
+**b)** $\lim_{x\to 1} \dfrac{(\sqrt[3]{x+7} - 2) - (\sqrt{x+3} - 2)}{x - 1} = \dfrac{1}{12} - \dfrac{1}{4} = -\dfrac{1}{6}$.
+
+</Cau>
+
+<Cau so="6">
+
+**a)** $\lim_{x\to -1} \dfrac{(x+1)(2x+1)}{(x+1)(x-1)} = \dfrac{-1}{-2} = \dfrac{1}{2}$.
+**b)** $\lim_{x\to 0} \dfrac{2x}{3x(\sqrt{1+2x}+1)} = \dfrac{2}{6} = \dfrac{1}{3}$.
+
+</Cau>
+
+<Cau so="7">
+
+**a)** $\lim_{x\to +\infty} \sqrt{\dfrac{x^3+1}{2x^3+5}} = \dfrac{1}{\sqrt{2}} = \dfrac{\sqrt{2}}{2}$.
+**b)** $\lim_{x\to -\infty} \dfrac{\sqrt{x^2-x+1}}{2x+1} = \lim_{x\to -\infty} \dfrac{-\sqrt{1-\frac{1}{x}+\frac{1}{x^2}}}{2+\frac{1}{x}} = -\dfrac{1}{2}$.
+**c)** $\lim_{x\to -\infty} \dfrac{\sqrt[3]{x^3-1}}{\sqrt{2x^2+1}} = \lim_{x\to -\infty} \dfrac{x\sqrt[3]{1-\frac{1}{x^3}}}{-x\sqrt{2+\frac{1}{x^2}}} = -\dfrac{1}{\sqrt{2}} = -\dfrac{\sqrt{2}}{2}$.
+**d)** $\lim_{x\to -\infty} \dfrac{\sqrt[3]{x^6+x^4+x^2+1}}{\sqrt{2x^2+1}} = \lim_{x\to -\infty} \dfrac{x^2\sqrt[3]{1+\frac{1}{x^2}+\frac{1}{x^4}+\frac{1}{x^6}}}{-x\sqrt{2+\frac{1}{x^2}}} = \lim_{x\to -\infty} (-x)\cdot\dfrac{\sqrt[3]{1+\frac{1}{x^2}+\frac{1}{x^4}+\frac{1}{x^6}}}{\sqrt{2+\frac{1}{x^2}}} = +\infty$ (vì $-x \to +\infty$).
+**e)** $\lim_{x\to -\infty} \dfrac{x - \sqrt{2x^2+1}}{2x + 3\sqrt{x^2+1}} = \dfrac{1 + \sqrt{2}}{2 - 3} = -1 - \sqrt{2}$.
+</Cau>
+
+<Cau so="8">
+
+**a)** $\lim_{x\to +\infty} \dfrac{2x^2 - 3x + 1}{-2 + 3x - 4x^2} = -\dfrac{1}{2}$.
+**b)** $\lim_{x\to -\infty} \dfrac{\sqrt{x^2+2x} + 3x}{\sqrt{4x^2+1} - x + 3} = \dfrac{-1 + 3}{-2 - 1} = -\dfrac{2}{3}$.
+</Cau>
+
+<Cau so="9">
+
+**a)** $\lim_{x\to -\infty} (\sqrt{4x^2 - x + 2} + 2x) = \lim_{x\to -\infty} \dfrac{-x + 2}{\sqrt{4x^2 - x + 2} - 2x} = \dfrac{-1}{-2 - 2} = \dfrac{1}{4}$.
+**b)** $\lim_{x\to +\infty} (\sqrt{x^2 + 2x - 3} - x) = \lim_{x\to +\infty} \dfrac{2x - 3}{\sqrt{x^2 + 2x - 3} + x} = 1$.
+
+</Cau>
+
+<Cau so="10">
+
+**a)** $\lim_{x\to 2^-} \dfrac{2 - x}{(x - 2)(2x - 1)} = \lim_{x\to 2^-} \dfrac{-1}{2x - 1} = -\dfrac{1}{3}$.
+**b)** $\lim_{x\to 3^-} \dfrac{3 - x}{3 - x} = 1$.
+**c)** $\lim_{x\to (-2)^+} \dfrac{|x + 2|}{x + 2} = 1$.
+
+</Cau>
+
+<Cau so="11">
+
+$\lim_{x\to +\infty} (2x - 1)\sqrt{\dfrac{x^2 + 1}{x^4 + 3x + 1}} = \lim_{x\to +\infty} \left(2 - \dfrac{1}{x}\right)\sqrt{\dfrac{1 + \frac{1}{x^2}}{1 + \frac{3}{x^3} + \frac{1}{x^4}}} = 2$.
+
+</Cau>
+
+<Cau so="12">
+
+**a)** $\lim_{x\to 1^+} f(x) = \lim_{x\to 1^+} \dfrac{x - 2}{x + 1} = -\dfrac{1}{2}$; $\lim_{x\to 1^-} f(x) = -\dfrac{1}{2}$. Suy ra $\lim_{x\to 1} f(x) = -\dfrac{1}{2}$.
+**b)** $\lim_{x\to 0^+} \dfrac{1 - \cos 2x}{\sin^2 x(1 + \sqrt{\cos 2x})} = \lim_{x\to 0^+} \dfrac{2\sin^2 x}{\sin^2 x(1 + \sqrt{\cos 2x})} = 1$; $\lim_{x\to 0^-} \cos x = 1$. Suy ra $\lim_{x\to 0} f(x) = 1$.
+**c)** $\lim_{x\to 2^-} f(x) = 4 - 4 + 3 = 3$; $\lim_{x\to 2^+} f(x) = 8 - 3 = 5$. Vì $3 \ne 5$ nên không tồn tại $\lim_{x\to 2} f(x)$.
+
+</Cau>
+
+<Cau so="13">
+
+**a)** $\lim_{x\to 0^-} \dfrac{\sqrt{1+x^2}-1}{\sqrt[3]{1-x}-1} = \lim_{x\to 0^-} \dfrac{x^2(\sqrt[3]{(1-x)^2}+\sqrt[3]{1-x}+1)}{-x(\sqrt{1+x^2}+1)} = 0$. Vậy $m + \dfrac{1}{2} = 0 \Leftrightarrow m = -\dfrac{1}{2}$.
+**b)** $\lim_{x\to 0^-} f(x) = m$, $\lim_{x\to 0^+} f(x) = \dfrac{3}{3} = 1$, suy ra $m = 1$.
+**c)** $\lim_{x\to 2^+} \dfrac{3(x-2)}{(x-2)(\sqrt[3]{(3x+2)^2}+2\sqrt[3]{3x+2}+4)} = \dfrac{3}{12} = \dfrac{1}{4}$. Vậy $2m - \dfrac{1}{4} = \dfrac{1}{4} \Leftrightarrow m = \dfrac{1}{4}$.
+
+</Cau>
+
+<Cau so="14">
+
+Mẫu $x(x-1)^2$ có nghiệm bội $2$ tại $x = 1$. Để giới hạn hữu hạn khi $x \to 1$, tử thức $g(x) = \sqrt{ax+b} + cx$ phải thỏa mãn $g(1) = 0$ và $g'(1) = 0$:
+$\begin{cases} \sqrt{a+b} + c = 0 \\ \dfrac{a}{2\sqrt{a+b}} + c = 0 \end{cases} \Rightarrow a = 2(a+b) \Rightarrow a = -2b$ (với $a+b > 0 \Rightarrow b < 0, a > 0, c = -\sqrt{-b}$).
+Khi đó dùng quy tắc L'Hôpital hai lần (hoặc khai triển Taylor tại $x=1$): $\lim_{x\to 1} \dfrac{\sqrt{ax+b}+cx}{x(x-1)^2} = \dfrac{g''(1)}{2} = \dfrac{-\frac{a^2}{4(a+b)^{3/2}}}{2} = -\dfrac{1}{2} \Rightarrow \dfrac{a^2}{8(a+b)^{3/2}} = \dfrac{1}{2}$.
+Thay $a = -2b = 2(a+b)$, đặt $t = \sqrt{a+b} > 0 \Rightarrow a = 2t^2$: $\dfrac{4t^4}{8t^3} = \dfrac{1}{2} \Rightarrow t = 1$. Vậy $a = 2, b = -1, c = -1$.
+
+</Cau>
+
+<Cau so="15">
+
+**a)** $\lim_{x\to -\infty}(-2x^3 + 2x\sqrt{-x} - x + 1) = +\infty$.
+**b)** $\lim_{x\to +\infty}(x^4\sqrt{x} + 2x^3\sqrt[3]{x} - 2) = +\infty$.
+**c)** $\lim_{x\to -\infty} \sqrt[3]{3x^2 + \dfrac{2x\sqrt{-x}}{5} - 4} = +\infty$.
+**d)** $\lim_{x\to -\infty} \dfrac{-4}{\sqrt{x^3 - 4x + 3}}$ không xác định trên $\mathbb{R}$ vì $x^3 - 4x + 3 < 0$ khi $x \to -\infty$ (nếu xét phần dưới căn có nghĩa trên $\mathbb{R}$ thì không tồn tại).
+**e)** $\lim_{x\to -\infty} \dfrac{\sqrt{2x^2 - x + 1}}{x - \sqrt{-x}} = \lim_{x\to -\infty} \dfrac{-\sqrt{2 - \frac{1}{x} + \frac{1}{x^2}}}{1 + \frac{1}{\sqrt{-x}}} = -\sqrt{2}$.
+
+</Cau>
+
+<Cau so="16">
+
+**a)** $\lim_{x\to -\infty} \sqrt[3]{\dfrac{x^2 + 5}{6x^2 - 3x + 2}} = \sqrt[3]{\dfrac{1}{6}}$.
+**b)** $\lim_{x\to -2} \dfrac{(x+2)(x-2)(x^2+4)}{(x+2)(x+4)} = \dfrac{(-4)\cdot 8}{2} = -16$.
+**c)** $\lim_{x\to 3} \dfrac{x(x-3)(x^2+3x+9)}{(x-3)(2x+3)} = \dfrac{3 \cdot 27}{9} = 9$.
+
+</Cau>
+
+<Cau so="17">
+
+**a)** $\lim_{x\to 2} \dfrac{(x-2)(x-1)}{(x-2)(x+3)} = \dfrac{1}{5}$.
+**b)** $\lim_{x\to -2} \dfrac{x(x+1)(x+2)}{(x+2)(x-3)} = \dfrac{(-2)(-1)}{-5} = -\dfrac{2}{5}$.
+**c)** $\lim_{x\to -1} \dfrac{(x+1)(x^4-x^3+x^2-x+1)}{(x+1)(x^2-x+1)} = \dfrac{5}{3}$.
+**d)** $\lim_{x\to 2} \dfrac{(x-2)(x^2+5x+1)}{(x-2)(x^2+2x+3)} = \dfrac{15}{11}$.
+**e)** $\lim_{x\to 1} \dfrac{(x-1) + (x^2-1) + \cdots + (x^n-1)}{x-1} = \dfrac{n(n+1)}{2}$.
+
+</Cau>
+
+<Cau so="18">
+
+**a)** $\lim_{x\to 2} \dfrac{x+2}{\sqrt{x^2+5}+3} = \dfrac{4}{6} = \dfrac{2}{3}$.
+**b)** $\lim_{x\to 2} \dfrac{(x^2-x-2)(\sqrt{4x+1}+3)}{4(x-2)(x+\sqrt{x+2})} = \dfrac{3 \cdot 6}{4 \cdot 4} = \dfrac{9}{8}$.
+**c)** $\lim_{x\to 0}(\sqrt{1+x} + 1) = 2$.
+
+</Cau>
+
+<Cau so="19">
+
+**a)** $\lim_{x\to 0} \dfrac{x}{3x(1 + \sqrt[3]{1-x} + \sqrt[3]{(1-x)^2})} = \dfrac{1}{9}$.
+**b)** $\lim_{x\to -1} \dfrac{\sqrt{x^2+3}+2}{(x-1)(\sqrt[3]{x^2}-\sqrt[3]{x}+1)} = \dfrac{4}{(-2)\cdot 3} = -\dfrac{2}{3}$.
+**c)** Đặt $t = \sqrt[3]{x}$, khi $x \to 1$ thì $t \to 1$: $\lim_{t\to 1} \dfrac{(t-1)^2}{(t-1)^2(t^2+t+1)^2} = \dfrac{1}{9}$.
+
+</Cau>
+
+<Cau so="20">
+
+**a)** $\lim_{x\to 0} \dfrac{(\sqrt[3]{1+x}-1) - (\sqrt{1-x}-1)}{x} = \dfrac{1}{3} - \left(-\dfrac{1}{2}\right) = \dfrac{5}{6}$.
+**b)** $\lim_{x\to 0} \dfrac{(\sqrt{3x+4}-2) - (\sqrt[3]{8+5x}-2)}{x} = \dfrac{3}{4} - \dfrac{5}{12} = \dfrac{1}{3}$.
+**c)** $\lim_{x\to 2} \dfrac{(\sqrt[3]{8x+11}-3) - (\sqrt{x+7}-3)}{(x-2)(x-1)} = \dfrac{\frac{8}{27} - \frac{1}{6}}{1} = \dfrac{7}{54}$.
+**d)** Khai triển tại $x \to 0$: $\sqrt{1+4x} = 1 + 2x - 2x^2 + O(x^3)$, $\sqrt[3]{1+6x} = 1 + 2x - 4x^2 + O(x^3)$, nên hiệu bằng $2x^2 + O(x^3)$. Suy ra giới hạn bằng $2$.
+
+</Cau>
+
+<Cau so="21">
+
+**a)** $\lim_{x\to +\infty} \dfrac{x^2 + 1}{2x^2 - x + 1} = \dfrac{1}{2}$.
+**b)** $\lim_{x\to +\infty} \dfrac{2x^2 - x + 1}{x - 1} = +\infty$; $\lim_{x\to -\infty} \dfrac{2x^2 - x + 1}{x - 1} = -\infty$.
+**c)** $\lim_{x\to \pm\infty} \dfrac{2x^2 + 1}{x^3 - 3x^2 + 2} = 0$.
+
+</Cau>
+
+<Cau so="22">
+
+**a)** $\lim_{x\to -\infty} \dfrac{x^2\sqrt[3]{1 - \frac{1}{x^2} + \frac{1}{x^6}} - x^3\sqrt{1 + \frac{1}{x^6}}}{2x - 1} = \lim_{x\to -\infty} \dfrac{-x^3}{2x} = -\infty$.
+**b)** $\lim_{x\to +\infty} \dfrac{x\sqrt{x} + 1}{x^2 + x + 1} = 0$.
+**c)** $\lim_{x\to -\infty} \dfrac{\sqrt{x^2 + 2x} + 2 - x}{\sqrt{9x^2 + 1} - x + 2} = \dfrac{-1 - 1}{-3 - 1} = \dfrac{1}{2}$.
+**d)** Với $x \to +\infty$: giới hạn bằng $\dfrac{1 + 4}{2 - 1} = 5$. Với $x \to -\infty$: giới hạn bằng $\dfrac{-1 + 4}{-2 - 1} = -1$.
+
+</Cau>
+
+<Cau so="23">
+
+**a)** $\lim_{x\to +\infty} \dfrac{(x-1)\sqrt{x^2 + x\sqrt{x} + 1}}{\sqrt{x^2 + 1} + 2x} = +\infty$.
+**b)** $\lim_{x\to -\infty} \dfrac{(x-1)(2x-1)(3x-1)(4x-1)(5x-1)}{(4x+5)^5} = \dfrac{1 \cdot 2 \cdot 3 \cdot 4 \cdot 5}{4^5} = \dfrac{120}{1024} = \dfrac{15}{128}$.
+**c)** $\lim_{x\to -\infty} \dfrac{(x-1)\sqrt{x^2 + x\sqrt{-x} + 1}}{\sqrt{x^2 + 1} + 2x} = +\infty$ (khi $x \to -\infty$, tử thức tương đương $-x^2$ và mẫu thức tương đương $-x + 2x = x$, nên tỉ số tương đương $-x \to +\infty$).
+**d)** $\lim_{x\to +\infty} x^2(\sqrt[3]{x^3 + 1} - x) = \lim_{x\to +\infty} \dfrac{x^2}{\sqrt[3]{(x^3+1)^2} + x\sqrt[3]{x^3+1} + x^2} = \dfrac{1}{3}$.
+
+</Cau>
+
+<Cau so="24">
+
+**a)** $\lim_{x\to -\infty} \dfrac{-8x^3 + x + 1}{-4x^3 + x^2 + 1} = \dfrac{-8}{-4} = 2$.
+**b)** $\lim_{x\to -\infty} \dfrac{|x\sqrt{x^2+3} + 1|}{|x^2 - 1| + x} = \lim_{x\to -\infty} \dfrac{x^2\sqrt{1+\frac{3}{x^2}} - 1}{x^2 - 1 + x} = 1$.
+
+</Cau>
+
+<Cau so="25">
+
+**a)** $\lim_{x\to 0} \dfrac{\sin x}{3x} = \dfrac{1}{3}$.
+**b)** $\lim_{x\to 0} \dfrac{\sin 2x}{\sin \frac{x}{2}} = \lim_{x\to 0} \dfrac{2 \cdot \frac{\sin 2x}{2x}}{\frac{1}{2} \cdot \frac{\sin(x/2)}{x/2}} = 4$.
+
+</Cau>
+
+<Cau so="26">
+
+**a)** $\lim_{x\to 0} \dfrac{2\sin^2 2x}{2x^2} = 4$.
+**b)** $\lim_{x\to 0} \dfrac{\sin^2 x}{2x^2} = \dfrac{1}{2}$.
+**c)** $\lim_{x\to 0} \dfrac{2\sin^2\frac{3x}{2}}{2\sin^2\frac{5x}{2}} = \dfrac{9}{25}$.
+**d)** $\lim_{x\to 0} \dfrac{(1-\cos x) + (1-\cos 2x) + (1-\cos 3x)}{1 - \cos x} = 1 + 4 + 9 = 14$.
+
+</Cau>
+
+<Cau so="27">
+
+**a)** Đặt $t = x - \dfrac{\pi}{3} \to 0$: $1 - 2\cos\left(t + \dfrac{\pi}{3}\right) = 1 - \cos t + \sqrt{3}\sin t$. Chia cả tử và mẫu cho $t$: $\lim_{t\to 0} \dfrac{\frac{\sin t}{t}}{\frac{1-\cos t}{t} + \sqrt{3}\frac{\sin t}{t}} = \dfrac{1}{\sqrt{3}} = \dfrac{\sqrt{3}}{3}$.
+**b)** $\lim_{x\to 0} \dfrac{\sqrt{1+\sin^2 x} - \cos x}{\sin^2 x} = \lim_{x\to 0} \dfrac{(\sqrt{1+\sin^2 x} - 1) + (1 - \cos x)}{\sin^2 x} = \lim_{x\to 0}\left(\dfrac{1}{\sqrt{1+\sin^2 x}+1} + \dfrac{1}{1+\cos x}\right) = \dfrac{1}{2} + \dfrac{1}{2} = 1$.
+
+</Cau>

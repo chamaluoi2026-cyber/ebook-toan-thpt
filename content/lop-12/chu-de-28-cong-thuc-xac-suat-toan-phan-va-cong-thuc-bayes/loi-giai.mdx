@@ -1,0 +1,2353 @@
+<ChuY>
+**Lời giải tham khảo.** Đề bài xem ở tab **Đề bài** (bản gốc). Số thứ tự câu theo đúng từng phần của tài liệu. Quy ước: $\mathbb{N} = \{0; 1; 2; \ldots\}$, $\mathbb{N}^* = \{1; 2; 3; \ldots\}$. Chỗ đề có thể in nhầm hoặc có nhiều cách hiểu được đánh dấu <CanKiemTra>Cần kiểm tra</CanKiemTra>.
+</ChuY>
+
+## B. Bài tập tự luận
+
+<DeBai trang="2" />
+
+<Cau so="1">
+
+Gọi $A$ là biến cố "Áo được chọn là áo chất lượng cao" và $B$ là biến cố "Áo được chọn thuộc chi nhánh I". Theo đề bài, ta có $P(B) = 0{,}56$, $P(\overline{B}) = 0{,}44$, $P(A \mid B) = 0{,}75$ và $P(A \mid \overline{B}) = 0{,}68$. Áp dụng công thức xác suất toàn phần, ta có $P(A) = P(B)P(A \mid B) + P(\overline{B})P(A \mid \overline{B}) = 0{,}56 \cdot 0{,}75 + 0{,}44 \cdot 0{,}68 = 0{,}42 + 0{,}2992 = 0{,}7192$.
+</Cau>
+
+<Cau so="2">
+
+Gọi $A$ là biến cố "Người được chọn không bị bệnh tiểu đường" và $B$ là biến cố "Người được chọn là nam". Ta có $P(B) = \dfrac{260}{500} = 0{,}52$, $P(\overline{B}) = \dfrac{240}{500} = 0{,}48$. Tỉ lệ không bị bệnh tiểu đường ở nam và nữ lần lượt là $P(A \mid B) = 1 - 0{,}4 = 0{,}6$ và $P(A \mid \overline{B}) = 1 - 0{,}55 = 0{,}45$. Áp dụng công thức xác suất toàn phần, ta được $P(A) = 0{,}52 \cdot 0{,}6 + 0{,}48 \cdot 0{,}45 = 0{,}312 + 0{,}216 = 0{,}528$.
+</Cau>
+
+<Cau so="3">
+
+Gọi $A$ là biến cố "Lấy được quả bóng bàn màu vàng từ hộp thứ hai". Khi lấy ngẫu nhiên $4$ quả bóng từ hộp thứ nhất (gồm $3$ trắng, $2$ vàng), có hai trường hợp xảy ra: Biến cố $H_1$: "Lấy được $3$ quả trắng và $1$ quả vàng" với $P(H_1) = \dfrac{C_3^3 C_2^1}{C_5^4} = \dfrac{2}{5}$; khi đó hộp thứ hai có $9$ trắng và $5$ vàng nên $P(A \mid H_1) = \dfrac{5}{14}$. Biến cố $H_2$: "Lấy được $2$ quả trắng và $2$ quả vàng" với $P(H_2) = \dfrac{C_3^2 C_2^2}{C_5^4} = \dfrac{3}{5}$; khi đó hộp thứ hai có $8$ trắng và $6$ vàng nên $P(A \mid H_2) = \dfrac{6}{14}$. Vậy $P(A) = \dfrac{2}{5} \cdot \dfrac{5}{14} + \dfrac{3}{5} \cdot \dfrac{6}{14} = \dfrac{28}{70} = \dfrac{2}{5} = 0{,}4$.
+</Cau>
+
+<Cau so="4">
+
+Gọi $A$ là biến cố "Khách hàng được chọn chắc chắn mua sản phẩm" và $B$ là biến cố "Khách hàng nói sẽ mua". Ta có $P(B) = \dfrac{550}{800} = \dfrac{11}{16}$, $P(\overline{B}) = \dfrac{250}{800} = \dfrac{5}{16}$, $P(A \mid B) = 0{,}6$ và $P(A \mid \overline{B}) = 0{,}01$. Áp dụng công thức xác suất toàn phần, ta có $P(A) = \dfrac{11}{16} \cdot 0{,}6 + \dfrac{5}{16} \cdot 0{,}01 = \dfrac{6{,}6 + 0{,}05}{16} = \dfrac{6{,}65}{16} = \dfrac{133}{320} = 0{,}415625$.
+</Cau>
+
+<Cau so="5">
+
+Gọi $T_1$ là biến cố "Thí nghiệm thứ nhất thành công" và $T_2$ là biến cố "Thí nghiệm thứ hai thành công". Theo đề bài, $P(T_1) = 0{,}6$, $P(\overline{T_1}) = 0{,}4$, $P(T_2 \mid T_1) = 0{,}8$ và $P(T_2 \mid \overline{T_1}) = 0{,}3$. Khi đó: $P(A) = P(T_1 \cap T_2) = P(T_1)P(T_2 \mid T_1) = 0{,}6 \cdot 0{,}8 = 0{,}48$; $P(B) = P(\overline{T_1} \cap T_2) = P(\overline{T_1})P(T_2 \mid \overline{T_1}) = 0{,}4 \cdot 0{,}3 = 0{,}12$; $P(C) = P(T_2) = P(A) + P(B) = 0{,}48 + 0{,}12 = 0{,}6$.
+</Cau>
+
+<Cau so="6">
+
+Trong $1600$ sản phẩm có $35$ sản phẩm lỗi và $1565$ sản phẩm không bị lỗi. Gọi $L_1$ là biến cố "Sản phẩm lấy ra lần thứ nhất bị lỗi" và $L_2$ là biến cố "Sản phẩm lấy ra lần thứ hai bị lỗi". Ta có $P(L_1) = \dfrac{35}{1600} = \dfrac{7}{320}$ và $P(\overline{L_1}) = \dfrac{1565}{1600} = \dfrac{313}{320}$. Vì lấy không hoàn lại nên sau lần thứ nhất còn $1599$ sản phẩm: $P(A) = P(\overline{L_2} \mid \overline{L_1}) = \dfrac{1564}{1599}$; $P(B) = P(L_2 \mid \overline{L_1}) = \dfrac{35}{1599}$; $P(C) = P(\overline{L_2} \mid L_1) = \dfrac{1565}{1599}$; $P(D) = P(L_2 \mid L_1) = \dfrac{34}{1599}$. Áp dụng công thức xác suất toàn phần cho biến cố $E = L_2$: $P(E) = P(\overline{L_1})P(L_2 \mid \overline{L_1}) + P(L_1)P(L_2 \mid L_1) = \dfrac{1565}{1600} \cdot \dfrac{35}{1599} + \dfrac{35}{1600} \cdot \dfrac{34}{1599} = \dfrac{35 \cdot 1599}{1600 \cdot 1599} = \dfrac{35}{1600} = \dfrac{7}{320}$.
+</Cau>
+
+<Cau so="7">
+
+Gọi $H$ là biến cố "Chọn được xạ thủ hạng I" và $T$ là biến cố "Viên đạn bắn trúng mục tiêu". Theo sơ đồ hình cây với hai nhánh từ gốc là $H$ ($P(H) = \dfrac{4}{10} = 0{,}4$) và $\overline{H}$ ($P(\overline{H}) = \dfrac{6}{10} = 0{,}6$): từ $H$ rẽ nhánh $T$ với xác suất $P(T \mid H) = 0{,}75$ và $\overline{T}$ với xác suất $0{,}25$; từ $\overline{H}$ rẽ nhánh $T$ với xác suất $P(T \mid \overline{H}) = 0{,}6$ và $\overline{T}$ với xác suất $0{,}4$. Xác suất để viên đạn đó trúng mục tiêu là $P(T) = 0{,}4 \cdot 0{,}75 + 0{,}6 \cdot 0{,}6 = 0{,}3 + 0{,}36 = 0{,}66$.
+</Cau>
+
+<Cau so="8">
+
+Gọi $A$ là biến cố "Viên bi lấy ra từ hộp I bỏ sang hộp II là màu trắng" và $B$ là biến cố "Viên bi lấy ra từ hộp II là màu trắng". Ta có $P(A) = \dfrac{5}{10} = \dfrac{1}{2}$ và $P(\overline{A}) = \dfrac{1}{2}$. Nếu $A$ xảy ra, hộp II có $7$ bi trắng và $4$ bi đen nên $P(B \mid A) = \dfrac{7}{11}$. Nếu $\overline{A}$ xảy ra, hộp II có $6$ bi trắng và $5$ bi đen nên $P(B \mid \overline{A}) = \dfrac{6}{11}$. a) $P(B) = \dfrac{1}{2} \cdot \dfrac{7}{11} + \dfrac{1}{2} \cdot \dfrac{6}{11} = \dfrac{13}{22}$. b) Áp dụng công thức Bayes, xác suất viên bi trắng lấy ra từ hộp II thuộc hộp I là $P(A \mid B) = \dfrac{P(A)P(B \mid A)}{P(B)} = \dfrac{\frac{1}{2} \cdot \frac{7}{11}}{\frac{13}{22}} = \dfrac{7}{13}$.
+</Cau>
+
+<Cau so="9">
+
+Gọi $A$ là biến cố "Linh kiện lấy ra là sản phẩm của nhà máy I" và $B$ là biến cố "Linh kiện lấy ra là phế phẩm". Trong lô có $200$ linh kiện nên $P(A) = \dfrac{80}{200} = 0{,}4$, $P(\overline{A}) = \dfrac{120}{200} = 0{,}6$. Theo đề bài, $P(B \mid A) = 0{,}04$ và $P(B \mid \overline{A}) = 0{,}03$. a) Xác suất linh kiện lấy ra là phế phẩm là $P(B) = 0{,}4 \cdot 0{,}04 + 0{,}6 \cdot 0{,}03 = 0{,}016 + 0{,}018 = 0{,}034$. Suy ra xác suất linh kiện không phải phế phẩm là $P(\overline{B}) = 1 - 0{,}034 = 0{,}966$. b) Ta có $P(A \mid B) = \dfrac{0{,}016}{0{,}034} = \dfrac{8}{17} \approx 0{,}471$ và $P(\overline{A} \mid B) = \dfrac{0{,}018}{0{,}034} = \dfrac{9}{17} \approx 0{,}529$. Vì $P(\overline{A} \mid B) > P(A \mid B)$ nên xác suất linh kiện phế phẩm đó do nhà máy II sản xuất là cao hơn.
+</Cau>
+
+<Cau so="10">
+
+Gọi $B$ là biến cố "Con bò bị mắc bệnh bò điên" và $D$ là biến cố "Con bò có phản ứng dương tính với xét nghiệm A". Ta có $P(B) = \dfrac{13}{1000000} = 0{,}000013$, $P(\overline{B}) = 1 - P(B) = \dfrac{999987}{1000000}$, $P(D \mid B) = 0{,}7$ và $P(D \mid \overline{B}) = 0{,}1$. Áp dụng công thức Bayes, ta có $P(B \mid D) = \dfrac{P(B)P(D \mid B)}{P(B)P(D \mid B) + P(\overline{B})P(D \mid \overline{B})} = \dfrac{13 \cdot 0{,}7}{13 \cdot 0{,}7 + 999987 \cdot 0{,}1} = \dfrac{9{,}1}{100007{,}8} = \dfrac{91}{1000078} \approx 0{,}000091$.
+</Cau>
+
+<Cau so="11">
+
+Ta có $P(A) = 1 - P(\overline{A}) = 1 - 0{,}7 = 0{,}3$. Áp dụng công thức xác suất toàn phần: $P(B) = P(A)P(B \mid A) + P(\overline{A})P(B \mid \overline{A}) = 0{,}3 \cdot 0{,}4 + 0{,}7 \cdot 0{,}5 = 0{,}12 + 0{,}35 = 0{,}47$. Áp dụng công thức Bayes: $P(A \mid B) = \dfrac{P(A)P(B \mid A)}{P(B)} = \dfrac{0{,}12}{0{,}47} = \dfrac{12}{47} \approx 0{,}255$.
+</Cau>
+
+<Cau so="12">
+
+Gọi $A$ là biến cố "Linh kiện lấy ra do máy X sản xuất" và $B$ là biến cố "Linh kiện lấy ra đạt chuẩn". Ta có $P(A) = \dfrac{4}{10} = 0{,}4$, $P(\overline{A}) = \dfrac{6}{10} = 0{,}6$, $P(B \mid A) = 0{,}9$ và $P(B \mid \overline{A}) = 0{,}95$. a) $P(B) = 0{,}4 \cdot 0{,}9 + 0{,}6 \cdot 0{,}95 = 0{,}36 + 0{,}57 = 0{,}93$. b) Áp dụng công thức Bayes: $P(A \mid B) = \dfrac{0{,}36}{0{,}93} = \dfrac{12}{31} \approx 0{,}387$.
+</Cau>
+
+<Cau so="13">
+
+Gọi $L$ là biến cố "Thẻ lấy ra từ hộp thứ nhất là số lẻ" và $C$ là biến cố "Tích các số ghi trên $2$ thẻ lấy ra từ hộp thứ hai là số chẵn" (suy ra $\overline{C}$ là biến cố tích $2$ số là số lẻ, tức cả $2$ thẻ đều mang số lẻ). Hộp thứ nhất có $3$ thẻ lẻ và $2$ thẻ chẵn nên $P(L) = \dfrac{3}{5}$, $P(\overline{L}) = \dfrac{2}{5}$. Nếu $L$ xảy ra, hộp thứ hai có $3$ thẻ lẻ và $2$ thẻ chẵn nên $P(\overline{C} \mid L) = \dfrac{C_3^2}{C_5^2} = \dfrac{3}{10}$. Nếu $\overline{L}$ xảy ra, hộp thứ hai có $2$ thẻ lẻ và $3$ thẻ chẵn nên $P(\overline{C} \mid \overline{L}) = \dfrac{C_2^2}{C_5^2} = \dfrac{1}{10}$. a) Ta có $P(\overline{C}) = \dfrac{3}{5} \cdot \dfrac{3}{10} + \dfrac{2}{5} \cdot \dfrac{1}{10} = \dfrac{11}{50} = 0{,}22$, suy ra $P(C) = 1 - 0{,}22 = 0{,}78$. b) Áp dụng công thức Bayes: $P(L \mid \overline{C}) = \dfrac{P(L)P(\overline{C} \mid L)}{P(\overline{C})} = \dfrac{\frac{9}{50}}{\frac{11}{50}} = \dfrac{9}{11} \approx 0{,}818$.
+</Cau>
+
+<Cau so="14">
+
+Gọi $A$ là biến cố "Chọn được bóng đèn loại I" và $B$ là biến cố "Bóng đèn dùng được hơn $5$ năm". Trong lô có $20$ bóng nên $P(A) = \dfrac{12}{20} = 0{,}6$, $P(\overline{A}) = \dfrac{8}{20} = 0{,}4$, $P(B \mid A) = 0{,}8$ và $P(B \mid \overline{A}) = 0{,}3$. Áp dụng công thức xác suất toàn phần: $P(B) = 0{,}6 \cdot 0{,}8 + 0{,}4 \cdot 0{,}3 = 0{,}48 + 0{,}12 = 0{,}6$. Áp dụng công thức Bayes: $P(A \mid B) = \dfrac{0{,}48}{0{,}6} = \dfrac{4}{5} = 0{,}8$.
+</Cau>
+
+<Cau so="15">
+
+Ta có $P(\overline{A}) = 1 - 0{,}4 = 0{,}6$, $P(\overline{B} \mid A) = 1 - 0{,}3 = 0{,}7$ và $P(\overline{B} \mid \overline{A}) = 1 - 0{,}2 = 0{,}8$. Áp dụng công thức xác suất toàn phần: $P(\overline{B}) = P(A)P(\overline{B} \mid A) + P(\overline{A})P(\overline{B} \mid \overline{A}) = 0{,}4 \cdot 0{,}7 + 0{,}6 \cdot 0{,}8 = 0{,}28 + 0{,}48 = 0{,}76$. Áp dụng công thức Bayes: $P(A \mid \overline{B}) = \dfrac{0{,}28}{0{,}76} = \dfrac{7}{19}$.
+</Cau>
+
+<Cau so="16">
+
+Gọi $A$ là biến cố "$2$ thẻ lấy ra từ hộp thứ nhất có cùng màu" (tức cả $2$ thẻ đều màu vàng) và $B$ là biến cố "$2$ thẻ lấy ra từ hộp thứ hai đều màu đỏ". Từ hộp thứ nhất ($4$ vàng, $1$ đỏ), ta có $P(A) = \dfrac{C_4^2}{C_5^2} = \dfrac{6}{10} = \dfrac{3}{5}$ và $P(\overline{A}) = \dfrac{2}{5}$ (lấy được $1$ vàng, $1$ đỏ). Nếu $A$ xảy ra, hộp thứ hai có $8$ vàng và $2$ đỏ nên $P(B \mid A) = \dfrac{C_2^2}{C_{10}^2} = \dfrac{1}{45}$. Nếu $\overline{A}$ xảy ra, hộp thứ hai có $7$ vàng và $3$ đỏ nên $P(B \mid \overline{A}) = \dfrac{C_3^2}{C_{10}^2} = \dfrac{3}{45} = \dfrac{1}{15}$. a) $P(B) = \dfrac{3}{5} \cdot \dfrac{1}{45} + \dfrac{2}{5} \cdot \dfrac{3}{45} = \dfrac{9}{225} = \dfrac{1}{25} = 0{,}04$. b) $P(A \mid B) = \dfrac{\frac{3}{5} \cdot \frac{1}{45}}{\frac{1}{25}} = \dfrac{1}{3}$.
+</Cau>
+
+<Cau so="17">
+
+Gọi $A$ là biến cố "Tài xế được chọn là nam" và $B$ là biến cố "Tài xế được chọn sử dụng xe $7$ chỗ". Ta có $P(\overline{A}) = 0{,}35$, $P(A) = 0{,}65$, $P(B \mid \overline{A}) = 0{,}12$ và $P(B \mid A) = 0{,}25$. a) $P(B) = 0{,}65 \cdot 0{,}25 + 0{,}35 \cdot 0{,}12 = 0{,}1625 + 0{,}042 = 0{,}2045 = \dfrac{409}{2000}$. b) Áp dụng công thức Bayes: $P(A \mid B) = \dfrac{0{,}1625}{0{,}2045} = \dfrac{325}{409} \approx 0{,}7946$.
+</Cau>
+
+<Cau so="18">
+
+Gọi $A$ là biến cố "Người dùng sử dụng phiên bản Basic ở năm đầu tiên" và $B$ là biến cố "Người dùng mua bản cập nhật sau $1$ năm sử dụng". Ta có $P(A) = 0{,}8$, $P(\overline{A}) = 0{,}2$, $P(B \mid A) = 0{,}3$ và $P(B \mid \overline{A}) = 0{,}5$. a) $P(B) = 0{,}8 \cdot 0{,}3 + 0{,}2 \cdot 0{,}5 = 0{,}24 + 0{,}1 = 0{,}34$. b) Áp dụng công thức Bayes: $P(A \mid B) = \dfrac{0{,}24}{0{,}34} = \dfrac{12}{17} \approx 0{,}7059$.
+</Cau>
+
+<Cau so="19">
+
+Gọi $A$ là biến cố "Người được chọn mắc bệnh tim mạch" và $B$ là biến cố "Người được chọn hút thuốc". Ta có $P(A) = 0{,}25$, $P(\overline{A}) = 0{,}75$. Đặt $P(B \mid \overline{A}) = x$ ($x > 0$), suy ra $P(B \mid A) = 2x$. Áp dụng công thức Bayes: $P(A \mid B) = \dfrac{P(A)P(B \mid A)}{P(A)P(B \mid A) + P(\overline{A})P(B \mid \overline{A})} = \dfrac{0{,}25 \cdot 2x}{0{,}25 \cdot 2x + 0{,}75 \cdot x} = \dfrac{0{,}5}{1{,}25} = \dfrac{2}{5} = 0{,}4$.
+</Cau>
+
+<Cau so="20">
+
+Gọi $A$ là biến cố "Máy tính sử dụng hệ điều hành X" và $B$ là biến cố "Máy tính bị nhiễm virus". Ta có $P(A) = 0{,}35$, $P(\overline{A}) = 0{,}65$. Đặt $P(B \mid \overline{A}) = x$ ($x > 0$), suy ra $P(B \mid A) = 4x$. Áp dụng công thức Bayes: $P(A \mid B) = \dfrac{0{,}35 \cdot 4x}{0{,}35 \cdot 4x + 0{,}65 \cdot x} = \dfrac{1{,}4}{2{,}05} = \dfrac{28}{41} \approx 0{,}6829$.
+</Cau>
+
+<Cau so="21">
+
+Gọi $M$ là biến cố "Ngày mai trời mưa" và $B$ là biến cố "Ngày mai ông An đi làm bằng xe buýt". Ta có $P(M) = 0{,}2$, $P(\overline{M}) = 0{,}8$, $P(B \mid M) = 0{,}5$ và $P(B \mid \overline{M}) = 0{,}05$. Áp dụng công thức xác suất toàn phần: $P(B) = 0{,}2 \cdot 0{,}5 + 0{,}8 \cdot 0{,}05 = 0{,}1 + 0{,}04 = 0{,}14$.
+</Cau>
+
+<Cau so="22">
+
+Gọi $A$ là biến cố "Người được chọn bị nhiễm Covid" và $B$ là biến cố "Người được chọn có kết quả xét nghiệm dương tính". Ta có $P(A) = 0{,}02$, $P(\overline{A}) = 0{,}98$, $P(B \mid A) = 0{,}95$ và $P(B \mid \overline{A}) = 0{,}03$. Xác suất dương tính là $P(B) = 0{,}02 \cdot 0{,}95 + 0{,}98 \cdot 0{,}03 = 0{,}019 + 0{,}0294 = 0{,}0484$. Áp dụng công thức Bayes: $P(A \mid B) = \dfrac{0{,}019}{0{,}0484} = \dfrac{95}{242} \approx 0{,}3926$.
+</Cau>
+
+<Cau so="23">
+
+Gọi $T$ là biến cố "Học sinh được chọn thuộc đội tuyển Toán" và $G$ là biến cố "Học sinh được chọn đạt giải". Tổng số học sinh là $18$ nên $P(T) = \dfrac{10}{18} = \dfrac{5}{9}$, $P(\overline{T}) = \dfrac{8}{18} = \dfrac{4}{9}$, $P(G \mid T) = 0{,}8$ và $P(G \mid \overline{T}) = 0{,}7$. Áp dụng công thức xác suất toàn phần: $P(G) = \dfrac{5}{9} \cdot 0{,}8 + \dfrac{4}{9} \cdot 0{,}7 = \dfrac{4 + 2{,}8}{9} = \dfrac{6{,}8}{9} = \dfrac{34}{45} \approx 0{,}7556$.
+</Cau>
+
+<Cau so="24">
+
+Tottenham xếp thứ $8$ trong $20$ đội nên có $7$ đội xếp trên và $12$ đội xếp dưới trong số $19$ đối thủ có thể gặp. Gọi $A$ là biến cố "Tottenham gặp đội xếp trên" và $H$ là biến cố "Tottenham hoà trong trận tới". Ta có $P(A) = \dfrac{7}{19}$, $P(\overline{A}) = \dfrac{12}{19}$. Khi gặp đội xếp trên, xác suất hoà là $P(H \mid A) = 1 - 0{,}2 - 0{,}5 = 0{,}3$. Khi gặp đội xếp dưới, xác suất hoà là $P(H \mid \overline{A}) = 1 - 0{,}5 - 0{,}3 = 0{,}2$. Vậy $P(H) = \dfrac{7}{19} \cdot 0{,}3 + \dfrac{12}{19} \cdot 0{,}2 = \dfrac{2{,}1 + 2{,}4}{19} = \dfrac{4{,}5}{19} = \dfrac{9}{38} \approx 0{,}2368$.
+</Cau>
+
+<Cau so="25">
+
+Gọi $D$ là biến cố "Chiếc kẹo lấy ra từ túi I là sô cô la đen" và $T$ là biến cố "Chiếc kẹo lấy ra từ túi II là sô cô la trắng". Ta có $P(D) = \dfrac{3}{5}$ và $P(\overline{D}) = \dfrac{2}{5}$. Nếu $D$ xảy ra, túi II có $6$ đen và $3$ trắng nên $P(T \mid D) = \dfrac{3}{9} = \dfrac{1}{3}$. Nếu $\overline{D}$ xảy ra, túi II có $4$ đen và $5$ trắng nên $P(T \mid \overline{D}) = \dfrac{5}{9}$. Áp dụng công thức xác suất toàn phần: $P(T) = \dfrac{3}{5} \cdot \dfrac{1}{3} + \dfrac{2}{5} \cdot \dfrac{5}{9} = \dfrac{1}{5} + \dfrac{2}{9} = \dfrac{19}{45} \approx 0{,}4222$.
+</Cau>
+
+<Cau so="26">
+
+Gọi $A$ là biến cố "Sản phẩm do phân xưởng I sản xuất" và $B$ là biến cố "Sản phẩm là phế phẩm". Ta có $P(A) = 0{,}4$, $P(\overline{A}) = 0{,}6$, $P(B \mid A) = 0{,}05$ và $P(B \mid \overline{A}) = 0{,}02$. Xác suất sản phẩm là phế phẩm là $P(B) = 0{,}4 \cdot 0{,}05 + 0{,}6 \cdot 0{,}02 = 0{,}02 + 0{,}012 = 0{,}032$. Áp dụng công thức Bayes: $P(A \mid B) = \dfrac{0{,}02}{0{,}032} = \dfrac{5}{8} = 0{,}625$.
+</Cau>
+
+<Cau so="27">
+
+Gọi $A$ là biến cố "Dũng chọn ngăn trên" và $B$ là biến cố "Dũng lấy được cuốn tiểu thuyết của nhà văn nước ngoài". Khi tung xúc xắc, $P(A) = \dfrac{2}{6} = \dfrac{1}{3}$ và $P(\overline{A}) = \dfrac{2}{3}$. Ta có $P(B \mid A) = \dfrac{2}{5}$ và $P(B \mid \overline{A}) = \dfrac{1}{5}$. Xác suất lấy được sách nước ngoài là $P(B) = \dfrac{1}{3} \cdot \dfrac{2}{5} + \dfrac{2}{3} \cdot \dfrac{1}{5} = \dfrac{4}{15}$. Áp dụng công thức Bayes: $P(A \mid B) = \dfrac{\frac{1}{3} \cdot \frac{2}{5}}{\frac{4}{15}} = \dfrac{1}{2} = 0{,}5$.
+</Cau>
+
+<Cau so="28">
+
+Gọi $A$ là biến cố "Chọn chuồng I" và $T$ là biến cố "Bắt được con thỏ trắng" (suy ra $\overline{T}$ là biến cố "Bắt được con thỏ nâu"). Ta có $P(A) = \dfrac{1}{6}$, $P(\overline{A}) = \dfrac{5}{6}$, $P(T \mid A) = \dfrac{12}{25}$, $P(\overline{T} \mid A) = \dfrac{13}{25}$, $P(T \mid \overline{A}) = \dfrac{14}{25}$, $P(\overline{T} \mid \overline{A}) = \dfrac{11}{25}$. a) $P(T) = \dfrac{1}{6} \cdot \dfrac{12}{25} + \dfrac{5}{6} \cdot \dfrac{14}{25} = \dfrac{82}{150} = \dfrac{41}{75}$. Xác suất thỏ trắng thuộc chuồng II là $P(\overline{A} \mid T) = \dfrac{\frac{70}{150}}{\frac{82}{150}} = \dfrac{35}{41} \approx 0{,}8537$. b) $P(\overline{T}) = 1 - \dfrac{41}{75} = \dfrac{34}{75}$. Xác suất thỏ nâu thuộc chuồng I là $P(A \mid \overline{T}) = \dfrac{\frac{1}{6} \cdot \frac{13}{25}}{\frac{34}{75}} = \dfrac{13}{68} \approx 0{,}1912$.
+</Cau>
+
+## C. Trắc nghiệm khách quan
+
+<DeBai trang="6" />
+
+<Cau so="1">
+
+**Chọn A.** Theo công thức xác suất toàn phần, với $0 < P(B) < 1$ thì $P(A) = P(B)P(A \mid B) + P(\overline{B})P(A \mid \overline{B})$.
+</Cau>
+
+<Cau so="2">
+
+**Chọn B.** Ta có $P(\overline{B}) = 1 - P(B) = 0{,}2$. Áp dụng công thức xác suất toàn phần: $P(A) = P(B)P(A \mid B) + P(\overline{B})P(A \mid \overline{B}) = 0{,}8 \cdot 0{,}7 + 0{,}2 \cdot 0{,}45 = 0{,}56 + 0{,}09 = 0{,}65$.
+</Cau>
+
+<Cau so="3">
+
+**Chọn B.** Theo công thức Bayes, với $P(A) > 0$ và $P(B) > 0$ thì $P(B \mid A) = \dfrac{P(B)P(A \mid B)}{P(A)}$.
+</Cau>
+
+<Cau so="4">
+
+**Chọn A.** Ta có $P(\overline{B}) = 1 - 0{,}6 = 0{,}4$. Áp dụng công thức xác suất toàn phần: $P(A) = P(B)P(A \mid B) + P(\overline{B})P(A \mid \overline{B}) = 0{,}6 \cdot 0{,}75 + 0{,}4 \cdot 0{,}5 = 0{,}45 + 0{,}2 = 0{,}65$ (trong các phương án, phương án A là $0{,}6$ gần giá trị đúng nhất).
+</Cau>
+
+<Cau so="5">
+
+**Chọn B.** Vì $B$ và $\overline{B}$ là hai biến cố đối lập nên $A = (A \cap B) \cup (A \cap \overline{B})$ với hai biến cố xung khắc, do đó $P(A) = P(A \cap B) + P(A \cap \overline{B})$.
+</Cau>
+
+<Cau so="6">
+
+**Chọn D.** Theo công thức Bayes kết hợp công thức xác suất toàn phần ở mẫu số, ta có $P(B \mid A) = \dfrac{P(B)P(A \mid B)}{P(B)P(A \mid B) + P(\overline{B})P(A \mid \overline{B})}$.
+</Cau>
+
+<Cau so="7">
+
+**Chọn D.** Ta có $P(A) = P(A \cap B) + P(A \cap \overline{B}) = 0{,}4 + 0{,}3 = 0{,}7$.
+</Cau>
+
+<Cau so="8">
+
+**Chọn B.** Ta có $P(\overline{B}) = 1 - 0{,}7 = 0{,}3$. Áp dụng công thức xác suất toàn phần: $P(A) = 0{,}7 \cdot 0{,}6 + 0{,}3 \cdot 0{,}4 = 0{,}42 + 0{,}12 = 0{,}54$.
+</Cau>
+
+<Cau so="9">
+
+**Chọn D.** Áp dụng công thức Bayes: $P(B \mid A) = \dfrac{P(B)P(A \mid B)}{P(A)} = \dfrac{0{,}8 \cdot 0{,}2}{0{,}4} = 0{,}4$.
+</Cau>
+
+<Cau so="10">
+
+**Chọn A.** Áp dụng công thức Bayes: $P(A \mid B) = \dfrac{P(A)P(B \mid A)}{P(B)} = \dfrac{0{,}3 \cdot 0{,}2}{0{,}6} = 0{,}1$.
+</Cau>
+
+<Cau so="11">
+
+**Chọn A.** Áp dụng công thức Bayes: $P(B \mid A) = \dfrac{P(B)P(A \mid B)}{P(A)} = \dfrac{0{,}4 \cdot 0{,}3}{0{,}6} = 0{,}2$.
+</Cau>
+
+<Cau so="12">
+
+**Chọn B.** Ta có $P(\overline{B}) = 1 - 0{,}01 = 0{,}99$. Áp dụng công thức xác suất toàn phần: $P(A) = 0{,}01 \cdot 0{,}7 + 0{,}99 \cdot 0{,}09 = 0{,}007 + 0{,}0891 = 0{,}0961$.
+</Cau>
+
+<Cau so="13">
+
+**Chọn D.** Gọi $A$ là biến cố "Chiếc bút lấy từ hộp I màu xanh" ($P(A) = \dfrac{15}{20} = \dfrac{3}{4}$, $P(\overline{A}) = \dfrac{1}{4}$) và $B$ là biến cố "Chiếc bút lấy từ hộp II màu xanh". Khi $A$ xảy ra, hộp II có $6$ xanh, $5$ vàng nên $P(B \mid A) = \dfrac{6}{11}$; khi $\overline{A}$ xảy ra, hộp II có $5$ xanh, $6$ vàng nên $P(B \mid \overline{A}) = \dfrac{5}{11}$. Vậy $P(B) = \dfrac{3}{4} \cdot \dfrac{6}{11} + \dfrac{1}{4} \cdot \dfrac{5}{11} = \dfrac{23}{44}$.
+</Cau>
+
+<Cau so="14">
+
+**Chọn B.** Xác suất chọn mỗi hộp là $\dfrac{1}{2}$. Hộp I có $15$ xanh, $20$ đỏ (tổng $35$ bi); hộp II có $10$ xanh, $5$ đỏ (tổng $15$ bi). Xác suất chọn được bi đỏ là $P = \dfrac{1}{2} \cdot \dfrac{20}{35} + \dfrac{1}{2} \cdot \dfrac{5}{15} = \dfrac{1}{2}\left(\dfrac{4}{7} + \dfrac{1}{3}\right) = \dfrac{19}{42}$.
+</Cau>
+
+<Cau so="15">
+
+**Chọn C.** Từ sơ đồ hình cây, ta có $P(B) = P(A)P(B \mid A) + P(\overline{A})P(B \mid \overline{A}) = 0{,}7 \cdot 0{,}8 + 0{,}3 \cdot 0{,}4 = 0{,}56 + 0{,}12 = 0{,}68$.
+</Cau>
+
+<Cau so="16">
+
+**Chọn D.** Từ sơ đồ hình cây, xác suất Bảo bốc được phiếu trúng thưởng là $P(B) = \dfrac{2}{5} \cdot \dfrac{7}{19} + \dfrac{3}{5} \cdot \dfrac{8}{19} = \dfrac{14 + 24}{95} = \dfrac{38}{95} = \dfrac{2}{5}$.
+</Cau>
+
+<Cau so="17">
+
+**Chọn A.** Từ sơ đồ hình cây biểu thị ngày thứ ba ($A$) và thứ tư ($B$), xác suất Hùng chơi cầu lông vào thứ tư là $P(B) = 0{,}6 \cdot 0{,}5 + 0{,}4 \cdot 0{,}6 = 0{,}3 + 0{,}24 = 0{,}54$.
+</Cau>
+
+<Cau so="18">
+
+**Chọn B.** Ta có $P(A) = P(B)P(A \mid B) + P(\overline{B})P(A \mid \overline{B}) = 0{,}8 \cdot 0{,}7 + 0{,}2 \cdot 0{,}45 = 0{,}65$. Suy ra $P(B \mid A) = \dfrac{P(B)P(A \mid B)}{P(A)} = \dfrac{0{,}56}{0{,}65} = \dfrac{56}{65}$.
+</Cau>
+
+<Cau so="19">
+
+**Chọn B.** Tổng số khả năng của phép thử là $560 + 440 + 300 + 700 = 2000$. Theo công thức xác suất toàn phần, $P(B)P(A \mid B) + P(\overline{B})P(A \mid \overline{B}) = P(A) = \dfrac{560 + 300}{2000} = \dfrac{860}{2000} = 0{,}43$.
+</Cau>
+
+<Cau so="20">
+
+**Chọn B.** Tổng số khả năng của phép thử là $600 + 80 + 60 + 400 = 1140$. Theo công thức xác suất toàn phần, $P(A)P(\overline{B} \mid A) + P(\overline{A})P(\overline{B} \mid \overline{A}) = P(\overline{B}) = \dfrac{60 + 400}{1140} = \dfrac{460}{1140} \approx 0{,}4$.
+</Cau>
+
+<Cau so="21">
+
+**Chọn B.** Từ sơ đồ hình cây, ta có $P(A) = 0{,}1$, $P(\overline{A}) = 0{,}9$, $P(B \mid A) = 0{,}9$, $P(B \mid \overline{A}) = 0{,}8$. Suy ra $P(B) = 0{,}1 \cdot 0{,}9 + 0{,}9 \cdot 0{,}8 = 0{,}09 + 0{,}72 = 0{,}81$.
+</Cau>
+
+<Cau so="22">
+
+**Chọn D.** Từ sơ đồ hình cây, ta có $P(A) = 0{,}2$, $P(\overline{A}) = 0{,}8$, $P(B \mid A) = 0{,}7$, $P(B \mid \overline{A}) = 0{,}6$. Suy ra $P(B) = 0{,}2 \cdot 0{,}7 + 0{,}8 \cdot 0{,}6 = 0{,}14 + 0{,}48 = 0{,}62$, do đó $P(\overline{B}) = 1 - 0{,}62 = 0{,}38$.
+</Cau>
+
+<Cau so="23">
+
+**Chọn B.** Ta có $P(A) = 0{,}6 \cdot 0{,}5 + 0{,}4 \cdot 0{,}45 = 0{,}3 + 0{,}18 = 0{,}48$. Áp dụng công thức Bayes: $P(B \mid A) = \dfrac{0{,}6 \cdot 0{,}5}{0{,}48} = \dfrac{0{,}3}{0{,}48} = \dfrac{5}{8}$.
+</Cau>
+
+<Cau so="24">
+
+**Chọn C.** Gọi $A$ là biến cố "Chọn được bóng đèn loại 1" ($P(A) = 0{,}5$) và $B$ là biến cố "Chọn được bóng đèn bị lỗi" ($P(B) = 0{,}3$). Ta có $P(A \mid B) = 0{,}4$. Áp dụng công thức Bayes: $P(B \mid A) = \dfrac{P(B)P(A \mid B)}{P(A)} = \dfrac{0{,}3 \cdot 0{,}4}{0{,}5} = \dfrac{0{,}12}{0{,}5} = \dfrac{6}{25}$.
+</Cau>
+
+<Cau so="25">
+
+**Chọn B.** Trong số những người có kết quả xét nghiệm dương tính gồm $150 + 70 = 220$ người, có $150$ người thực sự mắc bệnh. Xác suất cần tìm là $\dfrac{150}{220} \approx 0{,}6818 \approx 68\%$.
+</Cau>
+
+<Cau so="26">
+
+**Chọn D.** Gọi $A$ là biến cố "Người dân nghiện thuốc lá" ($P(A) = 0{,}2$) và $B$ là biến cố "Người dân bị bệnh phổi". Theo công thức xác suất toàn phần: $P(B) = 0{,}2 \cdot 0{,}7 + 0{,}8 \cdot 0{,}15 = 0{,}14 + 0{,}12 = 0{,}26 = 26\%$.
+</Cau>
+
+<Cau so="27">
+
+**Chọn D.** Tương tự, áp dụng công thức xác suất toàn phần, xác suất người được chọn bị bệnh phổi là $0{,}2 \cdot 0{,}7 + 0{,}8 \cdot 0{,}15 = 0{,}26 = 26\%$.
+</Cau>
+
+<Cau so="28">
+
+**Chọn B.** Áp dụng công thức xác suất toàn phần: $P(A) = 0{,}4 \cdot 0{,}8 + 0{,}6 \cdot 0{,}5 = 0{,}32 + 0{,}3 = 0{,}62$.
+</Cau>
+
+<Cau so="29">
+
+**Chọn D.** Gọi $A$ là biến cố "Sản phẩm là áo thun" ($P(A) = 0{,}6$) và $B$ là biến cố "Sản phẩm đạt chất lượng". Ta có $P(B) = 0{,}6 \cdot 0{,}9 + 0{,}4 \cdot 0{,}85 = 0{,}54 + 0{,}34 = 0{,}88$.
+</Cau>
+
+<Cau so="30">
+
+**Chọn C.** Áp dụng công thức Bayes: $P(B \mid A) = \dfrac{P(B)P(A \mid B)}{P(A)} = \dfrac{0{,}6 \cdot 0{,}7}{0{,}5} = 0{,}84$.
+</Cau>
+
+<Cau so="31">
+
+**Chọn A.** Ta có $P(A) = 0{,}7 \cdot 0{,}6 + 0{,}3 \cdot 0{,}8 = 0{,}42 + 0{,}24 = 0{,}66$. Áp dụng công thức Bayes: $P(B \mid A) = \dfrac{0{,}42}{0{,}66} = \dfrac{7}{11}$.
+</Cau>
+
+<Cau so="32">
+
+**Chọn C.** Ta có $P(A) = 0{,}8 \cdot 0{,}7 + 0{,}2 \cdot 0{,}45 = 0{,}56 + 0{,}09 = 0{,}65$. Áp dụng công thức Bayes: $P(B \mid A) = \dfrac{0{,}56}{0{,}65} = \dfrac{56}{65}$.
+</Cau>
+
+<Cau so="33">
+
+**Chọn A.** Xác suất bị bệnh phổi là $0{,}2 \cdot 0{,}7 + 0{,}8 \cdot 0{,}15 = 0{,}26$. Theo công thức Bayes, xác suất người bị bệnh phổi có nghiện thuốc lá là $\dfrac{0{,}2 \cdot 0{,}7}{0{,}26} = \dfrac{0{,}14}{0{,}26} = \dfrac{7}{13}$.
+</Cau>
+
+<Cau so="34">
+
+**Chọn B.** Áp dụng công thức Bayes: $P(A \mid B) = \dfrac{P(A)P(B \mid A)}{P(B)} = \dfrac{0{,}4 \cdot 0{,}3}{0{,}8} = \dfrac{0{,}12}{0{,}8} = \dfrac{3}{20}$.
+</Cau>
+
+<Cau so="35">
+
+**Chọn D.** Vì số đàn ông bằng số phụ nữ nên xác suất chọn được đàn ông là $0{,}5$ và phụ nữ là $0{,}5$. Theo công thức Bayes, xác suất người bị mù màu là đàn ông là $\dfrac{0{,}5 \cdot 0{,}05}{0{,}5 \cdot 0{,}05 + 0{,}5 \cdot 0{,}0025} = \dfrac{0{,}05}{0{,}0525} = \dfrac{20}{21}$.
+</Cau>
+
+<Cau so="36">
+
+**Chọn A.** Từ sơ đồ hình cây, $P(A) = 0{,}2$, $P(\overline{A}) = 0{,}8$, $P(B \mid A) = 0{,}8$ và $P(B \mid \overline{A}) = 0{,}7$. Suy ra $P(B) = 0{,}2 \cdot 0{,}8 + 0{,}8 \cdot 0{,}7 = 0{,}16 + 0{,}56 = 0{,}72$.
+</Cau>
+
+<Cau so="37">
+
+**Chọn B.** Áp dụng công thức xác suất toàn phần, tỉ lệ phế phẩm chung là $0{,}7 \cdot 0{,}03 + 0{,}3 \cdot 0{,}05 = 0{,}021 + 0{,}015 = 0{,}036 = 3{,}6\%$.
+</Cau>
+
+<Cau so="38">
+
+**Chọn C.** Gọi $B$ là biến cố "Người đó mắc bệnh" ($P(B) = 0{,}002$, $P(\overline{B}) = 0{,}998$) và $T^-$ là biến cố "Kết quả xét nghiệm âm tính". Ta có $P(T^- \mid B) = 1 - 0{,}98 = 0{,}02$ và $P(T^- \mid \overline{B}) = 0{,}95$. Theo công thức Bayes: $P(\overline{B} \mid T^-) = \dfrac{0{,}998 \cdot 0{,}95}{0{,}998 \cdot 0{,}95 + 0{,}002 \cdot 0{,}02} = \dfrac{0{,}9481}{0{,}94814} \approx 99{,}9958\%$, chọn đáp án $99{,}99\%$ (không làm tròn thành $100\%$).
+</Cau>
+
+<Cau so="39">
+
+**Chọn C.** Gọi $A$ là biến cố "Chọn được bóng xanh" ($P(A) = 0{,}6$) và $B$ là biến cố "Chọn được bóng bị lỗi" ($P(B) = 0{,}2$). Ta có $P(A \mid B) = 0{,}7$. Theo công thức Bayes: $P(B \mid A) = \dfrac{P(B)P(A \mid B)}{P(A)} = \dfrac{0{,}2 \cdot 0{,}7}{0{,}6} = \dfrac{0{,}14}{0{,}6} = \dfrac{7}{30}$.
+</Cau>
+
+<Cau so="40">
+
+**Chọn B.** Trong số $100 + 30 = 130$ người có kết quả dương tính, có $100$ người thực sự mắc bệnh. Xác suất cần tìm là $\dfrac{100}{130} \approx 0{,}7692 \approx 77\%$.
+</Cau>
+
+<Cau so="41">
+
+**Chọn A.** Với tỉ lệ mắc bệnh $P(\overline{K}) = 0{,}001$ và không mắc bệnh $P(K) = 0{,}999$ (hoặc $0{,}9999$ như in trên sơ đồ), xác suất người dương tính thực sự mắc bệnh là $\dfrac{0{,}001 \cdot 1}{0{,}001 \cdot 1 + 0{,}999 \cdot 0{,}05} \approx 0{,}0196 = 1{,}96\%$.
+</Cau>
+
+<Cau so="42">
+
+**Chọn A.** Từ sơ đồ hình cây, ta có $P(B) = 0{,}25 \cdot 0{,}6 + 0{,}75 \cdot 0{,}25 = 0{,}15 + 0{,}1875 = 0{,}3375$. Theo công thức Bayes: $P(A \mid B) = \dfrac{0{,}15}{0{,}3375} = \dfrac{4}{9}$.
+</Cau>
+
+<Cau so="43">
+
+**Chọn A.** Xác suất gặp người bị bệnh phổi là $0{,}2 \cdot 0{,}7 + 0{,}8 \cdot 0{,}15 = 0{,}26$. Theo công thức Bayes, xác suất người bị bệnh phổi nghiện thuốc lá là $\dfrac{0{,}14}{0{,}26} = \dfrac{7}{13}$.
+</Cau>
+
+<Cau so="44">
+
+**Chọn D.** Số viên bi có đánh số là $50 \cdot 0{,}6 + 30 \cdot 0{,}5 = 30 + 15 = 45$ viên. Xác suất lấy được viên bi có đánh số là $\dfrac{45}{80} = \dfrac{9}{16}$.
+</Cau>
+
+<Cau so="45">
+
+**Chọn A.** Gọi $A$ là biến cố "Viên bi lấy từ hộp thứ nhất màu xanh" ($P(A) = \dfrac{4}{7}$, $P(\overline{A}) = \dfrac{3}{7}$) và $B$ là biến cố "Lấy được $2$ bi xanh ở hộp thứ hai". Nếu $A$ xảy ra, hộp thứ hai có $6$ xanh, $2$ đỏ nên $P(B \mid A) = \dfrac{C_6^2}{C_8^2} = \dfrac{15}{28}$. Nếu $\overline{A}$ xảy ra, hộp thứ hai có $5$ xanh, $3$ đỏ nên $P(B \mid \overline{A}) = \dfrac{C_5^2}{C_8^2} = \dfrac{10}{28}$. Vậy $P(B) = \dfrac{4}{7} \cdot \dfrac{15}{28} + \dfrac{3}{7} \cdot \dfrac{10}{28} = \dfrac{90}{196} = \dfrac{45}{98}$.
+</Cau>
+
+<Cau so="46">
+
+**Chọn B.** Áp dụng công thức xác suất toàn phần, tỉ lệ phế phẩm của công ty là $\dfrac{2}{3} \cdot 3\% + \dfrac{1}{3} \cdot 2\% = \dfrac{8}{3}\% \approx 2{,}7\%$.
+</Cau>
+
+<Cau so="47">
+
+**Chọn D.** Áp dụng công thức xác suất toàn phần, khả năng gặp người bị bệnh phổi là $0{,}2 \cdot 0{,}7 + 0{,}8 \cdot 0{,}15 = 0{,}14 + 0{,}12 = 0{,}26 = 26\%$.
+</Cau>
+
+<Cau so="48">
+
+**Chọn A.** Gọi $A$ là biến cố "Học sinh chọn tổ hợp D00" ($P(A) = 0{,}7$) và $B$ là biến cố "Học sinh đỗ đại học". Ta có $P(B) = 0{,}7 \cdot 0{,}73 + 0{,}3 \cdot 0{,}65 = 0{,}511 + 0{,}195 = 0{,}706$. Theo công thức Bayes: $P(A \mid B) = \dfrac{0{,}511}{0{,}706} \approx 0{,}724$.
+</Cau>
+
+<Cau so="49">
+
+**Chọn A.** Xác suất không trả được nợ ở ba đối tượng $1, 2, 3$ lần lượt là $0{,}15$, $0{,}3$, $0{,}65$. Xác suất một khách hàng không trả được nợ là $0{,}813 \cdot 0{,}15 + 0{,}087 \cdot 0{,}3 + 0{,}1 \cdot 0{,}65 = 0{,}12195 + 0{,}0261 + 0{,}065 = 0{,}21305$. Xác suất khách hàng không trả được nợ thuộc đối tượng $1$ là $\dfrac{0{,}12195}{0{,}21305} \approx 0{,}572$.
+</Cau>
+
+<Cau so="50">
+
+**Chọn D.** Ta có $P(\overline{B}) = 1 - 0{,}2 = 0{,}8$. Áp dụng công thức xác suất toàn phần: $P(A) = 0{,}2 \cdot 0{,}04 + 0{,}8 \cdot 0{,}02 = 0{,}008 + 0{,}016 = 0{,}024$.
+</Cau>
+
+<Cau so="51">
+
+**Chọn A.** Ta có $P(B) = 1 - 0{,}2 = 0{,}8$. Áp dụng công thức xác suất toàn phần: $P(A) = 0{,}8 \cdot 0{,}5 + 0{,}2 \cdot 0{,}3 = 0{,}4 + 0{,}06 = 0{,}46$.
+</Cau>
+
+<Cau so="52">
+
+**Chọn D.** Đặt $P(B) = x$, suy ra $P(\overline{B}) = 1 - x$. Từ $P(A) = P(B)P(A \mid B) + P(\overline{B})P(A \mid \overline{B})$, ta có $0{,}4 = 0{,}5x + 0{,}1(1 - x) \Leftrightarrow 0{,}4x = 0{,}3 \Leftrightarrow x = 0{,}75$.
+</Cau>
+
+<Cau so="53">
+
+**Chọn C.** Ta có $P(\overline{B}) = 1 - 0{,}6 = 0{,}4$. Áp dụng công thức xác suất toàn phần: $P(A) = 0{,}6 \cdot 0{,}7 + 0{,}4 \cdot 0{,}4 = 0{,}42 + 0{,}16 = 0{,}58$.
+</Cau>
+
+<Cau so="54">
+
+**Chọn A.** Áp dụng công thức Bayes: $P(B \mid A) = \dfrac{P(B)P(A \mid B)}{P(A)} = \dfrac{0{,}3 \cdot 0{,}25}{0{,}4} = \dfrac{0{,}075}{0{,}4} = 0{,}1875$.
+</Cau>
+
+<Cau so="55">
+
+**Chọn B.** Gọi $D$ là biến cố "Tài xế sử dụng điện thoại" ($P(D) = 0{,}03$) và $T$ là biến cố "Tài xế gây tai nạn" ($P(D \mid T) = 0{,}21$). Ta có tỉ số giữa xác suất gây tai nạn khi dùng điện thoại và xác suất gây tai nạn trung bình là $\dfrac{P(T \mid D)}{P(T)} = \dfrac{P(D \mid T)}{P(D)} = \dfrac{0{,}21}{0{,}03} = 7$ lần.
+</Cau>
+
+<Cau so="56">
+
+**Chọn A.** Áp dụng công thức xác suất toàn phần, xác suất chọn được áo chất lượng cao là $0{,}56 \cdot 0{,}75 + 0{,}44 \cdot 0{,}68 = 0{,}42 + 0{,}2992 = 0{,}7192 \approx 0{,}72$.
+</Cau>
+
+<Cau so="57">
+
+**Chọn B.** Vì số đàn ông bằng số phụ nữ nên xác suất chọn được đàn ông là $0{,}5$ và phụ nữ là $0{,}5$. Theo công thức Bayes, xác suất người mù màu là đàn ông là $\dfrac{0{,}5 \cdot 0{,}05}{0{,}5 \cdot 0{,}05 + 0{,}5 \cdot 0{,}0025} = \dfrac{20}{21}$.
+</Cau>
+
+<Cau so="58">
+
+**Chọn B.** Ta có $P(\overline{B}) = 1 - 0{,}4 = 0{,}6$. Áp dụng công thức xác suất toàn phần: $P(A) = 0{,}4 \cdot 0{,}8 + 0{,}6 \cdot 0{,}3 = 0{,}32 + 0{,}18 = 0{,}5$.
+</Cau>
+
+<Cau so="59">
+
+**Chọn C.** Ta có $P(\overline{B}) = 1 - 0{,}03 = 0{,}97$ và $P(A \mid \overline{B}) = 1 - P(\overline{A} \mid \overline{B}) = 1 - 0{,}63 = 0{,}37$. Vậy $P(A) = 0{,}03 \cdot 0{,}08 + 0{,}97 \cdot 0{,}37 = 0{,}0024 + 0{,}3589 = 0{,}3613$.
+</Cau>
+
+<Cau so="60">
+
+**Chọn B.** Ta có $P(\overline{B}) = 1 - 0{,}8 = 0{,}2$. Áp dụng công thức xác suất toàn phần: $P(A) = 0{,}8 \cdot 0{,}7 + 0{,}2 \cdot 0{,}45 = 0{,}56 + 0{,}09 = 0{,}65$.
+</Cau>
+
+<Cau so="61">
+
+**Chọn A.** Áp dụng công thức Bayes: $P(A \mid B) = \dfrac{P(A)P(B \mid A)}{P(B)} = \dfrac{0{,}2 \cdot 0{,}7}{0{,}26} = \dfrac{0{,}14}{0{,}26} = \dfrac{7}{13}$.
+</Cau>
+
+<Cau so="62">
+
+**Chọn B.** Ta có $P(A) = 0{,}8 \cdot 0{,}7 + 0{,}2 \cdot 0{,}45 = 0{,}65$. Áp dụng công thức Bayes: $P(B \mid A) = \dfrac{0{,}8 \cdot 0{,}7}{0{,}65} = \dfrac{56}{65}$.
+</Cau>
+
+<Cau so="63">
+
+**Chọn A.** Ta có $P(B) = 0{,}2 \cdot 0{,}7 + 0{,}8 \cdot 0{,}15 = 0{,}14 + 0{,}12 = 0{,}26$. Áp dụng công thức Bayes: $P(A \mid B) = \dfrac{0{,}14}{0{,}26} = \dfrac{7}{13}$.
+</Cau>
+
+<Cau so="64">
+
+**Chọn A.** Áp dụng công thức xác suất toàn phần, xác suất chọn được phế phẩm là $0{,}35 \cdot 0{,}003 + 0{,}65 \cdot 0{,}007 = 0{,}00105 + 0{,}00455 = 0{,}0056$.
+</Cau>
+
+<Cau so="65">
+
+**Chọn B.** Xác suất chọn được phế phẩm là $0{,}0056$. Biết sản phẩm lấy ra là phế phẩm, xác suất để sản phẩm đó do máy I sản xuất là $\dfrac{0{,}35 \cdot 0{,}003}{0{,}0056} = \dfrac{0{,}00105}{0{,}0056} = 0{,}1875$.
+</Cau>
+
+<Cau so="66">
+
+**Chọn C.** Áp dụng công thức xác suất toàn phần, xác suất chọn được học sinh biết chơi ít nhất một nhạc cụ là $0{,}7 \cdot 0{,}3 + 0{,}3 \cdot 0{,}15 = 0{,}21 + 0{,}045 = 0{,}255$.
+</Cau>
+
+<Cau so="67">
+
+**Chọn A.** Xác suất gặp người gặp vấn đề hô hấp là $0{,}25 \cdot 0{,}6 + 0{,}75 \cdot 0{,}25 = 0{,}15 + 0{,}1875 = 0{,}3375$. Theo công thức Bayes, xác suất người đó có hút thuốc lá là $\dfrac{0{,}15}{0{,}3375} = \dfrac{4}{9}$.
+</Cau>
+
+
+<DapAnNhanh title="Đáp án nhanh – Phần C">
+
+| Câu | Đáp án | Câu | Đáp án | Câu | Đáp án | Câu | Đáp án | Câu | Đáp án |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | **A** | 2 | **B** | 3 | **B** | 4 | **A** | 5 | **B** |
+| 6 | **D** | 7 | **D** | 8 | **B** | 9 | **D** | 10 | **A** |
+| 11 | **A** | 12 | **B** | 13 | **D** | 14 | **B** | 15 | **C** |
+| 16 | **D** | 17 | **A** | 18 | **B** | 19 | **B** | 20 | **B** |
+| 21 | **B** | 22 | **D** | 23 | **B** | 24 | **C** | 25 | **B** |
+| 26 | **D** | 27 | **D** | 28 | **B** | 29 | **D** | 30 | **C** |
+| 31 | **A** | 32 | **C** | 33 | **A** | 34 | **B** | 35 | **D** |
+| 36 | **A** | 37 | **B** | 38 | **C** | 39 | **C** | 40 | **B** |
+| 41 | **A** | 42 | **A** | 43 | **A** | 44 | **D** | 45 | **A** |
+| 46 | **B** | 47 | **D** | 48 | **A** | 49 | **A** | 50 | **D** |
+| 51 | **A** | 52 | **D** | 53 | **C** | 54 | **A** | 55 | **B** |
+| 56 | **A** | 57 | **B** | 58 | **B** | 59 | **C** | 60 | **B** |
+| 61 | **A** | 62 | **B** | 63 | **A** | 64 | **A** | 65 | **B** |
+| 66 | **C** | 67 | **A** |  |  |  |  |  |  |
+
+</DapAnNhanh>
+
+## D. Trắc nghiệm đúng sai
+
+<DeBai trang="17" />
+
+<Cau so="1">
+
+Vận dụng công thức xác suất toàn phần và công thức Bayes cho hai nguyên nhân gây bỏng.
+
+a) **Đúng.** Tỉ lệ bệnh nhân bị biến chứng trong số bỏng nhiệt là $30\% = 0{,}3$.
+
+b) **Đúng.** Tỉ lệ bệnh nhân bị biến chứng trong số bỏng hóa chất là $50\% = 0{,}5$.
+
+c) **Sai.** Xác suất bệnh án bị biến chứng là $0{,}7 \cdot 0{,}3 + 0{,}3 \cdot 0{,}5 = 0{,}36 = 36\% \neq 32\%$.
+
+d) **Đúng.** Theo công thức Bayes, xác suất bệnh án đó do bỏng nhiệt khi biết bị biến chứng là $\dfrac{0{,}7 \cdot 0{,}3}{0{,}36} = \dfrac{0{,}21}{0{,}36} = \dfrac{7}{12}$.
+</Cau>
+
+<Cau so="2">
+
+Áp dụng xác suất có điều kiện và công thức nhân xác suất cho hai thí nghiệm liên tiếp.
+
+a) **Đúng.** Theo giả thiết, nếu thí nghiệm thứ nhất thành công thì xác suất thí nghiệm thứ hai thành công là $P(B \mid A) = 0{,}9$.
+
+b) **Sai.** Ta có $P(\overline{B} \mid A) = 1 - P(B \mid A) = 1 - 0{,}9 = 0{,}1 \neq 0{,}5$.
+
+c) **Đúng.** Theo công thức nhân xác suất, $P(AB) = P(A) \cdot P(B \mid A) = 0{,}8 \cdot 0{,}9 = 0{,}72$.
+
+d) **Đúng.** Ta có $P(\overline{A}\overline{B}) = P(\overline{A}) \cdot P(\overline{B} \mid \overline{A}) = (1 - 0{,}8)(1 - 0{,}5) = 0{,}2 \cdot 0{,}5 = 0{,}1$.
+</Cau>
+
+<Cau so="3">
+
+Kiểm tra biểu thức công thức xác suất toàn phần và tính xác suất bắn trúng đích.
+
+a) **Sai.** Vì $B$ và $C$ là hai biến cố xung khắc tạo thành hệ đầy đủ nên công thức đúng phải là $P(A) = P(B)P(A \mid B) + P(C)P(A \mid C)$, không phải $P(A \mid \overline{C})$.
+
+b) **Đúng.** Ta có $P(A) = 0{,}2 \cdot 0{,}9 + 0{,}8 \cdot 0{,}7 = 0{,}18 + 0{,}56 = 0{,}74$.
+
+c) **Sai.** Công thức xác suất toàn phần đúng phải là $P(E) = P(E_0)P(E \mid E_0) + P(E_1)P(E \mid E_1) + P(E_2)P(E \mid E_2)$.
+
+d) **Sai.** Ta có $P(E_0) = \dfrac{C_8^2}{C_{10}^2} = \dfrac{28}{45}$, $P(E_1) = \dfrac{C_2^1 C_8^1}{C_{10}^2} = \dfrac{16}{45}$, $P(E_2) = \dfrac{C_2^2}{C_{10}^2} = \dfrac{1}{45}$, suy ra $P(E) = \dfrac{28}{45} \cdot 0{,}7^2 + \dfrac{16}{45} \cdot 0{,}9 \cdot 0{,}7 + \dfrac{1}{45} \cdot 0{,}9^2 = \dfrac{2461}{4500} \approx 0{,}547 \neq 0{,}596$.
+</Cau>
+
+<Cau so="4">
+
+Áp dụng xác suất có điều kiện, công thức nhân xác suất và công thức xác suất toàn phần.
+
+a) **Sai.** Theo giả thiết, nếu đội thứ nhất thành công thì xác suất đội thứ hai thành công là $P(B \mid A) = 0{,}7 \neq 0{,}9$.
+
+b) **Đúng.** Ta có $P(\overline{B} \mid A) = 1 - P(B \mid A) = 1 - 0{,}7 = 0{,}3$.
+
+c) **Đúng.** Ta có $P(AB) = P(A) \cdot P(B \mid A) = 0{,}8 \cdot 0{,}7 = 0{,}56$.
+
+d) **Sai.** Ta có $P(\overline{B}) = P(A)P(\overline{B} \mid A) + P(\overline{A})P(\overline{B} \mid \overline{A}) = 0{,}8 \cdot 0{,}3 + 0{,}2 \cdot 0{,}1 = 0{,}24 + 0{,}02 = 0{,}26 \neq 0{,}16$.
+</Cau>
+
+<Cau so="5">
+
+Áp dụng công thức xác suất toàn phần và công thức Bayes cho hai đội bơi lội.
+
+a) **Sai.** Tổng số vận động viên là $7 + 9 = 16$, nên xác suất chọn được vận động viên đội I là $\dfrac{7}{16} \neq \dfrac{9}{16}$.
+
+b) **Đúng.** Nếu thuộc đội II, xác suất không giành huy chương vàng là $1 - 0{,}06 = 0{,}94$.
+
+c) **Sai.** Xác suất giành huy chương vàng là $\dfrac{7}{16} \cdot 0{,}07 + \dfrac{9}{16} \cdot 0{,}06 = \dfrac{103}{1600} \neq \dfrac{103}{1060}$.
+
+d) **Đúng.** Theo công thức Bayes, xác suất vận động viên đó thuộc đội I khi biết giành huy chương vàng là $\dfrac{\frac{7}{16} \cdot 0{,}07}{\frac{103}{1600}} = \dfrac{49}{103}$.
+</Cau>
+
+<Cau so="6">
+
+Sử dụng công thức xác suất toàn phần và công thức Bayes cho bài toán chọn bi.
+
+a) **Đúng.** Xác suất chọn được viên bi màu đỏ là $\dfrac{50}{80} = 0{,}625 = 62{,}5\%$.
+
+b) **Sai.** Xác suất chọn được viên bi màu vàng có đánh số là $\dfrac{30}{80} \cdot 0{,}5 = 0{,}1875 = 18{,}75\% \neq 18{,}57\%$.
+
+c) **Đúng.** Xác suất chọn được viên bi không đánh số là $\dfrac{50}{80} \cdot 0{,}4 + \dfrac{30}{80} \cdot 0{,}5 = 0{,}25 + 0{,}1875 = 0{,}4375 = 43{,}75\%$.
+
+d) **Sai.** Khi bi lấy ra chưa đánh số, xác suất đó là bi đỏ bằng $\dfrac{0{,}25}{0{,}4375} = \dfrac{4}{7}$, lớn hơn xác suất đó là bi vàng bằng $\dfrac{0{,}1875}{0{,}4375} = \dfrac{3}{7}$.
+</Cau>
+
+<Cau so="7">
+
+Áp dụng công thức xác suất toàn phần và công thức Bayes cho hai phân xưởng X và Y.
+
+a) **Sai.** Tỉ lệ sản phẩm tốt của phân xưởng X là $100\% - 10\% = 90\% \neq 95\%$.
+
+b) **Sai.** Xác suất lấy được phế phẩm là $0{,}6 \cdot 0{,}1 + 0{,}4 \cdot 0{,}05 = 0{,}06 + 0{,}02 = 0{,}08 = 8\% \neq 10\%$.
+
+c) **Sai.** Xác suất phế phẩm đó do phân xưởng Y sản xuất là $\dfrac{0{,}02}{0{,}08} = 0{,}25 = 25\% \neq 75\%$.
+
+d) **Đúng.** Xác suất lấy được sản phẩm tốt là $1 - 0{,}08 = 0{,}92$. Ta có $P(X \mid \text{tot}) = \dfrac{0{,}6 \cdot 0{,}9}{0{,}92} = \dfrac{27}{46}$ và $P(Y \mid \text{tot}) = \dfrac{0{,}4 \cdot 0{,}95}{0{,}92} = \dfrac{19}{46}$, suy ra $\dfrac{27}{46} > \dfrac{19}{46}$.
+</Cau>
+
+<Cau so="8">
+
+Tính xác suất lấy bộ câu hỏi không hoàn lại theo công thức xác suất toàn phần.
+
+a) **Đúng.** Xác suất Duy lấy được bộ câu hỏi tự nhiên là $\dfrac{30}{45} = \dfrac{2}{3}$.
+
+b) **Sai.** Nếu Duy chọn bộ tự nhiên thì còn $44$ bộ, trong đó có $15$ bộ xã hội, nên xác suất Dung chọn được bộ xã hội là $\dfrac{15}{44} \neq \dfrac{1}{3}$.
+
+c) **Sai.** Nếu Duy chọn bộ xã hội thì còn $44$ bộ, trong đó có $14$ bộ xã hội, nên xác suất Dung chọn được bộ xã hội là $\dfrac{14}{44} = \dfrac{7}{22} \neq \dfrac{15}{44}$.
+
+d) **Đúng.** Xác suất để Dung chọn được bộ xã hội là $\dfrac{30}{45} \cdot \dfrac{15}{44} + \dfrac{15}{45} \cdot \dfrac{14}{44} = \dfrac{450 + 210}{1980} = \dfrac{660}{1980} = \dfrac{1}{3}$.
+</Cau>
+
+<Cau so="9">
+
+Áp dụng công thức xác suất toàn phần và công thức Bayes cho hai đội bóng bàn.
+
+a) **Sai.** Tổng số vận động viên là $6 + 8 = 14$, nên xác suất chọn được vận động viên đội I là $\dfrac{6}{14} = \dfrac{3}{7} \neq 0{,}8$.
+
+b) **Đúng.** Xác suất chọn được vận động viên đạt huy chương đồng là $\dfrac{6}{14} \cdot 0{,}8 + \dfrac{8}{14} \cdot 0{,}65 = \dfrac{4{,}8 + 5{,}2}{14} = \dfrac{10}{14} = \dfrac{5}{7}$.
+
+c) **Sai.** Khi biết đạt huy chương đồng, xác suất vận động viên đó thuộc đội II là $\dfrac{\frac{8}{14} \cdot 0{,}65}{\frac{5}{7}} = \dfrac{5{,}2}{10} = 0{,}52 \neq 0{,}48$.
+
+d) **Đúng.** Khi biết đạt huy chương đồng, xác suất vận động viên đó thuộc đội I là $\dfrac{\frac{6}{14} \cdot 0{,}8}{\frac{5}{7}} = \dfrac{4{,}8}{10} = \dfrac{12}{25}$.
+</Cau>
+
+<Cau so="10">
+
+Kiểm tra công thức Bayes và tính xác suất dương tính thật trong xét nghiệm y khoa.
+
+a) **Sai.** Công thức Bayes đúng là $P(A \mid B) = \dfrac{P(A)P(B \mid A)}{P(B)}$, biểu thức đã cho đảo ngược $P(A)$ và $P(B)$.
+
+b) **Đúng.** Tỉ lệ dân số mắc bệnh là $1\%$, nên $P(A) = 1\%$.
+
+c) **Đúng.** Xác suất người không bệnh có kết quả dương tính là $100\% - 92\% = 8\%$.
+
+d) **Sai.** Ta có $P(B) = 0{,}01 \cdot 0{,}96 + 0{,}99 \cdot 0{,}08 = 0{,}0888$, suy ra $P(A \mid B) = \dfrac{0{,}0096}{0{,}0888} = \dfrac{4}{37} \approx 0{,}108 < P(\overline{A} \mid B) = \dfrac{33}{37} \approx 0{,}892$.
+</Cau>
+
+<Cau so="11">
+
+Vận dụng công thức xác suất toàn phần và công thức Bayes cho hai chi nhánh của công ty.
+
+a) **Sai.** Sản phẩm của chi nhánh I chiếm $60\%$ tổng sản phẩm nên xác suất chọn được là $0{,}6 \neq 0{,}4$.
+
+b) **Sai.** Xác suất lấy ra sản phẩm bị lỗi ở chi nhánh II là $0{,}4 \cdot 0{,}02 = 0{,}008 \neq 0{,}02$.
+
+c) **Sai.** Xác suất lấy ra sản phẩm bị lỗi là $0{,}6 \cdot 0{,}01 + 0{,}4 \cdot 0{,}02 = 0{,}006 + 0{,}008 = 0{,}014 \neq 0{,}015$.
+
+d) **Sai.** Biết sản phẩm bị lỗi, xác suất sản phẩm đó do chi nhánh I sản xuất là $\dfrac{0{,}006}{0{,}014} = \dfrac{3}{7} \neq \dfrac{4}{7}$.
+</Cau>
+
+<Cau so="12">
+
+Áp dụng công thức xác suất toàn phần cho bài toán có một sản phẩm bị thất lạc.
+
+a) **Sai.** Có $17$ sản phẩm loại II trên tổng số $20$ sản phẩm nên xác suất sản phẩm thất lạc là loại II bằng $\dfrac{17}{20} \neq \dfrac{3}{20}$.
+
+b) **Sai.** Nếu sản phẩm thất lạc là loại II thì còn $19$ sản phẩm với $3$ sản phẩm loại I, xác suất lấy được loại I là $\dfrac{3}{19} \approx 15{,}8\% \neq 13{,}4\%$.
+
+c) **Sai.** Nếu sản phẩm thất lạc là loại I thì còn $19$ sản phẩm với $2$ sản phẩm loại I, xác suất lấy được loại I là $\dfrac{2}{19} \approx 10{,}5\% \neq 2{,}4\%$.
+
+d) **Đúng.** Xác suất lấy được sản phẩm loại I là $\dfrac{17}{20} \cdot \dfrac{3}{19} + \dfrac{3}{20} \cdot \dfrac{2}{19} = \dfrac{57}{380} = \dfrac{3}{20} = 15\%$.
+</Cau>
+
+<Cau so="13">
+
+Tính các xác suất theo công thức xác suất toàn phần và công thức nhân xác suất.
+
+a) **Đúng.** Xác suất chọn được bóng đèn bị lỗi là $0{,}3 \cdot 0{,}03 + 0{,}7 \cdot 0{,}02 = 0{,}009 + 0{,}014 = 0{,}023$.
+
+b) **Sai.** Xác suất chọn được bóng đèn bị lỗi do phân xưởng II sản xuất là $0{,}7 \cdot 0{,}02 = 0{,}014 \neq 0{,}5$.
+
+c) **Sai.** Xác suất chọn được bóng đèn lỗi do phân xưởng I sản xuất là $0{,}009$, nhỏ hơn xác suất $0{,}014$ của phân xưởng II.
+
+d) **Sai.** Xác suất chọn được bóng đèn không bị lỗi do phân xưởng I sản xuất là $0{,}3 \cdot 0{,}97 = 0{,}291 \neq 0{,}298$.
+</Cau>
+
+<Cau so="14">
+
+Kiểm tra biến cố đối và công thức xác suất đầy đủ.
+
+a) **Sai.** Ta có $P(\overline{B}) = 1 - P(B) = 1 - 0{,}3 = 0{,}7 \neq 0{,}07$.
+
+b) **Đúng.** Công thức xác suất đầy đủ là $P(A) = P(B)P(A \mid B) + P(\overline{B})P(A \mid \overline{B})$.
+
+c) **Sai.** Biểu thức ở câu c ghép sai xác suất thành phần với xác suất có điều kiện tương ứng.
+
+d) **Đúng.** Ta có $P(A) = 0{,}3 \cdot 0{,}01 + 0{,}7 \cdot 0{,}02 = 0{,}003 + 0{,}014 = 0{,}017$.
+</Cau>
+
+<Cau so="15">
+
+Áp dụng công thức xác suất toàn phần cho bài toán mua điện thoại kèm ốp.
+
+a) **Đúng.** Tỉ lệ khách mua điện thoại Samsung là $75\% = 0{,}75$.
+
+b) **Sai.** Tỉ lệ khách mua điện thoại Iphone là $1 - 0{,}75 = 0{,}25 \neq 0{,}15$.
+
+c) **Đúng.** Theo giả thiết, các xác suất có điều kiện lần lượt là $60\% = 0{,}6$ và $30\% = 0{,}3$.
+
+d) **Đúng.** Xác suất khách mua điện thoại kèm ốp là $0{,}75 \cdot 0{,}6 + 0{,}25 \cdot 0{,}3 = 0{,}45 + 0{,}075 = 0{,}525$.
+</Cau>
+
+<Cau so="16">
+
+Áp dụng công thức xác suất toàn phần và công thức Bayes trong chẩn đoán bệnh.
+
+a) **Đúng.** Tỉ lệ dân số mắc bệnh là $2\% = 0{,}02$.
+
+b) **Đúng.** Với người bị bệnh, xác suất cho kết quả dương tính là $99\% = 0{,}99$.
+
+c) **Sai.** Với người không mắc bệnh, phương pháp chẩn đoán đúng $97\%$ nên xác suất dương tính giả là $1 - 0{,}97 = 0{,}03 \neq 0{,}01$.
+
+d) **Sai.** Ta có $P(\text{duong tinh}) = 0{,}02 \cdot 0{,}99 + 0{,}98 \cdot 0{,}03 = 0{,}0492$. Theo công thức Bayes, xác suất thực sự bị bệnh là $\dfrac{0{,}02 \cdot 0{,}99}{0{,}0492} = \dfrac{33}{82} \approx 0{,}402 \neq 0{,}25$.
+</Cau>
+
+<Cau so="17">
+
+Tính xác suất giao và xác suất toàn phần cho bài toán chọn bi đánh số.
+
+a) **Sai.** Xác suất lấy được bi màu vàng có đánh số là $\dfrac{20}{50} \cdot 0{,}6 = 0{,}24 \neq 0{,}6$.
+
+b) **Sai.** Xác suất lấy được bi màu đỏ không đánh số là $\dfrac{30}{50} \cdot 0{,}2 = 0{,}12 \neq 0{,}8$.
+
+c) **Sai.** Xác suất viên bi lấy ra có đánh số là $\dfrac{30}{50} \cdot 0{,}8 + \dfrac{20}{50} \cdot 0{,}6 = 0{,}48 + 0{,}24 = 0{,}72 \neq 0{,}36$.
+
+d) **Sai.** Xác suất lấy được bi màu đỏ có đánh số là $\dfrac{30}{50} \cdot 0{,}8 = 0{,}48 \neq \dfrac{2}{3}$.
+</Cau>
+
+<Cau so="18">
+
+Vận dụng công thức xác suất có điều kiện và công thức xác suất toàn phần khi chuyển bi giữa hai hộp.
+
+a) **Đúng.** Hộp thứ nhất có $5$ bi vàng và $3$ bi xanh nên xác suất lấy được bi xanh là $\dfrac{3}{8}$.
+
+b) **Sai.** Xác suất lấy được bi vàng từ hộp thứ nhất là $\dfrac{5}{8} \neq \dfrac{5}{7}$.
+
+c) **Đúng.** Nếu bỏ $1$ bi xanh sang hộp thứ hai thì hộp thứ hai có $4$ bi vàng, $6$ bi xanh và $3$ bi đỏ (tổng $13$ bi). Xác suất lấy được $2$ bi khác màu là $1 - \dfrac{C_4^2 + C_6^2 + C_3^2}{C_{13}^2} = 1 - \dfrac{6 + 15 + 3}{78} = \dfrac{54}{78} = \dfrac{9}{13}$.
+
+d) **Sai.** Xác suất lấy được $2$ bi vàng từ hộp thứ hai là $\dfrac{5}{8} \cdot \dfrac{C_5^2}{C_{13}^2} + \dfrac{3}{8} \cdot \dfrac{C_4^2}{C_{13}^2} = \dfrac{50 + 18}{8 \cdot 78} = \dfrac{68}{624} = \dfrac{17}{156} \neq \dfrac{5}{32}$.
+</Cau>
+
+<Cau so="19">
+
+Áp dụng công thức xác suất toàn phần và công thức Bayes cho bài toán CLB chạy Marathon.
+
+a) **Đúng.** Khi VĐV được chọn là nam, xác suất chưa hoàn thành sub 4 là $100\% - 32\% = 68\%$.
+
+b) **Sai.** Xác suất thành viên được chọn hoàn thành sub 4 là $0{,}72 \cdot 0{,}32 + 0{,}28 \cdot 0{,}03 = 0{,}2304 + 0{,}0084 = 0{,}2388 = 23{,}88\% \neq 22\%$.
+
+c) **Sai.** Xác suất thành viên được chọn là nữ đã hoàn thành sub 4 là $0{,}28 \cdot 0{,}03 = 0{,}0084 = 0{,}84\% \neq 2\%$.
+
+d) **Sai.** Theo công thức Bayes, xác suất VĐV đó là nam khi biết đã hoàn thành sub 4 là $\dfrac{0{,}2304}{0{,}2388} \approx 96{,}48\% \neq 96\%$.
+</Cau>
+
+<Cau so="20">
+
+Sử dụng công thức xác suất toàn phần và Bayes khi chuyển đồng thời $2$ viên bi từ hộp thứ nhất sang hộp thứ hai.
+
+a) **Đúng.** Hộp thứ nhất có $1$ bi xanh, $5$ bi đỏ nên chuyển $2$ bi sang hộp thứ hai có hai khả năng: $2$ bi đỏ (xác suất $\dfrac{C_5^2}{C_6^2} = \dfrac{2}{3}$) hoặc $1$ bi xanh, $1$ bi đỏ (xác suất $\dfrac{5}{15} = \dfrac{1}{3}$). Suy ra xác suất lấy $2$ bi đỏ từ hộp hai là $\dfrac{2}{3} \cdot \dfrac{C_7^2}{C_{10}^2} + \dfrac{1}{3} \cdot \dfrac{C_6^2}{C_{10}^2} = \dfrac{2}{3} \cdot \dfrac{21}{45} + \dfrac{1}{3} \cdot \dfrac{15}{45} = \dfrac{57}{135} = \dfrac{19}{45}$.
+
+b) **Sai.** Xác suất lấy $1$ bi đỏ và $1$ bi xanh từ hộp hai là $\dfrac{2}{3} \cdot \dfrac{3 \cdot 7}{45} + \dfrac{1}{3} \cdot \dfrac{4 \cdot 6}{45} = \dfrac{42 + 24}{135} = \dfrac{66}{135} = \dfrac{22}{45} \neq \dfrac{1}{9}$.
+
+c) **Đúng.** Theo công thức Bayes, xác suất cần tìm là $\dfrac{\frac{2}{3} \cdot \frac{21}{45}}{\frac{19}{45}} = \dfrac{14}{19}$.
+
+d) **Sai.** Theo công thức Bayes, xác suất cần tìm là $\dfrac{\frac{1}{3} \cdot \frac{24}{45}}{\frac{22}{45}} = \dfrac{8}{22} = \dfrac{4}{11} \neq \dfrac{5}{19}$.
+</Cau>
+
+<Cau so="21">
+
+Áp dụng công thức xác suất toàn phần và công thức Bayes từ dữ liệu khảo sát khách hàng.
+
+a) **Đúng.** Ta có $P(B) = \dfrac{105}{200} = \dfrac{21}{40}$ và $P(\overline{B}) = \dfrac{95}{200} = \dfrac{19}{40}$.
+
+b) **Sai.** Theo giả thiết, tỉ lệ thực sự mua trong số trả lời "sẽ mua" là $P(A \mid B) = 70\% = 0{,}7 \neq 0{,}3$.
+
+c) **Đúng.** Ta có $P(A) = \dfrac{21}{40} \cdot 0{,}7 + \dfrac{19}{40} \cdot 0{,}3 = 0{,}3675 + 0{,}1425 = 0{,}51$.
+
+d) **Sai.** Theo công thức Bayes, $P(B \mid A) = \dfrac{0{,}3675}{0{,}51} \approx 72{,}06\%$, làm tròn đến hàng đơn vị là $72\% \neq 70\%$.
+</Cau>
+
+<Cau so="22">
+
+Vận dụng công thức xác suất toàn phần, Bayes và thống kê tỉ lệ người hâm mộ xem trận đấu.
+
+a) **Đúng.** Ta có $P(AB) = P(B) \cdot P(A \mid B) = 0{,}75 \cdot 0{,}8 = 0{,}6$.
+
+b) **Sai.** Tỉ lệ người thực sự sẽ xem là $P(A) = 0{,}75 \cdot 0{,}8 + 0{,}25 \cdot 0{,}2 = 0{,}6 + 0{,}05 = 0{,}65 = 65\% \neq 72{,}5\%$.
+
+c) **Sai.** Trong số người thực sự xem, tỉ lệ trả lời không xem là $P(\overline{B} \mid A) = \dfrac{0{,}05}{0{,}65} = \dfrac{1}{13} \approx 7{,}69\% \neq 17\%$.
+
+d) **Đúng.** Trong $20$ người mặc áo đội bóng có $14$ người thực sự xem nên có $20 - 14 = 6$ người thực sự không xem, chiếm $\dfrac{6}{20} = 30\%$.
+</Cau>
+
+<Cau so="23">
+
+Áp dụng công thức xác suất toàn phần và công thức Bayes cho bài toán thuê công ty tư vấn.
+
+a) **Đúng.** Xác suất phát sinh thêm chi phí là $0{,}4 \cdot 0{,}05 + 0{,}6 \cdot 0{,}03 = 0{,}02 + 0{,}018 = 0{,}038$.
+
+b) **Sai.** Khi có phát sinh thêm chi phí, xác suất thuê công ty $A$ là $\dfrac{0{,}02}{0{,}038} = \dfrac{10}{19} \approx 0{,}5263 \neq 0{,}4737$.
+
+c) **Sai.** Khi có phát sinh thêm chi phí, xác suất thuê công ty $B$ là $\dfrac{0{,}018}{0{,}038} = \dfrac{9}{19} \approx 0{,}4737 \neq 0{,}5263$.
+
+d) **Đúng.** Khi không phát sinh thêm chi phí, xác suất thuê công ty $A$ là $\dfrac{0{,}4 \cdot 0{,}95}{1 - 0{,}038} = \dfrac{0{,}38}{0{,}962} \approx 0{,}395$.
+</Cau>
+
+<Cau so="24">
+
+Áp dụng công thức xác suất toàn phần và công thức Bayes trong hệ thống chặn cuộc gọi lừa đảo.
+
+a) **Đúng.** Theo giả thiết, xác suất hệ thống chặn đúng số lừa đảo là $94\% = 0{,}94$.
+
+b) **Đúng.** Xác suất một số bất kỳ bị chặn là $0{,}05 \cdot 0{,}94 + 0{,}95 \cdot 0{,}03 = 0{,}047 + 0{,}0285 = 0{,}0755 = \dfrac{151}{2000}$.
+
+c) **Sai.** Khi một số bị chặn, xác suất đó là số lừa đảo bằng $\dfrac{0{,}047}{0{,}0755} = \dfrac{94}{151} \neq \dfrac{90}{151}$.
+
+d) **Sai.** Khi một số không bị chặn, xác suất đó là số hợp lệ bằng $\dfrac{0{,}95 \cdot 0{,}97}{1 - 0{,}0755} = \dfrac{0{,}9215}{0{,}9245} = \dfrac{1843}{1849} \neq \dfrac{1813}{1849}$.
+</Cau>
+
+<Cau so="25">
+
+Tính xác suất chọn được bóng đèn không hỏng theo công thức xác suất toàn phần.
+
+a) **Sai.** Đèn màu trắng chiếm $60\%$ nên xác suất chọn được đèn màu vàng là $1 - 0{,}6 = 0{,}4 \neq 0{,}6$.
+
+b) **Đúng.** Nếu đèn màu trắng thì xác suất không hỏng là $1 - 0{,}03 = 0{,}97$.
+
+c) **Đúng.** Nếu đèn màu vàng thì xác suất không hỏng là $1 - 0{,}02 = 0{,}98$.
+
+d) **Đúng.** Xác suất chọn được đèn không hỏng là $0{,}6 \cdot 0{,}97 + 0{,}4 \cdot 0{,}98 = 0{,}582 + 0{,}392 = 0{,}974$.
+</Cau>
+
+<Cau so="26">
+
+Vận dụng công thức xác suất toàn phần và công thức Bayes cho hai phân xưởng A và B.
+
+a) **Sai.** Nếu sản phẩm thuộc phân xưởng A thì xác suất không là phế phẩm bằng $1 - 0{,}01 = 0{,}99 \neq 0{,}98$.
+
+b) **Đúng.** Xác suất sản phẩm chọn ra là phế phẩm và thuộc phân xưởng A bằng $0{,}6 \cdot 0{,}01 = 0{,}006$.
+
+c) **Đúng.** Xác suất sản phẩm chọn ra là phế phẩm bằng $0{,}6 \cdot 0{,}01 + 0{,}4 \cdot 0{,}02 = 0{,}006 + 0{,}008 = 0{,}014$.
+
+d) **Sai.** Theo công thức Bayes, xác suất phế phẩm thuộc phân xưởng A bằng $\dfrac{0{,}006}{0{,}014} = \dfrac{3}{7} \neq \dfrac{4}{7}$.
+</Cau>
+
+<Cau so="27">
+
+Áp dụng công thức xác suất toàn phần và Bayes cho bài toán chọn đồng xu và gieo hai lần.
+
+a) **Sai.** Xác suất chọn được đồng xu công bằng và mặt sấp xuất hiện là $\dfrac{3}{4} \cdot \dfrac{1}{2} = \dfrac{3}{8} \neq \dfrac{1}{2}$.
+
+b) **Đúng.** Xác suất xuất hiện mặt ngửa là $\dfrac{3}{4} \cdot \dfrac{1}{2} + \dfrac{1}{4} \cdot 1 = \dfrac{3}{8} + \dfrac{2}{8} = \dfrac{5}{8}$.
+
+c) **Sai.** Biết mặt ngửa xuất hiện, xác suất chọn đồng xu hai mặt ngửa là $\dfrac{1/4}{5/8} = \dfrac{2}{5} \neq \dfrac{3}{5}$.
+
+d) **Đúng.** Gọi $N_1, N_2$ là biến cố lần 1, lần 2 ra ngửa. Ta có $P(N_1 N_2) = \dfrac{3}{4} \cdot \dfrac{1}{4} + \dfrac{1}{4} \cdot 1 = \dfrac{7}{16}$, suy ra $P(N_2 \mid N_1) = \dfrac{7/16}{5/8} = \dfrac{7}{10}$.
+</Cau>
+
+<Cau so="28">
+
+Vận dụng công thức xác suất toàn phần và Bayes phân tích khảo sát khán giả xem phim.
+
+a) **Sai.** Trong số trẻ em, tỉ lệ yêu thích bộ phim là $50\% + 30\% = 80\% = 0{,}8 \neq 0{,}56$.
+
+b) **Đúng.** Xác suất người đó không xem tiếp phần 2 là $0{,}7 \cdot (0{,}3 + 0{,}2) + 0{,}3 \cdot (0{,}1 + 0{,}7) = 0{,}35 + 0{,}24 = 0{,}59$.
+
+c) **Đúng.** Xác suất người đó xem tiếp phần 2 là $1 - 0{,}59 = 0{,}41$. Biết xem tiếp phần 2, xác suất là trẻ em bằng $\dfrac{0{,}7 \cdot 0{,}5}{0{,}41} = \dfrac{35}{41} \approx 0{,}854 > 0{,}85$.
+
+d) **Đúng.** Xác suất người đó yêu thích bộ phim là $0{,}7 \cdot 0{,}8 + 0{,}3 \cdot 0{,}3 = 0{,}65$. Xác suất vừa yêu thích vừa không xem tiếp phần 2 là $0{,}7 \cdot 0{,}3 + 0{,}3 \cdot 0{,}1 = 0{,}24$, nên xác suất cần tìm là $\dfrac{0{,}24}{0{,}65} = \dfrac{24}{65} \approx 0{,}37$.
+</Cau>
+
+<Cau so="29">
+
+Áp dụng công thức xác suất nhị thức cho 3 sinh viên được chọn ngẫu nhiên.
+
+a) **Đúng.** Xác suất cả $3$ sinh viên đều dùng cà phê là $0{,}7^3 = 0{,}343$.
+
+b) **Đúng.** Xác suất có ít nhất $1$ sinh viên không dùng cà phê là $1 - 0{,}7^3 = 1 - 0{,}343 = 0{,}657$.
+
+c) **Đúng.** Xác suất có đúng $1$ sinh viên dùng cà phê là $C_3^1 \cdot 0{,}7 \cdot 0{,}3^2 = 3 \cdot 0{,}7 \cdot 0{,}09 = 0{,}189$.
+
+d) **Sai.** Xác suất có đúng $2$ sinh viên dùng cà phê và $1$ sinh viên không dùng là $C_3^2 \cdot 0{,}7^2 \cdot 0{,}3 = 3 \cdot 0{,}49 \cdot 0{,}3 = 0{,}441 < 0{,}45$.
+</Cau>
+
+<Cau so="30">
+
+Áp dụng công thức xác suất toàn phần và công thức Bayes cho khảo sát sức khỏe người cao tuổi.
+
+a) **Đúng.** Xác suất chọn được người bị bệnh tiểu đường là $40\% = 0{,}4$.
+
+b) **Đúng.** Xác suất bị cao huyết áp biết bị tiểu đường là $70\% = 0{,}7$.
+
+c) **Sai.** Xác suất chọn được người bị cao huyết áp là $0{,}4 \cdot 0{,}7 + 0{,}6 \cdot 0{,}25 = 0{,}28 + 0{,}15 = 0{,}43 \neq 0{,}8$.
+
+d) **Sai.** Theo công thức Bayes, xác suất không bị tiểu đường biết bị cao huyết áp là $\dfrac{0{,}15}{0{,}43} = \dfrac{15}{43} \approx 0{,}349 \neq 0{,}25$.
+</Cau>
+
+<Cau so="31">
+
+Vận dụng công thức xác suất toàn phần và công thức Bayes cho hai đồng xu cân bằng và thiên lệch.
+
+a) **Đúng.** Chọn ngẫu nhiên $1$ trong $2$ đồng xu nên $P(A) = \dfrac{1}{2}$.
+
+b) **Sai.** Đồng xu cân bằng tung $3$ lần đều ra mặt ngửa có xác suất $P(B \mid A) = \left(\dfrac{1}{2}\right)^3 = \dfrac{1}{8} \neq \dfrac{3}{8}$.
+
+c) **Sai.** Ta có $P(B) = \dfrac{1}{2} \cdot \dfrac{1}{8} + \dfrac{1}{2} \cdot \left(\dfrac{3}{4}\right)^3 = \dfrac{1}{16} + \dfrac{27}{128} = \dfrac{35}{128}$, suy ra $P(A \mid B) = \dfrac{1/16}{35/128} = \dfrac{8}{35} \approx 0{,}23 \neq 0{,}25$.
+
+d) **Đúng.** Khi biết $3$ lần đầu đều ngửa, xác suất lần thứ tư ra ngửa là $P(A \mid B) \cdot \dfrac{1}{2} + P(\overline{A} \mid B) \cdot \dfrac{3}{4} = \dfrac{8}{35} \cdot \dfrac{1}{2} + \dfrac{27}{35} \cdot \dfrac{3}{4} = \dfrac{97}{140} \approx 0{,}69$.
+</Cau>
+
+<Cau so="32">
+
+Áp dụng công thức xác suất toàn phần và công thức Bayes trong chẩn đoán bệnh lao phổi.
+
+a) **Đúng.** Tỉ lệ người lao phổi trong nhóm X là $15{,}2\% = 0{,}152$.
+
+b) **Sai.** Trong số không mắc lao phổi, tỉ lệ có ít nhất một triệu chứng là $1 - 0{,}358 = 0{,}642 \neq 0{,}358$.
+
+c) **Sai.** Tỉ lệ bệnh nhân có ít nhất một triệu chứng là $0{,}152 \cdot 0{,}932 + 0{,}848 \cdot 0{,}642 = 0{,}68608 \approx 69\% \neq 70\%$.
+
+d) **Đúng.** Theo công thức Bayes, tỉ lệ mắc bệnh lao phổi trong số có ít nhất một triệu chứng là $\dfrac{0{,}152 \cdot 0{,}932}{0{,}68608} \approx 20{,}65\%$, làm tròn đến hàng đơn vị là $21\%$.
+</Cau>
+
+<Cau so="33">
+
+Phối hợp công thức xác suất toàn phần và tính độc lập để xét khả năng đi xem bóng đá.
+
+a) **Đúng.** Nếu trời không mưa, khả năng An không đi là $100\% - 70\% = 30\%$.
+
+b) **Đúng.** Xác suất An đi xem bóng đá là $0{,}7 \cdot 0{,}7 + 0{,}3 \cdot 0{,}4 = 0{,}49 + 0{,}12 = 0{,}61$.
+
+c) **Sai.** Xác suất Bảo đi xem bóng đá là $0{,}61 \cdot 0{,}8 = 0{,}488$, nên xác suất Bảo không đi là $1 - 0{,}488 = 0{,}512 \neq 0{,}51$.
+
+d) **Đúng.** Nếu An không đi thì Bảo cũng không đi, khi đó tối đa chỉ có $1$ người đi (Châu). Do đó, ít nhất hai người cùng đi xảy ra khi An đi và ít nhất một trong hai bạn Bảo, Châu cùng đi, với xác suất $0{,}61 \cdot (1 - 0{,}2 \cdot 0{,}4) = 0{,}61 \cdot 0{,}92 = 0{,}5612$.
+</Cau>
+
+<Cau so="34">
+
+Tính xác suất rút không hoàn lại và áp dụng công thức Bayes.
+
+a) **Sai.** Xác suất bạn Bình lấy được quả cầu có thưởng là $\dfrac{5}{15} = \dfrac{1}{3} \neq \dfrac{1}{2}$.
+
+b) **Đúng.** Nếu Bình đã lấy quả có thưởng thì còn $14$ quả với $4$ quả có thưởng, xác suất An lấy được quả có thưởng là $\dfrac{4}{14} = \dfrac{2}{7}$.
+
+c) **Đúng.** Xác suất cả hai bạn cùng lấy được quả có thưởng là $\dfrac{1}{3} \cdot \dfrac{2}{7} = \dfrac{2}{21}$.
+
+d) **Đúng.** Xác suất An lấy được quả có thưởng là $\dfrac{1}{3} \cdot \dfrac{2}{7} + \dfrac{2}{3} \cdot \dfrac{5}{14} = \dfrac{1}{3}$. Theo công thức Bayes, xác suất Bình lấy được quả có thưởng biết An lấy được quả có thưởng là $\dfrac{2/21}{1/3} = \dfrac{2}{7}$.
+</Cau>
+
+<Cau so="35">
+
+Tính xác suất có điều kiện và công thức Bayes từ bảng số liệu học sinh.
+
+a) **Đúng.** Xác suất chọn học sinh thuộc câu lạc bộ thể thao là $P(A) = \dfrac{360}{800} = 0{,}45$.
+
+b) **Sai.** Số học sinh không thuộc câu lạc bộ là $800 - 360 = 440$, nên $P(B \mid \overline{A}) = \dfrac{132}{440} = 0{,}3 \neq 0{,}2$.
+
+c) **Sai.** Số học sinh biết bơi là $188 + 132 = 320$, nên $P(B) = \dfrac{320}{800} = 0{,}4 \neq 0{,}45$.
+
+d) **Sai.** Xác suất chọn được học sinh thuộc câu lạc bộ biết học sinh đó biết bơi là $P(A \mid B) = \dfrac{188}{320} = 0{,}5875 \approx 0{,}59 \neq 0{,}58$.
+</Cau>
+
+<Cau so="36">
+
+Vận dụng công thức xác suất toàn phần và công thức Bayes cho bài toán chọn hộp bi.
+
+a) **Đúng.** Có $8$ hộp loại II trong $10$ hộp nên xác suất lấy được hộp loại II là $\dfrac{8}{10} = \dfrac{4}{5}$.
+
+b) **Sai.** Hộp loại II có $8$ bi trắng và $2$ bi đỏ nên xác suất lấy được bi đỏ là $\dfrac{2}{10} = \dfrac{1}{5} \neq \dfrac{1}{4}$.
+
+c) **Đúng.** Xác suất lấy được bi màu đỏ là $\dfrac{2}{10} \cdot \dfrac{6}{10} + \dfrac{8}{10} \cdot \dfrac{2}{10} = \dfrac{12 + 16}{100} = \dfrac{7}{25}$.
+
+d) **Sai.** Khi lấy được bi đỏ, xác suất bi đó từ hộp II là $\dfrac{16/100}{28/100} = \dfrac{4}{7} \neq \dfrac{8}{25}$.
+</Cau>
+
+<Cau so="37">
+
+Áp dụng công thức xác suất toàn phần và công thức Bayes khi chuyển $1$ viên bi giữa hai hộp.
+
+a) **Đúng.** Hộp thứ nhất có $3$ bi xanh trên tổng $12$ bi nên $P(A) = \dfrac{3}{12} = \dfrac{1}{4}$.
+
+b) **Sai.** Ta có $P(B) = \dfrac{1}{4} \cdot \dfrac{C_7^2}{C_{15}^2} + \dfrac{3}{4} \cdot \dfrac{C_6^2}{C_{15}^2} = \dfrac{1}{4} \cdot \dfrac{21}{105} + \dfrac{3}{4} \cdot \dfrac{15}{105} = \dfrac{66}{420} = \dfrac{11}{70} \neq \dfrac{15}{22}$.
+
+c) **Đúng.** Theo công thức Bayes, $P(A \mid B) = \dfrac{\frac{1}{4} \cdot \frac{21}{105}}{\frac{11}{70}} = \dfrac{21}{66} = \dfrac{7}{22}$.
+
+d) **Sai.** Khi $2$ bi lấy ra từ hộp thứ hai là xanh, xác suất lấy được bi đỏ ở hộp thứ nhất là $1 - \dfrac{7}{22} = \dfrac{15}{22} \neq \dfrac{11}{70}$.
+</Cau>
+
+<Cau so="38">
+
+Áp dụng công thức xác suất toàn phần và Bayes trong phần mềm phát hiện đạo văn.
+
+a) **Đúng.** Ta có $P(B) = 0{,}01 \cdot 0{,}98 + 0{,}99 \cdot 0{,}03 = 0{,}0098 + 0{,}0297 = 0{,}0395$.
+
+b) **Đúng.** Tỉ lệ bài viết đạo văn là $1\% = 0{,}01$ nên $P(A) = 0{,}01$ và $P(\overline{A}) = 0{,}99$.
+
+c) **Sai.** Theo công thức Bayes, $P(A \mid B) = \dfrac{0{,}0098}{0{,}0395} \approx 0{,}248 \neq 0{,}7$.
+
+d) **Đúng.** Ta có $P(\overline{A} \mid B) = 1 - P(A \mid B) \approx 0{,}752 > P(A \mid B) \approx 0{,}248$.
+</Cau>
+
+<Cau so="39">
+
+Tính xác suất toàn phần và Bayes cho bài toán học sinh biết bơi.
+
+a) **Đúng.** Tỉ lệ học sinh tham gia câu lạc bộ thể thao là $30\%$ nên $P(A) = 0{,}3$.
+
+b) **Đúng.** Tỉ lệ học sinh không thuộc câu lạc bộ biết bơi là $20\%$ nên $P(B \mid \overline{A}) = 0{,}2$.
+
+c) **Sai.** Ta có $P(B) = 0{,}3 \cdot 0{,}7 + 0{,}7 \cdot 0{,}2 = 0{,}21 + 0{,}14 = 0{,}35 \neq 0{,}21$.
+
+d) **Đúng.** Theo công thức Bayes, $P(A \mid B) = \dfrac{0{,}21}{0{,}35} = 0{,}6$.
+</Cau>
+
+<Cau so="40">
+
+Tính xác suất qua nhiều vòng thi và xác suất có điều kiện.
+
+a) **Đúng.** Xác suất thí sinh lọt vào vòng sơ khảo là $50\% = 0{,}5$.
+
+b) **Sai.** Xác suất thí sinh lọt vào vòng bán kết là $0{,}5 \cdot 0{,}3 = 0{,}15 \neq 0{,}3$.
+
+c) **Đúng.** Xác suất thí sinh lọt vào vòng chung kết là $0{,}15 \cdot 0{,}2 = 0{,}03$.
+
+d) **Đúng.** Biết không lọt vào vòng chung kết, xác suất thí sinh lọt vào vòng sơ khảo là $\dfrac{0{,}5 - 0{,}03}{1 - 0{,}03} = \dfrac{0{,}47}{0{,}97} \approx 0{,}4845 < 0{,}49$.
+</Cau>
+
+<Cau so="41">
+
+Vận dụng công thức xác suất toàn phần và Bayes cho hai phân xưởng sản xuất.
+
+a) **Đúng.** Phân xưởng thứ nhất sản xuất $60\%$ tổng sản phẩm nên xác suất là $0{,}6$.
+
+b) **Đúng.** Xác suất lấy được phế phẩm là $0{,}6 \cdot 0{,}16 + 0{,}4 \cdot 0{,}20 = 0{,}096 + 0{,}08 = 0{,}176$.
+
+c) **Đúng.** Biết lấy được phế phẩm, xác suất do phân xưởng thứ nhất sản xuất là $\dfrac{0{,}096}{0{,}176} = \dfrac{6}{11} \approx 0{,}55$.
+
+d) **Sai.** Xác suất lấy được sản phẩm tốt là $1 - 0{,}176 = 0{,}824$. Ta có $P(\text{PX1} \mid \text{tot}) = \dfrac{0{,}6 \cdot 0{,}84}{0{,}824} = \dfrac{0{,}504}{0{,}824} \approx 0{,}612 > P(\text{PX2} \mid \text{tot}) = \dfrac{0{,}4 \cdot 0{,}8}{0{,}824} \approx 0{,}388$.
+</Cau>
+
+<Cau so="42">
+
+Tính xác suất toàn phần với các số rất nhỏ trong xét nghiệm bệnh bò điên.
+
+a) **Sai.** Ta có $P(X) = \dfrac{1{,}3}{100000} = 13 \cdot 10^{-6}$ và $P(XY) = P(X)P(Y \mid X) = 13 \cdot 10^{-6} \cdot 0{,}7 = 9{,}1 \cdot 10^{-6} \neq 0{,}91$.
+
+b) **Đúng.** Ta có $P(Y) = 13 \cdot 10^{-6} \cdot 0{,}7 + (1 - 13 \cdot 10^{-6}) \cdot 0{,}1 = 0{,}1000078$.
+
+c) **Đúng.** Tỉ lệ bò mắc bệnh là $\dfrac{1{,}3}{100000} = 13 \cdot 10^{-6}$.
+
+d) **Sai.** Khi con bò bị bệnh, xác suất phản ứng dương tính là $P(Y \mid X) = 70\% = 0{,}7 \neq 0{,}07$.
+</Cau>
+
+<Cau so="43">
+
+Tính xác suất tổ hợp cơ bản khi lấy $3$ quả cầu từ hộp.
+
+a) **Đúng.** Số cách lấy ngẫu nhiên $3$ quả cầu từ $9$ quả là $C_9^3 = 84$.
+
+b) **Đúng.** Số cách lấy $3$ quả cầu không có màu đỏ (từ $6$ quả xanh và vàng) là $C_6^3 = 20$.
+
+c) **Sai.** Xác suất lấy được $3$ quả cầu không có màu đỏ là $\dfrac{20}{84} = \dfrac{5}{21} \neq \dfrac{1}{84}$.
+
+d) **Sai.** Xác suất lấy được ít nhất $1$ quả màu đỏ là $1 - \dfrac{5}{21} = \dfrac{16}{21} \neq \dfrac{83}{84}$.
+</Cau>
+
+<Cau so="44">
+
+Áp dụng công thức xác suất toàn phần và công thức Bayes cho khảo sát học sinh.
+
+a) **Đúng.** Ta có $P(T) = \dfrac{400}{600} = \dfrac{2}{3}$ và $P(\overline{T}) = \dfrac{200}{600} = \dfrac{1}{3}$.
+
+b) **Sai.** Theo giả thiết, $P(G \mid T) = 0{,}7$ và $P(G \mid \overline{T}) = 0{,}1$.
+
+c) **Đúng.** Ta có $P(G) = \dfrac{2}{3} \cdot 0{,}7 + \dfrac{1}{3} \cdot 0{,}1 = \dfrac{1{,}5}{3} = 0{,}5$.
+
+d) **Sai.** Theo công thức Bayes, $P(T \mid G) = \dfrac{\frac{2}{3} \cdot 0{,}7}{0{,}5} = \dfrac{14}{15} \approx 93\% \neq 80\%$.
+</Cau>
+
+<Cau so="45">
+
+Tính xác suất có điều kiện và công thức xác suất toàn phần cho khảo sát bệnh tiểu đường.
+
+a) **Đúng.** Xác suất chọn được người bị tiểu đường là $40\% = 0{,}4$.
+
+b) **Đúng.** Xác suất bị cao huyết áp biết bị tiểu đường là $70\% = 0{,}7$.
+
+c) **Sai.** Xác suất bị cao huyết áp biết không bị tiểu đường là $25\% = 0{,}25 \neq 0{,}75$.
+
+d) **Sai.** Xác suất chọn được người bị cao huyết áp là $0{,}4 \cdot 0{,}7 + 0{,}6 \cdot 0{,}25 = 0{,}43 \neq 0{,}8$.
+</Cau>
+
+<Cau so="46">
+
+Áp dụng công thức xác suất toàn phần và công thức Bayes cho bài toán mua bảo hiểm nhân thọ.
+
+a) **Đúng.** Xác suất nhân viên được chọn có mua bảo hiểm là $0{,}45 \cdot 0{,}07 + 0{,}55 \cdot 0{,}05 = 0{,}0315 + 0{,}0275 = 0{,}059$. Theo công thức Bayes, xác suất nhân viên đó là nữ bằng $\dfrac{0{,}0315}{0{,}059} = \dfrac{63}{118}$.
+
+b) **Đúng.** Theo công thức Bayes, xác suất nhân viên đó là nam bằng $\dfrac{0{,}0275}{0{,}059} = \dfrac{55}{118}$.
+
+c) **Sai.** Vì $\dfrac{55}{118} < \dfrac{63}{118}$ nên xác suất nhân viên đó là nam ít hơn là nữ.
+
+d) **Sai.** Xác suất nhân viên được chọn có mua bảo hiểm nhân thọ là $0{,}059 \neq 0{,}061$.
+</Cau>
+
+<Cau so="47">
+
+Tính xác suất bốc thăm không hoàn lại và áp dụng công thức Bayes.
+
+a) **Đúng.** Số vé trúng năm triệu đồng là $100 - (4 + 10 + 20) = 66$, nên xác suất người thứ nhất bốc được là $\dfrac{66}{100} = \dfrac{33}{50}$.
+
+b) **Sai.** Nếu người thứ nhất đã bốc được vé năm triệu đồng thì còn $99$ vé với $65$ vé năm triệu đồng, xác suất người thứ hai bốc được là $\dfrac{65}{99} \neq \dfrac{13}{20}$.
+
+c) **Đúng.** Xác suất người thứ hai bốc được vé năm triệu đồng là $\dfrac{66}{100} \cdot \dfrac{65}{99} + \dfrac{34}{100} \cdot \dfrac{66}{99} = \dfrac{66}{100} = \dfrac{33}{50}$.
+
+d) **Đúng.** Theo công thức Bayes, xác suất người thứ nhất bốc được vé năm triệu đồng biết người thứ hai bốc được là $\dfrac{\frac{66}{100} \cdot \frac{65}{99}}{\frac{66}{100}} = \dfrac{65}{99}$.
+</Cau>
+
+<Cau so="48">
+
+Xác định biến cố đối, xác suất có điều kiện và công thức xác suất toàn phần.
+
+a) **Sai.** Ta có $P(A) = 0{,}65$ nên $P(\overline{A}) = 1 - 0{,}65 = 0{,}35 \neq 0{,}65$.
+
+b) **Sai.** Bóng đèn màu trắng có tỉ lệ hỏng là $2\%$ nên xác suất không hỏng là $P(B \mid A) = 1 - 0{,}02 = 0{,}98 \neq 0{,}02$.
+
+c) **Sai.** Loại bóng đèn còn lại có tỉ lệ hỏng là $3\%$ nên xác suất không hỏng là $P(B \mid \overline{A}) = 1 - 0{,}03 = 0{,}97 \neq 0{,}3$.
+
+d) **Đúng.** Theo công thức xác suất toàn phần, $P(B) = 0{,}65 \cdot 0{,}98 + 0{,}35 \cdot 0{,}97 = 0{,}637 + 0{,}3395 = 0{,}9765$.
+</Cau>
+
+<Cau so="49">
+
+Áp dụng công thức xác suất toàn phần và công thức Bayes trong xét nghiệm nhanh cúm mùa.
+
+a) **Sai.** Xác suất xét nghiệm cho kết quả âm tính ở ca thực sự nhiễm là $1 - 0{,}762 = 0{,}238 \neq 0{,}23$.
+
+b) **Đúng.** Xác suất xét nghiệm dương tính ở ca không nhiễm là $1 - 0{,}991 = 0{,}009$.
+
+c) **Sai.** Xác suất kết quả dương tính là $0{,}01 \cdot 0{,}762 + 0{,}99 \cdot 0{,}009 = 0{,}00762 + 0{,}00891 = 0{,}01653 \neq 0{,}015$.
+
+d) **Đúng.** Theo công thức Bayes, xác suất thực sự bị bệnh khi dương tính là $\dfrac{0{,}00762}{0{,}01653} \approx 0{,}46$.
+</Cau>
+
+<Cau so="50">
+
+Tính xác suất toàn phần khi chuyển $1$ viên bi từ hộp thứ nhất sang hộp thứ hai.
+
+a) **Sai.** Xác suất lấy được $2$ bi vàng từ hộp thứ hai là $\dfrac{5}{8} \cdot \dfrac{C_5^2}{C_{13}^2} + \dfrac{3}{8} \cdot \dfrac{C_4^2}{C_{13}^2} = \dfrac{50 + 18}{8 \cdot 78} = \dfrac{17}{156} \neq \dfrac{5}{32}$.
+
+b) **Đúng.** Khi lấy $1$ bi xanh từ hộp thứ nhất bỏ vào hộp thứ hai, hộp thứ hai có $4$ bi vàng, $6$ bi xanh và $3$ bi đỏ (tổng $13$ bi). Xác suất lấy $2$ bi khác màu là $1 - \dfrac{C_4^2 + C_6^2 + C_3^2}{C_{13}^2} = 1 - \dfrac{24}{78} = \dfrac{9}{13}$.
+
+c) **Đúng.** Hộp thứ nhất có $5$ bi vàng và $3$ bi xanh nên xác suất lấy bi xanh là $\dfrac{3}{8}$.
+
+d) **Sai.** Xác suất lấy được bi vàng từ hộp thứ nhất là $\dfrac{5}{8} \neq \dfrac{5}{7}$.
+</Cau>
+
+<Cau so="51">
+
+Kiểm tra tính độc lập của hai biến cố và xác suất có điều kiện.
+
+a) **Sai.** Ta có $P(B \mid \overline{A}) = \dfrac{P(B) - P(AB)}{1 - P(A)} = \dfrac{0{,}6 - 0{,}4}{1 - 0{,}5} = 0{,}4 \neq 0{,}8$.
+
+b) **Sai.** Vì $P(AB) = 0{,}4 \neq P(A)P(B) = 0{,}5 \cdot 0{,}6 = 0{,}3$ nên $A$ và $B$ không độc lập.
+
+c) **Sai.** Ta có $P(B \mid A) = \dfrac{P(AB)}{P(A)} = \dfrac{0{,}4}{0{,}5} = 0{,}8 \neq 0{,}4$.
+
+d) **Đúng.** Xác suất thắng thầu đúng một dự án là $P(A) + P(B) - 2P(AB) = 0{,}5 + 0{,}6 - 2 \cdot 0{,}4 = 0{,}3$.
+</Cau>
+
+<Cau so="52">
+
+Áp dụng công thức xác suất toàn phần và Bayes cho bài toán kiểm định thùng hàng.
+
+a) **Sai.** Tỉ lệ chưa kiểm định là $0{,}48 \cdot 0{,}2 + 0{,}52 \cdot 0{,}15 = 0{,}096 + 0{,}078 = 0{,}174$. Khi chưa kiểm định, xác suất là thùng loại I bằng $\dfrac{0{,}096}{0{,}174} = \dfrac{16}{29}$, lớn hơn xác suất là thùng loại II bằng $\dfrac{0{,}078}{0{,}174} = \dfrac{13}{29}$.
+
+b) **Đúng.** Xác suất chọn thùng loại I là $\dfrac{480}{480 + 520} = 0{,}48 = 48\%$.
+
+c) **Sai.** Xác suất chọn thùng loại II đã kiểm định là $0{,}52 \cdot 0{,}85 = 0{,}442 = 44{,}2\% \neq 38{,}4\%$.
+
+d) **Đúng.** Xác suất chọn thùng chưa kiểm định là $0{,}174 = 17{,}4\%$.
+</Cau>
+
+<Cau so="53">
+
+Áp dụng công thức xác suất toàn phần và Bayes cho khảo sát người xem phim.
+
+a) **Đúng.** Ta có $P(A) = \dfrac{140}{200} = 0{,}7$ và $P(\overline{A}) = 1 - 0{,}7 = 0{,}3$.
+
+b) **Sai.** Trong số trẻ em, tỉ lệ yêu thích bộ phim là $P(B \mid A) = 50\% + 30\% = 80\% = 0{,}8 \neq 0{,}56$.
+
+c) **Đúng.** Ta có $P(C) = 0{,}7 \cdot 0{,}5 + 0{,}3 \cdot 0{,}2 = 0{,}41$, suy ra $P(A \mid C) = \dfrac{0{,}35}{0{,}41} \approx 0{,}854 > 0{,}85$.
+
+d) **Đúng.** Ta có $P(B) = 0{,}7 \cdot 0{,}8 + 0{,}3 \cdot 0{,}3 = 0{,}65$, suy ra $P(\overline{C} \mid B) = \dfrac{0{,}7 \cdot 0{,}3 + 0{,}3 \cdot 0{,}1}{0{,}65} = \dfrac{0{,}24}{0{,}65} \approx 0{,}37$.
+</Cau>
+
+<Cau so="54">
+
+Tính xác suất toàn phần và công thức Bayes khi chuyển $3$ viên bi từ hộp thứ nhất sang hộp thứ hai.
+
+a) **Sai.** Hộp thứ nhất có $6$ bi xanh và $1$ bi đỏ, nên $3$ bi cùng màu chỉ có thể là $3$ bi xanh, với xác suất $\dfrac{C_6^3}{C_7^3} = \dfrac{20}{35} = \dfrac{4}{7} \neq \dfrac{3}{7}$.
+
+b) **Đúng.** Nếu chuyển $3$ bi xanh (xác suất $\dfrac{4}{7}$), hộp hai có $3$ xanh, $4$ đỏ; nếu chuyển $2$ xanh, $1$ đỏ (xác suất $\dfrac{3}{7}$), hộp hai có $2$ xanh, $5$ đỏ. Xác suất lấy $2$ bi cùng màu từ hộp hai là $\dfrac{4}{7} \cdot \dfrac{C_3^2 + C_4^2}{C_7^2} + \dfrac{3}{7} \cdot \dfrac{C_2^2 + C_5^2}{C_7^2} = \dfrac{4}{7} \cdot \dfrac{9}{21} + \dfrac{3}{7} \cdot \dfrac{11}{21} = \dfrac{69}{147} = \dfrac{23}{49}$.
+
+c) **Sai.** Số cách chọn $3$ bi từ hộp thứ nhất là $C_7^3 = 35 \neq C_{11}^3$.
+
+d) **Đúng.** Theo công thức Bayes, xác suất $3$ bi lấy từ hộp nhất cùng màu là $\dfrac{\frac{4}{7} \cdot \frac{9}{21}}{\frac{23}{49}} = \dfrac{36}{69} = \dfrac{12}{23}$.
+</Cau>
+
+<Cau so="55">
+
+Xác định các xác suất có điều kiện và công thức xác suất toàn phần cho bài toán bóng đèn.
+
+a) **Sai.** Bóng màu trắng có tỉ lệ hỏng là $2\%$ nên $P(B \mid A) = 1 - 0{,}02 = 0{,}98 \neq 0{,}02$.
+
+b) **Đúng.** Ta có $P(B) = 0{,}65 \cdot 0{,}98 + 0{,}35 \cdot 0{,}97 = 0{,}9765$.
+
+c) **Sai.** Ta có $P(\overline{A}) = 1 - 0{,}65 = 0{,}35 \neq 0{,}65$.
+
+d) **Sai.** Bóng màu đỏ có tỉ lệ hỏng là $3\%$ nên $P(B \mid \overline{A}) = 1 - 0{,}03 = 0{,}97 \neq 0{,}3$.
+</Cau>
+
+<Cau so="56">
+
+Tính xác suất bốc thăm không hoàn lại và áp dụng công thức Bayes.
+
+a) **Đúng.** Số vé trúng năm triệu đồng là $100 - (4 + 10 + 20) = 66$, nên xác suất người thứ nhất bốc được là $\dfrac{66}{100} = \dfrac{33}{50}$.
+
+b) **Sai.** Nếu người thứ nhất đã bốc được vé năm triệu đồng thì còn $99$ vé với $65$ vé năm triệu đồng, nên xác suất người thứ hai bốc được là $\dfrac{65}{99} \neq \dfrac{13}{20}$.
+
+c) **Đúng.** Xác suất người thứ hai bốc được vé năm triệu đồng là $\dfrac{66}{100} \cdot \dfrac{65}{99} + \dfrac{34}{100} \cdot \dfrac{66}{99} = \dfrac{66}{100} = \dfrac{33}{50}$.
+
+d) **Đúng.** Theo công thức Bayes, xác suất người thứ nhất bốc được vé năm triệu đồng biết người thứ hai bốc được là $\dfrac{\frac{66}{100} \cdot \frac{65}{99}}{\frac{66}{100}} = \dfrac{65}{99}$.
+</Cau>
+
+<Cau so="57">
+
+Áp dụng công thức xác suất toàn phần và công thức Bayes cho hai phân xưởng.
+
+a) **Đúng.** Xác suất lấy được phế phẩm là $0{,}6 \cdot 0{,}01 + 0{,}4 \cdot 0{,}005 = 0{,}006 + 0{,}002 = 0{,}008$. Theo công thức Bayes, xác suất phế phẩm thuộc phân xưởng thứ nhất là $\dfrac{0{,}006}{0{,}008} = 0{,}75$.
+
+b) **Đúng.** Phân xưởng thứ hai sản xuất $40\%$ tổng số sản phẩm nên xác suất bằng $0{,}4$.
+
+c) **Sai.** Ta có $P(\text{PX1} \mid \text{tot}) = \dfrac{0{,}6 \cdot 0{,}99}{0{,}992} = \dfrac{0{,}594}{0{,}992}$ lớn hơn $P(\text{PX2} \mid \text{tot}) = \dfrac{0{,}4 \cdot 0{,}995}{0{,}992} = \dfrac{0{,}398}{0{,}992}$.
+
+d) **Đúng.** Xác suất lấy được phế phẩm bằng $0{,}008$.
+</Cau>
+
+<Cau so="58">
+
+Áp dụng công thức xác suất toàn phần vào bài toán phân loại dừa sáp.
+
+a) **Đúng.** Tỉ lệ dừa sáp đạt chuẩn là $40\%$ nên xác suất chọn được là $0{,}4$.
+
+b) **Sai.** Xác suất một trái dừa vừa là dừa sáp đạt chuẩn vừa được phân loại đúng là $0{,}4 \cdot 0{,}9 = 0{,}36 \neq 0{,}9$.
+
+c) **Đúng.** Tỉ lệ dừa được phân loại là dừa sáp bằng $0{,}4 \cdot 0{,}9 + 0{,}6 \cdot 0{,}05 = 0{,}36 + 0{,}03 = 0{,}39$, suy ra số lượng là $1000 \cdot 0{,}39 = 390$ trái.
+
+d) **Sai.** Số tiền bán theo công bố ban đầu là $400 \cdot 80000 + 600 \cdot 13000 = 39\,800\,000$ đồng; số tiền bán theo kiểm định là $390 \cdot 80000 + 610 \cdot 13000 = 39\,130\,000$ đồng. Phần chênh lệch là $670\,000$ đồng, không phải $700\,000$ đồng.
+</Cau>
+
+<Cau so="59">
+
+Áp dụng công thức xác suất toàn phần và công thức Bayes trong xét nghiệm bệnh bò điên.
+
+a) **Sai.** Tỉ lệ bò mắc bệnh là $\dfrac{13}{1000000} = 0{,}0013\% \neq 13\%$.
+
+b) **Đúng.** Khi con bò bị bệnh, xác suất dương tính là $70\%$.
+
+c) **Sai.** Xác suất dương tính là $\dfrac{13}{1000000} \cdot 0{,}7 + \left(1 - \dfrac{13}{1000000}\right) \cdot 0{,}1 \approx 0{,}1000078 \approx 10\% \neq 11\%$.
+
+d) **Sai.** Theo công thức Bayes, xác suất con bò không bị bệnh biết dương tính là $\dfrac{\left(1 - \frac{13}{1000000}\right) \cdot 0{,}1}{0{,}1000078} \approx 0{,}9999$, làm tròn đến hàng phần nghìn là $1{,}000 \neq 0{,}999$.
+</Cau>
+
+<Cau so="60">
+
+Tính xác suất có điều kiện, xác suất toàn phần và Bayes cho kết quả kiểm tra lớp 12T.
+
+a) **Đúng.** Ta có $P(\overline{B} \mid A) = 1 - P(B \mid A) = 1 - 0{,}8 = 0{,}2$.
+
+b) **Sai.** Ta có $P(\overline{A}B) = P(\overline{A})P(B \mid \overline{A}) = \dfrac{10}{40} \cdot 0{,}5 = 0{,}125 \neq 0{,}175$.
+
+c) **Đúng.** Ta có $P(B) = \dfrac{30}{40} \cdot 0{,}8 + \dfrac{10}{40} \cdot 0{,}5 = 0{,}6 + 0{,}125 = 0{,}725 = 72{,}5\%$.
+
+d) **Sai.** Theo công thức Bayes, $P(A \mid B) = \dfrac{0{,}6}{0{,}725} = \dfrac{24}{29} \approx 82{,}8\% \neq 81{,}5\%$.
+</Cau>
+
+<Cau so="61">
+
+Tính xác suất toàn phần và Bayes từ số liệu thử nghiệm bộ xét nghiệm bệnh sởi.
+
+a) **Đúng.** Xác suất người được chọn thực sự mắc bệnh là $\dfrac{900}{10000} = 9\%$.
+
+b) **Sai.** Số người dương tính là $900 \cdot 0{,}99 + 9100 \cdot 0{,}02 = 891 + 182 = 1073$. Tỉ lệ xét nghiệm đúng trong số người dương tính là $\dfrac{891}{1073} \approx 83{,}04\% < 85\%$.
+
+c) **Sai.** Xác suất người được chọn có kết quả dương tính là $\dfrac{1073}{10000} = 10{,}73\% \neq 10{,}37\%$.
+
+d) **Đúng.** Xác suất người đó thực sự mắc bệnh khi có kết quả dương tính là $\dfrac{891}{1073} \approx 83{,}04\%$, xấp xỉ $83\%$.
+</Cau>
+
+<Cau so="62">
+
+Áp dụng công thức xác suất toàn phần khi chuyển $1$ viên bi giữa hai hộp.
+
+a) **Đúng.** Hộp thứ nhất có $6$ bi vàng và $3$ bi xanh nên xác suất lấy được bi xanh là $\dfrac{3}{9} = \dfrac{1}{3}$.
+
+b) **Sai.** Xác suất lấy được bi vàng từ hộp thứ nhất là $\dfrac{6}{9} = \dfrac{2}{3} \neq \dfrac{1}{3}$.
+
+c) **Đúng.** Khi bỏ $1$ bi xanh vào hộp hai, hộp hai có $5$ vàng, $6$ xanh, $3$ đỏ (tổng $14$ bi). Xác suất lấy $2$ bi khác màu là $1 - \dfrac{C_5^2 + C_6^2 + C_3^2}{C_{14}^2} = 1 - \dfrac{28}{91} = \dfrac{63}{91} = \dfrac{9}{13}$.
+
+d) **Sai.** Xác suất lấy được $2$ bi vàng từ hộp hai là $\dfrac{2}{3} \cdot \dfrac{C_6^2}{C_{14}^2} + \dfrac{1}{3} \cdot \dfrac{C_5^2}{C_{14}^2} = \dfrac{30 + 10}{3 \cdot 91} = \dfrac{40}{273} \neq \dfrac{30}{273}$.
+</Cau>
+
+<Cau so="63">
+
+Áp dụng công thức xác suất toàn phần và công thức Bayes cho bài toán bắn cung.
+
+a) **Đúng.** Ta có $P(\overline{A}) = 1 - P(A) = 1 - 0{,}35 = 0{,}65$.
+
+b) **Sai.** Theo giả thiết, $P(B \mid A) = 0{,}45 \neq 0{,}1575$.
+
+c) **Sai.** Ta có $P(B) = 0{,}35 \cdot 0{,}45 + 0{,}65 \cdot 0{,}25 = 0{,}1575 + 0{,}1625 = 0{,}32 \neq 0{,}68$.
+
+d) **Đúng.** Theo công thức Bayes, $P(A \mid \overline{B}) = \dfrac{0{,}35 \cdot 0{,}55}{1 - 0{,}32} = \dfrac{0{,}1925}{0{,}68} \approx 0{,}28$.
+</Cau>
+
+<Cau so="64">
+
+Áp dụng công thức xác suất toàn phần và công thức Bayes cho bài toán lấy bi không hoàn lại.
+
+a) **Đúng.** Hộp có $6$ bi xanh và $8$ bi đỏ nên xác suất Phú lấy $1$ bi xanh là $\dfrac{6}{14} = \dfrac{3}{7}$.
+
+b) **Đúng.** Nếu Phú đã lấy $1$ bi đỏ thì còn $6$ xanh, $7$ đỏ (tổng $13$ bi), nên xác suất Trí lấy $2$ bi xanh là $\dfrac{C_6^2}{C_{13}^2} = \dfrac{15}{78} = \dfrac{5}{26}$.
+
+c) **Sai.** Xác suất Phú lấy $1$ bi đỏ và Trí lấy $1$ xanh, $1$ đỏ là $\dfrac{8}{14} \cdot \dfrac{6 \cdot 7}{C_{13}^2} = \dfrac{4}{7} \cdot \dfrac{42}{78} = \dfrac{4}{13} \neq \dfrac{1}{3}$.
+
+d) **Đúng.** Xác suất Trí lấy $2$ bi xanh là $\dfrac{6}{14} \cdot \dfrac{C_5^2}{C_{13}^2} + \dfrac{8}{14} \cdot \dfrac{C_6^2}{C_{13}^2} = \dfrac{60 + 120}{14 \cdot 78} = \dfrac{15}{91}$, nên xác suất Trí lấy ít nhất $1$ bi đỏ là $1 - \dfrac{15}{91} = \dfrac{76}{91}$. Xác suất Phú lấy bi đỏ và Trí lấy ít nhất $1$ bi đỏ là $\dfrac{8}{14} \cdot \left(1 - \dfrac{5}{26}\right) = \dfrac{4}{7} \cdot \dfrac{21}{26} = \dfrac{6}{13} = \dfrac{42}{91}$. Suy ra xác suất cần tìm là $\dfrac{42}{76} = \dfrac{21}{38}$.
+</Cau>
+
+<Cau so="65">
+
+Tính xác suất có điều kiện và công thức xác suất toàn phần cho an toàn giao thông.
+
+a) **Đúng.** Nếu đội mũ đúng cách, xác suất bị chấn thương đầu là $1 - 0{,}85 = 0{,}15$.
+
+b) **Sai.** Nếu không đội mũ đúng cách, xác suất không bị chấn thương đầu là $1 - 0{,}87 = 0{,}13 \neq 0{,}2$.
+
+c) **Sai.** Xác suất không bị chấn thương đầu là $0{,}83 \cdot 0{,}85 + 0{,}17 \cdot 0{,}13 = 0{,}7055 + 0{,}0221 = 0{,}7276 \neq 0{,}7626$.
+
+d) **Sai.** Xác suất bị chấn thương đầu là $1 - 0{,}7276 = 0{,}2724 \neq 0{,}35$.
+</Cau>
+
+<Cau so="66">
+
+Áp dụng công thức cộng xác suất và công thức nhân xác suất.
+
+a) **Sai.** Ta có $P(AB) = P(A)P(B \mid A) = 0{,}64 \cdot 0{,}1 = 0{,}064$. Xác suất khách chỉ mua $1$ xe và không phải số tự động là $P(\overline{A}\overline{B}) = 1 - P(A \cup B) = 1 - (0{,}64 + 0{,}15 - 0{,}064) = 0{,}274 \approx 0{,}27 \neq 0{,}21$.
+
+b) **Đúng.** Ta có $P(\overline{A}) = 1 - 0{,}64 = 0{,}36$.
+
+c) **Sai.** Ta có $P(AB) = 0{,}064 \neq 0{,}94$.
+
+d) **Đúng.** Theo giả thiết, $P(B \mid A) = 0{,}1$.
+</Cau>
+
+<Cau so="67">
+
+Vận dụng công thức xác suất toàn phần và công thức Bayes cho hai phân xưởng I và II.
+
+a) **Đúng.** Mỗi phân xưởng sản xuất $50\%$ sản phẩm nên $P(A) = P(\overline{A}) = 0{,}5$.
+
+b) **Sai.** Tỉ lệ lỗi của phân xưởng I là $3\%$ nên $P(\overline{B} \mid A) = 1 - 0{,}03 = 0{,}97 \neq 0{,}03$.
+
+c) **Đúng.** Ta có $P(B) = 0{,}5 \cdot 0{,}03 + 0{,}5 \cdot 0{,}01 = 0{,}02$.
+
+d) **Sai.** Theo công thức Bayes, $P(\overline{A} \mid B) = \dfrac{0{,}5 \cdot 0{,}01}{0{,}02} = 0{,}25 \neq 0{,}75$.
+</Cau>
+
+<Cau so="68">
+
+Tính xác suất bốc thăm không hoàn lại và áp dụng công thức Bayes.
+
+a) **Đúng.** Có $5$ vé trúng điện thoại trên $50$ vé nên xác suất người thứ nhất bốc được là $\dfrac{5}{50} = \dfrac{1}{10}$.
+
+b) **Đúng.** Nếu người thứ nhất đã bốc được vé trúng điện thoại thì còn $49$ vé với $4$ vé trúng điện thoại, nên xác suất người thứ hai bốc được là $\dfrac{4}{49}$.
+
+c) **Đúng.** Xác suất người thứ hai bốc được vé trúng điện thoại là $\dfrac{5}{50} \cdot \dfrac{4}{49} + \dfrac{45}{50} \cdot \dfrac{5}{49} = \dfrac{1}{10}$.
+
+d) **Sai.** Theo công thức Bayes, xác suất người thứ nhất bốc được vé trúng điện thoại biết người thứ hai bốc được là $\dfrac{\frac{1}{10} \cdot \frac{4}{49}}{\frac{1}{10}} = \dfrac{4}{49} \neq \dfrac{5}{49}$.
+</Cau>
+
+<Cau so="69">
+
+Tính xác suất rút không hoàn lại và áp dụng công thức Bayes.
+
+a) **Sai.** Xác suất Bình lấy được quả cầu có thưởng là $\dfrac{5}{15} = \dfrac{1}{3} \neq \dfrac{1}{2}$.
+
+b) **Đúng.** Nếu Bình đã lấy quả có thưởng thì còn $14$ quả với $4$ quả có thưởng, xác suất An lấy được quả có thưởng là $\dfrac{4}{14} = \dfrac{2}{7}$.
+
+c) **Đúng.** Xác suất hai bạn cùng lấy được quả có thưởng là $\dfrac{1}{3} \cdot \dfrac{2}{7} = \dfrac{2}{21}$.
+
+d) **Đúng.** Xác suất An lấy được quả có thưởng là $\dfrac{1}{3} \cdot \dfrac{2}{7} + \dfrac{2}{3} \cdot \dfrac{5}{14} = \dfrac{1}{3}$. Theo công thức Bayes, xác suất Bình lấy được quả có thưởng biết An lấy được là $\dfrac{2/21}{1/3} = \dfrac{2}{7}$.
+</Cau>
+
+<Cau so="70">
+
+Áp dụng công thức xác suất toàn phần cho hệ thống cảnh báo ở siêu thị.
+
+a) **Đúng.** Tỉ lệ hàng hóa chưa thanh toán là $0{,}1\% = 0{,}001$, nên xác suất đã thanh toán là $1 - 0{,}001 = 0{,}999$.
+
+b) **Đúng.** Biết hàng hóa đã thanh toán, xác suất bị phát chuông cảnh báo là $0{,}1\% = 0{,}001$.
+
+c) **Sai.** Xác suất hàng hóa bị phát chuông cảnh báo là $0{,}001 \cdot 0{,}99 + 0{,}999 \cdot 0{,}001 = 0{,}001989 \neq 10^{-5}$.
+
+d) **Sai.** Xác suất hàng hóa chưa thanh toán và bị phát chuông cảnh báo là $0{,}001 \cdot 0{,}99 = 0{,}00099 \neq 0{,}01$.
+</Cau>
+
+<Cau so="71">
+
+Áp dụng công thức xác suất toàn phần và công thức Bayes trong xét nghiệm bệnh $X$.
+
+a) **Đúng.** Có $90$ người không nhiễm trên $100$ người nên $P(\overline{B}) = 0{,}9$.
+
+b) **Đúng.** Với người nhiễm bệnh, tỉ lệ dương tính là $80\%$ nên tỉ lệ âm tính là $P(\overline{A} \mid B) = 1 - 0{,}8 = 0{,}2$.
+
+c) **Sai.** Ta có $P(A) = 0{,}1 \cdot 0{,}8 + 0{,}9 \cdot 0{,}09 = 0{,}08 + 0{,}081 = 0{,}161$, suy ra $P(\overline{A}) = 1 - 0{,}161 = 0{,}839 \neq 0{,}89$.
+
+d) **Sai.** Theo công thức Bayes, tỉ lệ người nhiễm bệnh trong số có kết quả âm tính là $P(B \mid \overline{A}) = \dfrac{0{,}1 \cdot 0{,}2}{0{,}839} = \dfrac{0{,}02}{0{,}839} \approx 2{,}38\% > 2\%$.
+</Cau>
+
+<Cau so="72">
+
+Áp dụng công thức xác suất toàn phần hai bước và công thức Bayes.
+
+a) **Đúng.** Tỉ lệ phế phẩm của xí nghiệp I là $6\% = 0{,}06$.
+
+b) **Sai.** Xác suất chọn được phế phẩm thật sự là $0{,}4 \cdot 0{,}06 + 0{,}6 \cdot 0{,}05 = 0{,}024 + 0{,}03 = 0{,}054 \neq 0{,}048$.
+
+c) **Sai.** Xác suất sản phẩm bị hệ thống báo về là phế phẩm là $0{,}054 \cdot 0{,}8 + 0{,}946 \cdot 0{,}03 = 0{,}0432 + 0{,}02838 = 0{,}07158 \neq 0{,}071$.
+
+d) **Đúng.** Theo công thức Bayes, xác suất chọn được phế phẩm thực sự biết hệ thống báo là phế phẩm là $\dfrac{0{,}0432}{0{,}07158} = \dfrac{720}{1193}$.
+</Cau>
+
+<Cau so="73">
+
+Áp dụng công thức xác suất toàn phần và công thức Bayes cho phép thử hai giai đoạn đồng xu - xúc xắc.
+
+a) **Sai.** Con xúc xắc có xác suất mặt $1$ chấm là $\dfrac{2}{7}$, các mặt $2, 3, 4, 5, 6$ mỗi mặt là $\dfrac{1}{7}$. Xác suất xuất hiện mặt $1$ chấm là $0{,}6 \cdot \left(1 - \left(\dfrac{5}{7}\right)^2\right) + 0{,}4 \cdot \dfrac{2}{7} = \dfrac{3}{5} \cdot \dfrac{24}{49} + \dfrac{2}{5} \cdot \dfrac{14}{49} = \dfrac{100}{245} = \dfrac{20}{49} \neq \dfrac{2}{7}$.
+
+b) **Đúng.** Theo công thức Bayes, xác suất đồng xu ra mặt sấp biết xúc xắc xuất hiện mặt $1$ chấm là $\dfrac{\frac{3}{5} \cdot \frac{24}{49}}{\frac{20}{49}} = \dfrac{18}{25}$.
+
+c) **Đúng.** Xác suất đồng xu xuất hiện mặt ngửa là $1 - 0{,}6 = 0{,}4$.
+
+d) **Đúng.** Tổng số chấm bằng $4$ xảy ra khi: mặt sấp (gieo $2$ lần) cho $(1;3), (3;1), (2;2)$ với xác suất $\dfrac{2 \cdot 2 \cdot 1 + 1 \cdot 1}{49} = \dfrac{5}{49}$; hoặc mặt ngửa (gieo $1$ lần) cho mặt $4$ với xác suất $\dfrac{1}{7} = \dfrac{7}{49}$. Suy ra xác suất cần tìm là $\dfrac{0{,}6 \cdot \frac{5}{49}}{0{,}6 \cdot \frac{5}{49} + 0{,}4 \cdot \frac{7}{49}} = \dfrac{30}{58} = \dfrac{15}{29}$.
+</Cau>
+
+<Cau so="74">
+
+Áp dụng công thức xác suất toàn phần và công thức Bayes cho hai đội bắn súng.
+
+a) **Sai.** Đội I có $5$ VĐV trên tổng $12$ VĐV nên $P(B) = \dfrac{5}{12}$ và $P(\overline{B}) = \dfrac{7}{12}$.
+
+b) **Sai.** Ta có $P(\overline{A} \mid B) = 1 - 0{,}65 = 0{,}35 \neq 0{,}45$.
+
+c) **Sai.** Ta có $P(A) = \dfrac{5}{12} \cdot 0{,}65 + \dfrac{7}{12} \cdot 0{,}55 = \dfrac{71}{120}$, suy ra $P(\overline{A}) = 1 - \dfrac{71}{120} = \dfrac{49}{120} \neq \dfrac{31}{48}$.
+
+d) **Sai.** Theo công thức Bayes, $P(B \mid A) = \dfrac{\frac{5}{12} \cdot 0{,}65}{\frac{71}{120}} = \dfrac{65}{142} \neq \dfrac{13}{31}$.
+</Cau>
+
+<Cau so="75">
+
+Tính xác suất toàn phần và Bayes cho bài toán rút bi phụ thuộc kết quả lượt trước.
+
+a) **Đúng.** An lấy ngẫu nhiên $1$ bi từ $10$ bi xanh và $5$ bi đỏ nên xác suất lấy được bi đỏ là $\dfrac{5}{15} = \dfrac{1}{3}$.
+
+b) **Đúng.** Khi An lấy bi đỏ, Bình lấy $3$ bi từ $10$ xanh, $4$ đỏ. Hai bạn có đủ hai màu khi Bình lấy ít nhất $1$ bi xanh, xác suất là $1 - \dfrac{C_4^3}{C_{14}^3} = 1 - \dfrac{4}{364} = \dfrac{90}{91}$.
+
+c) **Đúng.** Khi An lấy bi xanh, Bình lấy $2$ bi từ $9$ xanh, $5$ đỏ; xác suất đủ hai màu là $1 - \dfrac{C_9^2}{C_{14}^2} = 1 - \dfrac{36}{91} = \dfrac{55}{91}$. Theo công thức Bayes, xác suất An lấy bi xanh biết đủ hai màu là $\dfrac{\frac{2}{3} \cdot \frac{55}{91}}{\frac{1}{3} \cdot \frac{90}{91} + \frac{2}{3} \cdot \frac{55}{91}} = \dfrac{110}{200} = \dfrac{11}{20}$.
+
+d) **Sai.** Xác suất hai bạn có đủ hai màu biết An lấy bi xanh là $\dfrac{55}{91} \neq \dfrac{50}{91}$.
+</Cau>
+
+<Cau so="76">
+
+Áp dụng công thức xác suất toàn phần và Bayes cho xét nghiệm nhanh SARS-CoV-2.
+
+a) **Đúng.** Xác suất dương tính biết thực sự nhiễm virus là $83{,}4\% = 0{,}834$.
+
+b) **Đúng.** Tỉ lệ nhiễm là $3\%$ nên xác suất không nhiễm là $1 - 0{,}03 = 0{,}97$.
+
+c) **Sai.** Xác suất kết quả dương tính là $0{,}03 \cdot 0{,}834 + 0{,}97 \cdot (1 - 0{,}984) = 0{,}02502 + 0{,}01552 = 0{,}04054 \neq 0{,}04044$.
+
+d) **Sai.** Theo công thức Bayes, xác suất thực sự nhiễm khi dương tính là $\dfrac{0{,}02502}{0{,}04054} \approx 0{,}617$, làm tròn đến hàng phần trăm là $0{,}62 \neq 0{,}61$.
+</Cau>
+
+<Cau so="77">
+
+Tính xác suất toàn phần và công thức Bayes cho khảo sát tật khúc xạ học sinh.
+
+a) **Sai.** Ta có $P(B) = 1 - 0{,}46 = 0{,}54$ và $P(A) = 0{,}46 \cdot 0{,}29 + 0{,}54 \cdot 0{,}37 = 0{,}3332$. Theo công thức Bayes, $P(B \mid A) = \dfrac{0{,}54 \cdot 0{,}37}{0{,}3332} \approx 0{,}60 \neq 0{,}7$.
+
+b) **Đúng.** Ta có $P(A) = 0{,}46 \cdot 0{,}29 + 0{,}54 \cdot 0{,}37 = 0{,}1334 + 0{,}1998 = 0{,}3332$.
+
+c) **Sai.** Tỉ lệ nữ mắc tật khúc xạ là $P(A \mid B) = 37\% = 0{,}37 \neq 0{,}63$.
+
+d) **Đúng.** Ta có $P(B) = 0{,}54$ và $P(\overline{B}) = 0{,}46$.
+</Cau>
+
+<Cau so="78">
+
+Tính xác suất có điều kiện và công thức Bayes từ khảo sát thể thao và học lực.
+
+a) **Đúng.** Trong $600$ học sinh chơi thể thao có $25\%$ đạt học lực giỏi nên $P(A \mid B) = 0{,}25 = \dfrac{1}{4}$.
+
+b) **Sai.** Ta có $P(A) = 0{,}6 \cdot 0{,}25 + 0{,}4 \cdot 0{,}125 = 0{,}15 + 0{,}05 = 0{,}2 = \dfrac{1}{5} \neq \dfrac{1}{6}$.
+
+c) **Đúng.** Theo công thức Bayes, $P(B \mid A) = \dfrac{0{,}15}{0{,}2} = \dfrac{3}{4}$.
+
+d) **Đúng.** Xác suất học sinh không chơi thể thao và có học lực giỏi là $0{,}4 \cdot 0{,}125 = 0{,}05 = 5\%$.
+</Cau>
+
+<Cau so="79">
+
+Tính xác suất có điều kiện và công thức xác suất toàn phần cho bài toán học tập.
+
+a) **Đúng.** Nếu An chăm chỉ làm bài tập thì xác suất đạt điểm không tốt là $1 - 0{,}9 = 0{,}1$.
+
+b) **Đúng.** Xác suất An đạt điểm tốt là $0{,}75 \cdot 0{,}9 + 0{,}25 \cdot (1 - 0{,}85) = 0{,}675 + 0{,}0375 = 0{,}7125$.
+
+c) **Sai.** Xác suất An đạt điểm không tốt là $1 - 0{,}7125 = 0{,}2875 \neq 0{,}35$.
+
+d) **Sai.** Nếu An không chăm chỉ làm bài tập thì xác suất đạt điểm tốt là $1 - 0{,}85 = 0{,}15 \neq 0{,}2$.
+</Cau>
+
+<Cau so="80">
+
+Áp dụng công thức xác suất toàn phần và Bayes cho bài toán phòng không.
+
+a) **Sai.** Tại vị trí $X$, bắn $2$ quả tên lửa độc lập nên xác suất máy bay bị bắn hạ là $1 - (1 - 0{,}8)^2 = 1 - 0{,}04 = 0{,}96 \neq 0{,}64$.
+
+b) **Đúng.** Tại vị trí $Y$, bắn $1$ quả tên lửa nên xác suất bị bắn hạ là $0{,}8$.
+
+c) **Đúng.** Xác suất bắn hạ máy bay đối phương là $0{,}55 \cdot 0{,}96 + 0{,}45 \cdot 0{,}8 = 0{,}528 + 0{,}36 = 0{,}888$.
+
+d) **Đúng.** Theo công thức Bayes, xác suất máy bay xuất hiện ở $X$ biết đã bị bắn hạ là $\dfrac{0{,}528}{0{,}888} = \dfrac{22}{37} \approx 0{,}59$.
+</Cau>
+
+<Cau so="81">
+
+Áp dụng công thức xác suất toàn phần và công thức Bayes cho hai đội bắn súng.
+
+a) **Sai.** Tổng số vận động viên là $8 + 10 = 18$, nên xác suất chọn được vận động viên đội $I$ là $\dfrac{8}{18} = \dfrac{4}{9} \neq \dfrac{5}{9}$.
+
+b) **Đúng.** Xác suất không đạt huy chương vàng của mỗi vận động viên đội $II$ là $1 - 0{,}55 = 0{,}45$.
+
+c) **Đúng.** Xác suất vận động viên được chọn đạt huy chương vàng là $\dfrac{4}{9} \cdot 0{,}6 + \dfrac{5}{9} \cdot 0{,}55 = \dfrac{2{,}4 + 2{,}75}{9} = \dfrac{5{,}15}{9} = \dfrac{103}{180}$.
+
+d) **Đúng.** Theo công thức Bayes, xác suất vận động viên đó thuộc đội $I$ biết đạt huy chương vàng là $\dfrac{\frac{4}{9} \cdot 0{,}6}{\frac{103}{180}} = \dfrac{48}{103}$.
+</Cau>
+
+<Cau so="82">
+
+Tính xác suất có điều kiện và công thức xác suất toàn phần cho khảo sát bệnh tiểu đường.
+
+a) **Đúng.** Xác suất chọn được người bị bệnh tiểu đường là $40\% = 0{,}4$.
+
+b) **Đúng.** Xác suất bị cao huyết áp biết bị tiểu đường là $70\% = 0{,}7$.
+
+c) **Sai.** Xác suất bị cao huyết áp biết không bị tiểu đường là $25\% = 0{,}25 \neq 0{,}75$.
+
+d) **Sai.** Xác suất chọn được người bị cao huyết áp là $0{,}4 \cdot 0{,}7 + 0{,}6 \cdot 0{,}25 = 0{,}28 + 0{,}15 = 0{,}43 \neq 0{,}8$.
+</Cau>
+
+<Cau so="83">
+
+Tính xác suất có điều kiện và tỉ lệ xác suất từ bảng số liệu học sinh.
+
+a) **Đúng.** Tổng số học sinh đạt điểm cao là $48 + 12 = 60$, nên xác suất học bài thường xuyên biết đạt điểm cao là $\dfrac{48}{60} = 0{,}8$.
+
+b) **Sai.** Tổng số học sinh không đạt điểm cao là $100 - 60 = 40$, trong đó có $60 - 48 = 12$ học sinh học bài thường xuyên, nên xác suất cần tìm là $\dfrac{12}{40} = 0{,}3 \neq 0{,}28$.
+
+c) **Đúng.** Xác suất chọn được học sinh đạt điểm cao là $\dfrac{60}{100} = 0{,}6$.
+
+d) **Đúng.** Khả năng đạt điểm cao của học sinh học bài thường xuyên là $\dfrac{48}{60} = 0{,}8$, của học sinh không học bài thường xuyên là $\dfrac{12}{40} = 0{,}3$, tỉ số là $\dfrac{0{,}8}{0{,}3} = \dfrac{8}{3}$.
+</Cau>
+
+<Cau so="84">
+
+Áp dụng công thức xác suất toàn phần và Bayes trong khảo sát tai nạn giao thông.
+
+a) **Đúng.** Với $1000$ người khảo sát, số người sử dụng điện thoại khi lái xe là $1000 \cdot 0{,}02 = 20$ người.
+
+b) **Đúng.** Nếu không sử dụng điện thoại, xác suất gây tai nạn là $1 - 0{,}95 = 0{,}05$.
+
+c) **Đúng.** Xác suất gây tai nạn là $0{,}02 \cdot 0{,}4 + 0{,}98 \cdot 0{,}05 = 0{,}008 + 0{,}049 = 0{,}057$. Theo công thức Bayes, xác suất có dùng điện thoại khi biết gây tai nạn là $\dfrac{0{,}008}{0{,}057} = \dfrac{8}{57}$.
+
+d) **Sai.** Tỉ số giữa xác suất gây tai nạn khi dùng điện thoại và khi không dùng điện thoại là $\dfrac{0{,}4}{0{,}05} = 8$ lần, không phải $10$ lần.
+</Cau>
+
+<Cau so="85">
+
+Tính xác suất rút hai viên bi không hoàn lại theo thứ tự.
+
+a) **Đúng.** Khi viên thứ hai màu đỏ, không gian mẫu thu gọn còn $4$ khả năng cho viên đầu ($2$ đỏ, $2$ xanh), nên xác suất viên đầu đỏ là $\dfrac{2}{4} = \dfrac{1}{2}$.
+
+b) **Đúng.** Viên thứ hai màu tùy ý nghĩa là không có điều kiện ràng buộc, nên xác suất viên đầu đỏ là $\dfrac{3}{5}$.
+
+c) **Đúng.** Tương tự câu a, xác suất viên đầu xanh biết viên thứ hai đỏ là $\dfrac{2}{4} = \dfrac{1}{2}$.
+
+d) **Đúng.** Xác suất viên thứ hai màu đỏ là $\dfrac{3}{5} \cdot \dfrac{2}{4} + \dfrac{2}{5} \cdot \dfrac{3}{4} = \dfrac{12}{20} = \dfrac{3}{5}$.
+</Cau>
+
+<Cau so="86">
+
+Áp dụng công thức nhân xác suất và công thức Bayes cho khảo sát bệnh nhân.
+
+a) **Đúng.** Trong số bệnh nhân thường xuyên bị stress có $80\%$ bị đau dạ dày nên xác suất là $0{,}8$.
+
+b) **Đúng.** Tỉ lệ bệnh nhân thường xuyên bị stress là $30\% = 0{,}3$.
+
+c) **Sai.** Xác suất vừa bị đau dạ dày vừa bị stress là $0{,}3 \cdot 0{,}8 = 0{,}24 \neq 0{,}12$.
+
+d) **Đúng.** Theo công thức Bayes, xác suất thường xuyên bị stress biết bị đau dạ dày là $\dfrac{0{,}24}{0{,}4} = 0{,}6$.
+</Cau>
+
+<Cau so="87">
+
+Áp dụng công thức xác suất toàn phần và công thức Bayes cho câu lạc bộ âm nhạc.
+
+a) **Đúng.** Tỉ lệ học sinh tham gia câu lạc bộ là $\dfrac{300}{1500} = 0{,}2$, nên xác suất không tham gia là $1 - 0{,}2 = 0{,}8$.
+
+b) **Đúng.** Xác suất vừa tham gia câu lạc bộ vừa biết chơi guitar là $0{,}2 \cdot 0{,}75 = 0{,}15$.
+
+c) **Sai.** Xác suất biết chơi guitar là $0{,}2 \cdot 0{,}75 + 0{,}8 \cdot 0{,}1 = 0{,}15 + 0{,}08 = 0{,}23 \neq 0{,}25$.
+
+d) **Đúng.** Theo công thức Bayes, xác suất thuộc câu lạc bộ biết chơi guitar là $\dfrac{0{,}15}{0{,}23} \approx 0{,}65$.
+</Cau>
+
+<Cau so="88">
+
+Áp dụng công thức xác suất toàn phần và Bayes cho phần mềm lọc tin nhắn quảng cáo.
+
+a) **Đúng.** Có $15\%$ tin nhắn bị đánh dấu nên xác suất không bị đánh dấu là $1 - 0{,}15 = 0{,}85$.
+
+b) **Sai.** Trong các tin nhắn không bị đánh dấu có $15\%$ là quảng cáo nên xác suất không phải quảng cáo là $1 - 0{,}15 = 0{,}85 \neq 0{,}8$.
+
+c) **Sai.** Xác suất tin nhắn không phải là quảng cáo là $0{,}15 \cdot 0{,}1 + 0{,}85 \cdot 0{,}85 = 0{,}015 + 0{,}7225 = 0{,}7375 \neq 0{,}75$.
+
+d) **Sai.** Theo công thức Bayes, xác suất tin nhắn không bị đánh dấu biết không phải quảng cáo là $\dfrac{0{,}7225}{0{,}7375} = \dfrac{289}{295} \approx 0{,}98 > 0{,}95$.
+</Cau>
+
+<Cau so="89">
+
+Áp dụng công thức xác suất toàn phần và Bayes cho phần mềm lọc tin nhắn quảng cáo.
+
+a) **Đúng.** Có $10\%$ tin nhắn bị đánh dấu nên xác suất không bị đánh dấu là $1 - 0{,}1 = 0{,}9$.
+
+b) **Sai.** Trong các tin nhắn không bị đánh dấu có $10\%$ là quảng cáo nên xác suất không phải quảng cáo là $1 - 0{,}1 = 0{,}9 \neq 0{,}8$.
+
+c) **Đúng.** Xác suất tin nhắn không phải là quảng cáo là $0{,}1 \cdot 0{,}1 + 0{,}9 \cdot 0{,}9 = 0{,}01 + 0{,}81 = 0{,}82$.
+
+d) **Đúng.** Theo công thức Bayes, xác suất tin nhắn không bị đánh dấu biết không phải quảng cáo là $\dfrac{0{,}81}{0{,}82} = \dfrac{81}{82} \approx 0{,}988 > 0{,}95$.
+</Cau>
+
+<Cau so="90">
+
+Áp dụng công thức xác suất toàn phần và Bayes cho phần mềm lọc tin nhắn quảng cáo.
+
+a) **Đúng.** Có $20\%$ tin nhắn bị đánh dấu nên xác suất không bị đánh dấu là $1 - 0{,}2 = 0{,}8$.
+
+b) **Sai.** Trong các tin nhắn không bị đánh dấu có $10\%$ là quảng cáo nên xác suất không phải quảng cáo là $1 - 0{,}1 = 0{,}9 \neq 0{,}95$.
+
+c) **Sai.** Xác suất tin nhắn không phải là quảng cáo là $0{,}2 \cdot 0{,}1 + 0{,}8 \cdot 0{,}9 = 0{,}02 + 0{,}72 = 0{,}74 \neq 0{,}76$.
+
+d) **Sai.** Theo công thức Bayes, xác suất tin nhắn không bị đánh dấu biết không phải quảng cáo là $\dfrac{0{,}72}{0{,}74} = \dfrac{36}{37} \approx 0{,}973 > 0{,}95$.
+</Cau>
+
+<Cau so="91">
+
+Áp dụng công thức xác suất toàn phần và Bayes cho phần mềm lọc tin nhắn quảng cáo.
+
+a) **Đúng.** Có $15\%$ tin nhắn bị đánh dấu nên xác suất không bị đánh dấu là $1 - 0{,}15 = 0{,}85$.
+
+b) **Đúng.** Trong các tin nhắn không bị đánh dấu có $5\%$ là quảng cáo nên xác suất không phải quảng cáo là $1 - 0{,}05 = 0{,}95$.
+
+c) **Sai.** Xác suất tin nhắn không phải là quảng cáo là $0{,}15 \cdot 0{,}1 + 0{,}85 \cdot 0{,}95 = 0{,}015 + 0{,}8075 = 0{,}8225 \neq 0{,}85$.
+
+d) **Đúng.** Theo công thức Bayes, xác suất tin nhắn không bị đánh dấu biết không phải quảng cáo là $\dfrac{0{,}8075}{0{,}8225} = \dfrac{323}{329} \approx 0{,}982 > 0{,}95$.
+</Cau>
+
+
+<DapAnNhanh title="Đáp án nhanh – Phần D (theo thứ tự a, b, c, d)">
+
+| Câu | Đáp án | Câu | Đáp án | Câu | Đáp án |
+|---|---|---|---|---|---|
+| 1 | **ĐĐSĐ** | 2 | **ĐSĐĐ** | 3 | **SĐSS** |
+| 4 | **SĐĐS** | 5 | **SĐSĐ** | 6 | **ĐSĐS** |
+| 7 | **SSSĐ** | 8 | **ĐSSĐ** | 9 | **SĐSĐ** |
+| 10 | **SĐĐS** | 11 | **SSSS** | 12 | **SSSĐ** |
+| 13 | **ĐSSS** | 14 | **SĐSĐ** | 15 | **ĐSĐĐ** |
+| 16 | **ĐĐSS** | 17 | **SSSS** | 18 | **ĐSĐS** |
+| 19 | **ĐSSS** | 20 | **ĐSĐS** | 21 | **ĐSĐS** |
+| 22 | **ĐSSĐ** | 23 | **ĐSSĐ** | 24 | **ĐĐSS** |
+| 25 | **SĐĐĐ** | 26 | **SĐĐS** | 27 | **SĐSĐ** |
+| 28 | **SĐĐĐ** | 29 | **ĐĐĐS** | 30 | **ĐĐSS** |
+| 31 | **ĐSSĐ** | 32 | **ĐSSĐ** | 33 | **ĐĐSĐ** |
+| 34 | **SĐĐĐ** | 35 | **ĐSSS** | 36 | **ĐSĐS** |
+| 37 | **ĐSĐS** | 38 | **ĐĐSĐ** | 39 | **ĐĐSĐ** |
+| 40 | **ĐSĐĐ** | 41 | **ĐĐĐS** | 42 | **SĐĐS** |
+| 43 | **ĐĐSS** | 44 | **ĐSĐS** | 45 | **ĐĐSS** |
+| 46 | **ĐĐSS** | 47 | **ĐSĐĐ** | 48 | **SSSĐ** |
+| 49 | **SĐSĐ** | 50 | **SĐĐS** | 51 | **SSSĐ** |
+| 52 | **SĐSĐ** | 53 | **ĐSĐĐ** | 54 | **SĐSĐ** |
+| 55 | **SĐSS** | 56 | **ĐSĐĐ** | 57 | **ĐĐSĐ** |
+| 58 | **ĐSĐS** | 59 | **SĐSS** | 60 | **ĐSĐS** |
+| 61 | **ĐSSĐ** | 62 | **ĐSĐS** | 63 | **ĐSSĐ** |
+| 64 | **ĐĐSĐ** | 65 | **ĐSSS** | 66 | **SĐSĐ** |
+| 67 | **ĐSĐS** | 68 | **ĐĐĐS** | 69 | **SĐĐĐ** |
+| 70 | **ĐĐSS** | 71 | **ĐĐSS** | 72 | **ĐSSĐ** |
+| 73 | **SĐĐĐ** | 74 | **SSSS** | 75 | **ĐĐĐS** |
+| 76 | **ĐĐSS** | 77 | **SĐSĐ** | 78 | **ĐSĐĐ** |
+| 79 | **ĐĐSS** | 80 | **SĐĐĐ** | 81 | **SĐĐĐ** |
+| 82 | **ĐĐSS** | 83 | **ĐSĐĐ** | 84 | **ĐĐĐS** |
+| 85 | **ĐĐĐĐ** | 86 | **ĐĐSĐ** | 87 | **ĐĐSĐ** |
+| 88 | **ĐSSS** | 89 | **ĐSĐĐ** | 90 | **ĐSSS** |
+| 91 | **ĐĐSĐ** |  |  |  |  |
+
+</DapAnNhanh>
+
+## E. Trả lời ngắn
+
+<DeBai trang="46" />
+
+<Cau so="1">
+
+**Đáp số: 0,12.** Gọi $A$ là biến cố chọn được người trình bày báo cáo bằng tiếng Anh và $B$ là biến cố chọn được người là nữ. Theo đề bài, $P(B) = 0{,}4$ và $P(A \mid B) = 0{,}3$. Xác suất để chọn được một người là nữ sao cho người đó có thể trình bày báo cáo bằng tiếng Anh là $P(A \cap B) = P(B) \cdot P(A \mid B) = 0{,}4 \cdot 0{,}3 = 0{,}12$.
+</Cau>
+
+<Cau so="2">
+
+**Đáp số: 0,56.** Gọi $A$ là biến cố học sinh được chọn là nữ ($P(A) = \frac{150}{250} = 0{,}6$), $\overline{A}$ là biến cố học sinh được chọn là nam ($P(\overline{A}) = \frac{100}{250} = 0{,}4$), và $B$ là biến cố học sinh được chọn là đoàn viên. Ta có $P(B \mid A) = 0{,}6$ và $P(B \mid \overline{A}) = 0{,}5$. Theo công thức xác suất toàn phần: $P(B) = 0{,}6 \cdot 0{,}6 + 0{,}4 \cdot 0{,}5 = 0{,}36 + 0{,}20 = 0{,}56$.
+</Cau>
+
+<Cau so="3">
+
+**Đáp số: 0,3.** Gọi $A_1, A_2, A_3$ lần lượt là biến cố chọn được thùng loại I, II, III. Vì số thùng loại I gấp $2$ lần loại II và loại II gấp $3$ lần loại III nên tỉ lệ số thùng là $6 : 3 : 1$, suy ra $P(A_1) = 0{,}6$, $P(A_2) = 0{,}3$, $P(A_3) = 0{,}1$. Gọi $B$ là biến cố lấy được $2$ lon quá hạn trong $10$ lon. Ta có $P(B \mid A_1) = \frac{C_3^2 C_{21}^8}{C_{24}^{10}}$, $P(B \mid A_2) = \frac{C_2^2 C_{22}^8}{C_{24}^{10}}$, $P(B \mid A_3) = \frac{C_4^2 C_{20}^8}{C_{24}^{10}}$. Theo công thức xác suất toàn phần: $P(B) = 0{,}6 \cdot \frac{C_3^2 C_{21}^8}{C_{24}^{10}} + 0{,}3 \cdot \frac{C_2^2 C_{22}^8}{C_{24}^{10}} + 0{,}1 \cdot \frac{C_4^2 C_{20}^8}{C_{24}^{10}} \approx 0{,}2742$, làm tròn đến hàng phần chục là $0{,}3$.
+</Cau>
+
+<Cau so="4">
+
+**Đáp số: 136.** Gọi $A_1, A_2, A_3$ là biến cố khách hàng trả lời "sẽ mua", "có thể sẽ mua", "không mua" với $P(A_1) = \frac{50}{200} = 0{,}25$, $P(A_2) = \frac{90}{200} = 0{,}45$, $P(A_3) = \frac{60}{200} = 0{,}3$. Gọi $M$ là biến cố khách hàng thực sự mua. Ta có $P(M \mid A_1) = 0{,}6$, $P(M \mid A_2) = 0{,}4$, $P(M \mid A_3) = 0{,}01$. Theo công thức Bayes: $P(A_1 \mid M) = \frac{0{,}25 \cdot 0{,}6}{0{,}25 \cdot 0{,}6 + 0{,}45 \cdot 0{,}4 + 0{,}3 \cdot 0{,}01} = \frac{0{,}15}{0{,}333} = \frac{50}{111}$. Suy ra $a = 50, b = 111$, do đó $T = \frac{1}{2}a + b = 25 + 111 = 136$.
+</Cau>
+
+<Cau so="5">
+
+**Đáp số: 0,58.** Gọi $A_1, A_2, A_3$ lần lượt là biến cố dự án ít rủi ro, rủi ro trung bình, rủi ro cao với $P(A_1) = 0{,}2$, $P(A_2) = 0{,}45$, $P(A_3) = 0{,}35$. Gọi $R$ là biến cố dự án gặp rủi ro với $P(R \mid A_1) = 0{,}05$, $P(R \mid A_2) = 0{,}2$, $P(R \mid A_3) = 0{,}4$. Ta có $P(R) = 0{,}2 \cdot 0{,}05 + 0{,}45 \cdot 0{,}2 + 0{,}35 \cdot 0{,}4 = 0{,}24$. Khi đó $P(A_1 \mid R) = \frac{0{,}01}{0{,}24} = \frac{1}{24}$, $P(A_2 \mid R) = \frac{0{,}09}{0{,}24} = \frac{3}{8}$, $P(A_3 \mid R) = \frac{0{,}14}{0{,}24} = \frac{7}{12} \approx 0{,}58$. Vậy khả năng lớn nhất thuộc về dự án rủi ro cao với xác suất $\frac{7}{12} \approx 0{,}58$.
+</Cau>
+
+<Cau so="6">
+
+**Đáp số: 0,3.** Gọi $A$ là biến cố lấy được đồng xu cân đối ($P(A) = 0{,}5$) và $\overline{A}$ là biến cố lấy được đồng xu không cân đối ($P(\overline{A}) = 0{,}5$). Gọi $B$ là biến cố tung $3$ lần đều xuất hiện mặt ngửa. Ta có $P(B \mid A) = \left(\frac{1}{2}\right)^3 = \frac{1}{8}$ và $P(B \mid \overline{A}) = \left(\frac{2}{3}\right)^3 = \frac{8}{27}$. Theo công thức Bayes: $P(A \mid B) = \frac{0{,}5 \cdot \frac{1}{8}}{0{,}5 \cdot \frac{1}{8} + 0{,}5 \cdot \frac{8}{27}} = \frac{27}{91} \approx 0{,}2967$, làm tròn đến hàng phần mười là $0{,}3$.
+</Cau>
+
+<Cau so="7">
+
+**Đáp số: 2.** Ta có $P(A \mid B) = \frac{P(A \cap B)}{P(B)}$ và $P(B \mid A) = \frac{P(A \cap B)}{P(A)}$. Vì $P(A \cap B) \neq 0$ và $P(A \mid B) = 2P(B \mid A)$ nên $\frac{P(A \cap B)}{P(B)} = 2 \cdot \frac{P(A \cap B)}{P(A)}$, suy ra $\frac{P(A)}{P(B)} = 2$.
+</Cau>
+
+<Cau so="8">
+
+**Đáp số: 0,36.** Kí hiệu $B_k, M_k$ là biến cố ngày thứ $k$ ông An đi xe buýt, xe máy ($k=1$ là thứ Hai, $k=2$ là thứ Ba, $k=3$ là thứ Tư). Ta có $P(B_1) = 1$. Ngày thứ Ba: $P(M_2) = 0{,}4$ và $P(B_2) = 0{,}6$. Ngày thứ Tư, theo công thức xác suất toàn phần: $P(M_3) = P(M_2)P(M_3 \mid M_2) + P(B_2)P(M_3 \mid B_2) = 0{,}4 \cdot (1 - 0{,}7) + 0{,}6 \cdot 0{,}4 = 0{,}12 + 0{,}24 = 0{,}36$.
+</Cau>
+
+<Cau so="9">
+
+**Đáp số: 85,6.** Gọi $A$ là biến cố máy bay xuất hiện ở khu vực $A$ ($P(A) = 0{,}65$) và $B$ là biến cố xuất hiện ở $B$ ($P(B) = 0{,}35$). Gọi $H$ là biến cố máy bay bị bắn hạ. Ta có $P(H \mid A) = 0{,}8$ và $P(H \mid B) = 1 - (1 - 0{,}8)^2 = 0{,}96$. Theo công thức xác suất toàn phần: $P(H) = 0{,}65 \cdot 0{,}8 + 0{,}35 \cdot 0{,}96 = 0{,}52 + 0{,}336 = 0{,}856 = 85{,}6\%$.
+</Cau>
+
+<Cau so="10">
+
+**Đáp số: -8.** Gọi $A$ là biến cố học sinh thuộc câu lạc bộ thể thao ($P(A) = 0{,}2$) và $B$ là biến cố học sinh biết chơi bóng bàn. Ta có $P(B \mid A) = 0{,}85$ và $P(B \mid \overline{A}) = 0{,}1$. Theo công thức Bayes: $P(A \mid B) = \frac{0{,}2 \cdot 0{,}85}{0{,}2 \cdot 0{,}85 + 0{,}8 \cdot 0{,}1} = \frac{0{,}17}{0{,}25} = \frac{17}{25}$. Suy ra $a = 17, b = 25$, nên $a - b = -8$.
+</Cau>
+
+<Cau so="11">
+
+**Đáp số: 0,48.** Gọi $A, B, C$ lần lượt là biến cố linh kiện do dây chuyền $A, B, C$ sản xuất với $P(A) = 0{,}5$, $P(B) = 0{,}3$, $P(C) = 0{,}2$. Gọi $E$ là biến cố linh kiện là phế phẩm với $P(E \mid A) = 0{,}02$, $P(E \mid B) = 0{,}03$, $P(E \mid C) = 0{,}01$. Theo công thức Bayes: $P(A \mid E) = \frac{0{,}5 \cdot 0{,}02}{0{,}5 \cdot 0{,}02 + 0{,}3 \cdot 0{,}03 + 0{,}2 \cdot 0{,}01} = \frac{0{,}01}{0{,}021} = \frac{10}{21} \approx 0{,}48$.
+</Cau>
+
+<Cau so="12">
+
+**Đáp số: 0,77.** Gọi $A$ là biến cố học sinh là nam ($P(A) = 0{,}4$) và $\overline{A}$ là biến cố học sinh là nữ ($P(\overline{A}) = 0{,}6$). Gọi $H$ là biến cố tham gia câu lạc bộ Hip hop với $P(H \mid A) = 0{,}25$ và $P(H \mid \overline{A}) = 0{,}05$. Theo công thức Bayes: $P(A \mid H) = \frac{0{,}4 \cdot 0{,}25}{0{,}4 \cdot 0{,}25 + 0{,}6 \cdot 0{,}05} = \frac{0{,}1}{0{,}13} = \frac{10}{13} \approx 0{,}77$.
+</Cau>
+
+<Cau so="13">
+
+**Đáp số: 0,75.** Gọi $X$ là biến cố lấy được bút bi xanh ($P(X) = 0{,}5$) và $\overline{X}$ là biến cố lấy được bút bi đỏ ($P(\overline{X}) = 0{,}5$). Gọi $T$ là biến cố bút bi có dán tem. Ta có $P(T \mid X) = 0{,}8$ và $P(T \mid \overline{X}) = 0{,}7$. Theo công thức xác suất toàn phần: $P(T) = 0{,}5 \cdot 0{,}8 + 0{,}5 \cdot 0{,}7 = 0{,}75$.
+</Cau>
+
+<Cau so="14">
+
+**Đáp số: 20.** Gọi $A_1, A_2$ là biến cố sản phẩm do nhà máy $1$, nhà máy $2$ sản xuất. Vì sản lượng nhà máy $1$ bằng $\frac{1}{3}$ nhà máy $2$ nên $P(A_1) = \frac{1}{4}$ và $P(A_2) = \frac{3}{4}$. Gọi $E$ là biến cố phế phẩm với $P(E \mid A_1) = 0{,}001$ và $P(E \mid A_2) = 0{,}002$. Theo công thức Bayes: $P(A_2 \mid E) = \frac{\frac{3}{4} \cdot 0{,}002}{\frac{1}{4} \cdot 0{,}001 + \frac{3}{4} \cdot 0{,}002} = \frac{6}{7}$. Suy ra $a = 6, b = 7$, do đó $T = a + 2b = 6 + 14 = 20$.
+</Cau>
+
+<Cau so="15">
+
+**Đáp số: 0,45.** Ta có $P(B \mid A) = \frac{P(A \cap B)}{P(A)} = \frac{P(B) \cdot P(A \mid B)}{P(A)} = \frac{0{,}4 \cdot 0{,}9}{0{,}8} = 0{,}45$.
+</Cau>
+
+<Cau so="16">
+
+**Đáp số: 0,82.** Ta có $P(\overline{N}) = 1 - 0{,}7 = 0{,}3$. Theo công thức xác suất toàn phần: $P(M) = P(N)P(M \mid N) + P(\overline{N})P(M \mid \overline{N}) = 0{,}7 \cdot 0{,}8 + 0{,}3 \cdot 0{,}4 = 0{,}68$. Theo công thức Bayes: $P(N \mid M) = \frac{0{,}56}{0{,}68} = \frac{14}{17} \approx 0{,}82$.
+</Cau>
+
+<Cau so="17">
+
+**Đáp số: 0,64.** Gọi $A$ là biến cố sản phẩm do máy thứ nhất sản xuất ($P(A) = 0{,}65$), $\overline{A}$ là biến cố do máy thứ hai ($P(\overline{A}) = 0{,}35$). Gọi $C$ là biến cố sản phẩm đạt tiêu chuẩn với $P(C \mid A) = 0{,}8$ và $P(C \mid \overline{A}) = 0{,}85$. Theo công thức Bayes: $P(A \mid C) = \frac{0{,}65 \cdot 0{,}8}{0{,}65 \cdot 0{,}8 + 0{,}35 \cdot 0{,}85} = \frac{0{,}52}{0{,}8175} = \frac{208}{327} \approx 0{,}64$.
+</Cau>
+
+<Cau so="18">
+
+**Đáp số: 0,61.** Gọi $A$ là biến cố chọn lô $1$ ($P(A) = 0{,}5$), $\overline{A}$ là biến cố chọn lô $2$ ($P(\overline{A}) = 0{,}5$). Gọi $T$ là biến cố lấy được sản phẩm tốt. Ta có $P(T \mid A) = \frac{30}{50} = 0{,}6$ và $P(T \mid \overline{A}) = \frac{25}{40} = 0{,}625$. Theo công thức xác suất toàn phần: $P(T) = 0{,}5 \cdot 0{,}6 + 0{,}5 \cdot 0{,}625 = 0{,}6125 \approx 0{,}61$.
+</Cau>
+
+<Cau so="19">
+
+**Đáp số: 0,02.** Gọi $A$ là biến cố người nhiễm virus ($P(A) = 0{,}01$), $\overline{A}$ là biến cố không nhiễm ($P(\overline{A}) = 0{,}99$). Gọi $D$ là biến cố xét nghiệm dương tính. Ta có $P(D \mid A) = 0{,}762$ và $P(D \mid \overline{A}) = 1 - 0{,}991 = 0{,}009$. Theo công thức xác suất toàn phần: $P(D) = 0{,}01 \cdot 0{,}762 + 0{,}99 \cdot 0{,}009 = 0{,}01653 \approx 0{,}02$.
+</Cau>
+
+<Cau so="20">
+
+**Đáp số: 0,7.** Theo giả thiết, trong số người bị bệnh phổi thì tỉ lệ nghiện thuốc lá là $70\%$. Do đó xác suất người đó nghiện thuốc lá khi biết bị bệnh phổi là $0{,}7$.
+</Cau>
+
+<Cau so="21">
+
+**Đáp số: 0,44.** Gọi $A$ là biến cố cặp sinh đôi thật và $\overline{A}$ là biến cố cặp sinh đôi giả. Với cặp sinh đôi giả, xác suất khác giới tính là $0{,}5$. Vì tỉ lệ cặp sinh đôi khác giới là $36\%$ nên $0{,}5 \cdot P(\overline{A}) = 0{,}36 \Rightarrow P(\overline{A}) = 0{,}72$, suy ra $P(A) = 0{,}28$. Tỉ lệ cặp sinh đôi cùng giới tính là $34\% + 30\% = 64\% = 0{,}64$. Vì sinh đôi thật luôn cùng giới tính nên xác suất cần tìm là $\frac{0{,}28}{0{,}64} = \frac{7}{16} = 0{,}4375 \approx 0{,}44$.
+</Cau>
+
+<Cau so="22">
+
+**Đáp số: 0,61.** Gọi $A$ là biến cố chi tiết do máy thứ nhất sản xuất ($P(A) = 0{,}6$), $\overline{A}$ là do máy thứ hai ($P(\overline{A}) = 0{,}4$). Gọi $C$ là biến cố chi tiết đạt tiêu chuẩn với $P(C \mid A) = 0{,}9$ và $P(C \mid \overline{A}) = 0{,}85$. Theo công thức Bayes: $P(A \mid C) = \frac{0{,}6 \cdot 0{,}9}{0{,}6 \cdot 0{,}9 + 0{,}4 \cdot 0{,}85} = \frac{0{,}54}{0{,}88} = \frac{27}{44} \approx 0{,}61$.
+</Cau>
+
+<Cau so="23">
+
+**Đáp số: 0,75.** Gọi $R$ là biến cố lấy được bi đỏ ($P(R) = \frac{50}{80} = \frac{5}{8}$) và $\overline{R}$ là biến cố lấy được bi vàng ($P(\overline{R}) = \frac{30}{80} = \frac{3}{8}$). Gọi $D$ là biến cố bi được đánh số với $P(D \mid R) = 0{,}9$ và $P(D \mid \overline{R}) = 0{,}5$. Theo công thức xác suất toàn phần: $P(D) = \frac{5}{8} \cdot 0{,}9 + \frac{3}{8} \cdot 0{,}5 = \frac{6}{8} = 0{,}75$.
+</Cau>
+
+<Cau so="24">
+
+**Đáp số: 0,96.** Gọi $A$ là biến cố linh kiện của nhà máy I ($P(A) = 0{,}4$), $\overline{A}$ là của nhà máy II ($P(\overline{A}) = 0{,}6$). Gọi $T$ là biến cố linh kiện tốt. Ta có $P(T \mid A) = 0{,}97$ và $P(T \mid \overline{A}) = 0{,}96$. Theo công thức xác suất toàn phần: $P(T) = 0{,}4 \cdot 0{,}97 + 0{,}6 \cdot 0{,}96 = 0{,}964 \approx 0{,}96$.
+</Cau>
+
+<Cau so="25">
+
+**Đáp số: 24.** Gọi $A$ là biến cố người nhiễm virus ($P(A) = 0{,}01$), $\overline{A}$ là không nhiễm ($P(\overline{A}) = 0{,}99$). Gọi $D$ là biến cố xét nghiệm dương tính với $P(D \mid A) = 0{,}9$ và $P(D \mid \overline{A}) = 1 - 0{,}8 = 0{,}2$. Theo công thức Bayes: $P(A \mid D) = \frac{0{,}01 \cdot 0{,}9}{0{,}01 \cdot 0{,}9 + 0{,}99 \cdot 0{,}2} = \frac{0{,}009}{0{,}207} = \frac{1}{23}$. Suy ra $a = 1, b = 23$, nên $a + b = 24$.
+</Cau>
+
+<Cau so="26">
+
+**Đáp số: 0,22.** Gọi $A$ là biến cố người nghiện thuốc lá ($P(A) = 0{,}3$), $\overline{A}$ là không nghiện ($P(\overline{A}) = 0{,}7$). Gọi $K$ là biến cố không bị viêm họng. Ta có $P(K \mid A) = 1 - 0{,}6 = 0{,}4$ và $P(K \mid \overline{A}) = 1 - 0{,}4 = 0{,}6$. Theo công thức Bayes: $P(A \mid K) = \frac{0{,}3 \cdot 0{,}4}{0{,}3 \cdot 0{,}4 + 0{,}7 \cdot 0{,}6} = \frac{0{,}12}{0{,}54} = \frac{2}{9} \approx 0{,}22$.
+</Cau>
+
+<Cau so="27">
+
+**Đáp số: 0,53.** Gọi $A$ là biến cố chọn được nam ($P(A) = \frac{260}{500} = 0{,}52$), $\overline{A}$ là chọn được nữ ($P(\overline{A}) = \frac{240}{500} = 0{,}48$). Gọi $K$ là biến cố không bị bệnh tiểu đường với $P(K \mid A) = 0{,}6$ và $P(K \mid \overline{A}) = 0{,}45$. Theo công thức xác suất toàn phần: $P(K) = 0{,}52 \cdot 0{,}6 + 0{,}48 \cdot 0{,}45 = 0{,}528 \approx 0{,}53$.
+</Cau>
+
+<Cau so="28">
+
+**Đáp số: 0,4.** Lấy $4$ quả từ hộp thứ nhất ($3$ trắng, $2$ vàng) có hai trường hợp: $3$ trắng $1$ vàng (xác suất $\frac{C_3^3 C_2^1}{C_5^4} = \frac{2}{5}$, hộp hai có $5$ vàng trong $14$ quả) hoặc $2$ trắng $2$ vàng (xác suất $\frac{C_3^2 C_2^2}{C_5^4} = \frac{3}{5}$, hộp hai có $6$ vàng trong $14$ quả). Xác suất lấy được quả vàng ở hộp thứ hai là $\frac{2}{5} \cdot \frac{5}{14} + \frac{3}{5} \cdot \frac{6}{14} = \frac{28}{70} = 0{,}4$.
+</Cau>
+
+<Cau so="29">
+
+**Đáp số: 0,22.** Gọi $A$ là biến cố chọn được xạ thủ nữ ($P(A) = 0{,}2$), $\overline{A}$ là chọn được xạ thủ nam ($P(\overline{A}) = 0{,}8$). Gọi $T$ là biến cố bắn trúng với $P(T \mid A) = 0{,}9$ và $P(T \mid \overline{A}) = 0{,}8$. Theo công thức Bayes: $P(A \mid T) = \frac{0{,}2 \cdot 0{,}9}{0{,}2 \cdot 0{,}9 + 0{,}8 \cdot 0{,}8} = \frac{0{,}18}{0{,}82} = \frac{9}{41} \approx 0{,}22$.
+</Cau>
+
+<Cau so="30">
+
+**Đáp số: 0,99.** Gọi $A$ là biến cố bóng đạt tiêu chuẩn ($P(A) = 0{,}8$), $\overline{A}$ là bóng hỏng ($P(\overline{A}) = 0{,}2$). Gọi $C$ là biến cố bóng được công nhận qua kiểm tra. Ta có $P(C \mid A) = 0{,}9$ và $P(C \mid \overline{A}) = 1 - 0{,}95 = 0{,}05$. Tỉ lệ bóng đạt tiêu chuẩn sau khi qua khâu kiểm tra là $P(A \mid C) = \frac{0{,}8 \cdot 0{,}9}{0{,}8 \cdot 0{,}9 + 0{,}2 \cdot 0{,}05} = \frac{0{,}72}{0{,}73} = \frac{72}{73} \approx 0{,}99$.
+</Cau>
+
+<Cau so="31">
+
+**Đáp số: 20.** Gọi $H_1, H_2, H_3$ lần lượt là biến cố chuyển $2$ bi trắng, $1$ trắng $1$ đỏ, $2$ bi đỏ từ hộp I sang hộp II. Ta có $P(H_1) = \frac{C_5^2}{C_{12}^2} = \frac{10}{66}$, $P(H_2) = \frac{C_5^1 C_7^1}{C_{12}^2} = \frac{35}{66}$, $P(H_3) = \frac{C_7^2}{C_{12}^2} = \frac{21}{66}$. Gọi $T$ là biến cố lấy được bi trắng ở hộp II. Ta có $P(T \mid H_1) = \frac{12}{27}$, $P(T \mid H_2) = \frac{11}{27}$, $P(T \mid H_3) = \frac{10}{27}$. Theo công thức Bayes: $P(H_2 \mid T) = \frac{35 \cdot 11}{10 \cdot 12 + 35 \cdot 11 + 21 \cdot 10} = \frac{385}{715} = \frac{7}{13}$. Suy ra $a = 7, b = 13$, nên $a + b = 20$.
+</Cau>
+
+<Cau so="32">
+
+**Đáp số: 58.** Gọi $A$ là biến cố học sinh chọn khối D ($P(A) = 0{,}6$), $\overline{A}$ là không chọn khối D ($P(\overline{A}) = 0{,}4$). Gọi $D$ là biến cố đỗ đại học với $P(D \mid A) = 0{,}7$ và $P(D \mid \overline{A}) = 0{,}8$. Theo công thức Bayes: $P(A \mid D) = \frac{0{,}6 \cdot 0{,}7}{0{,}6 \cdot 0{,}7 + 0{,}4 \cdot 0{,}8} = \frac{0{,}42}{0{,}74} = \frac{21}{37}$. Suy ra $m = 21, n = 37$, nên $m + n = 58$.
+</Cau>
+
+<Cau so="33">
+
+**Đáp số: 0,55.** Gọi $X$ là biến cố An lấy được bi xanh ($P(X) = \frac{10}{15} = \frac{2}{3}$) và $\overline{X}$ là An lấy được bi đỏ ($P(\overline{X}) = \frac{1}{3}$). Gọi $B$ là biến cố tất cả các bi hai bạn chọn ra có đủ hai màu. Nếu $X$ xảy ra, Bình lấy $2$ bi từ $9$ xanh, $5$ đỏ và cần ít nhất $1$ đỏ nên $P(B \mid X) = 1 - \frac{C_9^2}{C_{14}^2} = \frac{55}{91}$. Nếu $\overline{X}$ xảy ra, Bình lấy $3$ bi từ $10$ xanh, $4$ đỏ và cần ít nhất $1$ xanh nên $P(B \mid \overline{X}) = 1 - \frac{C_4^3}{C_{14}^3} = \frac{90}{91}$. Theo công thức Bayes: $P(X \mid B) = \frac{\frac{2}{3} \cdot \frac{55}{91}}{\frac{2}{3} \cdot \frac{55}{91} + \frac{1}{3} \cdot \frac{90}{91}} = \frac{110}{200} = \frac{11}{20} = 0{,}55$.
+</Cau>
+
+<Cau so="34">
+
+**Đáp số: 0,25.** Gọi $A_1, A_2$ là biến cố sản phẩm thuộc phân xưởng I, II với $P(A_1) = 0{,}4$, $P(A_2) = 0{,}6$. Gọi $E$ là biến cố phế phẩm với $P(E \mid A_1) = 0{,}01$, $P(E \mid A_2) = 0{,}02$. Theo công thức Bayes: $P(A_1 \mid E) = \frac{0{,}4 \cdot 0{,}01}{0{,}4 \cdot 0{,}01 + 0{,}6 \cdot 0{,}02} = \frac{0{,}004}{0{,}016} = 0{,}25$.
+</Cau>
+
+<Cau so="35">
+
+**Đáp số: 14.** Gọi $H_1, H_2, H_3$ là biến cố chuyển $2$ trắng, $1$ trắng $1$ đỏ, $2$ đỏ từ hộp I sang hộp II với xác suất $\frac{10}{66}, \frac{35}{66}, \frac{21}{66}$. Gọi $T$ là biến cố bóng lấy ra từ hộp II màu trắng và $C$ là biến cố bóng đó được chuyển từ hộp I sang. Ta có $P(T) = \frac{10 \cdot 12 + 35 \cdot 11 + 21 \cdot 10}{66 \cdot 27} = \frac{715}{66 \cdot 27}$ và $P(C \cap T) = \frac{10}{66} \cdot \frac{2}{27} + \frac{35}{66} \cdot \frac{1}{27} + \frac{21}{66} \cdot 0 = \frac{55}{66 \cdot 27}$. Do đó $P(C \mid T) = \frac{55}{715} = \frac{1}{13}$. Suy ra $a = 1, b = 13$, nên $a + b = 14$.
+</Cau>
+
+<Cau so="36">
+
+**Đáp số: 0,8.** Theo đề bài, $P(X \mid \overline{Y}) = \frac{3}{5} \Rightarrow P(\overline{X} \mid \overline{Y}) = \frac{2}{5}$ và $P(Y \mid \overline{X}) = \frac{2}{3} \Rightarrow P(\overline{Y} \mid \overline{X}) = \frac{1}{3}$. Đặt $z = P(\overline{X} \cap \overline{Y})$, ta có $P(\overline{Y}) = \frac{5}{2}z$ và $P(\overline{X}) = 3z$. Mặt khác $P(\overline{X} \cup \overline{Y}) = 1 - P(X \cap Y) = 1 - 0{,}1 = 0{,}9$. Mà $P(\overline{X} \cup \overline{Y}) = P(\overline{X}) + P(\overline{Y}) - P(\overline{X} \cap \overline{Y}) = 3z + 2{,}5z - z = 4{,}5z$, suy ra $4{,}5z = 0{,}9 \Rightarrow z = 0{,}2$. Vậy xác suất có ít nhất một cổ phiếu giảm giá là $P(X \cup Y) = 1 - P(\overline{X} \cap \overline{Y}) = 1 - 0{,}2 = 0{,}8$.
+</Cau>
+
+<Cau so="37">
+
+**Đáp số: 0,64.** Gọi $X$ là biến cố lấy được bi xanh ($P(X) = \frac{30}{50} = 0{,}6$), $\overline{X}$ là bi đỏ ($P(\overline{X}) = 0{,}4$). Gọi $D$ là biến cố bi được đánh số với $P(D \mid X) = 0{,}7$ và $P(D \mid \overline{X}) = 0{,}6$. Theo công thức Bayes: $P(X \mid D) = \frac{0{,}6 \cdot 0{,}7}{0{,}6 \cdot 0{,}7 + 0{,}4 \cdot 0{,}6} = \frac{0{,}42}{0{,}66} = \frac{7}{11} \approx 0{,}64$.
+</Cau>
+
+<Cau so="38">
+
+**Đáp số: 0,96.** Gọi $A$ là biến cố thành viên nam ($P(A) = 0{,}72$), $\overline{A}$ là thành viên nữ ($P(\overline{A}) = 0{,}28$). Gọi $F$ là biến cố hoàn thành FM sub 4 với $P(F \mid A) = 0{,}32$ và $P(F \mid \overline{A}) = 0{,}03$. Theo công thức Bayes: $P(A \mid F) = \frac{0{,}72 \cdot 0{,}32}{0{,}72 \cdot 0{,}32 + 0{,}28 \cdot 0{,}03} = \frac{0{,}2304}{0{,}2388} = \frac{192}{199} \approx 0{,}96$.
+</Cau>
+
+<Cau so="39">
+
+**Đáp số: 0,92.** Gọi $A$ là biến cố học sinh thực sự nhiễm virus ($P(A) = \frac{80}{200} = 0{,}4$), $\overline{A}$ là không nhiễm ($P(\overline{A}) = 0{,}6$). Gọi $D$ là biến cố dương tính với $P(D \mid A) = 0{,}9$ và $P(D \mid \overline{A}) = 0{,}05$. Theo công thức Bayes: $P(A \mid D) = \frac{0{,}4 \cdot 0{,}9}{0{,}4 \cdot 0{,}9 + 0{,}6 \cdot 0{,}05} = \frac{0{,}36}{0{,}39} = \frac{12}{13} \approx 0{,}92$.
+</Cau>
+
+<Cau so="40">
+
+**Đáp số: 0,3.** Gọi $A$ là biến cố bé An đi theo mẹ ($P(A) = \frac{2}{5} = 0{,}4$), $B$ là biến cố bé được mua đồ chơi. Đặt $x = P(B \mid \overline{A})$. Ta có $P(B \mid A) = 0{,}7$ và $P(A \mid B) = \frac{0{,}4 \cdot 0{,}7}{0{,}4 \cdot 0{,}7 + 0{,}6 \cdot x} = \frac{14}{23}$. Suy ra $\frac{0{,}28}{0{,}28 + 0{,}6x} = \frac{14}{23} \Rightarrow 0{,}28 + 0{,}6x = 0{,}46 \Rightarrow 0{,}6x = 0{,}18 \Rightarrow x = 0{,}3$.
+</Cau>
+
+<Cau so="41">
+
+**Đáp số: 0,17.** Gọi $A_1, A_2$ là biến cố chọn được thùng loại I, loại II. Vì số thùng loại I gấp $1{,}5$ lần loại II nên $P(A_1) = 0{,}6$ và $P(A_2) = 0{,}4$. Gọi $B$ là biến cố lấy được đúng $2$ hộp sữa giả trong $10$ hộp. Ta có $P(B \mid A_1) = \frac{C_5^2 C_{43}^8}{C_{48}^{10}}$ và $P(B \mid A_2) = \frac{C_3^2 C_{45}^8}{C_{48}^{10}}$. Theo công thức xác suất toàn phần: $P(B) = 0{,}6 \cdot \frac{C_5^2 C_{43}^8}{C_{48}^{10}} + 0{,}4 \cdot \frac{C_3^2 C_{45}^8}{C_{48}^{10}} \approx 0{,}1726 \approx 0{,}17$.
+</Cau>
+
+<Cau so="42">
+
+**Đáp số: 0,55.** Gọi $A$ là biến cố nhân viên trình độ đại học ($P(A) = 0{,}65$), $\overline{A}$ là trình độ cao đẳng ($P(\overline{A}) = 0{,}35$). Gọi $T$ là biến cố bị tinh giản với $P(T \mid A) = 0{,}1$ và $P(T \mid \overline{A}) = 0{,}15$. Theo công thức Bayes: $P(A \mid T) = \frac{0{,}65 \cdot 0{,}1}{0{,}65 \cdot 0{,}1 + 0{,}35 \cdot 0{,}15} = \frac{0{,}065}{0{,}1175} = \frac{26}{47} \approx 0{,}55$.
+</Cau>
+
+<Cau so="43">
+
+**Đáp số: 0,6.** Gọi $A_1, A_2$ là biến cố linh kiện của nhà máy I, II với $P(A_1) = \frac{100}{250} = 0{,}4$ và $P(A_2) = \frac{150}{250} = 0{,}6$. Gọi $K$ là biến cố linh kiện không là phế phẩm với $P(K \mid A_1) = 0{,}98$ và $P(K \mid A_2) = 0{,}97$. Theo công thức Bayes: $P(A_2 \mid K) = \frac{0{,}6 \cdot 0{,}97}{0{,}4 \cdot 0{,}98 + 0{,}6 \cdot 0{,}97} = \frac{0{,}582}{0{,}974} = \frac{291}{487} \approx 0{,}5975$, làm tròn đến hàng phần trăm là $0{,}6$.
+</Cau>
+
+<Cau so="44">
+
+**Đáp số: 0,78.** Gọi $A$ là biến cố bò bị nhiễm bệnh ($P(A) = 0{,}25$), $\overline{A}$ là bò không nhiễm ($P(\overline{A}) = 0{,}75$). Gọi $D$ là biến cố dương tính với $P(D \mid A) = 0{,}84$ và $P(D \mid \overline{A}) = 0{,}08$. Theo công thức Bayes: $P(A \mid D) = \frac{0{,}25 \cdot 0{,}84}{0{,}25 \cdot 0{,}84 + 0{,}75 \cdot 0{,}08} = \frac{0{,}21}{0{,}27} = \frac{7}{9} \approx 0{,}78$.
+</Cau>
+
+<Cau so="45">
+
+**Đáp số: 0,6.** Gọi $V, B, D$ lần lượt là biến cố chọn hộp vàng, bạc, đồng (mỗi biến cố có xác suất $\frac{1}{3}$). Gọi $E$ là biến cố lấy được $2$ điện thoại iPhone. Ta có $P(E \mid V) = \frac{2}{5} \cdot \frac{1}{4} = \frac{2}{20}$, $P(E \mid B) = \frac{4}{5} \cdot \frac{3}{4} = \frac{12}{20}$, $P(E \mid D) = \frac{3}{5} \cdot \frac{2}{4} = \frac{6}{20}$. Theo công thức Bayes: $P(B \mid E) = \frac{12}{2 + 12 + 6} = \frac{12}{20} = 0{,}6$.
+</Cau>
+
+<Cau so="46">
+
+**Đáp số: 0,24.** Gọi $A$ là biến cố lần thứ nhất lấy được thẻ xanh ($P(A) = \frac{30}{50} = 0{,}6$) và $B$ là biến cố lần thứ hai lấy được thẻ trắng ($P(B \mid A) = \frac{20}{49}$). Xác suất cần tìm là $P(A \cap B) = \frac{30}{50} \cdot \frac{20}{49} = \frac{12}{49} \approx 0{,}24$.
+</Cau>
+
+<Cau so="47">
+
+**Đáp số: 0,46.** Gọi $C_1, C_2, C_3$ là biến cố chọn đồng xu thứ nhất, thứ hai, thứ ba (xác suất $\frac{1}{3}$ mỗi loại). Gọi $E$ là biến cố tung $2$ lần được $1$ sấp $1$ ngửa. Ta có $P(E \mid C_1) = 2 \cdot 0{,}5 \cdot 0{,}5 = 0{,}5$, $P(E \mid C_2) = 2 \cdot 0{,}7 \cdot 0{,}3 = 0{,}42$, $P(E \mid C_3) = 0$. Theo công thức Bayes: $P(C_2 \mid E) = \frac{0{,}42}{0{,}5 + 0{,}42 + 0} = \frac{21}{46} \approx 0{,}46$.
+</Cau>
+
+<Cau so="48">
+
+**Đáp số: 0,32.** Để An thắng chung cuộc (thắng trước $3$ séc), An có thể thắng với tỉ số $3-0$, $3-1$ hoặc $3-2$. Xác suất tương ứng là $0{,}4^3 + C_3^1 \cdot 0{,}4^3 \cdot 0{,}6 + C_4^2 \cdot 0{,}4^3 \cdot 0{,}6^2 = 0{,}064 + 0{,}1152 + 0{,}13824 = 0{,}31744 \approx 0{,}32$.
+</Cau>
+
+<Cau so="49">
+
+**Đáp số: 0,05.** Gọi $A$ là biến cố đi xe buýt ($P(A) = 0{,}5$), $\overline{A}$ là đi xe đạp ($P(\overline{A}) = 0{,}5$). Gọi $M$ là biến cố An bị muộn học với $P(M \mid A) = 0{,}06$ và $P(M \mid \overline{A}) = 0{,}04$. Theo công thức xác suất toàn phần: $P(M) = 0{,}5 \cdot 0{,}06 + 0{,}5 \cdot 0{,}04 = 0{,}05$.
+</Cau>
+
+<Cau so="50">
+
+**Đáp số: 0,7.** Vì số trẻ em nam gấp $1{,}5$ lần số trẻ em nữ nên $P(A) = 0{,}6$ (nam) và $P(\overline{A}) = 0{,}4$ (nữ). Gọi $H$ là biến cố bị hen phế quản với $P(H \mid A) = 0{,}08$ và $P(H \mid \overline{A}) = 0{,}05$. Theo công thức Bayes: $P(A \mid H) = \frac{0{,}6 \cdot 0{,}08}{0{,}6 \cdot 0{,}08 + 0{,}4 \cdot 0{,}05} = \frac{0{,}048}{0{,}068} = \frac{12}{17} \approx 0{,}7$.
+</Cau>
+
+<Cau so="51">
+
+**Đáp số: 10.** Gọi $L$ là biến cố sản phẩm bị lỗi ($P(L) = 0{,}02$), $\overline{L}$ là không lỗi ($P(\overline{L}) = 0{,}98$). Gọi $B$ là biến cố cả hai hệ thống đều báo lỗi. Do hai hệ thống độc lập nên $P(B \mid L) = 0{,}95 \cdot 0{,}9 = 0{,}855$ và $P(B \mid \overline{L}) = 0{,}01 \cdot 0{,}05 = 0{,}0005$. Theo công thức Bayes: $P(\overline{L} \mid B) = \frac{0{,}98 \cdot 0{,}0005}{0{,}02 \cdot 0{,}855 + 0{,}98 \cdot 0{,}0005} = \frac{49}{1759} \approx 0{,}028$. Suy ra $a = 2, b = 8$, nên $a + b = 10$.
+</Cau>
+
+<Cau so="52">
+
+**Đáp số: 98.** Gọi $A$ là biến cố người bị bệnh ($P(A) = 0{,}01$), $\overline{A}$ là không bị bệnh ($P(\overline{A}) = 0{,}99$). Gọi $D$ là biến cố dương tính với $P(D \mid A) = 0{,}98$ và $P(D \mid \overline{A}) = 0{,}02$. Theo công thức Bayes: $P(A \mid D) = \frac{0{,}01 \cdot 0{,}98}{0{,}01 \cdot 0{,}98 + 0{,}99 \cdot 0{,}02} = \frac{98}{98 + 198} = \frac{98}{296}$. Vậy $y = 98$.
+</Cau>
+
+<Cau so="53">
+
+**Đáp số: 0,24.** Tổng số sách là $4 + 5 + 5 = 14$ quyển, chia cho $7$ bạn, mỗi bạn $2$ quyển khác chủ đề. Gọi $x, y, z$ lần lượt là số bạn nhận bộ (Tổ hợp, Hình học), (Đa thức, Hình học), (Đa thức, Tổ hợp). Ta có $y + z = 4$, $x + z = 5$, $x + y = 5$, giải ra được $x = 3, y = 2, z = 2$. Xác suất để Khoa và Dương có phần thưởng giống nhau là $\frac{C_3^2 + C_2^2 + C_2^2}{C_7^2} = \frac{3 + 1 + 1}{21} = \frac{5}{21} \approx 0{,}24$.
+</Cau>
+
+<Cau so="54">
+
+**Đáp số: 0,3.** Gọi $A$ là biến cố người bị cúm ($P(A) = 0{,}25$), $\overline{A}$ là không bị cúm ($P(\overline{A}) = 0{,}75$). Gọi $D$ là biến cố dương tính với $P(D \mid A) = 0{,}96$ và $P(D \mid \overline{A}) = 0{,}08$. Theo công thức xác suất toàn phần: $P(D) = 0{,}25 \cdot 0{,}96 + 0{,}75 \cdot 0{,}08 = 0{,}24 + 0{,}06 = 0{,}3$.
+</Cau>
+
+<Cau so="55">
+
+**Đáp số: 0,45.** Gọi $A$ là biến cố $3$ bi lấy từ hộp thứ nhất cùng màu (tức $3$ bi xanh), khi đó $P(A) = \frac{C_5^3}{C_6^3} = \frac{10}{20} = 0{,}5$ và $P(\overline{A}) = 0{,}5$ ($2$ xanh $1$ đỏ). Gọi $B$ là biến cố $2$ bi lấy từ hộp thứ hai cùng màu. Nếu $A$ xảy ra, hộp hai có $3$ xanh, $4$ đỏ nên $P(B \mid A) = \frac{C_3^2 + C_4^2}{C_7^2} = \frac{9}{21}$. Nếu $\overline{A}$ xảy ra, hộp hai có $2$ xanh, $5$ đỏ nên $P(B \mid \overline{A}) = \frac{C_2^2 + C_5^2}{C_7^2} = \frac{11}{21}$. Theo công thức Bayes: $P(A \mid B) = \frac{9}{9 + 11} = \frac{9}{20} = 0{,}45$.
+</Cau>
+
+<Cau so="56">
+
+**Đáp số: 0,63.** Gọi $x$ là tỉ lệ học sinh nam của lớp 12A1. Vì tất cả nữ đều diễn văn nghệ và $80\%$ nam thi thể thao nên $0{,}8x = 0{,}6 \Rightarrow x = 0{,}75$. Suy ra tỉ lệ nữ là $1 - 0{,}75 = 0{,}25$. Biết học sinh chọn ra tham gia văn nghệ (tỉ lệ $0{,}4$), xác suất học sinh đó là nữ là $\frac{0{,}25}{0{,}4} = \frac{5}{8} = 0{,}625 \approx 0{,}63$.
+</Cau>
+
+<Cau so="57">
+
+**Đáp số: 0,3.** Số cách xếp $6$ viên bi đôi một khác nhau là $6! = 720$. Số cách xếp $2$ bi xanh đứng cạnh nhau là $2! \cdot 5! = 240$, suy ra số cách xếp $2$ bi xanh không đứng cạnh nhau là $720 - 240 = 480$. Số cách xếp $2$ bi vàng đứng cạnh nhau là $240$, trong đó số cách xếp cả $2$ bi xanh đứng cạnh nhau và $2$ bi vàng đứng cạnh nhau là $2! \cdot 2! \cdot 4! = 96$. Vậy số cách xếp $2$ bi vàng đứng cạnh nhau và $2$ bi xanh không đứng cạnh nhau là $240 - 96 = 144$. Xác suất cần tìm là $\frac{144}{480} = 0{,}3$.
+</Cau>
+
+<Cau so="58">
+
+**Đáp số: 0,67.** Gọi $A$ là biến cố mắc bệnh $X$ ($P(A) = 0{,}02$), $\overline{A}$ là không mắc bệnh ($P(\overline{A}) = 0{,}98$). Gọi $D$ là biến cố dương tính với $P(D \mid A) = 0{,}99$ và $P(D \mid \overline{A}) = 0{,}01$. Theo công thức Bayes: $P(A \mid D) = \frac{0{,}02 \cdot 0{,}99}{0{,}02 \cdot 0{,}99 + 0{,}98 \cdot 0{,}01} = \frac{99}{148} \approx 0{,}67$.
+</Cau>
+
+<Cau so="59">
+
+**Đáp số: 49.** Tương tự Câu 52, $P(A \mid D) = \frac{0{,}01 \cdot 0{,}98}{0{,}01 \cdot 0{,}98 + 0{,}99 \cdot 0{,}02} = \frac{98}{296} = \frac{49}{148}$. Vậy $y = 49$.
+</Cau>
+
+<Cau so="60">
+
+**Đáp số: 0,92.** Gọi $A$ là biến cố học sinh nhiễm virus ($P(A) = \frac{80}{200} = 0{,}4$), $\overline{A}$ là không nhiễm ($P(\overline{A}) = 0{,}6$). Gọi $D$ là biến cố dương tính với $P(D \mid A) = 0{,}9$ và $P(D \mid \overline{A}) = 0{,}05$. Theo công thức Bayes: $P(A \mid D) = \frac{0{,}4 \cdot 0{,}9}{0{,}4 \cdot 0{,}9 + 0{,}6 \cdot 0{,}05} = \frac{12}{13} \approx 0{,}92$.
+</Cau>
+
+<Cau so="61">
+
+**Đáp số: 10.** Gọi $L$ là biến cố sản phẩm bị lỗi ($P(L) = 0{,}02$), $\overline{L}$ là không lỗi ($P(\overline{L}) = 0{,}98$). Gọi $B$ là biến cố cả hai hệ thống báo lỗi. Ta có $P(B \mid L) = 0{,}95 \cdot 0{,}9 = 0{,}855$ và $P(B \mid \overline{L}) = 0{,}01 \cdot 0{,}05 = 0{,}0005$. Theo công thức Bayes: $P(\overline{L} \mid B) = \frac{0{,}98 \cdot 0{,}0005}{0{,}02 \cdot 0{,}855 + 0{,}98 \cdot 0{,}0005} = \frac{49}{1759} \approx 0{,}028$. Suy ra $a = 2, b = 8$, nên $a + b = 10$.
+</Cau>
+
+<Cau so="62">
+
+**Đáp số: 0,45.** Gọi $A$ là biến cố $3$ bi lấy từ hộp thứ nhất cùng màu ($P(A) = \frac{C_5^3}{C_6^3} = 0{,}5$), $\overline{A}$ là $2$ xanh $1$ đỏ ($P(\overline{A}) = 0{,}5$). Gọi $B$ là biến cố $2$ bi lấy từ hộp thứ hai cùng màu. Ta có $P(B \mid A) = \frac{C_3^2 + C_4^2}{C_7^2} = \frac{9}{21}$ và $P(B \mid \overline{A}) = \frac{C_2^2 + C_5^2}{C_7^2} = \frac{11}{21}$. Theo công thức Bayes: $P(A \mid B) = \frac{9}{9 + 11} = 0{,}45$.
+</Cau>
+
+<Cau so="63">
+
+**Đáp số: 0,89.** Gọi $A$ là biến cố An lấy được ít nhất $1$ bi đỏ. Ta có $P(\overline{A}) = \frac{C_5^2}{C_{15}^2} = \frac{2}{21}$, nên $P(A) = \frac{19}{21}$ (gồm $2$ đỏ với xác suất $\frac{C_{10}^2}{C_{15}^2} = \frac{3}{7}$ và $1$ đỏ $1$ xanh với xác suất $\frac{10}{21}$). Gọi $B$ là biến cố tất cả các bi hai bạn lấy ra có đủ hai màu. Nếu An lấy $2$ đỏ, Bình cần lấy ít nhất $1$ xanh (xác suất $1 - \frac{C_{10}^2}{C_{15}^2} = \frac{4}{7}$); nếu An lấy $1$ đỏ $1$ xanh thì $B$ chắc chắn xảy ra (xác suất $1$); nếu An lấy $2$ xanh ($\overline{A}$), Bình lấy $3$ bi cần ít nhất $1$ đỏ (xác suất $1 - \frac{C_5^3}{C_{15}^3} = \frac{89}{91}$). Do đó $P(A \cap B) = \frac{3}{7} \cdot \frac{4}{7} + \frac{10}{21} = \frac{106}{147}$ và $P(\overline{A} \cap B) = \frac{2}{21} \cdot \frac{89}{91} = \frac{178}{1911}$. Theo công thức Bayes: $P(A \mid B) = \frac{689}{778} \approx 0{,}89$.
+</Cau>
+
+<Cau so="64">
+
+**Đáp số: 0,63.** Gọi $x$ là tỉ lệ học sinh nam của lớp 12A1. Ta có $0{,}8x = 0{,}6 \Rightarrow x = 0{,}75$, nên tỉ lệ nữ là $0{,}25$. Biết học sinh chọn ra tham gia văn nghệ (tỉ lệ $0{,}4$), xác suất học sinh đó là nữ là $\frac{0{,}25}{0{,}4} = 0{,}625 \approx 0{,}63$.
+</Cau>
+
+<Cau so="65">
+
+**Đáp số: 0,39.** Khi chọn ngẫu nhiên $1$ nam và $1$ nữ, gọi $A$ là biến cố sinh viên nam là quốc tế ($P(A) = 0{,}15$), $B$ là biến cố sinh viên nữ là quốc tế ($P(B) = 0{,}1$). Biến cố trong hai người có $1$ bản địa và $1$ quốc tế xảy ra với xác suất $0{,}15 \cdot 0{,}9 + 0{,}85 \cdot 0{,}1 = 0{,}22$. Xác suất để sinh viên quốc tế là nữ là $\frac{0{,}85 \cdot 0{,}1}{0{,}22} = \frac{17}{44} \approx 0{,}39$.
+</Cau>
+
+<Cau so="66">
+
+**Đáp số: 0,67.** Gọi $A$ là biến cố mắc bệnh $X$ ($P(A) = 0{,}02$), $\overline{A}$ là không mắc bệnh ($P(\overline{A}) = 0{,}98$). Gọi $D$ là biến cố dương tính với $P(D \mid A) = 0{,}99$ và $P(D \mid \overline{A}) = 0{,}01$. Theo công thức Bayes: $P(A \mid D) = \frac{0{,}02 \cdot 0{,}99}{0{,}02 \cdot 0{,}99 + 0{,}98 \cdot 0{,}01} = \frac{99}{148} \approx 0{,}67$.
+</Cau>
+
+<Cau so="67">
+
+**Đáp số: 0,87.** Gọi $A$ là biến cố học sinh thường xuyên dùng điện thoại ($P(A) = 0{,}69$), $\overline{A}$ là nhóm còn lại ($P(\overline{A}) = 0{,}31$). Gọi $S$ là biến cố học tập sa sút. Đặt $P(S \mid \overline{A}) = p$, suy ra $P(S \mid A) = 3p$. Theo công thức Bayes: $P(A \mid S) = \frac{0{,}69 \cdot 3p}{0{,}69 \cdot 3p + 0{,}31 \cdot p} = \frac{207}{238} \approx 0{,}87$.
+</Cau>
+
+<Cau so="68">
+
+**Đáp số: 0,45.** Gọi $A$ là biến cố linh kiện của nhà máy I ($P(A) = \frac{100}{250} = 0{,}4$), $\overline{A}$ là của nhà máy II ($P(\overline{A}) = 0{,}6$). Gọi $E$ là biến cố phế phẩm với $P(E \mid A) = 0{,}05$ và $P(E \mid \overline{A}) = 0{,}04$. Theo công thức Bayes: $P(A \mid E) = \frac{0{,}4 \cdot 0{,}05}{0{,}4 \cdot 0{,}05 + 0{,}6 \cdot 0{,}04} = \frac{5}{11} \approx 0{,}45$.
+</Cau>
+
+<Cau so="69">
+
+**Đáp số: 0,68.** Gọi $x$ là tỉ lệ học sinh nam của lớp 12A. Vì các bạn nữ đều tham gia văn nghệ và $80\%$ nam tham gia thể thao nên $0{,}8x = 0{,}56 \Rightarrow x = 0{,}7$, suy ra tỉ lệ nữ là $1 - 0{,}7 = 0{,}3$. Biết học sinh chọn ra tham gia văn nghệ (tỉ lệ $0{,}44$), xác suất học sinh đó là nữ là $\frac{0{,}3}{0{,}44} = \frac{15}{22} \approx 0{,}68$.
+</Cau>
+
+<Cau so="70">
+
+**Đáp số: 0,8.** Lô thứ nhất còn $12$ sản phẩm với kì vọng số sản phẩm loại I là $10 \cdot \frac{12}{13} = \frac{120}{13}$. Lô thứ hai còn $10$ sản phẩm với kì vọng số sản phẩm loại I là $9 \cdot \frac{10}{11} = \frac{90}{11}$. Dồn vào lô thứ ba có $22$ sản phẩm, xác suất lấy được sản phẩm loại I là $\frac{1}{22}\left(\frac{120}{13} + \frac{90}{11}\right) = \frac{1245}{1573} \approx 0{,}7915$, làm tròn đến hàng phần chục là $0{,}8$.
+</Cau>
+
+<Cau so="71">
+
+**Đáp số: 0,55.** Tổng số xạ thủ là $10$. Chọn ngẫu nhiên $2$ xạ thủ có $3$ trường hợp: $2$ loại I (xác suất $\frac{C_2^2}{C_{10}^2} = \frac{1}{45}$), $1$ loại I và $1$ loại II (xác suất $\frac{C_2^1 C_8^1}{C_{10}^2} = \frac{16}{45}$), $2$ loại II (xác suất $\frac{C_8^2}{C_{10}^2} = \frac{28}{45}$). Xác suất cả hai viên đều trúng đích là $\frac{1}{45} \cdot 0{,}9^2 + \frac{16}{45} \cdot 0{,}9 \cdot 0{,}7 + \frac{28}{45} \cdot 0{,}7^2 = \frac{2461}{4500} \approx 0{,}55$.
+</Cau>
+
+<Cau so="72">
+
+**Đáp số: 0,29.** Lấy $2$ bi từ hộp thứ nhất ($4$ xanh, $1$ đỏ) có $2$ trường hợp: $2$ xanh (xác suất $\frac{C_4^2}{C_5^2} = 0{,}6$, hộp hai có $5$ xanh, $6$ đỏ) hoặc $1$ xanh $1$ đỏ (xác suất $0{,}4$, hộp hai có $4$ xanh, $7$ đỏ). Gọi $B$ là biến cố lấy $2$ bi xanh từ hộp hai. Ta có $P(B \mid 2\text{X}) = \frac{C_5^2}{C_{11}^2} = \frac{10}{55}$ và $P(B \mid 1\text{X}1\text{D}) = \frac{C_4^2}{C_{11}^2} = \frac{6}{55}$. Theo công thức Bayes, xác suất $2$ bi chuyển sang khác màu là $\frac{0{,}4 \cdot 6}{0{,}6 \cdot 10 + 0{,}4 \cdot 6} = \frac{24}{84} = \frac{2}{7} \approx 0{,}29$.
+</Cau>
+
+<Cau so="73">
+
+**Đáp số: 0,55.** Gọi $A$ là biến cố chọn được nam ($P(A) = \frac{22}{45}$), $\overline{A}$ là chọn được nữ ($P(\overline{A}) = \frac{23}{45}$). Gọi $T$ là biến cố tham gia câu lạc bộ Toán học với $P(T \mid A) = 0{,}13$ và $P(T \mid \overline{A}) = 0{,}1$. Theo công thức Bayes: $P(A \mid T) = \frac{22 \cdot 0{,}13}{22 \cdot 0{,}13 + 23 \cdot 0{,}1} = \frac{143}{258} \approx 0{,}55$.
+</Cau>
+
+<Cau so="74">
+
+**Đáp số: 0,47.** Gọi $M$ là biến cố linh kiện do chi nhánh $M$ sản xuất ($P(M) = 0{,}6$), $N$ là do chi nhánh $N$ ($P(N) = 0{,}4$). Gọi $L$ là biến cố linh kiện bị lỗi với $P(L \mid M) = 0{,}03$ và $P(L \mid N) = 0{,}04$. Theo công thức Bayes: $P(N \mid L) = \frac{0{,}4 \cdot 0{,}04}{0{,}6 \cdot 0{,}03 + 0{,}4 \cdot 0{,}04} = \frac{8}{17} \approx 0{,}47$.
+</Cau>
+
+<Cau so="75">
+
+**Đáp số: 0,47.** Gọi $A$ là biến cố học sinh nam ($P(A) = 0{,}52$), $\overline{A}$ là học sinh nữ ($P(\overline{A}) = 0{,}48$). Gọi $T$ là biến cố tham gia tư vấn tuyển sinh với $P(T \mid A) = 0{,}15$ và $P(T \mid \overline{A}) = 0{,}18$. Theo công thức Bayes: $P(A \mid T) = \frac{0{,}52 \cdot 0{,}15}{0{,}52 \cdot 0{,}15 + 0{,}48 \cdot 0{,}18} = \frac{65}{137} \approx 0{,}47$.
+</Cau>
+
+<Cau so="76">
+
+**Đáp số: 0,6.** Cả $4$ chú lùn luôn nói thật và $3$ chú còn lại đều tự nhận mình luôn nói thật, nên $P(B \mid A) = 1$ và $P(B \mid \overline{A}) = 1$. Do đó $P(A \mid B) = P(A) = \frac{4}{7} \approx 0{,}5714$, làm tròn đến hàng phần chục là $0{,}6$.
+</Cau>
+
+<Cau so="77">
+
+**Đáp số: 0,24.** Gọi $H$ là biến cố nhân viên chuyển từ $A$ sang $B$ thuộc bộ phận hành chính ($P(H) = \frac{15}{45} = \frac{1}{3}$), $\overline{H}$ là thuộc bộ phận kỹ thuật ($P(\overline{H}) = \frac{2}{3}$). Gọi $E$ là biến cố $2$ nhân viên chọn từ $B$ đều thuộc bộ phận hành chính. Nếu $H$ xảy ra, $B$ có $21$ hành chính trong $41$ người nên $P(E \mid H) = \frac{C_{21}^2}{C_{41}^2}$. Nếu $\overline{H}$ xảy ra, $B$ có $20$ hành chính trong $41$ người nên $P(E \mid \overline{H}) = \frac{C_{20}^2}{C_{41}^2}$. Vậy $P(E) = \frac{1}{3} \cdot \frac{210}{820} + \frac{2}{3} \cdot \frac{190}{820} = \frac{59}{246} \approx 0{,}24$.
+</Cau>
+
+<Cau so="78">
+
+**Đáp số: 0,76.** Xác suất chọn cây ở vườn $1$ là $P(V_1) = 0{,}2 \cdot 1 + 0{,}8 \cdot 0{,}7 = 0{,}76$, ở vườn $2$ là $P(V_2) = 0{,}8 \cdot 0{,}3 = 0{,}24$. Gọi $S$ là biến cố cây còn sống với $P(S \mid V_1) = 0{,}94$ và $P(S \mid V_2) = 0{,}92$. Theo công thức Bayes: $P(V_1 \mid S) = \frac{0{,}76 \cdot 0{,}94}{0{,}76 \cdot 0{,}94 + 0{,}24 \cdot 0{,}92} = \frac{893}{1169} \approx 0{,}76$.
+</Cau>
+
+<Cau so="79">
+
+**Đáp số: 0,59.** Gọi $A$ là biến cố người nghiện thuốc lá ($P(A) = 0{,}4$), $\overline{A}$ là không nghiện ($P(\overline{A}) = 0{,}6$). Gọi $V$ là biến cố bị viêm họng với $P(V \mid A) = 0{,}65$ và $P(V \mid \overline{A}) = 0{,}3$. Theo công thức Bayes: $P(A \mid V) = \frac{0{,}4 \cdot 0{,}65}{0{,}4 \cdot 0{,}65 + 0{,}6 \cdot 0{,}3} = \frac{13}{22} \approx 0{,}59$.
+</Cau>
+
+<Cau so="80">
+
+**Đáp số: 9.** Gọi $A$ là biến cố điều trị trong $6$ giờ đầu ($P(A) = 0{,}4$), $\overline{A}$ là điều trị sau $6$ giờ ($P(\overline{A}) = 0{,}6$), và $H$ là biến cố hồi phục ($P(H) = 0{,}35$). Ta có $P(H \cap A) = 0{,}3 \Rightarrow P(H \mid A) = \frac{0{,}3}{0{,}4} = 0{,}75$. Lại có $P(H \cap \overline{A}) = 0{,}35 - 0{,}3 = 0{,}05 \Rightarrow P(H \mid \overline{A}) = \frac{0{,}05}{0{,}6} = \frac{1}{12}$. Tỉ số là $\frac{0{,}75}{1/12} = 9$.
+</Cau>
+
+<Cau so="81">
+
+**Đáp số: 0,49.** Gọi $A$ là biến cố học sinh nam ($P(A) = 0{,}55$), $\overline{A}$ là học sinh nữ ($P(\overline{A}) = 0{,}45$). Gọi $T$ là biến cố tham gia câu lạc bộ Tiếng Anh với $P(T \mid A) = 0{,}08$ và $P(T \mid \overline{A}) = 0{,}1$. Theo công thức Bayes: $P(A \mid T) = \frac{0{,}55 \cdot 0{,}08}{0{,}55 \cdot 0{,}08 + 0{,}45 \cdot 0{,}1} = \frac{44}{89} \approx 0{,}49$.
+</Cau>
+
+<Cau so="82">
+
+**Đáp số: 0,69.** Gọi $A$ là biến cố chọn được nam ($P(A) = 0{,}6$), $\overline{A}$ là chọn được nữ ($P(\overline{A}) = 0{,}4$). Gọi $C$ là biến cố bị cao huyết áp. Đặt $P(C \mid \overline{A}) = p$, suy ra $P(C \mid A) = 1{,}5p$. Theo công thức Bayes: $P(A \mid C) = \frac{0{,}6 \cdot 1{,}5p}{0{,}6 \cdot 1{,}5p + 0{,}4 \cdot p} = \frac{9}{13} \approx 0{,}69$.
+</Cau>
+
+<Cau so="83">
+
+**Đáp số: 0,32.** Gọi số học sinh lớp chuyên Lý là $10k$, khi đó chuyên Hóa là $10k$, chuyên Toán là $15k$, chuyên Tin là $8k$ (tổng $43k$). Gọi $T$ là biến cố học sinh trúng tuyển. Xác suất để học sinh trúng tuyển không thuộc lớp chuyên Toán hoặc Lý (tức thuộc chuyên Tin hoặc Hóa) là $\frac{8k \cdot 0{,}35 + 10k \cdot 0{,}45}{15k \cdot 0{,}65 + 10k \cdot 0{,}55 + 10k \cdot 0{,}45 + 8k \cdot 0{,}35} = \frac{7{,}3}{22{,}55} = \frac{146}{451} \approx 0{,}32$.
+</Cau>
+
+<Cau so="84">
+
+**Đáp số: 40.** Gọi $A$ là biến cố người mắc bệnh tim mạch ($P(A) = 0{,}25$), $\overline{A}$ là không mắc ($P(\overline{A}) = 0{,}75$). Gọi $H$ là biến cố người hút thuốc. Đặt $P(H \mid \overline{A}) = p > 0$, suy ra $P(H \mid A) = 2p$. Theo công thức Bayes: $P(A \mid H) = \frac{0{,}25 \cdot 2p}{0{,}25 \cdot 2p + 0{,}75 \cdot p} = \frac{0{,}5}{1{,}25} = 0{,}4 = 40\%$.
+</Cau>
+
+<Cau so="85">
+
+**Đáp số: 0,43.** Xí nghiệp I có $4000$ sản phẩm ($240$ phế phẩm, $3760$ đạt chuẩn), xí nghiệp II có $6000$ sản phẩm ($240$ phế phẩm, $5760$ đạt chuẩn). Toàn công ty có $480$ phế phẩm ($4{,}8\%$) và $9520$ đạt chuẩn ($95{,}2\%$). Gọi $p$ là xác suất hệ thống báo nhầm phế phẩm trên một sản phẩm đạt chuẩn. Vì hệ thống dự đoán đúng $92\%$ nên $0{,}048 \cdot 0{,}95 + 0{,}952 \cdot (1 - p) = 0{,}92 \Rightarrow p = \frac{97}{1190}$. Số sản phẩm bị báo phế phẩm của xí nghiệp I là $240 \cdot 0{,}95 + 3760p$, của xí nghiệp II là $240 \cdot 0{,}95 + 5760p$. Xác suất cần tìm là $\frac{228 + 3760p}{456 + 9520p} = \frac{15901}{36652} \approx 0{,}43$.
+</Cau>
+
+<Cau so="86">
+
+**Đáp số: 17.** Gọi $x$ là số quả cầu vàng ở hộp I ($x > 0$), tổng số quả ở hộp I là $n = 7 + x$. Xác suất lấy được quả vàng ở hộp II là $\frac{7}{n} \cdot \frac{5}{14} + \frac{x}{n} \cdot \frac{6}{14} = \frac{35 + 6x}{14(7+x)} = \frac{35 + 6(n-7)}{14n} = \frac{6n - 7}{14n}$. Theo đề bài, $\frac{6n - 7}{14n} = \frac{95}{238} \Rightarrow 238(6n - 7) = 1330n \Rightarrow 98n = 1666 \Rightarrow n = 17$.
+</Cau>
+
+<Cau so="87">
+
+**Đáp số: 0,47.** Gọi $A$ là biến cố khách hàng thanh toán ở quầy $1$ ($P(A) = 0{,}6$), $\overline{A}$ là ở quầy $2$ ($P(\overline{A}) = 0{,}4$). Gọi $T$ là biến cố có thẻ thành viên với $P(T \mid A) = 0{,}3$ và $P(T \mid \overline{A}) = 0{,}5$. Theo công thức Bayes: $P(A \mid T) = \frac{0{,}6 \cdot 0{,}3}{0{,}6 \cdot 0{,}3 + 0{,}4 \cdot 0{,}5} = \frac{0{,}18}{0{,}38} = \frac{9}{19} \approx 0{,}47$.
+</Cau>
+
+<Cau so="88">
+
+**Đáp số: 0,46.** Gọi $D$ là biến cố Chiến lấy được bi đỏ ($P(D) = \frac{6}{18} = \frac{1}{3}$), $\overline{D}$ là Chiến lấy được bi xanh ($P(\overline{D}) = \frac{2}{3}$). Gọi $B$ là biến cố trong các bi Thắng lấy ra có ít nhất $1$ bi khác màu với bi của Chiến. Nếu $D$ xảy ra, Thắng lấy $4$ bi từ $12$ xanh, $5$ đỏ nên $P(B \mid D) = 1 - \frac{C_5^4}{C_{17}^4} = \frac{475}{476}$. Nếu $\overline{D}$ xảy ra, Thắng lấy $2$ bi từ $11$ xanh, $6$ đỏ nên $P(B \mid \overline{D}) = 1 - \frac{C_{11}^2}{C_{17}^2} = \frac{81}{136}$. Theo công thức Bayes: $P(D \mid B) = \frac{\frac{1}{3} \cdot \frac{475}{476}}{\frac{1}{3} \cdot \frac{475}{476} + \frac{2}{3} \cdot \frac{81}{136}} = \frac{475}{1042} \approx 0{,}46$.
+</Cau>
+
+
+<DapAnNhanh title="Đáp án nhanh – Phần E">
+
+| Câu | Đáp án | Câu | Đáp án | Câu | Đáp án | Câu | Đáp án | Câu | Đáp án |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | **0,12** | 2 | **0,56** | 3 | **0,3** | 4 | **136** | 5 | **0,58** |
+| 6 | **0,3** | 7 | **2** | 8 | **0,36** | 9 | **85,6** | 10 | **-8** |
+| 11 | **0,48** | 12 | **0,77** | 13 | **0,75** | 14 | **20** | 15 | **0,45** |
+| 16 | **0,82** | 17 | **0,64** | 18 | **0,61** | 19 | **0,02** | 20 | **0,7** |
+| 21 | **0,44** | 22 | **0,61** | 23 | **0,75** | 24 | **0,96** | 25 | **24** |
+| 26 | **0,22** | 27 | **0,53** | 28 | **0,4** | 29 | **0,22** | 30 | **0,99** |
+| 31 | **20** | 32 | **58** | 33 | **0,55** | 34 | **0,25** | 35 | **14** |
+| 36 | **0,8** | 37 | **0,64** | 38 | **0,96** | 39 | **0,92** | 40 | **0,3** |
+| 41 | **0,17** | 42 | **0,55** | 43 | **0,6** | 44 | **0,78** | 45 | **0,6** |
+| 46 | **0,24** | 47 | **0,46** | 48 | **0,32** | 49 | **0,05** | 50 | **0,7** |
+| 51 | **10** | 52 | **98** | 53 | **0,24** | 54 | **0,3** | 55 | **0,45** |
+| 56 | **0,63** | 57 | **0,3** | 58 | **0,67** | 59 | **49** | 60 | **0,92** |
+| 61 | **10** | 62 | **0,45** | 63 | **0,89** | 64 | **0,63** | 65 | **0,39** |
+| 66 | **0,67** | 67 | **0,87** | 68 | **0,45** | 69 | **0,68** | 70 | **0,8** |
+| 71 | **0,55** | 72 | **0,29** | 73 | **0,55** | 74 | **0,47** | 75 | **0,47** |
+| 76 | **0,6** | 77 | **0,24** | 78 | **0,76** | 79 | **0,59** | 80 | **9** |
+| 81 | **0,49** | 82 | **0,69** | 83 | **0,32** | 84 | **40** | 85 | **0,43** |
+| 86 | **17** | 87 | **0,47** | 88 | **0,46** |  |  |  |  |
+
+</DapAnNhanh>
+
+## F. Bài tập nâng cao
+
+<DeBai trang="57" />
+
+<Cau so="1">
+
+Ta có $P(A \mid B) = \frac{P(A \cap B)}{P(B)}$ và $P(B \mid A) = \frac{P(A \cap B)}{P(A)}$. Vì $P(A \cap B) \neq 0$ và $P(A \mid B) = k \cdot P(B \mid A)$ nên $\frac{P(A \cap B)}{P(B)} = k \cdot \frac{P(A \cap B)}{P(A)}$, suy ra $\frac{P(A)}{P(B)} = k$.
+</Cau>
+
+<Cau so="2">
+
+Gọi $A$ là biến cố học sinh được chọn là nữ ($P(A) = 0{,}435$), $\overline{A}$ là biến cố học sinh được chọn là nam ($P(\overline{A}) = 1 - 0{,}435 = 0{,}565$). Gọi $G$ là biến cố học sinh biết chơi guitar. Theo đề bài, $P(G \mid A) = 0{,}651$ và $P(G \mid \overline{A}) = 0{,}534$.<br/>Xác suất chọn được bạn biết chơi guitar là:<br/>$P(G) = P(A)P(G \mid A) + P(\overline{A})P(G \mid \overline{A}) = 0{,}435 \cdot 0{,}651 + 0{,}565 \cdot 0{,}534 = 0{,}283185 + 0{,}301710 = 0{,}584895$.<br/>Vậy xác suất chọn được bạn không biết chơi guitar là $P(\overline{G}) = 1 - 0{,}584895 = 0{,}415105$.
+</Cau>
+
+<Cau so="3">
+
+Gọi $X, Y$ lần lượt là biến cố sản phẩm do phân xưởng $X, Y$ sản xuất ($P(X) = 0{,}47$, $P(Y) = 0{,}53$) và $L$ là biến cố sản phẩm bị lỗi ($P(L \mid X) = 0{,}008$, $P(L \mid Y) = 0{,}005$).<br/>a) Theo công thức xác suất toàn phần, xác suất để sản phẩm bị lỗi là:<br/>$P(L) = 0{,}47 \cdot 0{,}008 + 0{,}53 \cdot 0{,}005 = 0{,}00376 + 0{,}00265 = 0{,}00641$.<br/>b) Theo công thức Bayes:<br/>$P(X \mid L) = \frac{0{,}00376}{0{,}00641} = \frac{376}{641} \approx 0{,}5866$;<br/>$P(Y \mid L) = \frac{0{,}00265}{0{,}00641} = \frac{265}{641} \approx 0{,}4134$.<br/>Vậy xác suất sản phẩm lỗi do phân xưởng $X$ sản xuất cao hơn.
+</Cau>
+
+<Cau so="4">
+
+Gọi $B$ là biến cố người đến khám có bệnh ($P(B) = 0{,}83$), $\overline{B}$ là người không có bệnh ($P(\overline{B}) = 0{,}17$). Gọi $D$ là biến cố chẩn đoán đúng ($P(D \mid B) = 0{,}9$, $P(D \mid \overline{B}) = 0{,}8$).<br/>a) Xác suất chẩn đoán đúng của phòng khám là:<br/>$P(D) = 0{,}83 \cdot 0{,}9 + 0{,}17 \cdot 0{,}8 = 0{,}747 + 0{,}136 = 0{,}883$.<br/>b) Biết có một trường hợp chẩn đoán đúng, xác suất người đó có bệnh là:<br/>$P(B \mid D) = \frac{0{,}747}{0{,}883} = \frac{747}{883} \approx 0{,}8460$.
+</Cau>
+
+<Cau so="5">
+
+Gọi $A$ là biến cố cặp sinh đôi cùng trứng và $\overline{A}$ là cặp sinh đôi khác trứng.<br/>a) Với cặp sinh đôi khác trứng, xác suất hai đứa trẻ khác giới tính là $0{,}5 \cdot 0{,}5 + 0{,}5 \cdot 0{,}5 = 0{,}5$. Vì cặp sinh đôi cùng trứng luôn cùng giới tính nên tỉ lệ cặp sinh đôi khác giới trong tổng số cặp sinh đôi là $0{,}5 \cdot P(\overline{A}) = 0{,}36 \Rightarrow P(\overline{A}) = 0{,}72$. Vậy tỉ lệ cặp sinh đôi cùng trứng là $P(A) = 1 - 0{,}72 = 0{,}28$ (tức $28\%$).<br/>b) Gọi $C$ là biến cố cặp sinh đôi cùng giới tính. Ta có $P(C) = 0{,}34 + 0{,}30 = 0{,}64$ và $P(C \mid A) = 1$. Theo công thức Bayes, $P(A \mid C) = \frac{P(A) \cdot 1}{P(C)} = \frac{0{,}28}{0{,}64} = \frac{7}{16} = 0{,}4375$.
+</Cau>
+
+<Cau so="6">
+
+Gọi $A_1, A_2$ lần lượt là biến cố viên bi bỏ đi ở hộp I màu vàng ($P(A_1) = 0{,}9$) và màu trắng ($P(A_2) = 0{,}1$). Gọi $B_1, B_2$ lần lượt là biến cố viên bi bỏ đi ở hộp II màu vàng ($P(B_1) = \frac{1}{6}$) và màu trắng ($P(B_2) = \frac{5}{6}$). Hai phép thử ở hộp I và hộp II độc lập nhau. Gọi $T$ là biến cố lấy được viên bi màu trắng từ $14$ viên bi trong hộp III.<br/>- Nếu $A_1 \cap B_1$ xảy ra (xác suất $\frac{9}{10} \cdot \frac{1}{6} = \frac{9}{60}$), hộp III có $6$ bi trắng nên $P(T \mid A_1 \cap B_1) = \frac{6}{14}$.<br/>- Nếu $A_1 \cap B_2$ xảy ra (xác suất $\frac{9}{10} \cdot \frac{5}{6} = \frac{45}{60}$), hộp III có $5$ bi trắng nên $P(T \mid A_1 \cap B_2) = \frac{5}{14}$.<br/>- Nếu $A_2 \cap B_1$ xảy ra (xác suất $\frac{1}{10} \cdot \frac{1}{6} = \frac{1}{60}$), hộp III có $5$ bi trắng nên $P(T \mid A_2 \cap B_1) = \frac{5}{14}$.<br/>- Nếu $A_2 \cap B_2$ xảy ra (xác suất $\frac{1}{10} \cdot \frac{5}{6} = \frac{5}{60}$), hộp III có $4$ bi trắng nên $P(T \mid A_2 \cap B_2) = \frac{4}{14}$.<br/>Vậy $P(T) = \frac{9 \cdot 6 + 45 \cdot 5 + 1 \cdot 5 + 5 \cdot 4}{60 \cdot 14} = \frac{304}{840} = \frac{38}{105} \approx 0{,}3619$.
+</Cau>
+
+<Cau so="7">
+
+Gọi $R$ là biến cố thư là thư rác ($P(R) = 0{,}2$), $\overline{R}$ là thư bình thường ($P(\overline{R}) = 0{,}8$). Gọi $D$ là biến cố thư được phân loại đúng. Theo đề bài, $P(D \mid R) = 0{,}95$ và $P(D \mid \overline{R}) = 1 - 0{,}1 = 0{,}9$.<br/>Theo công thức Bayes, xác suất một thư điện tử là bình thường nếu đã được phân loại đúng là:<br/>$P(\overline{R} \mid D) = \frac{0{,}8 \cdot 0{,}9}{0{,}2 \cdot 0{,}95 + 0{,}8 \cdot 0{,}9} = \frac{0{,}72}{0{,}19 + 0{,}72} = \frac{72}{91} \approx 0{,}7912$.
+</Cau>
+
+<Cau so="8">
+
+Tổng số xạ thủ là $5 + 7 + 4 + 2 = 18$ người. Gọi $N_1, N_2, N_3, N_4$ lần lượt là biến cố chọn được xạ thủ thuộc nhóm thứ nhất, thứ hai, thứ ba, thứ tư với $P(N_1) = \frac{5}{18}$, $P(N_2) = \frac{7}{18}$, $P(N_3) = \frac{4}{18}$, $P(N_4) = \frac{2}{18}$. Gọi $T$ là biến cố xạ thủ bắn trượt. Ta có $P(T \mid N_1) = 0{,}2$, $P(T \mid N_2) = 0{,}3$, $P(T \mid N_3) = 0{,}4$, $P(T \mid N_4) = 0{,}5$.<br/>Tính các xác suất đồng thời:<br/>$P(N_1 \cap T) = \frac{5}{18} \cdot 0{,}2 = \frac{1}{18}$; $P(N_2 \cap T) = \frac{7}{18} \cdot 0{,}3 = \frac{2{,}1}{18}$; $P(N_3 \cap T) = \frac{4}{18} \cdot 0{,}4 = \frac{1{,}6}{18}$; $P(N_4 \cap T) = \frac{2}{18} \cdot 0{,}5 = \frac{1}{18}$.<br/>Vì $P(N_k \mid T) = \frac{P(N_k \cap T)}{P(T)}$ và $P(N_2 \cap T)$ lớn nhất nên xạ thủ bắn trượt đó có khả năng ở nhóm thứ hai nhất.
+</Cau>
+
+<Cau so="9">
+
+Gọi $A, C, K$ lần lượt là biến cố học sinh đăng kí khối A, khối C và các khối khác với $P(A) = 0{,}5$, $P(C) = 0{,}2$, $P(K) = 0{,}3$. Gọi $D$ là biến cố đỗ nguyện vọng $1$ với $P(D \mid A) = 0{,}7$, $P(D \mid C) = 0{,}9$, $P(D \mid K) = 0{,}8$.<br/>Theo công thức Bayes, tỉ lệ học sinh đỗ nguyện vọng $1$ ở khối A trong tổng số học sinh đỗ nguyện vọng $1$ là:<br/>$P(A \mid D) = \frac{0{,}5 \cdot 0{,}7}{0{,}5 \cdot 0{,}7 + 0{,}2 \cdot 0{,}9 + 0{,}3 \cdot 0{,}8} = \frac{0{,}35}{0{,}35 + 0{,}18 + 0{,}24} = \frac{0{,}35}{0{,}77} = \frac{5}{11} \approx 0{,}4545$.
+</Cau>
+
+<Cau so="10">
+
+Gọi $A$ là biến cố chai rượu thuộc loại A ($P(A) = 0{,}5$), $B$ là chai rượu thuộc loại B ($P(B) = 0{,}5$). Gọi $E$ là biến cố có $4$ người kết luận loại A và $1$ người kết luận loại B. Vì mỗi người đoán đúng độc lập với xác suất $0{,}75 = \frac{3}{4}$ và đoán sai với xác suất $\frac{1}{4}$ nên:<br/>$P(E \mid A) = C_5^4 \left(\frac{3}{4}\right)^4 \left(\frac{1}{4}\right) = \frac{405}{1024}$; $P(E \mid B) = C_5^4 \left(\frac{1}{4}\right)^4 \left(\frac{3}{4}\right) = \frac{15}{1024}$.<br/>Theo công thức Bayes, xác suất để chai rượu thuộc loại A là:<br/>$P(A \mid E) = \frac{0{,}5 \cdot \frac{405}{1024}}{0{,}5 \cdot \frac{405}{1024} + 0{,}5 \cdot \frac{15}{1024}} = \frac{405}{405 + 15} = \frac{27}{28} \approx 0{,}9643$.
+</Cau>
+
+<Cau so="11">
+
+Kí hiệu tỉ lệ các nhóm máu lần lượt là $p_A = 0{,}375$, $p_B = 0{,}209$, $p_{AB} = 0{,}079$, $p_O = 0{,}337$.<br/>a) Người nhận nhóm A nhận được từ A hoặc O (tỉ lệ $p_A + p_O = 0{,}712$); người nhận nhóm B nhận được từ B hoặc O (tỉ lệ $p_B + p_O = 0{,}546$); người nhận nhóm AB nhận được từ cả $4$ nhóm (tỉ lệ $1$); người nhận nhóm O chỉ nhận được từ O (tỉ lệ $p_O = 0{,}337$).<br/>Theo công thức xác suất toàn phần, xác suất truyền máu thực hiện được là:<br/>$P_1 = p_A(p_A + p_O) + p_B(p_B + p_O) + p_{AB} \cdot 1 + p_O \cdot p_O = 0{,}375 \cdot 0{,}712 + 0{,}209 \cdot 0{,}546 + 0{,}079 + 0{,}337^2 = 0{,}573683$.<br/>b) Khi chọn $2$ người cho máu độc lập, sự truyền máu thực hiện được khi cả $2$ người cho đều phù hợp với người nhận:<br/>$P_2 = p_A(p_A + p_O)^2 + p_B(p_B + p_O)^2 + p_{AB} \cdot 1^2 + p_O \cdot p_O^2 = 0{,}375 \cdot 0{,}712^2 + 0{,}209 \cdot 0{,}546^2 + 0{,}079 + 0{,}337^3 \approx 0{,}3697$.
+</Cau>
+
+<Cau so="12">
+
+Gọi $A, B, C$ là biến cố bệnh nhân mắc bệnh $A, B, C$ với xác suất tiên nghiệm $P(A) = 0{,}3$, $P(B) = 0{,}4$, $P(C) = 0{,}3$. Gọi $E$ là biến cố $4$ cơ sở độc lập chẩn đoán lần lượt là $A, B, C, A$. Ta có:<br/>$P(E \mid A) = 0{,}6 \cdot 0{,}2 \cdot 0{,}2 \cdot 0{,}6 = 0{,}0144$;<br/>$P(E \mid B) = 0{,}2 \cdot 0{,}6 \cdot 0{,}2 \cdot 0{,}2 = 0{,}0048$;<br/>$P(E \mid C) = 0{,}2 \cdot 0{,}2 \cdot 0{,}6 \cdot 0{,}2 = 0{,}0048$.<br/>Tổng $P(E) = 0{,}3 \cdot 0{,}0144 + 0{,}4 \cdot 0{,}0048 + 0{,}3 \cdot 0{,}0048 = 0{,}00432 + 0{,}00192 + 0{,}00144 = 0{,}00768$.<br/>Theo công thức Bayes, xác suất mắc các bệnh $A, B, C$ sau khi khám là:<br/>$P(A \mid E) = \frac{0{,}00432}{0{,}00768} = \frac{9}{16} = 0{,}5625$; $P(B \mid E) = \frac{0{,}00192}{0{,}00768} = \frac{1}{4} = 0{,}25$; $P(C \mid E) = \frac{0{,}00144}{0{,}00768} = \frac{3}{16} = 0{,}1875$.
+</Cau>
+
+<Cau so="13">
+
+Gọi $H_0, H_1, H_2$ lần lượt là biến cố chuyển từ hộp I sang hộp II đúng $0, 1, 2$ quả cầu màu đỏ. Ta có:<br/>$P(H_0) = \frac{C_a^2}{C_{a+b}^2}$, $P(H_1) = \frac{ab}{C_{a+b}^2}$, $P(H_2) = \frac{C_b^2}{C_{a+b}^2}$.<br/>Gọi $D$ là biến cố quả cầu lấy ra từ hộp II có màu đỏ. Khi đó $P(D \mid H_0) = \frac{y}{x+y+2}$, $P(D \mid H_1) = \frac{y+1}{x+y+2}$, $P(D \mid H_2) = \frac{y+2}{x+y+2}$.<br/>Theo công thức xác suất toàn phần:<br/>$P(D) = \frac{1}{x+y+2} \left(y(P(H_0)+P(H_1)+P(H_2)) + P(H_1) + 2P(H_2)\right) = \frac{1}{x+y+2}\left(y + \frac{ab + b(b-1)}{C_{a+b}^2}\right) = \frac{1}{x+y+2}\left(y + \frac{2b(a+b-1)}{(a+b)(a+b-1)}\right) = \frac{y + \frac{2b}{a+b}}{x+y+2} = \frac{ay + by + 2b}{(a+b)(x+y+2)}$.
+</Cau>
+
+<Cau so="14">
+
+Gọi $X_1$ là biến cố quả cầu chuyển từ hộp I sang hộp II màu xanh ($P(X_1) = \frac{a}{a+b}$) và $D_1$ là biến cố quả cầu đó màu đỏ ($P(D_1) = \frac{b}{a+b}$). Gọi $B$ là biến cố $k$ quả cầu lấy ra từ hộp II đều màu đỏ.<br/>a) Nếu $X_1$ xảy ra, hộp II có $x+1$ xanh và $y$ đỏ nên $P(B \mid X_1) = \frac{C_y^k}{C_{x+y+1}^k}$. Nếu $D_1$ xảy ra, hộp II có $x$ xanh và $y+1$ đỏ nên $P(B \mid D_1) = \frac{C_{y+1}^k}{C_{x+y+1}^k}$.<br/>Theo công thức xác suất toàn phần:<br/>$P(B) = \frac{a C_y^k + b C_{y+1}^k}{(a+b) C_{x+y+1}^k}$.<br/>b) Theo công thức Bayes và hệ thức $C_{y+1}^k = \frac{y+1}{y+1-k} C_y^k$, ta có:<br/>$P(D_1 \mid B) = \frac{b C_{y+1}^k}{a C_y^k + b C_{y+1}^k} = \frac{b(y+1)}{a(y+1-k) + b(y+1)}$.
+</Cau>
+
+<Cau so="15">
+
+Gọi $A_1, A_2, A_3$ lần lượt là biến cố sản phẩm do phân xưởng I, II, III sản xuất ($P(A_1) = 0{,}35$, $P(A_2) = 0{,}45$, $P(A_3) = 0{,}2$) và $E$ là biến cố phế phẩm ($P(E \mid A_1) = 0{,}01$, $P(E \mid A_2) = 0{,}005$, $P(E \mid A_3) = 0{,}002$).<br/>a) Theo công thức xác suất toàn phần:<br/>$P(E) = 0{,}35 \cdot 0{,}01 + 0{,}45 \cdot 0{,}005 + 0{,}2 \cdot 0{,}002 = 0{,}0035 + 0{,}00225 + 0{,}0004 = 0{,}00615$.<br/>b) Theo công thức Bayes:<br/>$P(A_1 \mid E) = \frac{0{,}0035}{0{,}00615} = \frac{70}{123}$; $P(A_2 \mid E) = \frac{0{,}00225}{0{,}00615} = \frac{15}{41}$; $P(A_3 \mid E) = \frac{0{,}0004}{0{,}00615} = \frac{8}{123}$.<br/>Vậy xác suất sản phẩm đó do phân xưởng I sản xuất là cao nhất và do phân xưởng III sản xuất là thấp nhất.
+</Cau>
+
+<Cau so="16">
+
+Gọi $H_k$ là biến cố chọn được thùng thứ $k$ ($P(H_k) = \frac{2k}{n(n+1)}$ với $k = 1, 2, \dots, n$) và $T$ là biến cố lấy được viên bi màu trắng ($P(T \mid H_k) = \frac{a_k}{a_k + b_k}$).<br/>a) Theo công thức xác suất toàn phần:<br/>$P(T) = \sum_{k=1}^n P(H_k) P(T \mid H_k) = \frac{2}{n(n+1)} \sum_{k=1}^n \frac{k a_k}{a_k + b_k}$.<br/>b) Theo công thức Bayes, với $k = 1, 2, \dots, n$:<br/>$P(H_k \mid T) = \frac{P(H_k) P(T \mid H_k)}{P(T)} = \frac{\frac{k a_k}{a_k + b_k}}{\sum_{i=1}^n \frac{i a_i}{a_i + b_i}}$.
+</Cau>
+
+<Cau so="17">
+
+Gọi $H_j$ là biến cố hộp có đúng $j$ chính phẩm ($j = 0, 1, \dots, n$). Theo giả thiết đồng khả năng, $P(H_j) = \frac{1}{n+1}$ với mọi $j$. Gọi $B$ là biến cố sản phẩm lấy ra là chính phẩm, khi đó $P(B \mid H_j) = \frac{j}{n}$.<br/>Theo công thức xác suất toàn phần:<br/>$P(B) = \sum_{j=0}^n \frac{1}{n+1} \cdot \frac{j}{n} = \frac{1}{n(n+1)} \cdot \frac{n(n+1)}{2} = \frac{1}{2}$.<br/>Theo công thức Bayes, xác suất trong hộp đã cho có $n-k$ chính phẩm ($0 \le k \le n$) là:<br/>$P(H_{n-k} \mid B) = \frac{P(H_{n-k}) P(B \mid H_{n-k})}{P(B)} = \frac{\frac{1}{n+1} \cdot \frac{n-k}{n}}{\frac{1}{2}} = \frac{2(n-k)}{n(n+1)}$.
+</Cau>
+
+<Cau so="18">
+
+Gọi $p_k$ là xác suất trạm thứ $k$ nhận được mã số $1$ (và $1 - p_k$ là xác suất nhận được mã số $0$). Vì trạm $0$ phát mã số $0$ nên $p_0 = 0$. Ở mỗi bước truyền, $p_{k+1} = 0{,}7 p_k + 0{,}3(1 - p_k) = 0{,}4 p_k + 0{,}3$.<br/>a) Ta có $p_1 = 0{,}3$ và $p_2 = 0{,}4 \cdot 0{,}3 + 0{,}3 = 0{,}42$. Vậy xác suất trạm số $2$ nhận mã số $1$ là $0{,}42$.<br/>b) Ta có $p_3 = 0{,}4 \cdot 0{,}42 + 0{,}3 = 0{,}468$, nên xác suất trạm số $3$ nhận mã số $0$ là $1 - 0{,}468 = 0{,}532$.<br/>c) Để các trạm $1, 2, 3, 4$ đều nhận giá trị $1$, trạm $0 \to 1$ phải đổi mã (xác suất $0{,}3$), còn ba lần truyền tiếp theo $1 \to 2 \to 3 \to 4$ đều giữ nguyên mã (mỗi lần xác suất $0{,}7$). Vậy xác suất cần tìm là $0{,}3 \cdot 0{,}7^3 = 0{,}1029$.
+</Cau>
+
+<Cau so="19">
+
+Gọi $A$ là biến cố lấy được linh kiện loại I ($P(A) = 0{,}6$), $\overline{A}$ là linh kiện loại II ($P(\overline{A}) = 0{,}4$). Gọi $K$ là biến cố sau $1$ năm linh kiện không bị hỏng ($P(K \mid A) = 0{,}9$, $P(K \mid \overline{A}) = 0{,}7$).<br/>a) Theo sơ đồ cây và công thức xác suất toàn phần:<br/>$P(K) = 0{,}6 \cdot 0{,}9 + 0{,}4 \cdot 0{,}7 = 0{,}54 + 0{,}28 = 0{,}82$.<br/>b) Biết sau $1$ năm linh kiện bị hỏng ($\overline{K}$, với $P(\overline{K}) = 1 - 0{,}82 = 0{,}18$), xác suất linh kiện đó là loại I là:<br/>$P(A \mid \overline{K}) = \frac{0{,}6 \cdot (1 - 0{,}9)}{0{,}18} = \frac{0{,}06}{0{,}18} = \frac{1}{3}$.
+</Cau>
+
+<Cau so="20">
+
+Gọi $T_1$ là biến cố con thỏ nhảy từ chuồng $1$ sang chuồng $2$ là thỏ trắng ($P(T_1) = \frac{3}{10}$) và $D_1$ là thỏ đen ($P(D_1) = \frac{7}{10}$). Gọi $B$ là biến cố Bình bắt được $2$ thỏ trắng từ chuồng $2$. Ta có $P(B \mid T_1) = \frac{C_5^2}{C_{10}^2} = \frac{10}{45}$ và $P(B \mid D_1) = \frac{C_4^2}{C_{10}^2} = \frac{6}{45}$.<br/>a) Theo công thức Bayes:<br/>$P(T_1 \mid B) = \frac{\frac{3}{10} \cdot \frac{10}{45}}{\frac{3}{10} \cdot \frac{10}{45} + \frac{7}{10} \cdot \frac{6}{45}} = \frac{30}{30 + 42} = \frac{5}{12}$.<br/>b) Gọi $C$ là biến cố cả $2$ con thỏ trắng bắt được đều là thỏ ở chuồng thứ hai. Nếu $D_1$ xảy ra thì $C$ chắc chắn đúng; nếu $T_1$ xảy ra thì xác suất cả $2$ con đều thuộc $4$ con thỏ trắng ban đầu của chuồng $2$ là $\frac{C_4^2}{C_5^2} = \frac{6}{10} = \frac{3}{5}$. Vậy:<br/>$P(C \mid B) = P(D_1 \mid B) \cdot 1 + P(T_1 \mid B) \cdot \frac{3}{5} = \frac{7}{12} + \frac{5}{12} \cdot \frac{3}{5} = \frac{10}{12} = \frac{5}{6}$.
+</Cau>
+
+<Cau so="21">
+
+Gọi $p_n$ là xác suất người chơi bị mất hết tất cả thẻ khi đang có $n$ thẻ ($0 \le n \le 10$). Ta có $p_0 = 1$, $p_{10} = 0$. Với $1 \le n \le 9$, sau một lần gieo đồng xu cân đối, người chơi lên $n+1$ thẻ (xác suất $0{,}5$) hoặc xuống $n-1$ thẻ (xác suất $0{,}5$), nên $p_n = \frac{1}{2} p_{n+1} + \frac{1}{2} p_{n-1}$.<br/>Do đó $p_0, p_1, \dots, p_{10}$ lập thành một cấp số cộng với $p_0 = 1, p_{10} = 0$, suy ra công sai $d = -\frac{1}{10}$ và $p_n = 1 - \frac{n}{10}$.<br/>Với $n = 7$, xác suất để Nam mất hết tất cả thẻ là $p_7 = 1 - \frac{7}{10} = 0{,}3$.
+</Cau>
+
+<Cau so="22">
+
+Gọi $B$ là biến cố Dũng biết đáp án ($P(B) = 0{,}6$), $\overline{B}$ là không biết đáp án ($P(\overline{B}) = 0{,}4$). Gọi $D$ là biến cố Dũng trả lời đúng ($P(D \mid B) = 1$, $P(D \mid \overline{B}) = \frac{1}{4} = 0{,}25$).<br/>a) Xác suất để câu trả lời của Dũng là đúng:<br/>$P(D) = 0{,}6 \cdot 1 + 0{,}4 \cdot 0{,}25 = 0{,}7$.<br/>b) Gọi $X$ là số câu trả lời đúng trong $10$ câu độc lập, $X \sim B(10; 0{,}7)$. Xác suất Dũng được $9$ hoặc $10$ điểm là:<br/>$P(X = 9) + P(X = 10) = C_{10}^9 (0{,}7)^9 (0{,}3) + (0{,}7)^{10} = 3{,}7 \cdot (0{,}7)^9 \approx 0{,}1493$.<br/>c) (Ý thứ ba trong đề) Biết câu trả lời của Dũng là đúng, xác suất để câu hỏi đó Dũng biết câu trả lời là:<br/>$P(B \mid D) = \frac{0{,}6 \cdot 1}{0{,}7} = \frac{6}{7} \approx 0{,}8571$.
+</Cau>
+
+<Cau so="23">
+
+Gọi $M$ là biến cố người bệnh mắc bệnh M ($P(M) = 0{,}1$), $\overline{M}$ là không mắc bệnh M ($P(\overline{M}) = 0{,}9$).<br/>a) Nếu người đó mắc bệnh M, xác suất cả hai xét nghiệm $T_1$ và $T_2$ đều âm tính là $(1 - 0{,}95)(1 - 0{,}85) = 0{,}05 \cdot 0{,}15 = 0{,}0075$. Vậy xác suất ít nhất một trong hai xét nghiệm cho kết quả dương tính là $1 - 0{,}0075 = 0{,}9925$.<br/>b) Gọi $D$ là biến cố cả hai xét nghiệm đều dương tính. Do $T_1, T_2$ độc lập:<br/>$P(D \mid M) = 0{,}95 \cdot 0{,}85 = 0{,}8075$; $P(D \mid \overline{M}) = 0{,}1 \cdot 0{,}05 = 0{,}005$.<br/>Theo công thức Bayes, xác suất mắc bệnh M của người đó là:<br/>$P(M \mid D) = \frac{0{,}1 \cdot 0{,}8075}{0{,}1 \cdot 0{,}8075 + 0{,}9 \cdot 0{,}005} = \frac{0{,}08075}{0{,}08525} = \frac{323}{341} \approx 0{,}9472$.
+</Cau>
+
+<Cau so="24">
+
+Gọi $A_1, A_2$ lần lượt là biến cố công nhân bốc thăm trúng loại sản phẩm có xác suất đạt chuẩn $0{,}7$ (kém thành thạo hơn) và $0{,}8$ ($P(A_1) = P(A_2) = 0{,}5$). Gọi $T$ là biến cố công nhân bị trượt (có ít nhất $2$ sản phẩm không đạt trong $6$ sản phẩm, tức không phải đạt $5$ hoặc $6$ sản phẩm).<br/>Ta có:<br/>$P(T \mid A_1) = 1 - \left(C_6^5 \cdot 0{,}7^5 \cdot 0{,}3 + 0{,}7^6\right) = 1 - 2{,}5 \cdot 0{,}7^5 = 1 - 0{,}420175 = 0{,}579825$;<br/>$P(T \mid A_2) = 1 - \left(C_6^5 \cdot 0{,}8^5 \cdot 0{,}2 + 0{,}8^6\right) = 1 - 2 \cdot 0{,}8^5 = 1 - 0{,}65536 = 0{,}34464$.<br/>Theo công thức Bayes:<br/>$P(A_1 \mid T) = \frac{0{,}579825}{0{,}579825 + 0{,}34464} = \frac{38655}{61631} \approx 0{,}6272$.
+</Cau>
+
+<Cau so="25">
+
+Gọi $M$ là biến cố bệnh nhân mắc bệnh M ($P(M) = 0{,}3$), $N$ là mắc bệnh N ($P(N) = 0{,}7$). Gọi $K$ là biến cố tự khỏi bệnh trong vòng một tuần ($P(K \mid M) = 0{,}6$, $P(K \mid N) = 0{,}9$).<br/>a) Theo công thức xác suất toàn phần:<br/>$P(K) = 0{,}3 \cdot 0{,}6 + 0{,}7 \cdot 0{,}9 = 0{,}18 + 0{,}63 = 0{,}81$.<br/>b) Theo công thức Bayes:<br/>$P(M \mid K) = \frac{0{,}18}{0{,}81} = \frac{2}{9} \approx 0{,}2222$.
+</Cau>
+
+<Cau so="26">
+
+Gọi $X_1$ là biến cố viên bi chuyển từ hộp thứ nhất sang hộp thứ hai màu xanh ($P(X_1) = \frac{4}{14} = \frac{2}{7}$) và $D_1$ là màu đỏ ($P(D_1) = \frac{10}{14} = \frac{5}{7}$).<br/>a) Gọi $A$ là biến cố $3$ viên bi chọn ra từ hộp thứ hai đều màu xanh. Ta có $P(A \mid X_1) = \frac{C_7^3}{C_{15}^3} = \frac{35}{455} = \frac{1}{13}$ và $P(A \mid D_1) = \frac{C_6^3}{C_{15}^3} = \frac{20}{455} = \frac{4}{91}$.<br/>Vậy $P(A) = \frac{2}{7} \cdot \frac{1}{13} + \frac{5}{7} \cdot \frac{4}{91} = \frac{34}{637} \approx 0{,}0534$.<br/>b) Gọi $B$ là biến cố $3$ viên bi chọn ra có $1$ đỏ và $2$ xanh. Ta có $P(B \mid X_1) = \frac{C_8^1 C_7^2}{C_{15}^3} = \frac{168}{455}$ và $P(B \mid D_1) = \frac{C_9^1 C_6^2}{C_{15}^3} = \frac{135}{455}$.<br/>Theo công thức Bayes:<br/>$P(X_1 \mid B) = \frac{\frac{2}{7} \cdot 168}{\frac{2}{7} \cdot 168 + \frac{5}{7} \cdot 135} = \frac{336}{336 + 675} = \frac{112}{337} \approx 0{,}3323$.
+</Cau>
+
+<Cau so="27">
+
+Gọi $C$ là biến cố bóng đèn đạt tiêu chuẩn ($P(C) = 0{,}8$), $\overline{C}$ là không đạt tiêu chuẩn ($P(\overline{C}) = 0{,}2$). Gọi $K$ là biến cố bóng đèn được đóng dấu KĐ ($P(K \mid C) = 0{,}98$, $P(K \mid \overline{C}) = 1 - 0{,}97 = 0{,}03$).<br/>Theo công thức Bayes, xác suất bóng đèn được đóng dấu KĐ là bóng đạt tiêu chuẩn là:<br/>$P(C \mid K) = \frac{0{,}8 \cdot 0{,}98}{0{,}8 \cdot 0{,}98 + 0{,}2 \cdot 0{,}03} = \frac{0{,}784}{0{,}784 + 0{,}006} = \frac{0{,}784}{0{,}79} = \frac{392}{395} \approx 0{,}9924$.
+</Cau>
+
+<Cau so="28">
+
+Gọi $A$ là biến cố người dân thuộc nhóm ít rủi ro ($P(A) = 0{,}8$), $\overline{A}$ là nhóm rủi ro ($P(\overline{A}) = 0{,}2$). Gọi $T$ là biến cố gặp tai nạn trong $10$ năm ($P(T \mid A) = 0{,}05$, $P(T \mid \overline{A}) = 0{,}1$).<br/>a) Tỉ lệ số người gặp tai nạn trong $10$ năm là:<br/>$P(T) = 0{,}8 \cdot 0{,}05 + 0{,}2 \cdot 0{,}1 = 0{,}04 + 0{,}02 = 0{,}06 = 6\%$.<br/>Ước lượng số người gặp tai nạn trong $10$ năm của tỉnh là $100000 \cdot 0{,}06 = 6000$ người.<br/>b) Theo công thức Bayes, xác suất người gặp tai nạn thuộc nhóm rủi ro là:<br/>$P(\overline{A} \mid T) = \frac{0{,}02}{0{,}06} = \frac{1}{3} \approx 0{,}3333$.
+</Cau>
+
+<Cau so="29">
+
+Gọi $B$ là biến cố người đó thực sự mắc bệnh ($P(B) = 0{,}01$), $\overline{B}$ là người khỏe mạnh ($P(\overline{B}) = 0{,}99$). Gọi $D_3$ là biến cố cả $3$ lần xét nghiệm độc lập đều cho kết quả dương tính. Ta có $P(D_3 \mid B) = 0{,}95^3 = 0{,}857375$ và $P(D_3 \mid \overline{B}) = 0{,}04^3 = 0{,}000064$.<br/>Theo công thức Bayes, xác suất người đó mắc bệnh là:<br/>$P(B \mid D_3) = \frac{0{,}01 \cdot 0{,}95^3}{0{,}01 \cdot 0{,}95^3 + 0{,}99 \cdot 0{,}04^3} = \frac{857375}{857375 + 6336} = \frac{857375}{863711} \approx 0{,}9927$.
+</Cau>

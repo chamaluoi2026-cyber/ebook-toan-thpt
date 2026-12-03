@@ -1,0 +1,2463 @@
+<ChuY>
+**Lời giải tham khảo.** Đề bài xem ở tab **Đề bài** (bản gốc). Số thứ tự câu theo đúng từng phần của tài liệu. Quy ước: $\mathbb{N} = \{0; 1; 2; \ldots\}$, $\mathbb{N}^* = \{1; 2; 3; \ldots\}$. Chỗ đề có thể in nhầm hoặc có nhiều cách hiểu được đánh dấu <CanKiemTra>Cần kiểm tra</CanKiemTra>.
+</ChuY>
+
+## B. Tự luận
+
+<DeBai trang="3" />
+
+<Cau so="1">
+
+Ta có $P(A) \cdot P(B) = 0{,}3 \cdot 0{,}4 = 0{,}12 \ne 0{,}1 = P(A \cap B)$. Vậy hai biến cố $A$ và $B$ không độc lập.
+</Cau>
+
+<Cau so="2">
+
+Vì $A$ và $B$ là hai biến cố độc lập nên $\overline{A}$ và $B$, $A$ và $\overline{B}$, $\overline{A}$ và $\overline{B}$ cũng độc lập với nhau. Ta có $P(\overline{A}) = 1 - P(A) = 1 - 0{,}2 = 0{,}8$ và $P(\overline{B}) = 1 - P(B) = 1 - 0{,}3 = 0{,}7$. Từ đó: $P(A \cap B) = P(A) \cdot P(B) = 0{,}2 \cdot 0{,}3 = 0{,}06$; $P(\overline{A} \cap B) = P(\overline{A}) \cdot P(B) = 0{,}8 \cdot 0{,}3 = 0{,}24$; $P(A \cap \overline{B}) = P(A) \cdot P(\overline{B}) = 0{,}2 \cdot 0{,}7 = 0{,}14$; $P(\overline{A} \cap \overline{B}) = P(\overline{A}) \cdot P(\overline{B}) = 0{,}8 \cdot 0{,}7 = 0{,}56$.
+</Cau>
+
+<Cau so="3">
+
+Ta có $P(A \cap B) = P(A) + P(B) - P(A \cup B) = 0{,}4 + 0{,}5 - 0{,}6 = 0{,}3$. Mặt khác $P(A) \cdot P(B) = 0{,}4 \cdot 0{,}5 = 0{,}2 \ne P(A \cap B)$. Vậy $A$ và $B$ không độc lập.
+</Cau>
+
+<Cau so="4">
+
+Ta có $P(A \cap B) = P(A) + P(B) - P(A \cup B) = \frac{2}{5} + \frac{1}{3} - \frac{1}{2} = \frac{7}{30}$. Mặt khác $P(A) \cdot P(B) = \frac{2}{5} \cdot \frac{1}{3} = \frac{2}{15} = \frac{4}{30} \ne P(A \cap B)$. Vậy $A$ và $B$ không độc lập.
+</Cau>
+
+<Cau so="5">
+
+Vì $A = (A \cap B) \cup (A \cap \overline{B})$ và hai biến cố $AB, A\overline{B}$ xung khắc nên $P(A) = P(AB) + P(A\overline{B}) = 0{,}1 + 0{,}4 = 0{,}5$. Do $A$ và $B$ độc lập nên $P(B) = \frac{P(AB)}{P(A)} = \frac{0{,}1}{0{,}5} = 0{,}2$, suy ra $P(\overline{B}) = 1 - 0{,}2 = 0{,}8$. Vậy $P(A \cup \overline{B}) = P(A) + P(\overline{B}) - P(A\overline{B}) = 0{,}5 + 0{,}8 - 0{,}4 = 0{,}9$.
+</Cau>
+
+<Cau so="6">
+
+a) Vì $A$ và $B$ độc lập nên $P(AB) = P(A)P(B) = 0{,}3 \cdot 0{,}7 = 0{,}21$; $P(\overline{A}B) = P(\overline{A})P(B) = (1 - 0{,}3) \cdot 0{,}7 = 0{,}49$; $P(\overline{A}\overline{B}) = P(\overline{A})P(\overline{B}) = 0{,}7 \cdot 0{,}3 = 0{,}21$. b) Vì $A$ và $B$ độc lập nên $P(B) = \frac{P(AB)}{P(A)} = \frac{0{,}4}{0{,}8} = 0{,}5$. Suy ra $P(\overline{A}B) = (1 - 0{,}8) \cdot 0{,}5 = 0{,}1$ và $P(\overline{A}\overline{B}) = (1 - 0{,}8) \cdot (1 - 0{,}5) = 0{,}1$.
+</Cau>
+
+<Cau so="7">
+
+a) Ta có $P(A) = 1 - P(\overline{A}) = 1 - 0{,}4 = 0{,}6$. Do $A$ và $B$ độc lập nên $P(AB) = 0{,}6 \cdot 0{,}1 = 0{,}06$; $P(\overline{A}B) = 0{,}4 \cdot 0{,}1 = 0{,}04$; $P(\overline{A}\overline{B}) = 0{,}4 \cdot (1 - 0{,}1) = 0{,}36$. b) Vì $A$ và $B$ độc lập nên $P(A) \cdot P(B) = P(AB) = 0{,}16$. Kết hợp $P(A) + P(B) = 0{,}8$, suy ra $P(A)$ và $P(B)$ là nghiệm của phương trình $t^2 - 0{,}8t + 0{,}16 = 0 \Leftrightarrow (t - 0{,}4)^2 = 0 \Leftrightarrow t = 0{,}4$. Vậy $P(B) = 0{,}4$, suy ra $P(\overline{A}B) = (1 - 0{,}4) \cdot 0{,}4 = 0{,}24$ và $P(\overline{A}\overline{B}) = 0{,}6 \cdot 0{,}6 = 0{,}36$.
+</Cau>
+
+<Cau so="8">
+
+Gọi $A$ là biến cố "Động cơ I chạy tốt" và $B$ là biến cố "Động cơ II chạy tốt". Ta có $P(A) = 0{,}7$, $P(B) = 0{,}8$ và $C = A \cap B$. Vì hai động cơ chạy độc lập với nhau nên $P(C) = P(A) \cdot P(B) = 0{,}7 \cdot 0{,}8 = 0{,}56$.
+</Cau>
+
+<Cau so="9">
+
+a) Số phần tử của không gian mẫu là $n(\Omega) = 6 \cdot 6 = 36$. b) Ta có $A = \{(2; 1), (2; 2), (2; 3), (2; 4), (2; 5), (2; 6)\}$ nên $P(A) = \frac{6}{36} = \frac{1}{6}$; $B = \{(1; 3), (2; 3), (3; 3), (4; 3), (5; 3), (6; 3)\}$ nên $P(B) = \frac{6}{36} = \frac{1}{6}$. Vì hai lần gieo độc lập (hoặc trực tiếp $A \cap B = \{(2; 3)\}$) nên $P(A \cap B) = P(A) \cdot P(B) = \frac{1}{6} \cdot \frac{1}{6} = \frac{1}{36}$.
+</Cau>
+
+<Cau so="10">
+
+Gọi $A$ là biến cố "Bệnh nhân thứ nhất bị biến chứng nặng" ($P(A) = 0{,}2$) và $B$ là biến cố "Bệnh nhân thứ hai bị biến chứng nặng" ($P(B) = 0{,}25$). Vì $A$ và $B$ độc lập nên: a) $P(M) = P(A \cap B) = 0{,}2 \cdot 0{,}25 = 0{,}05$. b) $P(N) = P(\overline{A} \cap B) = 0{,}8 \cdot 0{,}25 = 0{,}2$. c) $P(Q) = P(A \cap \overline{B}) = 0{,}2 \cdot 0{,}75 = 0{,}15$. d) $P(R) = P(\overline{A} \cap \overline{B}) = 0{,}8 \cdot 0{,}75 = 0{,}6$. e) Biến cố đối của $S$ là $R$, nên $P(S) = 1 - P(R) = 1 - 0{,}6 = 0{,}4$.
+</Cau>
+
+<Cau so="11">
+
+Để đạt huy chương đồng ($18$ điểm) sau $2$ lần bắn, vận động viên phải bắn được các cặp điểm $(10; 8)$, $(8; 10)$ hoặc $(9; 9)$. Vì hai lần bắn độc lập và ba biến cố trên đôi một xung khắc nên xác suất cần tìm là $P = 0{,}2 \cdot 0{,}3 + 0{,}3 \cdot 0{,}2 + 0{,}25 \cdot 0{,}25 = 0{,}06 + 0{,}06 + 0{,}0625 = 0{,}1825$.
+</Cau>
+
+<Cau so="12">
+
+Số phần tử của không gian mẫu là $n(\Omega) = 6^3 = 216$. Số kết quả để 3 xúc xắc có số chấm khác nhau là $6 \cdot 5 \cdot 4 = 120$, suy ra $P(A) = \frac{120}{216} = \frac{5}{9}$. Số kết quả không có mặt $6$ chấm là $5^3 = 125$, suy ra $P(B) = 1 - \frac{125}{216} = \frac{91}{216}$. Biến cố $A \cap B$ xảy ra khi 3 số chấm khác nhau và có đúng 1 xúc xắc ra mặt $6$ chấm, nên $n(A \cap B) = 3 \cdot 5 \cdot 4 = 60$, suy ra $P(A \cap B) = \frac{60}{216} = \frac{5}{18}$. Ta thấy $P(A) \cdot P(B) = \frac{5}{9} \cdot \frac{91}{216} = \frac{455}{1944} \ne \frac{5}{18} = P(A \cap B)$. Vậy $A$ và $B$ không độc lập.
+</Cau>
+
+<Cau so="13">
+
+Không gian mẫu $\Omega = \{\text{SS}, \text{SN}, \text{NS}, \text{NN}\}$ có $n(\Omega) = 4$. Ta có $A = \{\text{SS}\}$ nên $P(A) = \frac{1}{4}$; $B = \{\text{SS}, \text{SN}, \text{NS}\}$ nên $P(B) = \frac{3}{4}$. Vì $A \cap B = \{\text{SS}\}$ nên $P(A \cap B) = \frac{1}{4}$. Do $P(A) \cdot P(B) = \frac{1}{4} \cdot \frac{3}{4} = \frac{3}{16} \ne \frac{1}{4} = P(A \cap B)$ nên $A$ và $B$ không độc lập.
+</Cau>
+
+<Cau so="14">
+
+Số phần tử của không gian mẫu là $n(\Omega) = 6^2 = 36$. Số kết quả không có mặt $5$ chấm là $5^2 = 25$, suy ra $n(A) = 36 - 25 = 11 \Rightarrow P(A) = \frac{11}{36}$. Các kết quả có tổng bằng $7$ là $(1;6), (2;5), (3;4), (4;3), (5;2), (6;1)$ nên $P(B) = \frac{6}{36} = \frac{1}{6}$. Biến cố $A \cap B = \{(2; 5), (5; 2)\}$ nên $P(A \cap B) = \frac{2}{36} = \frac{1}{18}$. Ta có $P(A) \cdot P(B) = \frac{11}{36} \cdot \frac{1}{6} = \frac{11}{216} \ne \frac{1}{18} = P(A \cap B)$, nên $A$ và $B$ không độc lập.
+</Cau>
+
+<Cau so="15">
+
+a) Số phần tử của không gian mẫu là $n(\Omega) = 3^3 = 27$. Các bộ ba số có tổng bằng $6$ gồm $(2; 2; 2)$ ($1$ cách) và các hoán vị của $(1; 2; 3)$ ($3! = 6$ cách), nên $n(A) = 7 \Rightarrow P(A) = \frac{7}{27}$. Các bộ ba số bằng nhau là $(1;1;1), (2;2;2), (3;3;3)$, nên $n(B) = 3 \Rightarrow P(B) = \frac{3}{27} = \frac{1}{9}$. b) Ta có $A \cap B = \{(2; 2; 2)\}$ nên $P(A \cap B) = \frac{1}{27}$. Vì $P(A) \cdot P(B) = \frac{7}{27} \cdot \frac{1}{9} = \frac{7}{243} \ne \frac{1}{27} = P(A \cap B)$ nên $A$ và $B$ không độc lập.
+</Cau>
+
+<Cau so="16">
+
+Gọi $A$ là biến cố "An về thăm nhà" ($P(A) = 0{,}2$, $P(\overline{A}) = 0{,}8$) và $B$ là biến cố "Bình về thăm nhà" ($P(B) = 0{,}25$, $P(\overline{B}) = 0{,}75$). Vẽ sơ đồ hình cây với 2 nhánh cho An ($A$ và $\overline{A}$), từ mỗi nhánh chia tiếp 2 nhánh cho Bình ($B$ và $\overline{B}$), thu được 4 nhánh kết quả với xác suất tương ứng: $AB$ ($0{,}2 \cdot 0{,}25 = 0{,}05$), $A\overline{B}$ ($0{,}2 \cdot 0{,}75 = 0{,}15$), $\overline{A}B$ ($0{,}8 \cdot 0{,}25 = 0{,}20$), $\overline{A}\overline{B}$ ($0{,}8 \cdot 0{,}75 = 0{,}60$). Từ sơ đồ hình cây: a) Cả hai bạn đều về: $0{,}05$. b) Có ít nhất một bạn về: $0{,}05 + 0{,}15 + 0{,}20 = 0{,}4$ (hoặc $1 - 0{,}6 = 0{,}4$). c) Cả hai bạn đều không về: $0{,}6$. d) Chỉ có bạn An về: $0{,}15$. e) Có đúng một bạn về: $0{,}15 + 0{,}20 = 0{,}35$.
+</Cau>
+
+<Cau so="17">
+
+a) Không gian mẫu $\Omega = \{(x; y) \mid x \in \{1; 2; 3; 4\}, y \in \{1; 2; 3; 4; 5; 6\}\}$, gồm $n(\Omega) = 4 \cdot 6 = 24$ phần tử. b) Ta có $A = \{(2; 6), (3; 5), (4; 4)\}$, trong đó $(2; 6)$ và $(4; 4)$ có tích là số chẵn, nên $AB = \{(2; 6), (4; 4)\}$ và $P(AB) = \frac{2}{24} = \frac{1}{12}$. c) $P(A) = \frac{3}{24} = \frac{1}{8}$. Biến cố $\overline{B}$ ("Tích hai số là số lẻ") gồm các cặp đều lẻ: $2 \cdot 3 = 6$ phần tử, nên $P(B) = 1 - \frac{6}{24} = \frac{18}{24} = \frac{3}{4}$. d) Vì $P(A) \cdot P(B) = \frac{1}{8} \cdot \frac{3}{4} = \frac{3}{32} \ne \frac{1}{12} = P(AB)$ nên $A$ và $B$ không độc lập. e) Chọn biến cố $C$: "Hai viên bi lấy ra đều mang số chẵn và tổng nhỏ hơn 8" (gồm $(2; 2), (2; 4), (4; 2)$). Khi đó $C \ne \varnothing$, $A \cap C = \varnothing$ (xung khắc với $A$) nhưng $B \cap C = C \ne \varnothing$ (không xung khắc với $B$).
+</Cau>
+
+<Cau so="18">
+
+a) Bình nói đúng, vì một số nguyên chia hết cho cả $2$ và $5$ khi và chỉ khi số đó chia hết cho $\text{BCNN}(2, 5) = 10$. b) Không gian mẫu có $n(\Omega) = 99$. Số thẻ chia hết cho $2$ là $49$ nên $P(A) = \frac{49}{99}$; số thẻ chia hết cho $5$ là $19$ nên $P(B) = \frac{19}{99}$; số thẻ chia hết cho $10$ là $9$ nên $P(AB) = \frac{9}{99} = \frac{1}{11}$. Vì $P(A) \cdot P(B) = \frac{49}{99} \cdot \frac{19}{99} = \frac{931}{9801} \ne \frac{1}{11} = P(AB)$ nên $A$ và $B$ không độc lập.
+</Cau>
+
+<Cau so="19">
+
+Gọi $A$ là biến cố "Hạt đậu nảy mầm" ($P(A) = 0{,}7$, $P(\overline{A}) = 0{,}3$) và $B$ là biến cố "Hạt ngô nảy mầm" ($P(B) = 0{,}6$, $P(\overline{B}) = 0{,}4$). Vẽ sơ đồ hình cây hai bước: a) $P(AB) = 0{,}7 \cdot 0{,}6 = 0{,}42$. b) $P(\overline{A}\overline{B}) = 0{,}3 \cdot 0{,}4 = 0{,}12$. c) $P(A\overline{B}) = 0{,}7 \cdot 0{,}4 = 0{,}28$.
+</Cau>
+
+<Cau so="20">
+
+a) Chọn biến cố $C$: "Trong 3 cây bút lấy ra có 2 bút xanh và 1 bút đen". Khi đó $C$ không chứa bút đỏ nên xung khắc với $A$, và $C$ có 1 bút đen nên không xung khắc với $B$. b) Số phần tử của không gian mẫu là $n(\Omega) = C_6^3 = 20$. Số cách chọn 1 bút đỏ và 2 bút còn lại (trong 5 bút xanh và đen) là $C_5^2 = 10$, nên $P(A) = \frac{10}{20} = \frac{1}{2}$. Tương tự, $P(B) = \frac{C_5^2}{20} = \frac{1}{2}$. Biến cố $AB$ ("Có 1 bút đỏ, 1 bút đen và 1 bút xanh") có $4$ cách chọn, nên $P(AB) = \frac{4}{20} = \frac{1}{5}$.
+</Cau>
+
+<Cau so="21">
+
+a) Minh nói sai. Hộp thứ nhất chỉ có $1$ viên bi đỏ nên $2$ viên cùng màu lấy từ hộp I chắc chắn là $2$ bi xanh. Hộp thứ hai chỉ có $1$ viên bi xanh nên $2$ viên cùng màu lấy từ hộp II chắc chắn là $2$ bi đỏ. Tuy nhiên, biến cố "Trong 4 viên bi lấy ra có 2 bi xanh, 2 bi đỏ" còn bao gồm trường hợp lấy được $1$ xanh, $1$ đỏ ở hộp I và $1$ xanh, $1$ đỏ ở hộp II, nên biến cố đó không trùng với $AB$. b) Ta có $P(A) = \frac{C_4^2}{C_5^2} = \frac{6}{10} = \frac{3}{5}$, $P(B) = \frac{C_3^2}{C_4^2} = \frac{3}{6} = \frac{1}{2}$, và $P(AB) = \frac{C_4^2 \cdot C_3^2}{C_5^2 \cdot C_4^2} = \frac{18}{60} = \frac{3}{10}$. Vậy $P(AB) = P(A) \cdot P(B) = \frac{3}{10}$. c) Chọn biến cố $C$: "Cả hai viên bi lấy ra từ mỗi hộp đều khác màu" (tức hộp I lấy 1 xanh 1 đỏ, hộp II lấy 1 xanh 1 đỏ). Khi đó $C \ne \varnothing$ và xung khắc với cả $A$ và $B$.
+</Cau>
+
+<Cau so="22">
+
+a) Giang nói sai, vì số chia hết cho cả $4$ và $6$ là số chia hết cho $\text{BCNN}(4, 6) = 12$ (chẳng hạn số $12$ chia hết cho cả $4$ và $6$ nhưng không chia hết cho $24$). b) Ta có $n(\Omega) = 50$. Số thẻ chia hết cho $4$ là $12 \Rightarrow P(A) = \frac{12}{50} = \frac{6}{25}$; số thẻ chia hết cho $6$ là $8 \Rightarrow P(B) = \frac{8}{50} = \frac{4}{25}$; số thẻ chia hết cho $12$ là $4 \Rightarrow P(AB) = \frac{4}{50} = \frac{2}{25}$. Vì $P(A) \cdot P(B) = \frac{24}{625} \ne \frac{2}{25} = P(AB)$ nên $A$ và $B$ không độc lập.
+</Cau>
+
+<Cau so="23">
+
+Xác suất một bóng đèn bị hỏng trong năm đầu là $0{,}23$, xác suất không bị hỏng là $1 - 0{,}23 = 0{,}77$. Do hai bóng đèn hoạt động độc lập nên: $P(A) = 0{,}23 \cdot 0{,}23 = 0{,}0529$; $P(B) = 0{,}77 \cdot 0{,}77 = 0{,}5929$.
+</Cau>
+
+<Cau so="24">
+
+Ta có $P(A \cap B) = P(A) + P(B) - P(A \cup B) = 0{,}4 + 0{,}5 - 0{,}6 = 0{,}3 \ne 0$. Vì $P(A \cap B) \ne 0$ nên $A \cap B \ne \varnothing$. Vậy hai biến cố $A$ và $B$ không xung khắc.
+</Cau>
+
+<Cau so="25">
+
+a) Vì $A$ và $B$ độc lập nên $P(B) = \frac{P(AB)}{P(A)} = \frac{0{,}2}{0{,}8} = 0{,}25$. Suy ra $P(A \cup B) = P(A) + P(B) - P(AB) = 0{,}8 + 0{,}25 - 0{,}2 = 0{,}85$. b) Vì $A$ và $B$ độc lập nên $P(A \cup B) = P(A) + P(B) - P(A)P(B) \Leftrightarrow 0{,}6 = P(A) + 0{,}3 - 0{,}3P(A) \Leftrightarrow 0{,}7P(A) = 0{,}3 \Leftrightarrow P(A) = \frac{3}{7}$.
+</Cau>
+
+<Cau so="26">
+
+a) Vì $A$ và $B$ độc lập nên $\overline{A}$ và $B$ độc lập, suy ra $P(B) = \frac{P(\overline{A}B)}{P(\overline{A})} = \frac{0{,}3}{1 - 0{,}4} = 0{,}5$. Khi đó $P(A \cup B) = P(A) + P(B) - P(A)P(B) = 0{,}4 + 0{,}5 - 0{,}4 \cdot 0{,}5 = 0{,}7$. b) Ta có $A \cup B = A \cup (\overline{A}B)$ với $A$ và $\overline{A}B$ xung khắc, nên $P(A) = P(A \cup B) - P(\overline{A}B) = 0{,}9 - 0{,}4 = 0{,}5$. Do $\overline{A}$ và $B$ độc lập nên $P(B) = \frac{P(\overline{A}B)}{P(\overline{A})} = \frac{0{,}4}{1 - 0{,}5} = 0{,}8$, và $P(AB) = P(A)P(B) = 0{,}5 \cdot 0{,}8 = 0{,}4$.
+</Cau>
+
+<Cau so="27">
+
+Các số nguyên dương có hai chữ số từ $10$ đến $99$ gồm $n(\Omega) = 90$ số. Số chia hết cho $5$ có $18$ số nên $P(A) = \frac{18}{90}$. Số chia hết cho $7$ từ $14$ đến $98$ có $13$ số nên $P(B) = \frac{13}{90}$. Số chia hết cho cả $5$ và $7$ (tức chia hết cho $35$) là $\{35, 70\}$ có $2$ số nên $P(AB) = \frac{2}{90}$. Vậy $P(A \cup B) = \frac{18}{90} + \frac{13}{90} - \frac{2}{90} = \frac{29}{90}$.
+</Cau>
+
+<Cau so="28">
+
+Gọi $X$ là biến cố "Đội Tín Phát lọt vào vòng chung kết" ($P(X) = 0{,}6$) và $Y$ là biến cố "Đội An Bình lọt vào vòng chung kết" ($P(Y) = 0{,}7$). Vì hai đội ở hai bảng khác nhau nên $X$ và $Y$ độc lập. a) $P(A) = P(X)P(Y) = 0{,}6 \cdot 0{,}7 = 0{,}42$. b) $P(B) = P(X \cup Y) = P(X) + P(Y) - P(XY) = 0{,}6 + 0{,}7 - 0{,}42 = 0{,}88$. c) $P(C) = P(X\overline{Y}) = 0{,}6 \cdot (1 - 0{,}7) = 0{,}18$.
+</Cau>
+
+<Cau so="29">
+
+a) $\Omega = \{\text{SS}, \text{SN}, \text{NS}, \text{NN}\}$; $A = \{\text{SS}, \text{SN}, \text{NS}\}$; $B = \{\text{SN}, \text{NS}, \text{NN}\}$. b) $A \cup B = \{\text{SS}, \text{SN}, \text{NS}, \text{NN}\} = \Omega$; $A \cap B = \{\text{SN}, \text{NS}\}$. c) $P(A) = \frac{3}{4}$; $P(B) = \frac{3}{4}$; $P(A \cup B) = 1$; $P(A \cap B) = \frac{2}{4} = \frac{1}{2}$. Vì $A \cap B \ne \varnothing$ nên $A$ và $B$ không xung khắc. Vì $P(A)P(B) = \frac{9}{16} \ne \frac{1}{2} = P(A \cap B)$ nên $A$ và $B$ không độc lập.
+</Cau>
+
+<Cau so="30">
+
+Gọi $A$ là biến cố "Van I hoạt động tốt" ($P(A) = 0{,}8$) và $B$ là biến cố "Van II hoạt động tốt" ($P(B) = 0{,}6$). Vì hai van hoạt động độc lập nên xác suất nồi cơm điện hoạt động an toàn là $P(A \cup B) = P(A) + P(B) - P(A)P(B) = 0{,}8 + 0{,}6 - 0{,}8 \cdot 0{,}6 = 0{,}92$.
+</Cau>
+
+<Cau so="31">
+
+Từ $1$ đến $21$ có $10$ số chẵn và $11$ số lẻ. Số phần tử của không gian mẫu là $n(\Omega) = C_{21}^2 = 210$. a) $P(A) = \frac{C_{10}^2}{210} = \frac{45}{210} = \frac{3}{14}$. b) $P(B) = \frac{C_{11}^2}{210} = \frac{55}{210} = \frac{11}{42}$. c) Tổng hai số là số chẵn khi cả hai số cùng chẵn hoặc cả hai số cùng lẻ, tức $C = A \cup B$. Vì $A$ và $B$ xung khắc nên $P(C) = P(A) + P(B) = \frac{3}{14} + \frac{11}{42} = \frac{20}{42} = \frac{10}{21}$.
+</Cau>
+
+<Cau so="32">
+
+Số phần tử của không gian mẫu là $n(\Omega) = C_{14}^2 = 91$. a) $P(A) = \frac{C_8^2}{91} = \frac{28}{91} = \frac{4}{13}$; $P(B) = \frac{C_8^1 \cdot C_6^1}{91} = \frac{48}{91}$. b) Biến cố "Có ít nhất một viên bi màu xanh" là $A \cup B$. Vì $A$ và $B$ xung khắc nên $P(A \cup B) = \frac{28}{91} + \frac{48}{91} = \frac{76}{91}$.
+</Cau>
+
+<Cau so="33">
+
+Gọi $A$ là biến cố "Học sinh học khá môn Toán" và $B$ là biến cố "Học sinh học khá môn Ngữ văn". Ta có $P(A) = \frac{22}{29}$, $P(B) = \frac{21}{29}$. Số học sinh học khá ít nhất một trong hai môn là $29 - 3 = 26$, nên $P(A \cup B) = \frac{26}{29}$. a) $P(AB) = P(A) + P(B) - P(A \cup B) = \frac{22}{29} + \frac{21}{29} - \frac{26}{29} = \frac{17}{29}$. b) $P(A\overline{B}) = P(A) - P(AB) = \frac{22}{29} - \frac{17}{29} = \frac{5}{29}$. c) $P(\overline{A}B) = P(B) - P(AB) = \frac{21}{29} - \frac{17}{29} = \frac{4}{29}$.
+</Cau>
+
+<Cau so="34">
+
+Số phần tử của không gian mẫu là $n(\Omega) = C_{36}^2 = 630$. Gọi $A$ là biến cố "Hai người cùng họ Nguyễn" và $B$ là biến cố "Hai người cùng họ Trần". Vì $A$ và $B$ xung khắc nên xác suất hai người được chọn có cùng họ là $P(A \cup B) = \frac{C_{25}^2}{630} + \frac{C_{11}^2}{630} = \frac{300 + 55}{630} = \frac{355}{630} = \frac{71}{126}$.
+</Cau>
+
+<Cau so="35">
+
+Gọi $A$ là biến cố "Nhân viên thích chơi bóng bàn" ($P(A) = \frac{19}{40}$) và $B$ là biến cố "Nhân viên thích chơi cầu lông" ($P(B) = \frac{20}{40}$). a) Số nhân viên thích chơi ít nhất một môn là $40 - 8 = 32$, nên $P(A \cup B) = \frac{32}{40} = \frac{4}{5}$. Suy ra $P(AB) = \frac{19}{40} + \frac{20}{40} - \frac{32}{40} = \frac{7}{40}$. b) $P(\overline{A}B) = P(B) - P(AB) = \frac{20}{40} - \frac{7}{40} = \frac{13}{40}$. c) $P(A\overline{B}) = P(A) - P(AB) = \frac{19}{40} - \frac{7}{40} = \frac{12}{40} = \frac{3}{10}$. d) Thích chơi đúng một trong hai môn là $\overline{A}B \cup A\overline{B}$ (xung khắc), có xác suất $\frac{13}{40} + \frac{12}{40} = \frac{25}{40} = \frac{5}{8}$.
+</Cau>
+
+<Cau so="36">
+
+Gọi $A$ là biến cố "Người đó mua cành đào" ($P(A) = \frac{31}{50}$) và $B$ là biến cố "Người đó mua cây quất" ($P(B) = \frac{12}{50}$). Theo đề bài $P(AB) = \frac{5}{50}$. a) $P(A \cup B) = \frac{31}{50} + \frac{12}{50} - \frac{5}{50} = \frac{38}{50} = \frac{19}{25}$. b) $P(A\overline{B}) = \frac{31}{50} - \frac{5}{50} = \frac{26}{50} = \frac{13}{25}$. c) $P(\overline{A \cup B}) = 1 - \frac{19}{25} = \frac{6}{25}$. d) $P(\overline{A}B) = \frac{12}{50} - \frac{5}{50} = \frac{7}{50}$.
+</Cau>
+
+<Cau so="37">
+
+Tổng số bi là $12$, nên $n(\Omega) = C_{12}^4 = 495$. a) Biến cố "Cả 4 viên cùng màu" là hợp của hai biến cố xung khắc: "4 bi xanh" ($C_4^4 = 1$) và "4 bi đỏ" ($C_5^4 = 5$), nên xác suất là $\frac{1 + 5}{495} = \frac{6}{495} = \frac{2}{165}$. b) Biến cố "Có ít nhất 3 viên bi xanh" là hợp của hai biến cố xung khắc: "3 bi xanh và 1 bi khác" ($C_4^3 \cdot C_8^1 = 32$) và "4 bi xanh" ($C_4^4 = 1$), nên xác suất là $\frac{32 + 1}{495} = \frac{33}{495} = \frac{1}{15}$.
+</Cau>
+
+<Cau so="38">
+
+Có $7$ bạn xếp thành một hàng ngang nên $n(\Omega) = 7!$. Gọi $A$ là biến cố "Mai đứng ở đầu hàng" và $B$ là biến cố "Lan đứng ở đầu hàng". Hai biến cố $A$ và $B$ xung khắc (không thể cùng đứng ở vị trí đầu hàng) và $P(A) = P(B) = \frac{6!}{7!} = \frac{1}{7}$. Vậy xác suất cần tìm là $P(A \cup B) = \frac{1}{7} + \frac{1}{7} = \frac{2}{7}$.
+</Cau>
+
+<Cau so="39">
+
+Tổng số học sinh là $20$, nên $n(\Omega) = C_{20}^5 = 15504$. Biến cố "Có ít nhất 3 học sinh nữ" gồm 3 nhánh xung khắc trên sơ đồ hình cây (tương ứng số học sinh nữ là $3$, $4$, hoặc $5$): nhánh $3$ nữ, $2$ nam có xác suất $\frac{C_{12}^3 \cdot C_8^2}{C_{20}^5} = \frac{6160}{15504}$; nhánh $4$ nữ, $1$ nam có xác suất $\frac{C_{12}^4 \cdot C_8^1}{C_{20}^5} = \frac{3960}{15504}$; nhánh $5$ nữ có xác suất $\frac{C_{12}^5}{C_{20}^5} = \frac{792}{15504}$. Cộng các nhánh: $P = \frac{6160 + 3960 + 792}{15504} = \frac{10912}{15504} = \frac{682}{969}$.
+</Cau>
+
+<Cau so="40">
+
+Số phần tử của không gian mẫu là $n(\Omega) = C_{20}^2 = 190$. a) Tổng hai số nhỏ hơn $4$ chỉ có cặp $\{1, 2\}$ ($1$ cách); tổng hai số lớn hơn $37$ chỉ có $\{18, 20\}$ và $\{19, 20\}$ ($2$ cách). Hai biến cố này xung khắc nên xác suất là $\frac{1 + 2}{190} = \frac{3}{190}$. b) Chia $20$ số thành $4$ nhóm: chia hết cho $6$ có $3$ số ($\{6, 12, 18\}$); chia hết cho $2$ nhưng không chia hết cho $3$ có $7$ số; chia hết cho $3$ nhưng không chia hết cho $2$ có $3$ số; các số còn lại có $7$ số. Tích hai số chia hết cho $6$ khi có ít nhất một số chia hết cho $6$ ($C_3^2 + C_3^1 C_{17}^1 = 54$ cách) hoặc có 1 số thuộc nhóm chia hết cho $2$ (không chia hết cho $3$) và 1 số thuộc nhóm chia hết cho $3$ (không chia hết cho $2$) ($7 \cdot 3 = 21$ cách). Hai trường hợp xung khắc nên xác suất là $\frac{54 + 21}{190} = \frac{75}{190} = \frac{15}{38}$.
+</Cau>
+
+<Cau so="41">
+
+Tổng số bi là $10$, nên $n(\Omega) = C_{10}^3 = 120$. a) Cả 3 viên cùng màu (3 đỏ hoặc 3 vàng): $P = \frac{C_5^3 + C_3^3}{120} = \frac{10 + 1}{120} = \frac{11}{120}$. b) Biến cố đối là "Có 2 viên bi xanh trong 3 viên lấy ra", có $C_2^2 \cdot C_8^1 = 8$ cách, nên $P = 1 - \frac{8}{120} = \frac{112}{120} = \frac{14}{15}$. c) Ba biến cố "1 màu", "đúng 2 màu", "3 màu" đôi một xung khắc và có hợp là $\Omega$. Số cách lấy 3 viên đủ 3 màu là $2 \cdot 5 \cdot 3 = 30$. Vậy xác suất lấy được đúng 2 màu là $1 - \frac{11}{120} - \frac{30}{120} = \frac{79}{120}$.
+</Cau>
+
+<Cau so="42">
+
+Số các số có 3 chữ số khác nhau lập từ $\{1; 3; 4; 7\}$ là $n(\Omega) = A_4^3 = 24$. Gọi $B$ là biến cố "Số tạo thành chia hết cho 2" (chữ số tận cùng là $4$), có $n(B) = A_3^2 = 6$. Gọi $C$ là biến cố "Số tạo thành chia hết cho 3" (tổng 3 chữ số chia hết cho 3, chỉ có bộ $\{1; 4; 7\}$ có tổng $12$), có $n(C) = 3! = 6$. Biến cố $B \cap C$ ("Chia hết cho 6") gồm các số lập từ $\{1; 4; 7\}$ có tận cùng là $4$, gồm $2$ số là $174$ và $714$. Vậy $P(A) = P(B \cup C) = \frac{6 + 6 - 2}{24} = \frac{10}{24} = \frac{5}{12}$.
+</Cau>
+
+<Cau so="43">
+
+Số phần tử của không gian mẫu là $n(\Omega) = C_{20}^5 = 15504$. Biến cố "Có ít nhất 3 quả bóng xanh" gồm 3 nhánh xung khắc trên sơ đồ hình cây (tương ứng $3$, $4$, $5$ bóng xanh): $P = \frac{C_{10}^3 C_{10}^2 + C_{10}^4 C_{10}^1 + C_{10}^5}{C_{20}^5} = \frac{5400 + 2100 + 252}{15504} = \frac{7752}{15504} = \frac{1}{2}$.
+</Cau>
+
+<Cau so="44">
+
+Vẽ sơ đồ hình cây cho tối đa 3 lần gieo: dừng ở lần 1 (ra mặt $6$) có xác suất $\frac{1}{6}$; dừng ở lần 2 (lần 1 không ra $6$, lần 2 ra $6$) có xác suất $\frac{5}{6} \cdot \frac{1}{6} = \frac{5}{36}$; dừng ở lần 3 (2 lần đầu không ra $6$, lần 3 ra $6$) có xác suất $\left(\frac{5}{6}\right)^2 \cdot \frac{1}{6} = \frac{25}{216}$. Cộng xác suất 3 nhánh xung khắc: $P = \frac{1}{6} + \frac{5}{36} + \frac{25}{216} = \frac{36 + 30 + 25}{216} = \frac{91}{216}$.
+</Cau>
+
+<Cau so="45">
+
+Số phần tử của không gian mẫu là $n(\Omega) = C_{100}^3$. Biến cố $A$ xảy ra khi cả 3 số may mắn nằm trong $95$ số Dương không chọn, nên $P(A) = \frac{C_{95}^3}{C_{100}^3} = \frac{27683}{32340}$. Biến cố $B$ xảy ra khi có 1 số may mắn thuộc 5 số của Dương và 2 số may mắn thuộc 95 số còn lại, nên $P(B) = \frac{C_5^1 \cdot C_{95}^2}{C_{100}^3} = \frac{893}{6468}$.
+</Cau>
+
+<Cau so="46">
+
+Gọi $n$ là số quả bóng đỏ trong hộp ($n \ge 2$). Theo đề bài: $\frac{C_n^2}{C_{n+3}^2} = 5 \cdot \frac{C_3^2}{C_{n+3}^2} \Leftrightarrow \frac{n(n-1)}{2} = 5 \cdot 3 = 15 \Leftrightarrow n^2 - n - 30 = 0 \Leftrightarrow n = 6$. Tổng số bóng là $9$. Xác suất lấy được 2 quả cùng màu (2 xanh hoặc 2 đỏ) là $P = \frac{C_3^2 + C_6^2}{C_9^2} = \frac{3 + 15}{36} = \frac{18}{36} = \frac{1}{2}$.
+</Cau>
+
+<Cau so="47">
+
+Số phần tử của không gian mẫu là $n(\Omega) = 6^3 = 216$. Tích số chấm chia hết cho $15$ khi và chỉ khi có ít nhất một xúc xắc ra mặt $5$ chấm và ít nhất một xúc xắc ra mặt chia hết cho $3$ (tức $3$ hoặc $6$). Ta tính bằng biến cố bù: số kết quả không có mặt $5$ là $5^3 = 125$; số kết quả không có mặt $3$ và $6$ là $4^3 = 64$; số kết quả không có cả $5$, $3$, $6$ (chỉ gồm $1, 2, 4$) là $3^3 = 27$. Số kết quả không thỏa mãn là $125 + 64 - 27 = 162$, nên số kết quả thuận lợi là $216 - 162 = 54$. Vậy $P(A) = \frac{54}{216} = \frac{1}{4}$.
+</Cau>
+
+<Cau so="48">
+
+Số phần tử của không gian mẫu là $n(\Omega) = C_{40}^2 = 780$. a) Tổng nhỏ hơn $4$ chỉ có $\{1, 2\}$ ($1$ cách); tổng lớn hơn $76$ có $\{37, 40\}, \{38, 39\}, \{38, 40\}, \{39, 40\}$ ($4$ cách). Hai trường hợp xung khắc nên $P = \frac{1 + 4}{780} = \frac{5}{780} = \frac{1}{156}$. b) Chia $40$ số thành $4$ nhóm: chia hết cho $10$ có $4$ số; chia hết cho $5$ nhưng không chia hết cho $2$ có $4$ số ($\{5, 15, 25, 35\}$); chia hết cho $2$ nhưng không chia hết cho $5$ có $16$ số; các số còn lại có $16$ số. Tích chia hết cho $10$ khi có ít nhất 1 số chia hết cho $10$ ($C_4^2 + C_4^1 C_{36}^1 = 150$ cách) hoặc có 1 số tận cùng $5$ và 1 số chẵn không chia hết cho $5$ ($4 \cdot 16 = 64$ cách). Vậy $P = \frac{150 + 64}{780} = \frac{214}{780} = \frac{107}{390}$.
+</Cau>
+
+## C. Trắc nghiệm khách quan
+
+<DeBai trang="9" />
+
+<Cau so="1">
+
+**Chọn A.** Biến cố giao $A \cap B$ xảy ra khi và chỉ khi cả hai biến cố $A$ và $B$ cùng xảy ra.
+</Cau>
+
+<Cau so="2">
+
+**Chọn A.** Hai biến cố $A$ và $B$ gọi là xung khắc khi và chỉ khi chúng không đồng thời xảy ra, tức là $A \cap B = \varnothing$.
+</Cau>
+
+<Cau so="3">
+
+**Chọn D.** Nếu $A$ và $B$ độc lập thì các cặp $(A, \overline{B})$, $(\overline{A}, B)$ và $(\overline{A}, \overline{B})$ cũng độc lập với nhau, nên phát biểu D sai.
+</Cau>
+
+<Cau so="4">
+
+**Chọn D.** Với hai biến cố độc lập $A$ và $B$, ta có $P(AB) = P(A)P(B)$, không phải $P(\overline{A})P(\overline{B})$.
+</Cau>
+
+<Cau so="5">
+
+**Chọn C.** Theo định nghĩa, biến cố giao $A \cap B$ là biến cố xảy ra khi cả $A$ và $B$ cùng xảy ra.
+</Cau>
+
+<Cau so="6">
+
+**Chọn C.** Nếu $A \cap B = \varnothing$ thì $A$ và $B$ không thể đồng thời xảy ra, nên $A$ và $B$ là hai biến cố xung khắc.
+</Cau>
+
+<Cau so="7">
+
+**Chọn A.** Hai biến cố $A$ và $B$ độc lập khi và chỉ khi $P(A \cap B) = P(A) \cdot P(B)$.
+</Cau>
+
+<Cau so="8">
+
+**Chọn B.** Hai biến cố không đồng thời xảy ra là hai biến cố xung khắc, không phải tính chất của hai biến cố độc lập.
+</Cau>
+
+<Cau so="9">
+
+**Chọn D.** Theo công thức cộng xác suất: $P(A \cup B) = P(A) + P(B) - P(A \cap B) \Rightarrow P(A \cap B) = P(A) + P(B) - P(A \cup B)$.
+</Cau>
+
+<Cau so="10">
+
+**Chọn A.** Biến cố hợp $A \cup B$ xảy ra khi $A$ hoặc $B$ xảy ra; biến cố giao $A \cap B$ xảy ra khi cả $A$ và $B$ đều xảy ra.
+</Cau>
+
+<Cau so="11">
+
+**Chọn B.** Biến cố hợp $A \cup B$ là "Hai quả bóng lấy ra có cùng màu đỏ hoặc cùng màu xanh" (tức cùng màu), nên phát biểu B ("có màu khác nhau") là sai (lưu ý phương án D trong đề gốc cũng in nhầm thành "có cùng màu" thay vì $\varnothing$).
+
+<CanKiemTra>Đề gốc có chỗ in nhầm hoặc thiếu dữ kiện (xem ghi chú trong lời giải); cần đối chiếu lại với tài liệu gốc.</CanKiemTra>
+</Cau>
+
+<Cau so="12">
+
+**Chọn B.** Theo định nghĩa, hai biến cố $A$ và $B$ độc lập nếu việc xảy ra hay không xảy ra của biến cố này không làm ảnh hưởng tới xác suất xảy ra của biến cố kia.
+</Cau>
+
+<Cau so="13">
+
+**Chọn D.** Ta có $(6; 3) \in A \cap B \ne \varnothing$, nên $A$ và $B$ không xung khắc. Phát biểu D sai.
+</Cau>
+
+<Cau so="14">
+
+**Chọn C.** Nếu $A$ và $B$ là hai biến cố độc lập thì $P(AB) = P(A) \cdot P(B)$.
+</Cau>
+
+<Cau so="15">
+
+**Chọn B.** Số học sinh đăng ký học thêm ít nhất một môn là $40 - 5 = 35$. Số học sinh học cả hai môn là $30 + 25 - 35 = 20$.
+</Cau>
+
+<Cau so="16">
+
+**Chọn B.** Vì tất cả học sinh đều đăng ký học thêm nên số học sinh chỉ đăng ký học môn Văn hoặc môn Toán (không học cả hai môn) là $40 - 10 = 30$. Xác suất cần tìm là $\frac{30}{40} = 0{,}75$.
+</Cau>
+
+<Cau so="17">
+
+**Chọn C.** Mỗi lần tung có xác suất ra mặt $6$ chấm là $\frac{1}{6}$. Hai lần tung độc lập nên xác suất cần tìm là $\frac{1}{6} \cdot \frac{1}{6} = \frac{1}{36}$.
+</Cau>
+
+<Cau so="18">
+
+**Chọn D.** Xác suất ném trượt của An và Bình lần lượt là $1 - 0{,}6 = 0{,}4$ và $1 - 0{,}7 = 0{,}3$. Vì hai người ném độc lập nên xác suất cả hai đều trượt là $0{,}4 \cdot 0{,}3 = 0{,}12$.
+</Cau>
+
+<Cau so="19">
+
+**Chọn C.** Không có mặt ngửa tức là cả 3 đồng xu đều ra mặt sấp, có xác suất $\left(\frac{1}{2}\right)^3 = \frac{1}{8}$.
+</Cau>
+
+<Cau so="20">
+
+**Chọn D.** Hai lần ném độc lập nên xác suất cả hai cùng thành công là $0{,}85 \cdot 0{,}95 = 0{,}8075 = 80{,}75\%$.
+</Cau>
+
+<Cau so="21">
+
+**Chọn B.** Xác suất thành công ở lần thứ nhất là $1 - 5\% = 0{,}95$ và ở lần thứ hai là $1 - 3\% = 0{,}97$. Vậy xác suất thành công cả hai quả là $0{,}95 \cdot 0{,}97 = 0{,}9215 = 92{,}15\%$.
+</Cau>
+
+<Cau so="22">
+
+**Chọn B.** Xác suất thắng lần 1, thua lần 2 và thắng lần 3 là $0{,}8 \cdot (1 - 0{,}87) \cdot 0{,}6 = 0{,}8 \cdot 0{,}13 \cdot 0{,}6 = 0{,}0624$.
+</Cau>
+
+<Cau so="23">
+
+**Chọn C.** Vì $A$ và $B$ độc lập nên $P(AB) = P(A) \cdot P(B) = 0{,}5 \cdot 0{,}2 = 0{,}1$.
+</Cau>
+
+<Cau so="24">
+
+**Chọn A.** Số học sinh thích ít nhất một trong hai môn là $40 - 8 = 32$. Số học sinh thích cả hai môn là $25 + 15 - 32 = 8$ bạn.
+</Cau>
+
+<Cau so="25">
+
+**Chọn B.** Số bạn thi học sinh giỏi môn Toán bằng tổng số bạn trong đội tuyển trừ đi số bạn chỉ thi môn Văn: $20 - 6 = 14$.
+</Cau>
+
+<Cau so="26">
+
+**Chọn C.** Xác suất mỗi đồng xu ra mặt sấp là $\frac{1}{2}$. Do độc lập nên xác suất cả hai cùng sấp là $\frac{1}{2} \cdot \frac{1}{2} = \frac{1}{4}$.
+</Cau>
+
+<Cau so="27">
+
+**Chọn B.** Xác suất cả hai đồng xu đều ra mặt ngửa là $\frac{1}{4}$, nên xác suất có ít nhất một mặt sấp là $1 - \frac{1}{4} = \frac{3}{4}$.
+</Cau>
+
+<Cau so="28">
+
+**Chọn A.** Xác suất cả hai đồng xu xuất hiện mặt ngửa là $\frac{1}{2} \cdot \frac{1}{2} = \frac{1}{4}$.
+</Cau>
+
+<Cau so="29">
+
+**Chọn C.** Xác suất hai bạn cùng bắn trúng hồng tâm là $0{,}7 \cdot 0{,}5 = 0{,}35$.
+</Cau>
+
+<Cau so="30">
+
+**Chọn B.** Xác suất Liêm đi tiếp và Tài bị loại là $0{,}8 \cdot (1 - 0{,}3) = 0{,}8 \cdot 0{,}7 = 0{,}56$.
+</Cau>
+
+<Cau so="31">
+
+**Chọn B.** Xác suất cả hai cầu thủ đều sút trượt là $(1 - 0{,}9) \cdot (1 - 0{,}88) = 0{,}1 \cdot 0{,}12 = 0{,}012$. Vậy xác suất có ít nhất 1 cầu thủ ghi bàn là $1 - 0{,}012 = 0{,}988$.
+</Cau>
+
+<Cau so="32">
+
+**Chọn B.** Hai con xúc xắc màu đỏ và màu trắng độc lập với nhau, nên biến cố liên quan đến con xúc xắc màu trắng sẽ độc lập với biến cố $A$ (liên quan đến con màu đỏ).
+</Cau>
+
+<Cau so="33">
+
+**Chọn D.** Kết quả ở hai lần gieo xúc xắc liên tiếp không ảnh hưởng đến nhau, nên $A$ và $B$ là hai biến cố độc lập.
+</Cau>
+
+<Cau so="34">
+
+**Chọn C.** Vì An rút thẻ không hoàn lại nên kết quả rút của An làm thay đổi số thẻ chẵn, lẻ còn lại trong hộp, do đó $M$ và $N$ không phải là hai biến cố độc lập.
+</Cau>
+
+<Cau so="35">
+
+**Chọn B.** Xác suất Hùng bắn trúng và Nam bắn trượt là $0{,}9 \cdot (1 - 0{,}8) = 0{,}9 \cdot 0{,}2 = 0{,}18$.
+</Cau>
+
+<Cau so="36">
+
+**Chọn A.** Xác suất cả hai động cơ đều hỏng là $(1 - 0{,}75) \cdot (1 - 0{,}85) = 0{,}25 \cdot 0{,}15 = 0{,}0375$. Vậy xác suất máy hoạt động được là $1 - 0{,}0375 = 0{,}9625$.
+</Cau>
+
+<Cau so="37">
+
+**Chọn D.** Vì $A$ và $B$ độc lập nên $P(AB) = P(A) \cdot P(B) = \frac{1}{3} \cdot \frac{1}{4} = \frac{1}{12}$.
+</Cau>
+
+<Cau so="38">
+
+**Chọn B.** Xác suất lấy được bi xanh ở túi I là $\frac{3}{10}$, ở túi II là $\frac{10}{16}$. Hai lần lấy độc lập nên xác suất lấy được 2 bi xanh là $\frac{3}{10} \cdot \frac{10}{16} = \frac{3}{16}$.
+</Cau>
+
+<Cau so="39">
+
+**Chọn A.** Ta có $P(A) = \frac{7}{12}$ và $P(B) = \frac{8}{10} = \frac{4}{5}$. Vì $A$ và $B$ độc lập nên $P(AB) = \frac{7}{12} \cdot \frac{4}{5} = \frac{7}{15}$.
+</Cau>
+
+<Cau so="40">
+
+**Chọn A.** Áp dụng công thức cộng xác suất: $P(A \cup B) = P(A) + P(B) - P(A \cap B) = 0{,}4 + 0{,}5 - 0{,}2 = 0{,}7$.
+</Cau>
+
+<Cau so="41">
+
+**Chọn A.** Với hai biến cố xung khắc $A$ và $B$, ta có $P(A \cup B) = P(A) + P(B)$.
+</Cau>
+
+<Cau so="42">
+
+**Chọn A.** Tổng số chấm không thể vừa $\ge 7$ vừa $\le 4$, nên $A \cap B = \varnothing$, tức $A$ và $B$ xung khắc.
+</Cau>
+
+<Cau so="43">
+
+**Chọn A.** Xác suất cả hai xạ thủ đều bắn trượt là $(1 - 0{,}7) \cdot (1 - 0{,}6) = 0{,}3 \cdot 0{,}4 = 0{,}12$. Vậy xác suất ít nhất một người bắn trúng là $1 - 0{,}12 = 0{,}88$.
+</Cau>
+
+<Cau so="44">
+
+**Chọn B.** Số phần tử không gian mẫu là $C_{12}^3 = 220$. Số cách lấy được ít nhất 2 bóng tốt là $C_7^2 C_5^1 + C_7^3 = 105 + 35 = 140$. Xác suất cần tìm là $\frac{140}{220} = \frac{7}{11}$.
+</Cau>
+
+<Cau so="45">
+
+**Chọn B.** Vì $A$ và $B$ độc lập nên $P(AB) = P(A) \cdot P(B) = \frac{1}{2} \cdot \frac{3}{5} = \frac{3}{10}$.
+</Cau>
+
+<Cau so="46">
+
+**Chọn D.** Xác suất cả hai đều bắn trượt là $\left(1 - \frac{1}{2}\right) \cdot \left(1 - \frac{1}{3}\right) = \frac{1}{2} \cdot \frac{2}{3} = \frac{1}{3}$. Vậy xác suất có ít nhất một người trúng là $1 - \frac{1}{3} = \frac{2}{3}$.
+</Cau>
+
+<Cau so="47">
+
+**Chọn A.** Ta có $A = \{2; 4; 6\}$ và $B = \{1; 2; 3; 5; 6\}$, nên $A \cap B = \{2; 6\}$.
+</Cau>
+
+<Cau so="48">
+
+**Chọn C.** Số chia hết cho cả $3$ và $4$ là số chia hết cho $12$. Từ $1$ đến $30$ có $2$ số chia hết cho $12$ là $12$ và $24$, nên $n(A \cap B) = 2$.
+</Cau>
+
+<Cau so="49">
+
+**Chọn D.** Số cách chọn 2 viên bi bất kỳ là $C_{40}^2 = 780$. Số cách chọn 2 viên bi cùng màu là $C_{20}^2 + C_{10}^2 + C_6^2 + C_4^2 = 190 + 45 + 15 + 6 = 256$. Vậy $P(A) = \frac{256}{780} = \frac{64}{195}$.
+</Cau>
+
+<Cau so="50">
+
+**Chọn C.** Có $6$ kết quả hai mặt giống nhau, $5$ kết quả có tổng bằng $6$, và $1$ kết quả chung là $(3; 3)$. Số kết quả thuận lợi là $6 + 5 - 1 = 10$, nên xác suất là $\frac{10}{36} = \frac{5}{18}$.
+</Cau>
+
+<Cau so="51">
+
+**Chọn C.** Xác suất một viên trúng và một viên trượt là $0{,}7 \cdot 0{,}3 + 0{,}3 \cdot 0{,}7 = 0{,}42$.
+</Cau>
+
+<Cau so="52">
+
+**Chọn B.** Vì $A$ và $B$ độc lập nên $P(B) = \frac{P(AB)}{P(A)} = \frac{0{,}3}{0{,}5} = 0{,}6$. Suy ra $P(\overline{A}B) = (1 - 0{,}5) \cdot 0{,}6 = 0{,}3$.
+</Cau>
+
+<Cau so="53">
+
+**Chọn A.** Xác suất cả hai động cơ cùng chạy tốt là $0{,}7 \cdot 0{,}2 = 0{,}14$.
+</Cau>
+
+<Cau so="54">
+
+**Chọn A.** Theo các phương án lựa chọn, biến cố $A$ là lấy được bi xanh từ hộp thứ nhất ($P(A) = \frac{4}{7}$) và biến cố $B$ là lấy được bi xanh từ hộp thứ hai ($P(B) = \frac{5}{7}$). Do độc lập nên $P(A \cap B) = \frac{4}{7} \cdot \frac{5}{7} = \frac{20}{49}$.
+</Cau>
+
+<Cau so="55">
+
+**Chọn A.** Xác suất lấy được bi số chẵn ở hộp I là $\frac{4}{9}$ (gồm các số $2, 4, 6, 8$). Vậy xác suất cả hai viên mang số chẵn là $\frac{4}{9} \cdot \frac{3}{10} = \frac{2}{15}$.
+</Cau>
+
+<Cau so="56">
+
+**Chọn C.** Vì $A$ và $B$ độc lập nên $P(B) = \frac{P(A \cap B)}{P(A)} = \frac{1/9}{1/4} = \frac{4}{9}$.
+</Cau>
+
+<Cau so="57">
+
+**Chọn D.** Không gian mẫu gồm $2^3 = 8$ khả năng. Số trường hợp có đúng 2 con gái là $C_3^2 = 3$, nên xác suất là $\frac{3}{8}$.
+</Cau>
+
+<Cau so="58">
+
+**Chọn C.** Không gian mẫu gồm $2^3 = 8$ khả năng đồng xác suất. Số trường hợp có đúng 1 ngày mưa là $C_3^1 = 3$, nên xác suất là $\frac{3}{8}$.
+</Cau>
+
+<Cau so="59">
+
+**Chọn B.** Vì $A$ và $B$ độc lập nên $P(\overline{A}B) = P(\overline{A}) \cdot P(B) = (1 - 0{,}4) \cdot 0{,}6 = 0{,}36$.
+</Cau>
+
+<Cau so="60">
+
+**Chọn A.** Xác suất chỉ có hai người bắn trúng là $0{,}7 \cdot 0{,}6 \cdot 0{,}2 + 0{,}7 \cdot 0{,}4 \cdot 0{,}8 + 0{,}3 \cdot 0{,}6 \cdot 0{,}8 = 0{,}084 + 0{,}224 + 0{,}144 = 0{,}452$.
+</Cau>
+
+<Cau so="61">
+
+**Chọn B.** Nếu $A \cap B = \varnothing$ thì $A$ và $B$ là hai biến cố xung khắc, chưa chắc là hai biến cố đối nhau (cần thêm $A \cup B = \Omega$). Vậy phát biểu B sai.
+</Cau>
+
+<Cau so="62">
+
+**Chọn C.** Ta có $E \cup F = \{1; 2; 3; 4; 6\} \ne \Omega$ nên $E$ và $F$ không phải hai biến cố đối nhau.
+</Cau>
+
+<Cau so="63">
+
+**Chọn A.** Ta có $A = \{1; 2\}$, $B = \{4; 5; 6\}$, $C = \{1; 3; 5\}$. Chỉ có $A \cap B = \varnothing$, còn $A \cap C = \{1\}$ và $B \cap C = \{5\}$, nên có $1$ cặp biến cố xung khắc (lưu ý đề gốc in trùng giá trị $2$ ở cả B và C).
+
+<CanKiemTra>Đề gốc có chỗ in nhầm hoặc thiếu dữ kiện (xem ghi chú trong lời giải); cần đối chiếu lại với tài liệu gốc.</CanKiemTra>
+</Cau>
+
+<Cau so="64">
+
+**Chọn A.** Vì $A$ và $B$ độc lập nên $P(A \cup B) = P(A) + P(B) - P(A)P(B) = 0{,}4 + 0{,}45 - 0{,}4 \cdot 0{,}45 = 0{,}67$.
+</Cau>
+
+<Cau so="65">
+
+**Không có phương án đúng.** Vì $A$ và $B$ độc lập nên $P(A \cup B) = P(A) + P(B) - P(A)P(B)$, suy ra $0{,}65 = 0{,}45 + 0{,}55P(B) \Leftrightarrow P(B) = \dfrac{4}{11} \approx 0{,}36$.
+
+<CanKiemTra>Kết quả $P(B) = \frac{4}{11} \approx 0{,}36$ không trùng với phương án nào (0,6; 0,5; 0,45; 0,65). Đề gốc có thể in nhầm số liệu.</CanKiemTra>
+</Cau>
+
+<Cau so="66">
+
+**Chọn B.** Xác suất cả hai hạt đều không nảy mầm là $(1 - 0{,}91)(1 - 0{,}87) = 0{,}09 \cdot 0{,}13 = 0{,}0117$. Xác suất ít nhất một hạt nảy mầm là $1 - 0{,}0117 = 0{,}9883$.
+</Cau>
+
+<Cau so="67">
+
+**Chọn D.** Vì $A$ và $B$ độc lập nên $P(B) = \frac{P(AB)}{P(A)} = \frac{0{,}15}{0{,}5} = 0{,}3$. Suy ra $P(A \cup B) = 0{,}5 + 0{,}3 - 0{,}15 = 0{,}65$.
+</Cau>
+
+<Cau so="68">
+
+**Chọn C.** Vì $A$ và $B$ xung khắc nên $P(B) = P(A \cup B) - P(A) = \frac{5}{8} - \frac{1}{4} = \frac{3}{8}$.
+</Cau>
+
+<Cau so="69">
+
+**Chọn A.** Vì $A$ và $B$ xung khắc nên $P(A \cup B) = P(A) + P(B) = \frac{1}{3} + \frac{1}{4} = \frac{7}{12}$.
+</Cau>
+
+<Cau so="70">
+
+**Chọn A.** Ta có $P(A) = P(A \cup B) + P(AB) - P(B) = 0{,}85 + 0{,}15 - 0{,}35 = 0{,}65$.
+</Cau>
+
+<Cau so="71">
+
+**Chọn C.** Vì $\overline{A}$ và $B$ độc lập nên $P(B) = \frac{P(\overline{A}B)}{P(\overline{A})} = \frac{0{,}3}{0{,}6} = 0{,}5$. Suy ra $P(A \cup B) = 0{,}4 + 0{,}5 - 0{,}4 \cdot 0{,}5 = 0{,}7$.
+</Cau>
+
+<Cau so="72">
+
+**Chọn C.** Xác suất cả hai người học cùng một khối là $\frac{C_6^2 + C_8^2}{C_{14}^2} = \frac{15 + 28}{91} = \frac{43}{91}$.
+</Cau>
+
+<Cau so="73">
+
+**Chọn D.** Xác suất chọn được 2 quả cầu cùng màu là $\frac{C_5^2 + C_4^2}{C_9^2} = \frac{10 + 6}{36} = \frac{16}{36} = \frac{4}{9}$.
+</Cau>
+
+<Cau so="74">
+
+**Chọn D.** Với hai biến cố bất kỳ, ta luôn có $P(A \cup B) = P(A) + P(B) - P(AB)$.
+</Cau>
+
+<Cau so="75">
+
+**Chọn D.** Xác suất cả 3 người học cùng một khối là $\frac{C_9^3 + C_7^3}{C_{16}^3} = \frac{84 + 35}{560} = \frac{119}{560} = \frac{17}{80}$.
+</Cau>
+
+<Cau so="76">
+
+**Chọn A.** Xác suất lấy được 2 viên bi cùng màu là $P(C) = \frac{C_4^2 + C_3^2 + C_2^2}{C_{10}^2} = \frac{6 + 3 + 1}{45} = \frac{10}{45} = \frac{2}{9}$.
+</Cau>
+
+<Cau so="77">
+
+**Đáp án: $A$ và $C$ (hoặc $C$ và $D$).** Ta có $A \subset C$ (3 bi đỏ thì có ít nhất một bi đỏ) và $D \subset C$ (2 bi xanh thì bi còn lại màu đỏ), nên các cặp $(A, C)$, $(C, D)$ không xung khắc. Các cặp còn lại $(A, B)$, $(A, D)$, $(B, C)$, $(B, D)$ đều xung khắc.
+
+<CanKiemTra>Đề gốc không in các phương án A, B, C, D cho câu này.</CanKiemTra>
+</Cau>
+
+<Cau so="78">
+
+**Chọn C.** Xác suất lấy được 2 quả cầu cùng màu là $\frac{C_8^2 + C_{12}^2}{C_{20}^2} = \frac{28 + 66}{190} = \frac{94}{190} = \frac{47}{95}$.
+</Cau>
+
+<Cau so="79">
+
+**Chọn D.** Số sinh viên học tiếng Anh hoặc tiếng Pháp là $40 + 30 - 20 = 50$, nên xác suất là $\frac{50}{60} = \frac{5}{6}$.
+</Cau>
+
+<Cau so="80">
+
+**Chọn B.** Tỉ lệ học sinh yêu thích ít nhất một trong hai môn là $95\% + 62\% - 59\% = 98\%$. Vậy tỉ lệ học sinh không yêu thích cả hai môn là $100\% - 98\% = 2\%$.
+</Cau>
+
+<Cau so="81">
+
+**Chọn D.** Tổng số chấm không thể vừa $\ge 6$ vừa $\le 3$, nên $A \cap B = \varnothing$, tức $A$ và $B$ là hai biến cố xung khắc.
+</Cau>
+
+<Cau so="82">
+
+**Chọn B.** Biến cố $A$ và biến cố đối $\overline{A}$ thỏa mãn $A \cap \overline{A} = \varnothing$ và $A \cup \overline{A} = \Omega$, nên chúng xung khắc.
+</Cau>
+
+<Cau so="83">
+
+**Chọn A.** Vì $P(A \cup B) = \frac{1}{4} \ne \frac{1}{2} + \frac{1}{3} = P(A) + P(B)$ nên hai biến cố $A$ và $B$ không xung khắc (lưu ý đề gốc cho số liệu $P(A \cup B) < P(A)$ không hợp lệ về mặt toán học).
+
+<CanKiemTra>Đề gốc có chỗ in nhầm hoặc thiếu dữ kiện (xem ghi chú trong lời giải); cần đối chiếu lại với tài liệu gốc.</CanKiemTra>
+</Cau>
+
+<Cau so="84">
+
+**Chọn C.** Với hai biến cố xung khắc $A$ và $B$, ta có $P(A \cup B) = P(A) + P(B)$.
+</Cau>
+
+<Cau so="85">
+
+**Chọn B.** Vì $A$ và $B$ xung khắc nên $P(A \cup B) = P(A) + P(B) = 0{,}18 + 0{,}31 = 0{,}49$.
+</Cau>
+
+<Cau so="86">
+
+**Chọn C.** Không gian mẫu có $2 \cdot 6 = 12$ phần tử. Ta có $A = \{(\text{N}; 6)\}$ ($1$ phần tử), $B = \{(\text{S}; 1), (\text{S}; 3), (\text{S}; 5), (\text{N}; 1), (\text{N}; 3), (\text{N}; 5)\}$ ($6$ phần tử), và $A \cap B = \varnothing$. Vậy $P(A \cup B) = \frac{1 + 6}{12} = \frac{7}{12}$.
+</Cau>
+
+<Cau so="87">
+
+**Chọn C.** Xác suất chọn được 6 cuốn sách cùng thể loại là $\frac{C_{14}^6 + C_7^6}{C_{21}^6} = \frac{3003 + 7}{54264} = \frac{3010}{54264} = \frac{215}{3876}$.
+</Cau>
+
+<Cau so="88">
+
+**Chọn C.** Xác suất chọn được 5 học sinh cùng giới tính là $\frac{C_7^5 + C_{10}^5}{C_{17}^5} = \frac{21 + 252}{6188} = \frac{273}{6188} = \frac{3}{68}$.
+</Cau>
+
+<Cau so="89">
+
+**Chọn A.** Ta có $A = \{1; 2\}$, $B = \{4; 5; 6\}$, $C = \{1; 3; 5\}$. Chỉ có $A \cap B = \varnothing$, nên có $1$ cặp biến cố xung khắc.
+</Cau>
+
+<Cau so="90">
+
+**Chọn A.** Vì $A$ và $B$ xung khắc nên $P(A \cup B) = \frac{1}{2} + \frac{1}{5} = \frac{7}{10}$.
+</Cau>
+
+<Cau so="91">
+
+**Chọn A.** Ta có $P(AB) = P(A) + P(B) - P(A \cup B) = 0{,}3 + 0{,}6 - 0{,}7 = 0{,}2$.
+</Cau>
+
+<Cau so="92">
+
+**Chọn A.** Số học sinh tham gia ít nhất một trong hai môn là $16 + 12 - 8 = 20$. Xác suất cần tìm là $\frac{20}{38} = \frac{10}{19}$.
+</Cau>
+
+<Cau so="93">
+
+**Chọn B.** Biến cố "$A$ hoặc $B$ xảy ra" được gọi là biến cố hợp của $A$ và $B$.
+</Cau>
+
+<Cau so="94">
+
+**Chọn B.** Vì $A$ và $B$ xung khắc nên $P(A) = P(A \cup B) - P(B) = \frac{3}{8} - \frac{1}{5} = \frac{7}{40}$.
+</Cau>
+
+<Cau so="95">
+
+**Chọn B.** Ta có $P(AB) = P(A) + P(B) - P(A \cup B) = 0{,}4 + 0{,}5 - 0{,}6 = 0{,}3$.
+</Cau>
+
+<Cau so="96">
+
+**Chọn A.** Tổng số bi là $12$. Xác suất lấy được viên bi màu xanh hoặc màu vàng là $\frac{3 + 5}{12} = \frac{8}{12} = \frac{2}{3}$.
+</Cau>
+
+<Cau so="97">
+
+**Chọn A.** Ta có $P(A) \cdot P(B) = \frac{1}{3} \cdot \frac{1}{4} = \frac{1}{12} = P(A \cap B)$, nên $A$ và $B$ là hai biến cố độc lập.
+</Cau>
+
+<Cau so="98">
+
+**Chọn A.** Biến cố hợp $A \cup B$ xảy ra khi $A$ hoặc $B$ xảy ra, tức là "Học sinh có được điểm giỏi môn Toán hoặc Văn".
+</Cau>
+
+<Cau so="99">
+
+**Chọn D.** Ta có $A =$ \{Hồng, Hạnh, Hiểu, Phương\} và $B =$ \{Hồng, Hạnh, Hiểu, Hùng, Hải, Hoàng\}, nên $A \cup B =$ \{Hồng, Hạnh, Hiểu, Phương, Hùng, Hải, Hoàng\}.
+</Cau>
+
+<Cau so="100">
+
+**Chọn C.** Xác suất lấy được 2 quả cầu cùng màu là $\frac{C_6^2 + C_3^2}{C_9^2} = \frac{15 + 3}{36} = \frac{18}{36} = \frac{1}{2}$.
+</Cau>
+
+<Cau so="101">
+
+**Chọn C.** Bắn trúng bia ít nhất một lần trong 4 lần tức là ít nhất một trong các biến cố $A_1, A_2, A_3, A_4$ xảy ra, nên $B = A_1 \cup A_2 \cup A_3 \cup A_4$.
+</Cau>
+
+<Cau so="102">
+
+**Chọn D.** Xác suất cả hai người học cùng một khối là $\frac{C_6^2 + C_8^2}{C_{14}^2} = \frac{15 + 28}{91} = \frac{43}{91}$.
+</Cau>
+
+<Cau so="103">
+
+**Chọn B.** Từ $1$ đến $30$ có $10$ số chia hết cho $3$, $6$ số chia hết cho $5$ và $2$ số chia hết cho $15$. Vậy $P(A \cup B) = \frac{10 + 6 - 2}{30} = \frac{14}{30} = \frac{7}{15}$.
+</Cau>
+
+<Cau so="104">
+
+**Chọn B.** Biến cố hợp $A \cup B$ xảy ra khi 2 viên bi lấy ra cùng màu hồng hoặc cùng màu vàng, tức là "Hai viên bi được lấy ra có cùng màu".
+</Cau>
+
+<Cau so="105">
+
+**Chọn D.** Ta có $A = \{2; 4; 6; 8; 10\}$ và $B = \{1; 2; 3; 4\}$, nên $A \cup B = \{1; 2; 3; 4; 6; 8; 10\}$.
+</Cau>
+
+<Cau so="106">
+
+**Chọn B.** Ta có $A = \{2; 4; 6\}$ và $B = \{5\}$, nên $A \cup B = \{2; 4; 5; 6\}$ gồm $4$ phần tử.
+</Cau>
+
+<Cau so="107">
+
+**Chọn C.** Biến cố hợp $A \cup B$ là phần hợp của hai hình tròn $A$ và $B$, được biểu diễn bởi phần gạch sọc trong Hình 3.
+</Cau>
+
+<Cau so="108">
+
+**Chọn A.** Với hai biến cố $A$ và $B$ bất kỳ, ta có $P(A \cup B) = P(A) + P(B) - P(A \cap B)$.
+</Cau>
+
+<Cau so="109">
+
+**Chọn D.** Mọi số chia hết cho $6$ đều chia hết cho $3$ nên $B \subset A$, suy ra $A \cup B = A$: "Bạn Nam ngồi vào ghế đánh số chia hết cho 3".
+</Cau>
+
+<Cau so="110">
+
+**Chọn D.** Có đúng một trong hai thí nghiệm thành công khi thí nghiệm 1 thành công và thí nghiệm 2 thất bại ($T_1\overline{T_2}$) hoặc ngược lại ($\overline{T_1}T_2$), nên $A = T_1\overline{T_2} \cup \overline{T_1}T_2$.
+</Cau>
+
+<Cau so="111">
+
+**Chọn B.** Các cặp $(i; j)$ có tổng là số nguyên tố ($2, 3, 5, 7, 11$) gồm $1 + 2 + 4 + 6 + 2 = 15$ cặp. Các cặp có hiệu số chấm $\lvert i - j \rvert = 3$ gồm $(1;4), (4;1), (2;5), (5;2), (3;6), (6;3)$ ($6$ cặp), trong đó có $4$ cặp vừa có tổng là số nguyên tố vừa có hiệu bằng $3$ là $(1;4), (4;1), (2;5), (5;2)$ (tổng là $5$ và $7$). Vậy $n(A \cup B) = 15 + 6 - 4 = 17$.
+</Cau>
+
+<Cau so="112">
+
+**Chọn B.** Chỉ có 1 xạ thủ bắn trúng bia khi xạ thủ thứ nhất trúng và thứ hai trượt ($A_1\overline{A_2}$) hoặc ngược lại ($\overline{A_1}A_2$), nên $C = A_1\overline{A_2} \cup \overline{A_1}A_2$.
+</Cau>
+
+<Cau so="113">
+
+**Chọn D.** Hai biến cố $E$ và $F$ xung khắc nên $P(E \cup F) = P(E) + P(F) = \frac{1}{6} + \frac{5}{9} = \frac{13}{18}$ (phương án D trong đề gốc in nhầm mẫu số $38$ thay vì $18$).
+
+<CanKiemTra>Đề gốc có chỗ in nhầm hoặc thiếu dữ kiện (xem ghi chú trong lời giải); cần đối chiếu lại với tài liệu gốc.</CanKiemTra>
+</Cau>
+
+<Cau so="114">
+
+**Chọn C.** Hệ thống gồm 2 bóng mắc nối tiếp bị hỏng (không sáng) khi có ít nhất 1 bóng bị hỏng. Xác suất cả hai bóng đều sáng là $(1 - 0{,}15)^2 = 0{,}85^2 = 0{,}7225$, nên xác suất hệ thống bị hỏng là $1 - 0{,}7225 = 0{,}2775$.
+</Cau>
+
+<Cau so="115">
+
+**Chọn B.** Biến cố hợp $A \cup B$ là "Hai quả bóng lấy ra có cùng màu", nên phát biểu B ("có màu khác nhau") là sai.
+</Cau>
+
+<Cau so="116">
+
+**Chọn B.** Ta có $A = \{1; 2; 3; 4; 5; 6\}$ và $B = \{2; 3; 5; 7; 11; 13\}$, suy ra $A \cup B = \{1; 2; 3; 4; 5; 6; 7; 11; 13\}$.
+</Cau>
+
+<Cau so="117">
+
+**Chọn B.** Ta có $A = \{2; 4; 6\}$ và $B = \{1; 3; 5\}$, nên $A \cup B = \{1; 2; 3; 4; 5; 6\}$ có $6$ phần tử.
+</Cau>
+
+<Cau so="118">
+
+**Chọn A.** Phần tô màu xanh bao gồm toàn bộ hai miền $A$ và $B$, biểu diễn cho biến cố hợp $A \cup B$.
+</Cau>
+
+<Cau so="119">
+
+**Chọn A.** Vì $A$ và $B$ xung khắc nên $P(A \cup B) = \frac{1}{3} + \frac{1}{4} = \frac{7}{12}$.
+</Cau>
+
+<Cau so="120">
+
+**Chọn A.** Ta có $P(A \cup B) = P(A) + P(B) - P(A \cap B) = 0{,}4 + 0{,}5 - 0{,}2 = 0{,}7$.
+</Cau>
+
+<Cau so="121">
+
+**Chọn B.** Biến cố hợp $P \cup Q$ xảy ra khi 2 viên bi lấy ra cùng màu hồng hoặc cùng màu tím, tức là "Hai viên bi lấy ra có cùng màu".
+</Cau>
+
+<Cau so="122">
+
+**Chọn C.** Không gian mẫu có $2 \cdot 6 = 12$ phần tử. Ta có $n(A) = 5$ (mặt ngửa và số chấm từ $1$ đến $5$), $n(B) = 6$ (mặt sấp hoặc ngửa với số chấm $2, 4, 6$), và $n(A \cap B) = 2$ (gồm $(\text{N}; 2), (\text{N}; 4)$). Vậy $P(A \cup B) = \frac{5 + 6 - 2}{12} = \frac{9}{12} = \frac{3}{4}$.
+</Cau>
+
+<Cau so="123">
+
+**Chọn D.** Ta có $A = \{(\text{S}; 2), (\text{S}; 4), (\text{S}; 6)\}$ ($3$ phần tử), $B$ gồm các kết quả có số chấm thuộc $\{2; 3; 5\}$ ($6$ phần tử), và $A \cap B = \{(\text{S}; 2)\}$ ($1$ phần tử). Vậy $n(A \cup B) = 3 + 6 - 1 = 8$.
+</Cau>
+
+<Cau so="124">
+
+**Chọn C.** Biến cố $AB$ gồm các quả cầu mang số chia hết cho cả $2$ và $3$ (tức chia hết cho $6$). Từ $1$ đến $40$ có $6$ số chia hết cho $6$ là $\{6; 12; 18; 24; 30; 36\}$.
+</Cau>
+
+<Cau so="125">
+
+**Chọn D.** Xác suất chọn được 4 viên bi cùng màu là $\frac{C_{11}^4 + C_9^4}{C_{20}^4} = \frac{330 + 126}{4845} = \frac{456}{4845} = \frac{8}{85}$.
+</Cau>
+
+<Cau so="126">
+
+**Chọn B.** Số học sinh đạt loại giỏi môn Hóa hoặc Lí là $40 \cdot 0{,}5 = 20$. Số học sinh đạt loại giỏi cả hai môn là $12 + 13 - 20 = 5$.
+</Cau>
+
+<Cau so="127">
+
+**Chọn D.** Tổng số chấm là số chẵn khi cả hai lần đều chẵn hoặc cả hai lần đều lẻ, gồm $3 \cdot 3 + 3 \cdot 3 = 18$ kết quả. Vậy xác suất cần tìm là $\frac{18}{36} = 0{,}5$.
+</Cau>
+
+
+<DapAnNhanh title="Đáp án nhanh – Phần C">
+
+| Câu | Đáp án | Câu | Đáp án | Câu | Đáp án | Câu | Đáp án | Câu | Đáp án |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | **A** | 2 | **A** | 3 | **D** | 4 | **D** | 5 | **C** |
+| 6 | **C** | 7 | **A** | 8 | **B** | 9 | **D** | 10 | **A** |
+| 11 | **B** | 12 | **B** | 13 | **D** | 14 | **C** | 15 | **B** |
+| 16 | **B** | 17 | **C** | 18 | **D** | 19 | **C** | 20 | **D** |
+| 21 | **B** | 22 | **B** | 23 | **C** | 24 | **A** | 25 | **B** |
+| 26 | **C** | 27 | **B** | 28 | **A** | 29 | **C** | 30 | **B** |
+| 31 | **B** | 32 | **B** | 33 | **D** | 34 | **C** | 35 | **B** |
+| 36 | **A** | 37 | **D** | 38 | **B** | 39 | **A** | 40 | **A** |
+| 41 | **A** | 42 | **A** | 43 | **A** | 44 | **B** | 45 | **B** |
+| 46 | **D** | 47 | **A** | 48 | **C** | 49 | **D** | 50 | **C** |
+| 51 | **C** | 52 | **B** | 53 | **A** | 54 | **A** | 55 | **A** |
+| 56 | **C** | 57 | **D** | 58 | **C** | 59 | **B** | 60 | **A** |
+| 61 | **B** | 62 | **C** | 63 | **A** | 64 | **A** | 65 | **-** |
+| 66 | **B** | 67 | **D** | 68 | **C** | 69 | **A** | 70 | **A** |
+| 71 | **C** | 72 | **C** | 73 | **D** | 74 | **D** | 75 | **D** |
+| 76 | **A** | 77 | **-** | 78 | **C** | 79 | **D** | 80 | **B** |
+| 81 | **D** | 82 | **B** | 83 | **A** | 84 | **C** | 85 | **B** |
+| 86 | **C** | 87 | **C** | 88 | **C** | 89 | **A** | 90 | **A** |
+| 91 | **A** | 92 | **A** | 93 | **B** | 94 | **B** | 95 | **B** |
+| 96 | **A** | 97 | **A** | 98 | **A** | 99 | **D** | 100 | **C** |
+| 101 | **C** | 102 | **D** | 103 | **B** | 104 | **B** | 105 | **D** |
+| 106 | **B** | 107 | **C** | 108 | **A** | 109 | **D** | 110 | **D** |
+| 111 | **B** | 112 | **B** | 113 | **D** | 114 | **C** | 115 | **B** |
+| 116 | **B** | 117 | **B** | 118 | **A** | 119 | **A** | 120 | **A** |
+| 121 | **B** | 122 | **C** | 123 | **D** | 124 | **C** | 125 | **D** |
+| 126 | **B** | 127 | **D** |  |  |  |  |  |  |
+
+</DapAnNhanh>
+
+## D. Trắc nghiệm đúng sai
+
+<DeBai trang="27" />
+
+<Cau so="1">
+
+Vì An và Bình không quen biết nhau nên hai biến cố An về thăm nhà (biến cố $A$) và Bình về thăm nhà (biến cố $B$) độc lập với nhau, với $P(A) = 0{,}2$ và $P(B) = 0{,}25$.
+
+a) **Đúng.** Xác suất cả hai bạn đều về thăm nhà là $P(AB) = P(A)P(B) = 0{,}2 \cdot 0{,}25 = 0{,}05$.
+
+b) **Sai.** Xác suất có ít nhất một bạn về thăm nhà là $P(A \cup B) = P(A) + P(B) - P(AB) = 0{,}2 + 0{,}25 - 0{,}05 = 0{,}4 \neq 0{,}3$.
+
+c) **Đúng.** Xác suất cả hai bạn đều không về thăm nhà là $P(\overline{A}\overline{B}) = 1 - P(A \cup B) = 1 - 0{,}4 = 0{,}6$.
+
+d) **Đúng.** Xác suất có đúng một bạn về thăm nhà là $P(A\overline{B}) + P(\overline{A}B) = 0{,}2 \cdot 0{,}75 + 0{,}8 \cdot 0{,}25 = 0{,}15 + 0{,}2 = 0{,}35$.
+</Cau>
+
+<Cau so="2">
+
+Vì $A, B$ độc lập nên $P(A)P(B) = P(AB) = 0{,}12$. Kết hợp $P(A) + P(B) = 0{,}7$ và $P(A) > 0{,}3$, ta giải phương trình $t^2 - 0{,}7t + 0{,}12 = 0$ được $P(A) = 0{,}4$ và $P(B) = 0{,}3$.
+
+a) **Đúng.** Ta có $P(A) = 0{,}4$.
+
+b) **Sai.** Ta có $P(\overline{B}) = 1 - P(B) = 1 - 0{,}3 = 0{,}7 \neq 0{,}3$.
+
+c) **Sai.** Vì $A, \overline{B}$ độc lập nên $P(A\overline{B}) = P(A)P(\overline{B}) = 0{,}4 \cdot 0{,}7 = 0{,}28 \neq 0{,}21$.
+
+d) **Đúng.** Vì $\overline{A}, B$ độc lập nên $P(\overline{A}B) = P(\overline{A})P(B) = 0{,}6 \cdot 0{,}3 = 0{,}18$.
+</Cau>
+
+<Cau so="3">
+
+Hộp I có $8$ bi ($3$ xanh, $5$ đỏ), hộp II có $8$ bi ($4$ xanh, $4$ vàng). Chọn mỗi hộp $2$ bi.
+
+a) **Đúng.** Số phần tử không gian mẫu là $n(\Omega) = C_8^2 \cdot C_8^2 = 28 \cdot 28 = 784$.
+
+b) **Sai.** Cả $4$ bi cùng màu chỉ có thể cùng màu xanh, số cách là $C_3^2 \cdot C_4^2 = 3 \cdot 6 = 18$, nên xác suất là $\frac{18}{784} = \frac{9}{392} \neq \frac{9}{784}$.
+
+c) **Sai.** Để $4$ bi có đúng $3$ màu (xanh, đỏ, vàng), các trường hợp từ (hộp I, hộp II) là: ($1$ xanh, $1$ đỏ; $2$ vàng) có $3 \cdot 5 \cdot C_4^2 = 90$ cách; ($1$ xanh, $1$ đỏ; $1$ xanh, $1$ vàng) có $3 \cdot 5 \cdot 4 \cdot 4 = 240$ cách; ($2$ đỏ; $1$ xanh, $1$ vàng) có $C_5^2 \cdot 4 \cdot 4 = 160$ cách. Tổng là $490$ cách, xác suất là $\frac{490}{784} = \frac{5}{8} \neq \frac{15}{49}$.
+
+d) **Đúng.** Số cách bốc được $4$ bi có đúng $2$ màu là $784 - 18 - 490 = 276$, nên xác suất là $\frac{276}{784} = \frac{69}{196}$.
+</Cau>
+
+<Cau so="4">
+
+Từ $1$ đến $50$ có $25$ số lẻ, $25$ số chẵn; chia theo số dư cho $3$ có $16$ số chia hết cho $3$, $17$ số chia $3$ dư $1$ và $17$ số chia $3$ dư $2$. Chọn ngẫu nhiên $3$ thẻ.
+
+a) **Đúng.** Số phần tử không gian mẫu là $n(\Omega) = C_{50}^3 = 19600$.
+
+b) **Sai.** Tích $3$ số là số lẻ khi cả $3$ số đều lẻ, xác suất là $\frac{C_{25}^3}{19600} = \frac{2300}{19600} = \frac{23}{196} \neq \frac{23}{98}$.
+
+c) **Sai.** Tổng $3$ số là số chẵn khi cả $3$ số chẵn hoặc $1$ chẵn $2$ lẻ, xác suất là $\frac{C_{25}^3 + 25C_{25}^2}{19600} = \frac{2300 + 7500}{19600} = \frac{9800}{19600} = \frac{1}{2}$ (không lớn hơn $\frac{1}{2}$).
+
+d) **Đúng.** Tổng $3$ số chia hết cho $3$ khi $3$ số cùng số dư hoặc có đủ $3$ số dư khác nhau khi chia cho $3$, xác suất là $\frac{C_{16}^3 + C_{17}^3 + C_{17}^3 + 16 \cdot 17 \cdot 17}{19600} = \frac{560 + 680 + 680 + 4624}{19600} = \frac{6544}{19600} = \frac{409}{1225}$.
+</Cau>
+
+<Cau so="5">
+
+Gọi $A, B$ lần lượt là biến cố người thứ nhất và người thứ hai bắn trúng bia. Khi đó $A, B$ độc lập với $P(A) = 0{,}8$ và $P(B) = 0{,}7$.
+
+a) **Đúng.** $P(A\overline{B}) = 0{,}8 \cdot (1 - 0{,}7) = 0{,}24$.
+
+b) **Sai.** $P(\overline{A}B) = (1 - 0{,}8) \cdot 0{,}7 = 0{,}14 \neq 0{,}24$.
+
+c) **Đúng.** $P(AB) = 0{,}8 \cdot 0{,}7 = 0{,}56$.
+
+d) **Sai.** $P(A \cup B) = 1 - P(\overline{A}\overline{B}) = 1 - 0{,}2 \cdot 0{,}3 = 0{,}94 \neq 0{,}84$.
+</Cau>
+
+<Cau so="6">
+
+Vì $A, B$ độc lập nên $P(B) = \frac{P(AB)}{P(A)} = \frac{0{,}24}{0{,}6} = 0{,}4$.
+
+a) **Sai.** Ta có $P(B) = 0{,}4 \neq 0{,}84$.
+
+b) **Đúng.** $P(\overline{A}B) = (1 - 0{,}6) \cdot 0{,}4 = 0{,}16$.
+
+c) **Đúng.** $P(\overline{A}\overline{B}) = 0{,}4 \cdot 0{,}6 = 0{,}24$.
+
+d) **Sai.** $P(A\overline{B}) = 0{,}6 \cdot 0{,}6 = 0{,}36 \neq 0{,}4$.
+</Cau>
+
+<Cau so="7">
+
+Túi I có $10$ bi ($5$ xanh, $5$ đỏ), túi II có $15$ bi ($12$ xanh, $3$ đỏ). Hai lần lấy ở hai túi là độc lập.
+
+a) **Đúng.** Xác suất hai bi cùng màu xanh là $\frac{5}{10} \cdot \frac{12}{15} = 0{,}5 \cdot 0{,}8 = 0{,}4$.
+
+b) **Sai.** Xác suất hai bi cùng màu đỏ là $\frac{5}{10} \cdot \frac{3}{15} = 0{,}5 \cdot 0{,}2 = 0{,}1 \neq 0{,}2$.
+
+c) **Sai.** Xác suất hai bi cùng màu là $0{,}4 + 0{,}1 = 0{,}5 \neq 0{,}6$.
+
+d) **Đúng.** Xác suất hai bi không cùng màu là $1 - 0{,}5 = 0{,}5$.
+</Cau>
+
+<Cau so="8">
+
+Từ $1$ đến $14$ có $7$ số lẻ, $7$ số chẵn; có $4$ số chia hết cho $3$ là $\{3; 6; 9; 12\}$ và $10$ số không chia hết cho $3$. Chọn ngẫu nhiên $3$ thẻ.
+
+a) **Đúng.** $n(\Omega) = C_{14}^3 = 364$.
+
+b) **Đúng.** Tích $3$ số lẻ khi cả $3$ số đều lẻ, xác suất là $\frac{C_7^3}{364} = \frac{35}{364} = \frac{5}{52}$.
+
+c) **Sai.** Tổng $3$ số chẵn khi $3$ số chẵn hoặc $1$ chẵn $2$ lẻ, xác suất là $\frac{C_7^3 + 7C_7^2}{364} = \frac{35 + 147}{364} = \frac{182}{364} = \frac{1}{2} \neq \frac{21}{52}$.
+
+d) **Đúng.** Tích $3$ số chia hết cho $3$ khi có ít nhất $1$ số chia hết cho $3$, xác suất là $1 - \frac{C_{10}^3}{364} = 1 - \frac{120}{364} = \frac{61}{91}$.
+</Cau>
+
+<Cau so="9">
+
+Hộp 1 có $8$ đỏ, $7$ vàng; hộp 2 có $4$ đỏ, $6$ vàng.
+
+a) **Đúng.** Khi lấy độc lập từ mỗi hộp $1$ viên bi thì kết quả ở hộp 1 không ảnh hưởng đến hộp 2 nên $A, B$ độc lập.
+
+b) **Sai.** $A \cap B$ là biến cố “$2$ viên bi lấy ra đều có màu đỏ”, không phải “cùng màu” (vì cùng màu còn có trường hợp cùng màu vàng).
+
+c) **Đúng.** Khi bỏ viên bi lấy từ hộp 1 vào hộp 2 rồi mới lấy ở hộp 2 thì xác suất của $B$ phụ thuộc vào kết quả của $A$ (xác suất của $B$ khi $A$ xảy ra là $\frac{5}{11}$, còn khi $\overline{A}$ xảy ra là $\frac{4}{11}$), nên $A, B$ không độc lập.
+
+d) **Sai.** Biến cố $A$ và $B$ vẫn có thể cùng xảy ra (lấy được bi đỏ ở hộp 1 bỏ sang hộp 2, rồi lấy được bi đỏ ở hộp 2) nên không xung khắc.
+</Cau>
+
+<Cau so="10">
+
+Mỗi bạn được hỏi ngẫu nhiên một câu trong số $20$ câu hỏi đó một cách độc lập.
+
+a) **Đúng.** Xác suất bạn Lan trả lời được là $\frac{15}{20} = 0{,}75$.
+
+b) **Đúng.** Xác suất bạn Bảo trả lời được là $\frac{12}{20} = 0{,}6$.
+
+c) **Đúng.** Xác suất cả hai bạn trả lời được là $0{,}75 \cdot 0{,}6 = 0{,}45$.
+
+d) **Sai.** Xác suất có ít nhất một bạn trả lời được là $1 - (1 - 0{,}75)(1 - 0{,}6) = 1 - 0{,}25 \cdot 0{,}4 = 0{,}9 \neq 0{,}55$.
+</Cau>
+
+<Cau so="11">
+
+Đồng xu $A$ cân đối nên $P(N_A) = \frac{1}{2}$. Đồng xu $B$ có $P(S_B) = 3P(N_B)$ và $P(S_B) + P(N_B) = 1$ nên $P(N_B) = \frac{1}{4}$.
+
+a) **Đúng.** Xác suất đồng xu $A$ xuất hiện mặt ngửa là $\frac{1}{2}$.
+
+b) **Đúng.** Xác suất đồng xu $B$ xuất hiện mặt ngửa là $\frac{1}{4}$.
+
+c) **Sai.** Khi gieo hai đồng xu một lần, xác suất cả hai đều ngửa là $\frac{1}{2} \cdot \frac{1}{4} = \frac{1}{8} \neq \frac{1}{12}$.
+
+d) **Sai.** Khi gieo hai đồng xu hai lần, xác suất cả hai lần đều có cả hai đồng xu ngửa là $\left(\frac{1}{8}\right)^2 = \frac{1}{64} \neq \frac{1}{32}$.
+</Cau>
+
+<Cau so="12">
+
+Gieo con xúc xắc cân đối và đồng chất hai lần liên tiếp.
+
+a) **Đúng.** $A \cup B$ xảy ra khi $A$ hoặc $B$ xảy ra, tức là ít nhất một lần xuất hiện mặt $6$ chấm.
+
+b) **Đúng.** $A \cap B$ xảy ra khi cả hai lần đều xuất hiện mặt $6$ chấm, tương đương với tổng số chấm hai lần gieo bằng $12$.
+
+c) **Sai.** $A$ và $B$ cùng xảy ra tại kết quả $(6;6)$ nên không xung khắc.
+
+d) **Đúng.** Kết quả lần gieo thứ nhất không ảnh hưởng đến lần gieo thứ hai nên $A$ và $B$ độc lập.
+</Cau>
+
+<Cau so="13">
+
+Dựa vào sơ đồ hình cây, hai động cơ hoạt động độc lập với $P(I) = 0{,}8$ và $P(II) = 0{,}6$.
+
+a) **Đúng.** Xác suất cả hai động cơ đều chạy tốt là $0{,}8 \cdot 0{,}6 = 0{,}48$.
+
+b) **Đúng.** Xác suất cả hai động cơ đều không chạy tốt là $0{,}2 \cdot 0{,}4 = 0{,}08$.
+
+c) **Đúng.** Xác suất động cơ $I$ chạy tốt, động cơ $II$ chạy không tốt là $0{,}8 \cdot 0{,}4 = 0{,}32$.
+
+d) **Sai.** Xác suất có ít nhất một động cơ chạy tốt là $1 - 0{,}08 = 0{,}92 \neq 0{,}44$.
+</Cau>
+
+<Cau so="14">
+
+Ta có $P(A) = 0{,}6$, $P(B) = 0{,}7$ và $A, B$ độc lập.
+
+a) **Sai.** $P(\overline{A}) = 1 - 0{,}6 = 0{,}4$ và $P(\overline{B}) = 1 - 0{,}7 = 0{,}3$.
+
+b) **Đúng.** Vì $A, B$ độc lập nên hai biến cố đối $\overline{A}$ và $\overline{B}$ cũng độc lập.
+
+c) **Sai.** Xác suất cả hai không bắn trúng là $P(\overline{A}\overline{B}) = 0{,}4 \cdot 0{,}3 = 0{,}12 \neq 0{,}42$.
+
+d) **Sai.** Xác suất cả hai bắn trúng là $P(AB) = 0{,}6 \cdot 0{,}7 = 0{,}42 \neq 0{,}58$.
+</Cau>
+
+<Cau so="15">
+
+Xét phép thử chọn ngẫu nhiên $2$ học sinh trong lớp $35$ học sinh ($20$ nam, $15$ nữ).
+
+a) **Đúng.** Hai học sinh cùng giới tính khi cả hai là nam ($A$) hoặc cả hai là nữ ($B$), nên $C = A \cup B$.
+
+b) **Đúng.** Có ít nhất $1$ nữ ($E$) và có ít nhất $1$ nam ($G$) trong $2$ học sinh được chọn nghĩa là gồm $1$ nam và $1$ nữ, nên $D = E \cap G$.
+
+c) **Đúng.** Biến cố $A$ (cả $2$ nam) và $E$ (có ít nhất $1$ nữ) không thể cùng xảy ra nên xung khắc.
+
+d) **Sai.** Ta có $P(AB) = 0 \neq P(A)P(B)$ (vì $P(A) > 0, P(B) > 0$), nên $A$ và $B$ không độc lập.
+</Cau>
+
+<Cau so="16">
+
+Phân loại các loại vé trên tàu SE7 theo quy tắc cộng.
+
+a) **Đúng.** Toa ghế ngồi có $2$ loại vé: ngồi cứng và ngồi mềm.
+
+b) **Đúng.** Toa giường nằm có $2 + 3 = 5$ loại vé (khoang $4$ giường có $2$ loại, khoang $6$ giường có $3$ loại).
+
+c) **Sai.** Tổng số loại vé là $2 + 5 = 7 \neq 10$.
+
+d) **Đúng.** Có $2 + 5 = 7$ loại vé để bạn Lan lựa chọn.
+</Cau>
+
+<Cau so="17">
+
+Hai động cơ $I, II$ hoạt động độc lập với xác suất chạy tốt lần lượt là $0{,}6$ và $0{,}8$.
+
+a) **Đúng.** Theo định nghĩa hai biến cố độc lập, $P(AB) = P(A)P(B)$.
+
+b) **Đúng.** Nếu $A, B$ độc lập thì $\overline{A}, \overline{B}$ cũng độc lập nên $P(\overline{A}\overline{B}) = P(\overline{A})P(\overline{B})$.
+
+c) **Đúng.** Xác suất cả hai động cơ đều chạy tốt là $0{,}6 \cdot 0{,}8 = 0{,}48$.
+
+d) **Đúng.** Xác suất cả hai động cơ đều chạy không tốt là $(1 - 0{,}6)(1 - 0{,}8) = 0{,}4 \cdot 0{,}2 = 0{,}08$.
+</Cau>
+
+<Cau so="18">
+
+Gieo con xúc xắc cân đối đồng chất hai lần liên tiếp.
+
+a) **Đúng.** Hai lần gieo độc lập nên $A$ và $B$ độc lập.
+
+b) **Sai.** $A$ và $B$ cùng xảy ra khi cả hai lần ra mặt $6$ chấm nên không xung khắc.
+
+c) **Đúng.** $A \cap B$ là biến cố cả hai lần ra mặt $6$ chấm, tức tổng số chấm hai lần gieo bằng $12$.
+
+d) **Sai.** Tích số chấm là số chẵn là biến cố đối của “cả hai lần ra số lẻ”, nên xác suất là $1 - \left(\frac{3}{6}\right)^2 = \frac{3}{4} \neq \frac{1}{4}$.
+</Cau>
+
+<Cau so="19">
+
+Gọi $A, B$ lần lượt là biến cố hạt $A$ và hạt $B$ nảy mầm. Ta có $P(A) = 0{,}92$, $P(B) = 0{,}88$ và $A, B$ độc lập.
+
+a) **Đúng.** $P(A\overline{B}) = 0{,}92 \cdot (1 - 0{,}88) = 0{,}92 \cdot 0{,}12 = 0{,}1104$.
+
+b) **Sai.** $P(\overline{A}B) = (1 - 0{,}92) \cdot 0{,}88 = 0{,}08 \cdot 0{,}88 = 0{,}0704 \neq 0{,}0604$.
+
+c) **Đúng.** $P(\overline{A}\overline{B}) = 0{,}08 \cdot 0{,}12 = 0{,}0096$.
+
+d) **Sai.** $P(A \cup B) = 1 - 0{,}0096 = 0{,}9904 \neq 0{,}9804$.
+</Cau>
+
+<Cau so="20">
+
+Gọi $A, B$ lần lượt là biến cố người thứ nhất và người thứ hai bắn trúng bia. Khi đó $P(A) = 0{,}8$, $P(B) = 0{,}7$ và $A, B$ độc lập.
+
+a) **Sai.** $P(A\overline{B}) = 0{,}8 \cdot 0{,}3 = 0{,}24 \neq 0{,}14$.
+
+b) **Đúng.** $P(\overline{A}B) = 0{,}2 \cdot 0{,}7 = 0{,}14$.
+
+c) **Đúng.** $P(AB) = 0{,}8 \cdot 0{,}7 = 0{,}56$.
+
+d) **Đúng.** $P(A \cup B) = 1 - 0{,}2 \cdot 0{,}3 = 0{,}94$.
+</Cau>
+
+<Cau so="21">
+
+Từ $1$ đến $30$: tập các số chia hết cho $4$ là $A = \{4; 8; 12; 16; 20; 24; 28\}$ ($7$ số), chia hết cho $3$ là $B = \{3; 6; 9; 12; 15; 18; 21; 24; 27; 30\}$ ($10$ số), và $A \cap B = \{12; 24\}$ ($2$ số).
+
+a) **Sai.** Vì $A \cap B = \{12; 24\} \neq \emptyset$ nên $A$ và $B$ không xung khắc.
+
+b) **Sai.** $P(A) = \frac{7}{30} \neq \frac{11}{30}$.
+
+c) **Đúng.** $P(AB) = \frac{2}{30} = \frac{1}{15}$.
+
+d) **Đúng.** $P(A \cup B) = \frac{7}{30} + \frac{10}{30} - \frac{2}{30} = \frac{15}{30} = \frac{1}{2}$.
+</Cau>
+
+<Cau so="22">
+
+Lớp có $40$ học sinh, $n(A) = 18$, $n(B) = 10$, $n(AB) = 6$.
+
+a) **Sai.** Có $6$ học sinh tham gia cả hai môn nên $A \cap B \neq \emptyset$, không xung khắc.
+
+b) **Đúng.** $P(A) = \frac{18}{40} = \frac{9}{20}$ và $P(B) = \frac{10}{40} = \frac{1}{4}$.
+
+c) **Sai.** $P(AB) = \frac{6}{40} = \frac{3}{20} \neq \frac{7}{20}$.
+
+d) **Sai.** $P(A \cup B) = \frac{18 + 10 - 6}{40} = \frac{22}{40} = \frac{11}{20} \neq \frac{13}{20}$.
+</Cau>
+
+<Cau so="23">
+
+Hộp có $40$ bi ($20$ đỏ, $10$ xanh, $6$ vàng, $4$ trắng), lấy ngẫu nhiên $2$ bi.
+
+a) **Sai.** Lấy đồng thời $2$ bi nên số phần tử không gian mẫu là $n(\Omega) = C_{40}^2 = 780 \neq A_{40}^2$.
+
+b) **Đúng.** $D \cup X \cup V \cup T$ là biến cố lấy được $2$ bi cùng đỏ, hoặc cùng xanh, hoặc cùng vàng, hoặc cùng trắng, tức là $2$ bi cùng màu.
+
+c) **Đúng.** Không thể vừa lấy được $2$ bi đỏ vừa lấy được $2$ bi trắng nên $D$ và $T$ xung khắc.
+
+d) **Đúng.** Xác suất lấy được $2$ bi cùng màu là $\frac{C_{20}^2 + C_{10}^2 + C_6^2 + C_4^2}{C_{40}^2} = \frac{190 + 45 + 15 + 6}{780} = \frac{256}{780} = \frac{64}{195}$.
+</Cau>
+
+<Cau so="24">
+
+Túi $X$ có $5$ bi ($3$ trắng, $2$ đỏ), túi $Y$ có $4$ bi ($1$ trắng, $3$ đỏ). Chọn mỗi túi $1$ bi một cách độc lập.
+
+a) **Đúng.** $P(A) = \frac{3}{5}$.
+
+b) **Sai.** $P(B) = \frac{1}{4} \neq \frac{1}{3}$.
+
+c) **Sai.** $P(X_2) = P(\overline{A}\overline{B}) = \frac{2}{5} \cdot \frac{3}{4} = \frac{3}{10} \neq \frac{4}{5}$.
+
+d) **Sai.** Xác suất lấy được $2$ bi cùng màu là $P(AB) + P(\overline{A}\overline{B}) = \frac{3}{5} \cdot \frac{1}{4} + \frac{3}{10} = \frac{3}{20} + \frac{6}{20} = \frac{9}{20} \neq \frac{7}{15}$.
+</Cau>
+
+<Cau so="25">
+
+Tổng số chấm $S$ khi gieo hai con xúc xắc thỏa mãn $2 \le S \le 12$. Tập giá trị của các biến cố: $A: \{7;\dots;12\}$, $B: \{2;3;4\}$, $C: \{2;\dots;12\} = \Omega$, $D = \emptyset$, $E: \{2;3;5;7;11\}$, $F: \{5;10\}$.
+
+a) **Đúng.** Tổng số chấm luôn lớn hơn hoặc bằng $2$ nên $C = \Omega$ là biến cố chắc chắn.
+
+b) **Đúng.** Vì $D = \emptyset$ nên $C \cap D = \emptyset$, suy ra $C$ và $D$ xung khắc.
+
+c) **Sai.** $E$ và $F$ cùng xảy ra khi tổng bằng $5$ nên không xung khắc.
+
+d) **Đúng.** $D = \emptyset$ xung khắc với $5$ biến cố $A, B, C, E, F$ ($5$ cặp); ngoài ra còn $A$ và $B$ xung khắc ($1$ cặp), $B$ và $F$ xung khắc ($1$ cặp). Tổng cộng có $5 + 1 + 1 = 7$ cặp biến cố xung khắc.
+</Cau>
+
+<Cau so="26">
+
+Trong các số từ $1$ đến $7$, có $3$ số chẵn là $\{2; 4; 6\}$ và $4$ số lẻ là $\{1; 3; 5; 7\}$. Rút ngẫu nhiên $2$ thẻ.
+
+a) **Sai.** Chỉ có $3$ tấm thẻ mang số chẵn (không phải $4$).
+
+b) **Đúng.** Biến cố $A$ (cả $2$ chẵn) và $B$ (đúng $1$ chẵn) không thể cùng xảy ra nên xung khắc.
+
+c) **Sai.** Tích hai số là số chẵn khi có ít nhất một số chẵn, tức là $C = A \cup B$ (không phải $A \cap B$).
+
+d) **Sai.** $P(C) = 1 - \frac{C_4^2}{C_7^2} = 1 - \frac{6}{21} = \frac{5}{7} \neq \frac{4}{7}$.
+</Cau>
+
+<Cau so="27">
+
+Lớp 11A có $50$ học sinh, $n(T) = 31$, $n(L) = 12$, $n(TL) = 5$.
+
+a) **Sai.** Xác suất chọn được học sinh thích môn Toán là $\frac{31}{50} \neq \frac{18}{25}$.
+
+b) **Đúng.** Xác suất chọn được học sinh thích môn Lý là $\frac{12}{50} = \frac{6}{25}$.
+
+c) **Đúng.** Xác suất thích Toán hoặc Lý là $\frac{31 + 12 - 5}{50} = \frac{38}{50} = \frac{19}{25}$.
+
+d) **Đúng.** Xác suất thích Toán và không thích Lý là $\frac{31 - 5}{50} = \frac{26}{50} = \frac{13}{25}$.
+</Cau>
+
+<Cau so="28">
+
+Mỗi vé số có $5$ chữ số lập từ $\{0;\dots;9\}$ nên $n(\Omega) = 10^5$. Hai biến cố $A$ (không có chữ số $7$) và $B$ (không có chữ số $8$) độc lập từng vị trí chữ số.
+
+a) **Đúng.** $P(A) = \left(\frac{9}{10}\right)^5 = (0{,}9)^5$.
+
+b) **Đúng.** $P(\overline{B}) = 1 - (0{,}9)^5 = 1 - 0{,}59049 = 0{,}40951$.
+
+c) **Sai.** $P(AB) = \left(\frac{8}{10}\right)^5 = (0{,}8)^5 \neq (0{,}81)^5$.
+
+d) **Đúng.** $P(A \cup B) = P(A) + P(B) - P(AB) = 2(0{,}9)^5 - (0{,}8)^5 = 2 \cdot 0{,}59049 - 0{,}32768 = 0{,}8533$.
+</Cau>
+
+<Cau so="29">
+
+Ngân hàng có $20$ câu trắc nghiệm và $10$ câu tự luận. Chọn ngẫu nhiên $5$ câu.
+
+a) **Sai.** $C$ là biến cố có ít nhất $2$ câu tự luận, còn $A \cup B$ là có $1$ hoặc $2$ câu tự luận, nên $C \neq A \cup B$.
+
+b) **Đúng.** Số phần tử thuận lợi cho $A$ là $C_{10}^1 \cdot C_{20}^4 = 10 \cdot 4845 = 48450$.
+
+c) **Đúng.** Số phần tử thuận lợi cho $B$ là $C_{10}^2 \cdot C_{20}^3 = 45 \cdot 1140 = 51300$.
+
+d) **Sai.** Số phần tử thuận lợi cho biến cố có $1$ hoặc $2$ câu tự luận là $n(A) + n(B) = 48450 + 51300 = 99750 \neq 49305$.
+</Cau>
+
+<Cau so="30">
+
+Từ $1$ đến $10$, $A = \{3; 6; 9\}$, $B = \{5; 10\}$, $C = A \cup B = \{3; 5; 6; 9; 10\}$.
+
+a) **Sai.** Số phần tử của $A \cup B$ là $5 \neq 10$.
+
+b) **Sai.** $A$ và $B$ xung khắc ($A \cap B = \emptyset$), nên $P(C) = P(A) + P(B) \neq P(A)P(B)$.
+
+c) **Đúng.** $C = A \cup B$ là biến cố số ghi trên thẻ chia hết cho $3$ hoặc chia hết cho $5$.
+
+d) **Đúng.** $P(A \cup B) = \frac{5}{10} = \frac{1}{2}$.
+</Cau>
+
+<Cau so="31">
+
+Từ $1$ đến $10$, $A = \{2; 4; 6; 8; 10\}$, $B = \{7\}$.
+
+a) **Đúng.** $n(A) = 5$.
+
+b) **Đúng.** $P(A) = \frac{5}{10} = \frac{1}{2}$.
+
+c) **Sai.** $P(B) = \frac{1}{10} \neq \frac{1}{8}$.
+
+d) **Sai.** Vì $A \cap B = \emptyset$ nên $P(A \cup B) = \frac{5}{10} + \frac{1}{10} = \frac{6}{10} = \frac{3}{5} \neq \frac{3}{7}$.
+</Cau>
+
+<Cau so="32">
+
+Từ $1$ đến $40$ có $13$ số chia hết cho $3$, $14$ số chia $3$ dư $1$ và $13$ số chia $3$ dư $2$. Chọn ngẫu nhiên $3$ thẻ.
+
+a) **Đúng.** Số cách chọn $3$ thẻ tùy ý là $C_{40}^3 = 9880$.
+
+b) **Sai.** Xác suất chọn $3$ thẻ có số không lớn hơn $10$ là $\frac{C_{10}^3}{9880} = \frac{120}{9880} = \frac{3}{247} \neq \frac{21}{2470}$.
+
+c) **Đúng.** Xác suất chọn $3$ thẻ đều chia hết cho $3$ là $\frac{C_{13}^3}{9880} = \frac{286}{9880} = \frac{11}{380}$.
+
+d) **Đúng.** Tổng $3$ số chia hết cho $3$ có số cách là $C_{13}^3 + C_{14}^3 + C_{13}^3 + 13 \cdot 14 \cdot 13 = 286 + 364 + 286 + 2366 = 3302$, xác suất là $\frac{3302}{9880} = \frac{127}{380}$.
+</Cau>
+
+<Cau so="33">
+
+Từ $1$ đến $20$, $n(\Omega) = C_{20}^2 = 190$. Ta có $A = \{\{1;2\}\}$ ($1$ cách), $B = \{\{19;20\}\}$ ($1$ cách).
+
+a) **Đúng.** $A \cup B$ là biến cố tổng hai số nhỏ hơn $4$ hoặc lớn hơn $37$.
+
+b) **Đúng.** $P(A \cup B) = \frac{1 + 1}{190} = \frac{2}{190}$.
+
+c) **Đúng.** Tích hai số chia hết cho $6$ khi có ít nhất một số chia hết cho $6$ (biến cố $C$), hoặc một số chẵn không chia hết cho $3$ và số kia chia hết cho $3$ nhưng không chia hết cho $6$ (biến cố $D$), tức là $C \cup D$.
+
+d) **Đúng.** Có $3$ số chia hết cho $6$ ($\{6;12;18\}$), $7$ số chẵn không chia hết cho $3$, $3$ số chia hết cho $3$ không chia hết cho $6$. Ta có $n(C) = C_3^2 + 3 \cdot 17 = 54$, $n(D) = 7 \cdot 3 = 21$ ($C, D$ xung khắc). Vậy $P(C \cup D) = \frac{54 + 21}{190} = \frac{75}{190} = \frac{15}{38}$.
+</Cau>
+
+<Cau so="34">
+
+Xét hai biến cố $X_1, X_2$.
+
+a) **Đúng.** Có ít nhất một xạ thủ bắn trúng là $A = X_1 \cup X_2$.
+
+b) **Sai.** Trong biểu thức có $\overline{X_2}X_2 = \emptyset$, nên biểu thức rút gọn thành $X_1\overline{X_2} \cup X_1X_2 = X_1 \neq A$.
+
+c) **Đúng.** Có đúng một xạ thủ bắn trúng là $B = X_1\overline{X_2} \cup \overline{X_1}X_2$.
+
+d) **Sai.** $\overline{X_1} \cup \overline{X_2}$ là biến cố “Có ít nhất một xạ thủ không bắn trúng bia”, còn “Cả hai xạ thủ đều không bắn trúng” là $\overline{X_1}\overline{X_2}$.
+</Cau>
+
+<Cau so="35">
+
+Từ $1$ đến $9$ có $4$ số chẵn và $5$ số lẻ. Rút $2$ thẻ, $n(\Omega) = C_9^2 = 36$.
+
+a) **Đúng.** Biến cố $B$ (cả $2$ chẵn) và $C$ (đúng $1$ chẵn) không thể cùng xảy ra nên xung khắc.
+
+b) **Sai.** $P(B) = \frac{C_4^2}{36} = \frac{6}{36} = \frac{1}{6} \neq \frac{1}{3}$.
+
+c) **Đúng.** $P(C) = \frac{4 \cdot 5}{36} = \frac{20}{36} = \frac{5}{9}$.
+
+d) **Đúng.** $P(A) = P(B \cup C) = \frac{1}{6} + \frac{5}{9} = \frac{13}{18}$.
+</Cau>
+
+<Cau so="36">
+
+Vé số có $6$ chữ số lập từ $0$ đến $9$ nên $n(\Omega) = 10^6$.
+
+a) **Sai.** $n(\Omega) = 10^6 \neq 6^{10}$.
+
+b) **Đúng.** $\overline{A}$ là vé không có chữ số $0$, nên $P(\overline{A}) = \left(\frac{9}{10}\right)^6 = (0{,}9)^6$.
+
+c) **Đúng.** $P(B) = 1 - P(\overline{B}) = 1 - (0{,}9)^6$.
+
+d) **Sai.** $P(C) = P(\overline{A} \cup \overline{B}) = 2(0{,}9)^6 - (0{,}8)^6 = 0{,}800738 \neq 0{,}8$.
+</Cau>
+
+<Cau so="37">
+
+Lớp có $40$ bạn, $n(A) = 12$, $n(B) = 24$, $n(AB) = 5$.
+
+a) **Sai.** $A \cup B$ là biến cố “Chọn được $1$ bạn giỏi ít nhất một trong hai môn”, không phải giỏi cả hai môn.
+
+b) **Sai.** Tương tự, $A \cup B$ là giỏi ít nhất một trong hai môn (có thể giỏi cả hai môn), không phải chỉ giỏi một trong hai môn.
+
+c) **Sai.** $n(A \cup B) = 12 + 24 - 5 = 31 \neq 30$.
+
+d) **Sai.** $n(C) = 40 - 31 = 9 \neq 10$.
+</Cau>
+
+<Cau so="38">
+
+Từ $\{1;2;3\}$ lập được $6$ số có hai chữ số khác nhau: $\{12; 13; 21; 23; 31; 32\}$, trong đó có $2$ số chẵn là $12, 32$. Không gian mẫu có $6 \cdot 6 = 36$ phần tử.
+
+a) **Đúng.** Biến cố $A$ gồm $2 \cdot 6 = 12$ cặp $(x;y)$ với $x \in \{12;32\}$ và $y \in \{12;13;21;23;31;32\}$, đúng như liệt kê.
+
+b) **Đúng.** Biến cố $AB$ gồm $4$ cặp $(12;12), (12;32), (32;12), (32;32)$.
+
+c) **Sai.** $P(AB) = \frac{4}{36} = \frac{1}{9} \neq \frac{1}{4}$.
+
+d) **Đúng.** Xác suất ít nhất một bạn viết số chẵn là $1 - \left(\frac{4}{6}\right)^2 = 1 - \frac{4}{9} = \frac{5}{9}$.
+</Cau>
+
+<Cau so="39">
+
+Hộp có $9$ bi ($4$ xanh, $3$ đỏ, $2$ vàng). Chọn $2$ bi nên $n(\Omega) = C_9^2 = 36$.
+
+a) **Sai.** $P(A) = \frac{C_4^2}{36} = \frac{6}{36} = \frac{1}{6} \neq \frac{1}{7}$.
+
+b) **Sai.** $P(B) = \frac{C_3^2}{36} = \frac{3}{36} = \frac{1}{12} \neq \frac{1}{8}$.
+
+c) **Đúng.** $P(C) = \frac{C_2^2}{36} = \frac{1}{36}$.
+
+d) **Đúng.** Xác suất chọn $2$ bi cùng màu là $\frac{6 + 3 + 1}{36} = \frac{10}{36} = \frac{5}{18}$.
+</Cau>
+
+<Cau so="40">
+
+Túi I có $10$ bi ($3$ xanh, $7$ đỏ), túi II có $16$ bi ($10$ xanh, $6$ đỏ).
+
+a) **Đúng.** Xác suất lấy bi xanh từ túi I là $\frac{3}{10}$.
+
+b) **Sai.** Xác suất lấy $2$ bi cùng đỏ là $\frac{7}{10} \cdot \frac{6}{16} = \frac{21}{80} \neq \frac{1}{2}$.
+
+c) **Đúng.** Xác suất lấy $2$ bi cùng xanh là $\frac{3}{10} \cdot \frac{10}{16} = \frac{3}{16}$.
+
+d) **Sai.** Xác suất $2$ bi không cùng màu là $1 - \left(\frac{21}{80} + \frac{3}{16}\right) = 1 - \frac{36}{80} = \frac{11}{20} \neq \frac{17}{20}$.
+</Cau>
+
+<Cau so="41">
+
+Theo thống kê, $P(A) = 0{,}4\%$, $P(B) = 30\%$, $P(AB) = 0{,}3\%$.
+
+a) **Sai.** $P(AB) = 0{,}3\% \neq 0{,}35\%$.
+
+b) **Đúng.** $P(A)P(B) = 0{,}004 \cdot 0{,}3 = 0{,}0012 = 0{,}12\%$.
+
+c) **Sai.** $P(A \cup B) = 0{,}4\% + 30\% - 0{,}3\% = 30{,}1\% \neq 30\%$.
+
+d) **Đúng.** Vì $P(AB) = 0{,}3\% \neq P(A)P(B) = 0{,}12\%$ nên $A$ và $B$ không độc lập, chứng tỏ việc không thắt dây an toàn có liên quan tới nguy cơ tử vong khi gặp tai nạn.
+</Cau>
+
+<Cau so="42">
+
+Nhóm có $50$ người, $n(A) = 31$ (mua đào), $n(B) = 12$ (mua quất), $n(AB) = 5$.
+
+a) **Sai.** Xác suất mua đào hoặc quất là $\frac{31 + 12 - 5}{50} = \frac{38}{50} = \frac{19}{25} \neq \frac{20}{25}$.
+
+b) **Đúng.** Xác suất mua đào và không mua quất là $\frac{31 - 5}{50} = \frac{26}{50} = \frac{13}{25}$.
+
+c) **Sai.** Xác suất không mua đào và không mua quất là $1 - \frac{19}{25} = \frac{6}{25} \neq \frac{7}{25}$.
+
+d) **Sai.** Xác suất mua quất và không mua đào là $\frac{12 - 5}{50} = \frac{7}{50} \neq \frac{9}{50}$.
+</Cau>
+
+<Cau so="43">
+
+Hộp có $14$ bi ($8$ xanh, $6$ đỏ), lấy $2$ bi nên $n(\Omega) = C_{14}^2 = 91$.
+
+a) **Đúng.** Hai biến cố “cả $2$ bi xanh” ($A$) và “$1$ xanh, $1$ đỏ” ($B$) không thể cùng xảy ra nên xung khắc.
+
+b) **Đúng.** $P(A) = \frac{C_8^2}{91} = \frac{28}{91}$ ($= \frac{4}{13}$).
+
+c) **Sai.** $P(B) = \frac{8 \cdot 6}{91} = \frac{48}{91} \neq \frac{84}{91}$.
+
+d) **Đúng.** Xác suất có ít nhất $1$ bi xanh là $P(A \cup B) = \frac{28 + 48}{91} = \frac{76}{91}$.
+</Cau>
+
+<Cau so="44">
+
+Chọn ngẫu nhiên $1$ túi (xác suất $\frac{1}{2}$ mỗi túi) rồi lấy $2$ bi từ túi đó. Túi $X$ có $3$ trắng, $2$ đỏ; túi $Y$ có $2$ trắng, $3$ đỏ.
+
+a) **Đúng.** $P(A) = \frac{1}{2} \cdot \frac{C_3^2}{C_5^2} = \frac{1}{2} \cdot \frac{3}{10} = \frac{3}{20}$.
+
+b) **Sai.** $P(B) = \frac{1}{2} \cdot \frac{C_2^2}{C_5^2} = \frac{1}{2} \cdot \frac{1}{10} = \frac{1}{20} \neq \frac{1}{30}$.
+
+c) **Đúng.** $P(M) = \frac{1}{2} \cdot \frac{C_2^2}{C_5^2} + \frac{1}{2} \cdot \frac{C_3^2}{C_5^2} = \frac{1}{20} + \frac{3}{20} = \frac{1}{5}$.
+
+d) **Sai.** $P(N) = P(A) + P(B) + P(M) = \frac{3}{20} + \frac{1}{20} + \frac{1}{5} = \frac{2}{5} \neq \frac{4}{5}$.
+</Cau>
+
+<Cau so="45">
+
+Lớp 12X có $P(T) = 0{,}5$, $P(V) = 0{,}45$, $P(TV) = 0{,}35$.
+
+a) **Sai.** Xác suất chọn học sinh thích Ngữ Văn là $0{,}45 \neq 0{,}5$.
+
+b) **Đúng.** $P(T \cup V) = 0{,}5 + 0{,}45 - 0{,}35 = 0{,}6$.
+
+c) **Đúng.** $P(T\overline{V}) = P(T) - P(TV) = 0{,}5 - 0{,}35 = 0{,}15$.
+
+d) **Đúng.** $P(TV) = 0{,}35$.
+</Cau>
+
+<Cau so="46">
+
+Mỗi bóng đèn có xác suất hỏng là $0{,}15$ và sáng là $0{,}85$. Hệ thống I mắc nối tiếp (chỉ sáng khi cả $2$ bóng sáng), hệ thống II mắc song song (chỉ hỏng khi cả $2$ bóng hỏng).
+
+a) **Sai.** Xác suất hệ thống I hỏng là $1 - 0{,}85^2 = 0{,}2775$; xác suất hệ thống II hỏng là $0{,}15^2 = 0{,}0225$. Xác suất cả hai hệ thống hỏng là $0{,}2775 \cdot 0{,}0225 = 0{,}00624375 \approx 0{,}00624 \neq 0{,}026$.
+
+b) **Sai.** Xác suất hệ thống I hỏng là $0{,}2775 \neq 0{,}5775$.
+
+c) **Đúng.** Xác suất hệ thống II hoạt động bình thường là $1 - 0{,}15^2 = 0{,}9775$.
+
+d) **Đúng.** Xác suất hệ thống II hỏng là $0{,}15^2 = 0{,}0225$.
+</Cau>
+
+<Cau so="47">
+
+Hai xạ thủ độc lập có xác suất bắn trúng là $0{,}85$ và $0{,}7$.
+
+a) **Sai.** Cả hai bắn trúng: $0{,}85 \cdot 0{,}7 = 0{,}595 \neq 0{,}3$.
+
+b) **Đúng.** Có đúng $1$ viên trúng: $0{,}85 \cdot 0{,}3 + 0{,}15 \cdot 0{,}7 = 0{,}255 + 0{,}105 = 0{,}36$.
+
+c) **Đúng.** Có ít nhất $1$ viên trúng: $1 - 0{,}15 \cdot 0{,}3 = 1 - 0{,}045 = 0{,}955$.
+
+d) **Sai.** Không có viên nào trúng: $0{,}15 \cdot 0{,}3 = 0{,}045 \neq 0{,}5$.
+</Cau>
+
+<Cau so="48">
+
+An chắc chắn được $2$ điểm từ $2$ câu đầu. Mỗi câu trong $2$ câu còn lại có $4$ ý chọn ngẫu nhiên ($2^4 = 16$ cách), đạt $0$ điểm ($\frac{1}{16}$), $0{,}1$ điểm ($\frac{4}{16}$), $0{,}25$ điểm ($\frac{6}{16}$), $0{,}5$ điểm ($\frac{4}{16}$), $1$ điểm ($\frac{1}{16}$).
+
+a) **Đúng.** Được $4$ điểm khi cả $2$ câu chọn ngẫu nhiên đều đúng cả $4$ ý: $\frac{1}{16} \cdot \frac{1}{16} = \frac{1}{256}$.
+
+b) **Đúng.** Được $3{,}5$ điểm khi $1$ câu được $1$ điểm và $1$ câu được $0{,}5$ điểm: $2 \cdot \frac{1}{16} \cdot \frac{4}{16} = \frac{8}{256} = \frac{1}{32}$.
+
+c) **Sai.** Được $2$ điểm khi cả $2$ câu đều được $0$ điểm: $\frac{1}{16} \cdot \frac{1}{16} = \frac{1}{256} \neq \frac{1}{32}$.
+
+d) **Đúng.** Được $3$ điểm khi đạt $(1; 0)$, $(0; 1)$ hoặc $(0{,}5; 0{,}5)$: $2 \cdot \frac{1}{16} \cdot \frac{1}{16} + \frac{4}{16} \cdot \frac{4}{16} = \frac{2 + 16}{256} = \frac{18}{256} = \frac{9}{128}$.
+</Cau>
+
+<Cau so="49">
+
+Gieo xúc xắc ($6$ kết quả) và chọn $1$ lá bài từ $52$ lá độc lập.
+
+a) **Đúng.** $P(A) = \frac{1}{6}$.
+
+b) **Sai.** Bộ bài có $13$ lá cơ nên $P(B) = \frac{13}{52} = \frac{1}{4} \neq \frac{3}{13}$.
+
+c) **Đúng.** $P(AB) = \frac{1}{6} \cdot \frac{1}{4} = \frac{1}{24}$.
+
+d) **Đúng.** Các số trên xúc xắc là $1; 2; 3; 4; 5; 6$ (tương ứng Át, $2, 3, 4, 5, 6$), mỗi số có $4$ lá bài, nên xác suất giống nhau là $\frac{6 \cdot 4}{6 \cdot 52} = \frac{1}{13}$.
+</Cau>
+
+<Cau so="50">
+
+Gọi $A$ là thích bóng đá ($0{,}65$), $B$ là thích bóng rổ ($0{,}30$), $AB$ là thích cả hai ($0{,}20$).
+
+a) **Đúng.** $P(AB) = 0{,}2$.
+
+b) **Sai.** Chỉ thích một trong hai môn có xác suất $0{,}65 + 0{,}30 - 2 \cdot 0{,}20 = 0{,}55 \neq 0{,}95$.
+
+c) **Đúng.** $P(A \cup B) = 0{,}65 + 0{,}30 - 0{,}20 = 0{,}75$.
+
+d) **Đúng.** $P(A) = 0{,}65$.
+</Cau>
+
+<Cau so="51">
+
+Từ $1$ đến $26$ có $13$ số chẵn ($A$), $8$ số chia hết cho $3$ ($B$), $4$ số chia hết cho $6$ ($AB = \{6;12;18;24\}$) và $3$ số chia hết cho $7$ ($\{7;14;21\}$).
+
+a) **Sai.** $A \cap B = \{6;12;18;24\} \neq \emptyset$ nên không xung khắc.
+
+b) **Sai.** $C$ là biến cố hợp $A \cup B$ (chia hết cho $2$ hoặc $3$).
+
+c) **Đúng.** $P(C) = \frac{13 + 8 - 4}{26} = \frac{17}{26}$.
+
+d) **Sai.** Tập các số chia hết cho $6$ hoặc $7$ là $\{6;7;12;14;18;21;24\}$ ($7$ số), nên $P(D) = \frac{7}{26} \neq \frac{3}{20}$.
+</Cau>
+
+<Cau so="52">
+
+Lớp có $40$ học sinh, $n(A) = 35$, $n(B) = 30$, $n(\overline{A \cup B}) = 4$ nên $n(A \cup B) = 36$.
+
+a) **Đúng.** $P(A) = \frac{35}{40} = 0{,}875$.
+
+b) **Đúng.** $P(B) = \frac{30}{40} = 0{,}75$.
+
+c) **Sai.** $P(A \cup B) = \frac{36}{40} = 0{,}9 \neq 0{,}8125$.
+
+d) **Đúng.** $P(AB) = P(A) + P(B) - P(A \cup B) = 0{,}875 + 0{,}75 - 0{,}9 = 0{,}725$.
+</Cau>
+
+<Cau so="53">
+
+Bảo và Nam thi đấu độc lập với xác suất vào chung kết lần lượt là $0{,}8$ và $0{,}6$.
+
+a) **Đúng.** Xác suất Nam không lọt vào chung kết là $1 - 0{,}6 = 0{,}4$.
+
+b) **Sai.** Xác suất cả hai lọt vào chung kết là $0{,}8 \cdot 0{,}6 = 0{,}48 \neq 0{,}8$.
+
+c) **Sai.** $P(A) = 1 - 0{,}2 \cdot 0{,}4 = 0{,}92 \neq 0{,}48$.
+
+d) **Đúng.** $P(B) = 0{,}8 \cdot 0{,}4 = 0{,}32$.
+</Cau>
+
+<Cau so="54">
+
+Lớp 12B có $40$ học sinh, $34$ thích chuối, $22$ thích cam, $2$ không thích cả hai.
+
+a) **Đúng.** Số phần tử không gian mẫu là $40$.
+
+b) **Sai.** Xác suất thích cam là $\frac{22}{40} = 0{,}55 \neq 0{,}53$.
+
+c) **Đúng.** Số học sinh thích ít nhất một loại là $40 - 2 = 38$, xác suất là $\frac{38}{40} = 0{,}95$.
+
+d) **Đúng.** Số học sinh thích cả hai loại là $34 + 22 - 38 = 18$, xác suất là $\frac{18}{40} = 0{,}45$.
+</Cau>
+
+<Cau so="55">
+
+Theo đề bài, $P(A) = 0{,}7$ và $P(B) = 0{,}2$. Các lần tiếp xúc độc lập.
+
+a) **Đúng.** $P(A) = 0{,}7$.
+
+b) **Sai.** $P(B) = 0{,}2 \neq 0{,}8$.
+
+c) **Sai.** $P(C) = (1 - 0{,}7)^2 = 0{,}3^2 = 0{,}09 \neq 0{,}04$.
+
+d) **Đúng.** $P(D) = 1 - (1 - 0{,}7)(1 - 0{,}2) = 1 - 0{,}3 \cdot 0{,}8 = 0{,}76$.
+</Cau>
+
+<Cau so="56">
+
+Ta có $P_1^3 = 0{,}003375 \Rightarrow P_1 = 0{,}15$. Tổng xác suất các vòng bằng $1$ nên $P_2 = 1 - 0{,}15 - 0{,}25 - 0{,}4 = 0{,}20$.
+
+a) **Đúng.** $P_1 = 0{,}15$.
+
+b) **Sai.** $P_2 = 0{,}20 \neq 0{,}18$.
+
+c) **Sai.** Đạt $29$ điểm trong $3$ phát khi bắn trúng $(10;10;9)$ (có $3$ thứ tự), xác suất là $3 \cdot 0{,}15^2 \cdot 0{,}2 = 0{,}0135 \neq 0{,}0045$.
+
+d) **Đúng.** Đạt ít nhất $28$ điểm gồm $30$ điểm ($0{,}003375$), $29$ điểm ($0{,}0135$) và $28$ điểm ($(10;10;8)$ là $3 \cdot 0{,}15^2 \cdot 0{,}25 = 0{,}016875$; $(10;9;9)$ là $3 \cdot 0{,}15 \cdot 0{,}2^2 = 0{,}018$). Tổng là $0{,}003375 + 0{,}0135 + 0{,}016875 + 0{,}018 = 0{,}05175$.
+</Cau>
+
+<Cau so="57">
+
+Hộp có $4$ xanh, $6$ đỏ, lấy không hoàn lại $2$ bi.
+
+a) **Sai.** $A$ (lần 1 xanh) và $B$ (lần 2 đỏ) có thể cùng xảy ra nên không xung khắc.
+
+b) **Sai.** $P(AB) = \frac{4}{10} \cdot \frac{6}{9} = \frac{4}{15} \neq \frac{6}{25}$.
+
+c) **Sai.** $P(A) = \frac{4}{10} = \frac{2}{5}$ và $P(B) = \frac{6}{10} = \frac{3}{5}$, nên $P(A)P(B) + \frac{2}{25} = \frac{6}{25} + \frac{2}{25} = \frac{8}{25} \neq \frac{4}{15}$.
+
+d) **Đúng.** Xác suất $2$ bi cùng màu là $\frac{C_4^2 + C_6^2}{C_{10}^2} = \frac{6 + 15}{45} = \frac{7}{15}$.
+</Cau>
+
+<Cau so="58">
+
+Hai phép thử gieo xúc xắc và rút $1$ lá bài từ $52$ lá là độc lập.
+
+a) **Sai.** Xác suất gieo được mặt $6$ chấm là $\frac{1}{6} \neq \frac{1}{2}$.
+
+b) **Đúng.** Có $4$ lá Át trong $52$ lá nên xác suất là $\frac{4}{52} = \frac{1}{13}$.
+
+c) **Sai.** Xác suất cả hai xảy ra là $\frac{1}{6} \cdot \frac{1}{13} = \frac{1}{78} \neq \frac{1}{26}$.
+
+d) **Sai.** Các cặp số giống nhau từ $1$ đến $6$ có xác suất là $\frac{6 \cdot 4}{6 \cdot 52} = \frac{1}{13} \neq \frac{1}{16}$.
+</Cau>
+
+<Cau so="59">
+
+Nhóm có $50$ học sinh, $20$ giỏi Ngoại ngữ ($A$), $15$ giỏi Tin học ($B$), $10$ giỏi cả hai ($AB$).
+
+a) **Sai.** $P(A \cup B) = \frac{20 + 15 - 10}{50} = \frac{25}{50} = 0{,}5 \neq 0{,}7$.
+
+b) **Đúng.** $P(B) = \frac{15}{50} = 0{,}3$.
+
+c) **Đúng.** $P(A) = \frac{20}{50} = 0{,}4$.
+
+d) **Sai.** Xác suất không giỏi Ngoại ngữ hoặc Tin học là $1 - P(A \cup B) = 1 - 0{,}5 = 0{,}5 \neq 0{,}3$.
+</Cau>
+
+
+<DapAnNhanh title="Đáp án nhanh – Phần D (theo thứ tự a, b, c, d)">
+
+| Câu | Đáp án | Câu | Đáp án | Câu | Đáp án |
+|---|---|---|---|---|---|
+| 1 | **ĐSĐĐ** | 2 | **ĐSSĐ** | 3 | **ĐSSĐ** |
+| 4 | **ĐSSĐ** | 5 | **ĐSĐS** | 6 | **SĐĐS** |
+| 7 | **ĐSSĐ** | 8 | **ĐĐSĐ** | 9 | **ĐSĐS** |
+| 10 | **ĐĐĐS** | 11 | **ĐĐSS** | 12 | **ĐĐSĐ** |
+| 13 | **ĐĐĐS** | 14 | **SĐSS** | 15 | **ĐĐĐS** |
+| 16 | **ĐĐSĐ** | 17 | **ĐĐĐĐ** | 18 | **ĐSĐS** |
+| 19 | **ĐSĐS** | 20 | **SĐĐĐ** | 21 | **SSĐĐ** |
+| 22 | **SĐSS** | 23 | **SĐĐĐ** | 24 | **ĐSSS** |
+| 25 | **ĐĐSĐ** | 26 | **SĐSS** | 27 | **SĐĐĐ** |
+| 28 | **ĐĐSĐ** | 29 | **SĐĐS** | 30 | **SSĐĐ** |
+| 31 | **ĐĐSS** | 32 | **ĐSĐĐ** | 33 | **ĐĐĐĐ** |
+| 34 | **ĐSĐS** | 35 | **ĐSĐĐ** | 36 | **SĐĐS** |
+| 37 | **SSSS** | 38 | **ĐĐSĐ** | 39 | **SSĐĐ** |
+| 40 | **ĐSĐS** | 41 | **SĐSĐ** | 42 | **SĐSS** |
+| 43 | **ĐĐSĐ** | 44 | **ĐSĐS** | 45 | **SĐĐĐ** |
+| 46 | **SSĐĐ** | 47 | **SĐĐS** | 48 | **ĐĐSĐ** |
+| 49 | **ĐSĐĐ** | 50 | **ĐSĐĐ** | 51 | **SSĐS** |
+| 52 | **ĐĐSĐ** | 53 | **ĐSSĐ** | 54 | **ĐSĐĐ** |
+| 55 | **ĐSSĐ** | 56 | **ĐSSĐ** | 57 | **SSSĐ** |
+| 58 | **SĐSS** | 59 | **SĐĐS** |  |  |
+
+</DapAnNhanh>
+
+## E. Trả lời ngắn
+
+<DeBai trang="44" />
+
+<Cau so="1">
+
+**Đáp số: 0,27.** Tổng số học sinh xuất sắc là $5 + 7 = 12$. Đợt $1$ chọn được $1$ em khối $10$ có xác suất $\frac{5}{12}$, đợt $2$ chọn được $1$ em khối $11$ trong $11$ em còn lại có xác suất $\frac{7}{11}$. Vậy xác suất cần tìm là $\frac{5}{12} \cdot \frac{7}{11} = \frac{35}{132} \approx 0{,}27$.
+</Cau>
+
+<Cau so="2">
+
+**Đáp số: 0,13.** Đồng xu $A$ cân đối nên xác suất ngửa là $\frac{1}{2}$. Đồng xu $B$ có $P(S_B) = 3P(N_B)$ và $P(S_B) + P(N_B) = 1$ nên $P(N_B) = \frac{1}{4}$. Hai đồng xu độc lập nên xác suất cả hai đều ngửa là $\frac{1}{2} \cdot \frac{1}{4} = \frac{1}{8} = 0{,}125 \approx 0{,}13$.
+</Cau>
+
+<Cau so="3">
+
+**Đáp số: 0,88.** Xác suất cả hai động cơ đều bị hỏng là $0{,}3 \cdot 0{,}4 = 0{,}12$. Xe đi được khi ít nhất một động cơ không hỏng, nên xác suất là $1 - 0{,}12 = 0{,}88$.
+</Cau>
+
+<Cau so="4">
+
+**Đáp số: 0,92.** Xác suất cả hai xạ thủ đều bắn trượt là $(1 - 0{,}8)(1 - 0{,}6) = 0{,}2 \cdot 0{,}4 = 0{,}08$. Xác suất có ít nhất một người bắn trúng là $1 - 0{,}08 = 0{,}92$.
+</Cau>
+
+<Cau so="5">
+
+**Đáp số: 0,09.** Theo giả thiết, $0{,}7xy = 0{,}21 \Rightarrow xy = 0{,}3$. Xác suất có đúng hai người trúng là $xy(1 - 0{,}7) + x(1 - y)0{,}7 + (1 - x)y \cdot 0{,}7 = 0{,}44 \Rightarrow 0{,}3 \cdot 0{,}3 + 0{,}7(x + y - 2xy) = 0{,}44 \Rightarrow x + y = 1{,}1$. Do $x > y$ và $xy = 0{,}3$ nên $x = 0{,}6$, $y = 0{,}5$. Xác suất chỉ có vận động viên thứ nhất ném trúng là $0{,}6 \cdot (1 - 0{,}5) \cdot (1 - 0{,}7) = 0{,}09$.
+</Cau>
+
+<Cau so="6">
+
+**Đáp số: 2048.** An chắc chắn được $30 \cdot 0{,}2 + 2 \cdot 1 = 8$ điểm. Phần còn lại gồm $5$ câu trắc nghiệm nhiều lựa chọn (mỗi câu đúng được $0{,}2$ điểm) và $1$ câu đúng sai $2$ ý (đúng $2$ ý được $1$ điểm với xác suất $\frac{1}{4}$; đúng $1$ ý được $0{,}5$ điểm với xác suất $\frac{1}{2}$; đúng $0$ ý được $0$ điểm với xác suất $\frac{1}{4}$). Để đạt $9{,}3$ điểm, An cần thêm $1{,}3$ điểm ở phần chọn ngẫu nhiên, chỉ có thể xảy ra khi câu đúng sai được $0{,}5$ điểm và $5$ câu nhiều lựa chọn đúng $4$ câu ($0{,}8$ điểm). Xác suất là $\frac{1}{2} \cdot C_5^4 \left(\frac{1}{4}\right)^4 \left(\frac{3}{4}\right) = \frac{15}{2048}$, suy ra $b = 2048$.
+</Cau>
+
+<Cau so="7">
+
+**Đáp số: 0,33.** Xác suất xạ thủ thứ nhất bắn trúng là $\frac{1}{2}$, xạ thủ thứ hai bắn trượt là $1 - \frac{1}{3} = \frac{2}{3}$. Vì hai xạ thủ độc lập nên xác suất cần tìm là $\frac{1}{2} \cdot \frac{2}{3} = \frac{1}{3} \approx 0{,}33$.
+</Cau>
+
+<Cau so="8">
+
+**Đáp số: 85.** Xác suất cả hai người đều không ném trúng rổ là $P(A) = \left(1 - \frac{1}{3}\right)\left(1 - \frac{3}{7}\right) = \frac{2}{3} \cdot \frac{4}{7} = \frac{8}{21}$. Suy ra $a = 8$, $b = 21$, do đó $T = 8^2 + 21 = 85$.
+</Cau>
+
+<Cau so="9">
+
+**Đáp số: 2620.** Gọi $k$ là số câu trả lời đúng ($0 \le k \le 10$). Số điểm đạt được là $k - 0{,}5(10 - k) = 1{,}5k - 5 \ge 7 \Leftrightarrow k \ge 8$. Xác suất đạt từ $7$ điểm trở lên là $\frac{C_{10}^8 \cdot 3^2 + C_{10}^9 \cdot 3 + C_{10}^{10}}{4^{10}} = \frac{405 + 30 + 1}{1048576} = \frac{436}{1048576} = \frac{109}{262144}$. Vậy $a = 109$, $b = 262144$, suy ra $T = \frac{109 + 262144 - 253}{100} = 2620$.
+</Cau>
+
+<Cau so="10">
+
+**Đáp số: 475.** Từ sơ đồ hình cây ta có $P(\overline{A}) = 0{,}2 \Rightarrow P(A) = 0{,}8$, và xác suất của $\overline{B}$ khi $A$ xảy ra là $0{,}05$ nên xác suất của $B$ khi $A$ xảy ra là $0{,}95$. Xác suất cả hai hạt đều nảy mầm là $P(AB) = 0{,}8 \cdot 0{,}95 = 0{,}76 = \frac{19}{25}$. Vậy $a = 19$, $b = 25$, suy ra $a \cdot b = 475$.
+</Cau>
+
+<Cau so="11">
+
+**Đáp số: 0,79.** Theo đề bài, tỉ lệ vô địch của M.Verstappen là $0{,}79$, nên xác suất để Tom thắng cược là $0{,}79$.
+</Cau>
+
+<Cau so="12">
+
+**Đáp số: 0,56.** Xác suất chọn mỗi hộp là $\frac{1}{2}$. Hộp I có $\frac{6}{9}$ bi đỏ, hộp II có $\frac{4}{9}$ bi đỏ. Xác suất lấy được bi đỏ là $\frac{1}{2} \cdot \frac{6}{9} + \frac{1}{2} \cdot \frac{4}{9} = \frac{5}{9} \approx 0{,}56$.
+</Cau>
+
+<Cau so="13">
+
+**Đáp số: 0,25.** Tổng số viên kẹo là $10 + 9 + 8 = 27$. Số cách lấy $3$ viên kẹo là $C_{27}^3 = 2925$. Số cách lấy được cả $3$ vị là $10 \cdot 9 \cdot 8 = 720$. Xác suất cần tìm là $\frac{720}{2925} = \frac{16}{65} \approx 0{,}25$.
+</Cau>
+
+<Cau so="14">
+
+**Đáp số: 0,45.** Theo giả thiết, $0{,}6xy = 0{,}336 \Rightarrow xy = 0{,}56$ và $(1 - x)(1 - y)(1 - 0{,}6) = 1 - 0{,}976 = 0{,}024 \Rightarrow (1 - x)(1 - y) = 0{,}06 \Rightarrow x + y = 1{,}5$. Do $x > y$ nên $x = 0{,}8$, $y = 0{,}7$. Xác suất để đúng $2$ cầu thủ thành công là $0{,}8 \cdot 0{,}7 \cdot 0{,}4 + 0{,}8 \cdot 0{,}3 \cdot 0{,}6 + 0{,}2 \cdot 0{,}7 \cdot 0{,}6 = 0{,}452 \approx 0{,}45$.
+</Cau>
+
+<Cau so="15">
+
+**Đáp số: 4.** Tập các ước của $50$ trong $\{1;\dots;50\}$ là $A = \{1; 2; 5; 10; 25; 50\}$, tập các ước của $30$ là $B = \{1; 2; 3; 5; 6; 10; 15; 30\}$. Giao của hai tập là $AB = \{1; 2; 5; 10\}$, có $4$ phần tử.
+</Cau>
+
+<Cau so="16">
+
+**Đáp số: 0,28.** Xác suất để An không qua vòng loại và Hà qua vòng loại là $(1 - 0{,}6) \cdot 0{,}7 = 0{,}4 \cdot 0{,}7 = 0{,}28$.
+</Cau>
+
+<Cau so="17">
+
+**Đáp số: 0,47.** Tổng số học sinh là $6 + 8 = 14$. Xác suất chọn $2$ học sinh cùng một khối là $\frac{C_6^2 + C_8^2}{C_{14}^2} = \frac{15 + 28}{91} = \frac{43}{91} \approx 0{,}47$.
+</Cau>
+
+<Cau so="18">
+
+**Đáp số: 0,2.** Số cách chọn $3$ học sinh bất kỳ là $C_{13}^3 = 286$. Để có cả nam, nữ và cả khối $11$, khối $12$, các trường hợp chọn (nam $11$; nam $12$; nữ $12$) gồm: $(1; 1; 1)$ có $2 \cdot 8 \cdot 3 = 48$ cách; $(1; 0; 2)$ có $2 \cdot C_3^2 = 6$ cách; $(2; 0; 1)$ có $C_2^2 \cdot 3 = 3$ cách. Tổng là $57$ cách, xác suất là $\frac{57}{286} \approx 0{,}2$.
+</Cau>
+
+<Cau so="19">
+
+**Đáp số: -11.** Túi I có $5$ số lẻ trong $10$ thẻ, túi II có $8$ số lẻ trong $15$ thẻ. Tích hai số là số lẻ khi cả hai thẻ đều mang số lẻ, xác suất là $\frac{5}{10} \cdot \frac{8}{15} = \frac{4}{15}$. Suy ra $a = 4$, $b = 15$, nên $a - b = -11$.
+</Cau>
+
+<Cau so="20">
+
+**Đáp số: 0,332.** Xác suất có đúng $2$ người bắn trúng đích là $0{,}7 \cdot 0{,}2 \cdot 0{,}6 + 0{,}7 \cdot 0{,}8 \cdot 0{,}4 + 0{,}3 \cdot 0{,}2 \cdot 0{,}4 = 0{,}084 + 0{,}224 + 0{,}024 = 0{,}332$.
+</Cau>
+
+<Cau so="21">
+
+**Đáp số: 0,72.** Vì hai máy hoạt động độc lập nên xác suất cả hai máy chạy tốt là $0{,}8 \cdot 0{,}9 = 0{,}72$.
+</Cau>
+
+<Cau so="22">
+
+**Đáp số: 0,48.** Xác suất một viên trúng và một viên trượt trong $2$ lần bắn độc lập là $2 \cdot 0{,}6 \cdot (1 - 0{,}6) = 0{,}48$.
+</Cau>
+
+<Cau so="23">
+
+**Đáp số: 0,85.** Xác suất cả hai thùng đều lấy phải sản phẩm không tốt là $(1 - 0{,}5)(1 - 0{,}7) = 0{,}15$. Vậy xác suất lấy được ít nhất một sản phẩm tốt là $1 - 0{,}15 = 0{,}85$.
+</Cau>
+
+<Cau so="24">
+
+**Đáp số: 0,38.** Xác suất có đúng $2$ người bắn trúng bia là $0{,}4 \cdot 0{,}5 \cdot 0{,}4 + 0{,}4 \cdot 0{,}5 \cdot 0{,}6 + 0{,}6 \cdot 0{,}5 \cdot 0{,}6 = 0{,}08 + 0{,}12 + 0{,}18 = 0{,}38$.
+</Cau>
+
+<Cau so="25">
+
+**Đáp số: 0,9.** Xác suất cả hai chuyến bay khởi hành đúng giờ là $0{,}92 \cdot 0{,}98 = 0{,}9016 \approx 0{,}90$.
+</Cau>
+
+<Cau so="26">
+
+**Đáp số: 0,05.** Xác suất Merry tham dự bữa tiệc là $1 - 0{,}8 = 0{,}2$. Xác suất cả ba người cùng tham dự là $0{,}4 \cdot 0{,}6 \cdot 0{,}2 = 0{,}048 \approx 0{,}05$.
+</Cau>
+
+<Cau so="27">
+
+**Đáp số: 0,39.** Xác suất bạn An bắn trúng tâm và bạn Bình không bắn trúng tâm là $0{,}7 \cdot (1 - 0{,}45) = 0{,}7 \cdot 0{,}55 = 0{,}385 \approx 0{,}39$.
+</Cau>
+
+<Cau so="28">
+
+**Đáp số: 0,38.** Xác suất cả hai người đều không ném trúng rổ là $\left(1 - \frac{1}{3}\right)\left(1 - \frac{3}{7}\right) = \frac{2}{3} \cdot \frac{4}{7} = \frac{8}{21} \approx 0{,}38$.
+</Cau>
+
+<Cau so="29">
+
+**Đáp số: 0,58.** Hai biến cố lấy được quả cầu xanh và quả cầu vàng xung khắc nên xác suất lấy được quả cầu xanh hoặc vàng là $\frac{1}{4} + \frac{1}{3} = \frac{7}{12} \approx 0{,}58$.
+</Cau>
+
+<Cau so="30">
+
+**Đáp số: 0,46.** Xác suất có đúng hai người bắn trúng đích là $0{,}8 \cdot 0{,}6 \cdot 0{,}5 + 0{,}8 \cdot 0{,}4 \cdot 0{,}5 + 0{,}2 \cdot 0{,}6 \cdot 0{,}5 = 0{,}24 + 0{,}16 + 0{,}06 = 0{,}46$.
+</Cau>
+
+<Cau so="31">
+
+**Đáp số: 0,13.** Vì $A$ và $B$ xung khắc nên $P(A \cup B) = P(A) + P(B) \Rightarrow P(B) = \frac{1}{3} - \frac{1}{5} = \frac{2}{15} \approx 0{,}13$.
+</Cau>
+
+<Cau so="32">
+
+**Đáp số: 27.** Từ $1$ đến $20$ có $3$ số chia hết cho $6$ ($\{6;12;18\}$) và $4$ số chia hết cho $5$ ($\{5;10;15;20\}$), hai tập này rời nhau nên xác suất cần tìm là $\frac{3 + 4}{20} = \frac{7}{20}$. Vậy $a = 7$, $b = 20$, suy ra $a + b = 27$.
+</Cau>
+
+<Cau so="33">
+
+**Đáp số: 0,73.** Xác suất học sinh được chọn thích môn Toán hoặc môn Văn là $\frac{23 + 11 - 4}{41} = \frac{30}{41} \approx 0{,}73$.
+</Cau>
+
+<Cau so="34">
+
+**Đáp số: 0,22.** Tổng số học sinh là $8 + 10 = 18$. Xác suất chọn $3$ học sinh cùng khối là $\frac{C_8^3 + C_{10}^3}{C_{18}^3} = \frac{56 + 120}{816} = \frac{176}{816} = \frac{11}{51} \approx 0{,}22$.
+</Cau>
+
+<Cau so="35">
+
+**Đáp số: 0,45.** Tổng số bi là $5 + 6 = 11$. Xác suất chọn $2$ bi cùng màu là $\frac{C_5^2 + C_6^2}{C_{11}^2} = \frac{10 + 15}{55} = \frac{25}{55} = \frac{5}{11} \approx 0{,}45$.
+</Cau>
+
+<Cau so="36">
+
+**Đáp số: 0,13.** Số học sinh giỏi ít nhất một môn là $45 - 5 = 40$. Gọi $x$ là số học sinh giỏi cả ba môn, theo công thức bao hàm - loại trừ ta có $40 = 23 + 25 + 17 - 13 - 8 - 10 + x \Rightarrow x = 6$. Xác suất cần tìm là $\frac{6}{45} = \frac{2}{15} \approx 0{,}13$.
+</Cau>
+
+<Cau so="37">
+
+**Đáp số: 0,28.** Tổng số bi là $4 + 3 + 2 = 9$. Xác suất chọn $2$ bi cùng màu là $\frac{C_4^2 + C_3^2 + C_2^2}{C_9^2} = \frac{6 + 3 + 1}{36} = \frac{10}{36} = \frac{5}{18} \approx 0{,}28$.
+</Cau>
+
+<Cau so="38">
+
+**Đáp số: 73.** Để đạt lớn hơn $28$ điểm sau $3$ phát bắn, xạ thủ phải đạt $30$ điểm ($0{,}2^3 = 0{,}008$) hoặc $29$ điểm ($3 \cdot 0{,}2^2 \cdot 0{,}25 = 0{,}030$). Tổng xác suất là $0{,}008 + 0{,}030 = 0{,}038$. Suy ra $a = 3$, $b = 8$, do đó $a^2 + b^2 = 3^2 + 8^2 = 73$.
+</Cau>
+
+<Cau so="39">
+
+**Đáp số: 0,58.** Hai biến cố lấy được quả cầu xanh và quả cầu vàng xung khắc nên xác suất cần tìm là $\frac{1}{4} + \frac{1}{3} = \frac{7}{12} \approx 0{,}58$.
+</Cau>
+
+<Cau so="40">
+
+**Đáp số: 0,21.** Xác suất hai bạn hòa nhau trong một ván cờ là $1 - 0{,}3 - 0{,}4 = 0{,}3$. Hai bạn dừng chơi sau đúng hai ván cờ khi ván thứ nhất hòa và ván thứ hai có phân định thắng thua, xác suất là $0{,}3 \cdot (1 - 0{,}3) = 0{,}21$.
+</Cau>
+
+<Cau so="41">
+
+**Đáp số: 0,33.** Túi I có $25$ bi ($3$ trắng, $7$ đỏ, $15$ xanh), túi II có $25$ bi ($10$ trắng, $6$ đỏ, $9$ xanh). Xác suất lấy được $2$ bi cùng màu là $\frac{3 \cdot 10 + 7 \cdot 6 + 15 \cdot 9}{25 \cdot 25} = \frac{207}{625} \approx 0{,}33$.
+</Cau>
+
+<Cau so="42">
+
+**Đáp số: 0,93.** Xác suất em đó ném trượt cả $3$ lần là $(1 - 0{,}75)(1 - 0{,}6)(1 - 0{,}3) = 0{,}25 \cdot 0{,}4 \cdot 0{,}7 = 0{,}07$. Vậy xác suất ném trúng cổ chai là $1 - 0{,}07 = 0{,}93$.
+</Cau>
+
+<Cau so="43">
+
+**Đáp số: 0,54.** Xác suất chọn được người hâm mộ đội $X$ hoặc đội $Y$ là $22\% + 39\% - 7\% = 54\% = 0{,}54$.
+</Cau>
+
+<Cau so="44">
+
+**Đáp số: 5.** Trong $\{1;\dots;15\}$, các số lẻ và là số nguyên tố gồm $\{3; 5; 7; 11; 13\}$, nên biến cố $EF$ có $5$ phần tử.
+</Cau>
+
+<Cau so="45">
+
+**Đáp số: 0,3.** Hộp I có $15$ cầu ($3$ xanh, $6$ vàng, $6$ đỏ), hộp II có $18$ cầu ($9$ xanh, $4$ vàng, $5$ đỏ). Xác suất lấy được $2$ cầu cùng màu là $\frac{3 \cdot 9 + 6 \cdot 4 + 6 \cdot 5}{15 \cdot 18} = \frac{27 + 24 + 30}{270} = \frac{81}{270} = 0{,}3$.
+</Cau>
+
+<Cau so="46">
+
+**Đáp số: 0,8.** Gọi $A, B$ lần lượt là biến cố vé không có chữ số $1$ và không có chữ số $5$. Ta có $P(A) = P(B) = 0{,}9^6$, $P(AB) = 0{,}8^6$. Xác suất của $A \cup B$ là $2 \cdot 0{,}9^6 - 0{,}8^6 = 0{,}800738 \approx 0{,}8$.
+</Cau>
+
+<Cau so="47">
+
+**Đáp số: 3.** Từ $1$ đến $30$ có $10$ số chia hết cho $3$, $7$ số chia hết cho $4$ và $2$ số chia hết cho $12$. Xác suất lấy được thẻ chia hết cho $3$ hoặc $4$ là $\frac{10 + 7 - 2}{30} = \frac{15}{30} = \frac{1}{2}$. Vậy $a = 1$, $b = 2$, suy ra $a + b = 3$.
+</Cau>
+
+<Cau so="48">
+
+**Đáp số: 0,4.** Xác suất lần $2$ lấy được bi đỏ gồm $2$ trường hợp (lần $1$ xanh, lần $2$ đỏ hoặc cả $2$ lần đỏ): $\frac{6}{10} \cdot \frac{4}{9} + \frac{4}{10} \cdot \frac{3}{9} = \frac{24 + 12}{90} = \frac{36}{90} = 0{,}4$.
+</Cau>
+
+<Cau so="49">
+
+**Đáp số: 9.** Không gian mẫu có $2 \cdot 6 = 12$ phần tử. Biến cố $A$ (sấp) có $6$ phần tử, biến cố $B$ (lẻ chấm) có $6$ phần tử, $A \cap B$ có $3$ phần tử. Vậy $n(A \cup B) = 6 + 6 - 3 = 9$.
+</Cau>
+
+<Cau so="50">
+
+**Đáp số: 6.** Mỗi lần gieo xúc xắc có kết quả hoặc là số chẵn ($A$, $3$ phần tử) hoặc là số lẻ ($B$, $3$ phần tử), nên $A \cup B = \Omega$ có $6$ phần tử.
+</Cau>
+
+<Cau so="51">
+
+**Đáp số: 0,47.** Tổng số bi là $10$. Xác suất hai bi lấy ra cùng màu là $\frac{C_6^2 + C_4^2}{C_{10}^2} = \frac{15 + 6}{45} = \frac{21}{45} \approx 0{,}47$.
+</Cau>
+
+<Cau so="52">
+
+**Đáp số: 0,5.** Xác suất chọn được học sinh giỏi Toán hoặc giỏi Lý là $\frac{15 + 10 - 5}{40} = \frac{20}{40} = 0{,}5$.
+</Cau>
+
+<Cau so="53">
+
+**Đáp số: 0,72.** Tổng số bi là $9$. Xác suất chọn $2$ bi khác màu là $1 - \frac{C_4^2 + C_3^2 + C_2^2}{C_9^2} = 1 - \frac{10}{36} = \frac{26}{36} \approx 0{,}72$.
+</Cau>
+
+<Cau so="54">
+
+**Đáp số: 0,48.** Số tự nhiên gồm $3$ chữ số đôi một khác nhau lập từ $X$ có $5 \cdot 4 \cdot 3 = 60$ số, trong đó số lượng số có chữ số $5$ là $3 \cdot 4 \cdot 3 = 36$ (xác suất $\frac{3}{5}$) và không có chữ số $5$ là $24$ (xác suất $\frac{2}{5}$). Khi viết $2$ số độc lập, xác suất có đúng một số có chữ số $5$ là $2 \cdot \frac{3}{5} \cdot \frac{2}{5} = \frac{12}{25} = 0{,}48$.
+</Cau>
+
+<Cau so="55">
+
+**Đáp số: 0,42.** Vì Hạnh và Hà bắn độc lập nên $P(C) = 0{,}6 \cdot 0{,}7 = 0{,}42$.
+</Cau>
+
+<Cau so="56">
+
+**Đáp số: 7.** Trong bảng điểm, các học sinh đạt điểm giỏi ($\ge 8$) ở môn Toán hoặc môn Ngữ văn gồm: Dung, Lan, Long, Hương, Phúc, Cường, Trang. Có $7$ học sinh nên biến cố $C$ có $7$ phần tử.
+</Cau>
+
+<Cau so="57">
+
+**Đáp số: 0,5.** Từ $1$ đến $12$ có $4$ số chia hết cho $3$ ($\{3;6;9;12\}$) và $2$ số chia hết cho $5$ ($\{5;10\}$), hai tập này rời nhau nên $P(A \cup B) = \frac{4 + 2}{12} = 0{,}5$.
+</Cau>
+
+<Cau so="58">
+
+**Đáp số: 0,68.** Xác suất chọn được học sinh giỏi Toán hoặc Lý là $\frac{15 + 20 - 8}{40} = \frac{27}{40} = 0{,}675 \approx 0{,}68$.
+</Cau>
+
+<Cau so="59">
+
+**Đáp số: 0,3.** Tập $S$ có $6 \cdot 6 \cdot 5 \cdot 4 \cdot 3 = 2160$ số. Số chia hết cho $5$ tận cùng bằng $0$ có $6 \cdot 5 \cdot 4 \cdot 3 = 360$ số, tận cùng bằng $5$ có $5 \cdot 5 \cdot 4 \cdot 3 = 300$ số, tổng là $660$ số. Xác suất là $\frac{660}{2160} = \frac{11}{36} \approx 0{,}3$.
+</Cau>
+
+<Cau so="60">
+
+**Đáp số: 0,46.** Xác suất có đúng $2$ người bắn trúng đích là $0{,}8 \cdot 0{,}6 \cdot 0{,}5 + 0{,}8 \cdot 0{,}4 \cdot 0{,}5 + 0{,}2 \cdot 0{,}6 \cdot 0{,}5 = 0{,}46$.
+</Cau>
+
+<Cau so="61">
+
+**Đáp số: 0,45.** Tổng số công nhân là $11$. Xác suất chọn $2$ công nhân cùng giới tính là $\frac{C_5^2 + C_6^2}{C_{11}^2} = \frac{10 + 15}{55} = \frac{25}{55} \approx 0{,}45$.
+</Cau>
+
+<Cau so="62">
+
+**Đáp số: 199.** Xác suất tổ hợp máy chạy được là $1 - (1 - 0{,}9)(1 - 0{,}95) = 1 - 0{,}005 = 0{,}995 = \frac{199}{200}$. Suy ra $a = 199$.
+</Cau>
+
+<Cau so="63">
+
+**Đáp số: 0,31.** Xác suất ít nhất một lần xuất hiện mặt $6$ chấm là $1 - \left(\frac{5}{6}\right)^2 = \frac{11}{36} \approx 0{,}31$.
+</Cau>
+
+<Cau so="64">
+
+**Đáp số: 63.** Xác suất có đúng một xạ thủ bắn trúng là $\frac{4}{5}\left(1 - \frac{9}{10}\right) + \left(1 - \frac{4}{5}\right)\frac{9}{10} = \frac{4 + 9}{50} = \frac{13}{50}$. Vậy $a = 13$, $b = 50$, suy ra $a + b = 63$.
+</Cau>
+
+<Cau so="65">
+
+**Đáp số: 1,2.** Ta có $P(A) + P(B) = P(A \cup B) + P(AB) = 0{,}6 + 0{,}2 = 0{,}8$. Suy ra $P(\overline{A}) + P(\overline{B}) = 2 - [P(A) + P(B)] = 2 - 0{,}8 = 1{,}2$.
+</Cau>
+
+<Cau so="66">
+
+**Đáp số: 0,15.** Ta có $A = \{10; 12; 14; 16; 18; 20\}$ và $B = \{8; 9; \dots; 15\}$, nên $AB = \{10; 12; 14\}$ gồm $3$ phần tử. Vậy $P(AB) = \frac{3}{20} = 0{,}15$.
+</Cau>
+
+<Cau so="67">
+
+**Đáp số: 5.** Xác suất quả bóng ở hộp $1$ không ghi số $4$ hoặc $6$ là $\frac{8}{10} = \frac{4}{5}$, ở hộp $2$ là $\frac{10}{12} = \frac{5}{6}$. Xác suất cần tìm là $\frac{4}{5} \cdot \frac{5}{6} = \frac{2}{3}$. Suy ra $a = 2$, $b = 3$, nên $a + b = 5$.
+</Cau>
+
+<Cau so="68">
+
+**Đáp số: 91.** Mỗi bạn có $C_6^2 = 15$ cách chọn tập con, nên $n(\Omega) = 15^3 = 3375$. Chọn $1$ phần tử chung của cả $3$ tập có $6$ cách; phần tử còn lại của mỗi bạn chọn từ $5$ phần tử kia có $5^3$ cách, trừ đi $5$ trường hợp cả $3$ bạn chọn cùng một phần tử thứ hai. Vậy số kết quả thuận lợi là $6(5^3 - 5) = 720$, xác suất là $\frac{720}{3375} = \frac{16}{75}$, suy ra $T = 16 + 75 = 91$.
+</Cau>
+
+<Cau so="69">
+
+**Đáp số: 0,98.** Xác suất cả hai học sinh được chọn đều không đạt yêu cầu là $(1 - 0{,}8)(1 - 0{,}9) = 0{,}02$. Vậy xác suất có ít nhất một học sinh đạt yêu cầu là $1 - 0{,}02 = 0{,}98$.
+</Cau>
+
+<Cau so="70">
+
+**Đáp số: 99,1.** Xác suất cả $3$ động cơ đều không hoạt động tốt là $(1 - 0{,}7)(1 - 0{,}8)(1 - 0{,}85) = 0{,}009$. Xác suất có ít nhất $1$ động cơ chạy tốt là $1 - 0{,}009 = 0{,}991 = 99{,}1\%$.
+</Cau>
+
+<Cau so="71">
+
+**Đáp số: 57.** Hai người ngang tài nên xác suất thắng mỗi ván là $\frac{1}{2}$. Người chơi thứ nhất chỉ thua khi người chơi thứ hai thắng liên tiếp $3$ ván tiếp theo với xác suất $\left(\frac{1}{2}\right)^3 = \frac{1}{8}$. Vậy xác suất người chơi thứ nhất thắng là $1 - \frac{1}{8} = \frac{7}{8}$, suy ra $a = 7$, $b = 8$, nên $a^2 + b = 49 + 8 = 57$.
+</Cau>
+
+<Cau so="72">
+
+**Đáp số: 1,8.** Ta có $0{,}8ab = 0{,}224 \Rightarrow ab = 0{,}28$ và $(1 - a)(1 - b)(1 - 0{,}8) = 1 - 0{,}964 = 0{,}036 \Rightarrow (1 - a)(1 - b) = 0{,}18 \Rightarrow a + b = 1{,}1$. Do $a > b$ nên $a = 0{,}7$, $b = 0{,}4$. Suy ra $2a + b = 2 \cdot 0{,}7 + 0{,}4 = 1{,}8$.
+</Cau>
+
+<Cau so="73">
+
+**Đáp số: 1,62.** An chắc chắn đúng $10$ câu được $5$ điểm. Để đạt $8$ điểm, An cần đúng thêm $6$ câu trong $10$ câu còn lại, xác suất là $p = C_{10}^6 \left(\frac{1}{4}\right)^6 \left(\frac{3}{4}\right)^4 = \frac{17010}{1048576}$. Khi đó $100p \approx 1{,}62$.
+</Cau>
+
+<Cau so="74">
+
+**Đáp số: 0,91.** Xác suất cả hai thí nghiệm đều thất bại là $(1 - 0{,}7)^2 = 0{,}09$. Vậy xác suất hoàn thành nhiệm vụ là $1 - 0{,}09 = 0{,}91$.
+</Cau>
+
+<Cau so="75">
+
+**Đáp số: 0,95.** Gọi $p$ là xác suất động cơ $II$ hoạt động được. Ta có $1 - (1 - 0{,}92)(1 - p) = 0{,}996 \Rightarrow 0{,}08(1 - p) = 0{,}004 \Rightarrow 1 - p = 0{,}05 \Rightarrow p = 0{,}95$.
+</Cau>
+
+<Cau so="76">
+
+**Đáp số: 0,48.** Tổng số thẻ là $16$. Để được $18$ điểm khi rút $3$ thẻ, Nam phải rút được $1$ thẻ xanh ($8$ điểm) và $2$ thẻ đỏ ($5$ điểm). Xác suất là $\frac{C_6^1 \cdot C_{10}^2}{C_{16}^3} = \frac{6 \cdot 45}{560} = \frac{27}{56} \approx 0{,}48$.
+</Cau>
+
+<Cau so="77">
+
+**Đáp số: 0,09.** Ta có $P(10)^3 = 0{,}008 \Rightarrow P(10) = 0{,}2$, nên $P(9) = 1 - 0{,}2 - 0{,}15 - 0{,}4 = 0{,}25$. Đạt ít nhất $28$ điểm gồm $30$ điểm ($0{,}2^3 = 0{,}008$), $29$ điểm ($3 \cdot 0{,}2^2 \cdot 0{,}25 = 0{,}030$) và $28$ điểm ($3 \cdot 0{,}2^2 \cdot 0{,}15 + 3 \cdot 0{,}2 \cdot 0{,}25^2 = 0{,}018 + 0{,}0375 = 0{,}0555$). Tổng xác suất là $0{,}0935 \approx 0{,}09$.
+</Cau>
+
+<Cau so="78">
+
+**Đáp số: 0,16.** Xác suất $T$ thắng $D$ ở bán kết $1$ là $\frac{246}{246 + 426} = \frac{246}{672}$. Ở bán kết $2$, $E$ thắng $C$ với xác suất $\frac{287}{639}$ và $C$ thắng $E$ với xác suất $\frac{352}{639}$. Do đó xác suất $T$ vô địch là $\frac{246}{672}\left(\frac{287}{639} \cdot \frac{246}{533} + \frac{352}{639} \cdot \frac{246}{598}\right) \approx 0{,}1588 \approx 0{,}16$.
+</Cau>
+
+<Cau so="79">
+
+**Đáp số: 0,65.** Trong $300$ người, có $100$ người thu nhập $100$–$200$ triệu, $144$ người thích quán lẩu và $50$ người thỏa cả hai. Xác suất cần tìm là $\frac{100 + 144 - 50}{300} = \frac{194}{300} \approx 0{,}65$.
+</Cau>
+
+<Cau so="80">
+
+**Đáp số: 0,32.** Gọi $p = 0{,}4$ là xác suất An thắng mỗi séc, $q = 0{,}6$ là xác suất Bình thắng. An thắng chung cuộc khi thắng trong $3$ séc ($p^3$), $4$ séc ($C_3^2 p^2 q \cdot p$) hoặc $5$ séc ($C_4^2 p^2 q^2 \cdot p$). Tổng xác suất là $0{,}4^3(1 + 3 \cdot 0{,}6 + 6 \cdot 0{,}6^2) = 0{,}064 \cdot 4{,}96 = 0{,}31744 \approx 0{,}32$.
+</Cau>
+
+<Cau so="81">
+
+**Đáp số: 0,62.** Áp dụng công thức xác suất toàn phần: xác suất thắng trận thứ hai là $0{,}6 \cdot 0{,}7 + (1 - 0{,}6) \cdot 0{,}5 = 0{,}42 + 0{,}20 = 0{,}62$.
+</Cau>
+
+<Cau so="82">
+
+**Đáp số: 0,7.** Xác suất chọn được học sinh thích ít nhất một trong hai môn là $\frac{19 + 17 - 15}{30} = \frac{21}{30} = 0{,}7$.
+</Cau>
+
+<Cau so="83">
+
+**Đáp số: 0,6.** Số cách xếp $10$ bạn là $10!$. Số cách có cặp 12A ngồi đối diện là $5 \cdot 2 \cdot 8! = 10 \cdot 8!$. Số cách có cặp 12B ngồi đối diện là $5 \cdot C_3^2 \cdot 2 \cdot 8! = 30 \cdot 8!$ (vì $3$ bạn 12B chỉ có thể tạo tối đa $1$ cặp đối diện). Số cách có cả hai là $5 \cdot 4 \cdot 2 \cdot 6 \cdot 6! = 240 \cdot 6!$. Xác suất thỏa mãn là $1 - \frac{40 \cdot 8! - 240 \cdot 6!}{10!} = \frac{38}{63} \approx 0{,}6$.
+</Cau>
+
+<Cau so="84">
+
+**Đáp số: 0,33.** Vì $3$ hộp giống nhau và $12$ bi giống nhau, mỗi hộp có ít nhất $3$ bi nên số bi ở $3$ hộp chỉ có $3$ cách phân chia là $(6; 3; 3)$, $(5; 4; 3)$ và $(4; 4; 4)$. Xác suất để mỗi hộp có $4$ bi là $\frac{1}{3} \approx 0{,}33$.
+</Cau>
+
+<Cau so="85">
+
+**Đáp số: 5,72.** Tiến đã đúng $12$ câu ($6$ điểm), cần đúng thêm $6$ câu trong $8$ câu còn lại (gồm $2$ câu xác suất $\frac{1}{3}$ và $6$ câu xác suất $\frac{1}{4}$). Các trường hợp $(2; 4)$, $(1; 5)$, $(0; 6)$ cho $P = \frac{1}{9} \cdot \frac{C_6^4 \cdot 3^2}{4^6} + \frac{4}{9} \cdot \frac{C_6^5 \cdot 3}{4^6} + \frac{4}{9} \cdot \frac{1}{4^6} = \frac{211}{36864}$, suy ra $1000P \approx 5{,}72$.
+</Cau>
+
+<Cau so="86">
+
+**Đáp số: 0,7.** Số người đạt ít nhất một bài thi là $20 - 2 = 18$. Số người đạt cả hai bài là $15 + 17 - 18 = 14$. Vậy xác suất cần tìm là $\frac{14}{20} = 0{,}7$.
+</Cau>
+
+<Cau so="87">
+
+**Đáp số: 0,12.** Số cách xếp thứ tự rút $4$ bóng đỏ và $5$ bóng trắng là $C_9^4 = 126$. Để rút được cả $4$ bóng đỏ trước khi rút được $3$ bóng trắng thì cả $4$ bóng đỏ phải nằm trong $6$ lần rút đầu tiên, có $C_6^4 = 15$ cách. Xác suất là $\frac{15}{126} = \frac{5}{42} \approx 0{,}12$.
+</Cau>
+
+<Cau so="88">
+
+**Đáp số: 24.** Số người mà $49$ người còn lại bắt tay đôi một khác nhau và nằm trong $\{0; 1; \dots; 48\}$, nên mỗi số xuất hiện đúng $1$ lần. Người bắt tay $48$ lần bắt tay với tất cả trừ bạn cặp của mình, nên bạn cặp đó bắt tay $0$ lần. Lập luận quy nạp tương tự suy ra hai người cùng cặp có tổng số cái bắt tay là $48$. Vì $49$ người kia đã nhận đủ các số từ $0$ đến $48$ trừ số $24$ (tâm đối xứng của cặp $(k; 48-k)$), người hỏi cũng có số bắt tay là $24$, nên bạn nữ cùng cặp của anh ta bắt tay với $48 - 24 = 24$ vận động viên.
+</Cau>
+
+<Cau so="89">
+
+**Đáp số: 1,6.** Ta có $0{,}8ab = 0{,}192 \Rightarrow ab = 0{,}24$ và $(1 - a)(1 - b) \cdot 0{,}2 = 1 - 0{,}952 = 0{,}048 \Rightarrow (1 - a)(1 - b) = 0{,}24 \Rightarrow a + b = 1$. Do $a > b$ nên $a = 0{,}6$, $b = 0{,}4$. Suy ra $2a + b = 1{,}6$.
+</Cau>
+
+<Cau so="90">
+
+**Đáp số: 0,68.** Với $p = 0{,}6$ và $q = 0{,}4$, xác suất Tuân thắng trước $3$ sét là $p^3(1 + 3q + 6q^2) = 0{,}216(1 + 1{,}2 + 0{,}96) = 0{,}68256 \approx 0{,}68$.
+</Cau>
+
+<Cau so="91">
+
+**Đáp số: 0,14.** Từ $1$ đến $21$, $A = \{10; 12; 14; 16; 18; 20\}$ và $B = \{8; 9; \dots; 15\}$, nên $AB = \{10; 12; 14\}$. Xác suất là $\frac{3}{21} = \frac{1}{7} \approx 0{,}14$.
+</Cau>
+
+<Cau so="92">
+
+**Đáp số: 0,03.** Tập $S$ có $6 \cdot 6! = 4320$ số. Tổng các chữ số của $A$ là $21$; gọi $d$ là chữ số không được chọn thì $21 - d$ chia hết cho $3$, nên $d \in \{0; 3; 6\}$. Với $d = 0$ có $3! \cdot 2^3 = 48$ số; với $d = 3$ hoặc $d = 6$, mỗi trường hợp có $48 - 8 = 40$ số (trừ trường hợp $a_1 = 0$). Tổng có $128$ số thỏa mãn, xác suất là $\frac{128}{4320} = \frac{4}{135} \approx 0{,}03$.
+</Cau>
+
+<Cau so="93">
+
+**Đáp số: 0,22.** Manchester United xếp thứ $5$ trong $20$ đội, nên có $4$ đội xếp trên (xác suất hòa $1 - 0{,}2 - 0{,}5 = 0{,}3$) và $15$ đội xếp dưới (xác suất hòa $1 - 0{,}5 - 0{,}3 = 0{,}2$). Xác suất hòa là $\frac{4}{19} \cdot 0{,}3 + \frac{15}{19} \cdot 0{,}2 = \frac{21}{95} \approx 0{,}22$.
+</Cau>
+
+<Cau so="94">
+
+**Đáp số: 5040.** Số cách chọn và xếp $6$ số là $A_9^6 = 60480$. Điều kiện cấp số cộng tương đương $M = \frac{A+B}{2}$, $N = \frac{B+C}{2}$, $P = \frac{C+A}{2}$, suy ra $A, B, C$ cùng tính chẵn lẻ và không có phần tử nào là trung bình cộng của hai phần tử còn lại. Trong $S$ có $5$ số lẻ ($\{41;43;45;47;49\}$) và $4$ số chẵn ($\{42;44;46;48\}$). Đếm trực tiếp các bộ $(A,B,C)$ cùng tính chẵn lẻ thỏa điều kiện có $48$ cách, nên xác suất là $\frac{48}{60480} = \frac{1}{1260} = \frac{4}{5040}$, suy ra $a = 5040$.
+</Cau>
+
+
+<DapAnNhanh title="Đáp án nhanh – Phần E">
+
+| Câu | Đáp án | Câu | Đáp án | Câu | Đáp án | Câu | Đáp án | Câu | Đáp án |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | **0,27** | 2 | **0,13** | 3 | **0,88** | 4 | **0,92** | 5 | **0,09** |
+| 6 | **2048** | 7 | **0,33** | 8 | **85** | 9 | **2620** | 10 | **475** |
+| 11 | **0,79** | 12 | **0,56** | 13 | **0,25** | 14 | **0,45** | 15 | **4** |
+| 16 | **0,28** | 17 | **0,47** | 18 | **0,2** | 19 | **-11** | 20 | **0,332** |
+| 21 | **0,72** | 22 | **0,48** | 23 | **0,85** | 24 | **0,38** | 25 | **0,9** |
+| 26 | **0,05** | 27 | **0,39** | 28 | **0,38** | 29 | **0,58** | 30 | **0,46** |
+| 31 | **0,13** | 32 | **27** | 33 | **0,73** | 34 | **0,22** | 35 | **0,45** |
+| 36 | **0,13** | 37 | **0,28** | 38 | **73** | 39 | **0,58** | 40 | **0,21** |
+| 41 | **0,33** | 42 | **0,93** | 43 | **0,54** | 44 | **5** | 45 | **0,3** |
+| 46 | **0,8** | 47 | **3** | 48 | **0,4** | 49 | **9** | 50 | **6** |
+| 51 | **0,47** | 52 | **0,5** | 53 | **0,72** | 54 | **0,48** | 55 | **0,42** |
+| 56 | **7** | 57 | **0,5** | 58 | **0,68** | 59 | **0,3** | 60 | **0,46** |
+| 61 | **0,45** | 62 | **199** | 63 | **0,31** | 64 | **63** | 65 | **1,2** |
+| 66 | **0,15** | 67 | **5** | 68 | **91** | 69 | **0,98** | 70 | **99,1** |
+| 71 | **57** | 72 | **1,8** | 73 | **1,62** | 74 | **0,91** | 75 | **0,95** |
+| 76 | **0,48** | 77 | **0,09** | 78 | **0,16** | 79 | **0,65** | 80 | **0,32** |
+| 81 | **0,62** | 82 | **0,7** | 83 | **0,6** | 84 | **0,33** | 85 | **5,72** |
+| 86 | **0,7** | 87 | **0,12** | 88 | **24** | 89 | **1,6** | 90 | **0,68** |
+| 91 | **0,14** | 92 | **0,03** | 93 | **0,22** | 94 | **5040** |  |  |
+
+</DapAnNhanh>
+
+## F. Bài tập nâng cao
+
+<DeBai trang="56" />
+
+<Cau so="1">
+
+Gọi $A, B$ lần lượt là biến cố động cơ I và động cơ II chạy tốt. Vì hai động cơ hoạt động độc lập nên xác suất cả hai động cơ đều chạy tốt là $P(AB) = P(A)P(B) = 0{,}8 \cdot 0{,}7 = 0{,}56$.
+</Cau>
+
+<Cau so="2">
+
+Gọi $A, B$ lần lượt là biến cố bạn An và bạn Bình bắn trúng tâm. Hai biến cố $A$ và $\overline{B}$ độc lập, nên xác suất An bắn trúng tâm còn Bình không trúng là $P(A\overline{B}) = 0{,}7 \cdot (1 - 0{,}45) = 0{,}7 \cdot 0{,}55 = 0{,}385$.
+</Cau>
+
+<Cau so="3">
+
+Vì sau lần lấy thứ nhất ta để lại viên bi vào bình nên hai lần lấy độc lập nhau. Xác suất lần $1$ lấy được bi trắng là $\frac{7}{12}$, lần $2$ lấy được bi đen là $\frac{5}{12}$. Vậy xác suất cần tìm là $\frac{7}{12} \cdot \frac{5}{12} = \frac{35}{144}$.
+</Cau>
+
+<Cau so="4">
+
+Vì sau mỗi lần rút đều để lại lá bài vào bộ nên ba lần rút độc lập nhau. Trong $52$ lá bài có $4$ lá Át và $4$ lá $J$. Xác suất hai lần đầu rút được lá Át và lần ba rút được lá $J$ là $\frac{4}{52} \cdot \frac{4}{52} \cdot \frac{4}{52} = \left(\frac{1}{13}\right)^3 = \frac{1}{2197}$.
+</Cau>
+
+<Cau so="5">
+
+Vì hai người ném bóng độc lập nên xác suất cả hai đều không ném trúng rổ là $P(A) = \left(1 - \frac{1}{3}\right)\left(1 - \frac{3}{7}\right) = \frac{2}{3} \cdot \frac{4}{7} = \frac{8}{21}$.
+</Cau>
+
+<Cau so="6">
+
+Hai máy photocopy hoạt động độc lập với xác suất bị kẹt giấy lần lượt là $0{,}08$ và $0{,}12$.
+
+a) Xác suất cả hai máy đều bị kẹt giấy là $0{,}08 \cdot 0{,}12 = 0{,}0096$.
+
+b) Xác suất cả hai máy đều làm việc liên tục (không bị kẹt giấy) là $(1 - 0{,}08)(1 - 0{,}12) = 0{,}92 \cdot 0{,}88 = 0{,}8096$.
+</Cau>
+
+<Cau so="7">
+
+Mỗi tuần có $7$ ngày, ngày sinh của hai bé độc lập nhau.
+
+a) Xác suất bé trai sinh vào thứ Hai và bé gái sinh vào thứ Tư là $\frac{1}{7} \cdot \frac{1}{7} = \frac{1}{49}$.
+
+b) Xác suất bé trai sinh vào cuối tuần (Thứ Bảy hoặc Chủ nhật) là $\frac{2}{7}$, bé gái sinh vào ngày trong tuần là $\frac{5}{7}$. Vậy xác suất cần tìm là $\frac{2}{7} \cdot \frac{5}{7} = \frac{10}{49}$.
+</Cau>
+
+<Cau so="8">
+
+Gọi $A, B, C$ lần lượt là biến cố Steve hoàn thành ô chữ dễ ($0{,}84$), trung bình ($0{,}59$) và khó ($0{,}11$). Các biến cố này độc lập nhau.
+
+a) Hoàn thành cả $3$ ô chữ: $0{,}84 \cdot 0{,}59 \cdot 0{,}11 = 0{,}054516$.
+
+b) Bỏ trống cả $3$ ô chữ: $(1 - 0{,}84)(1 - 0{,}59)(1 - 0{,}11) = 0{,}16 \cdot 0{,}41 \cdot 0{,}89 = 0{,}058384$.
+
+c) Hoàn thành ô chữ dễ và trung bình, không hoàn thành ô chữ khó: $0{,}84 \cdot 0{,}59 \cdot 0{,}89 = 0{,}441084$.
+
+d) Chỉ hoàn thành ô chữ trung bình: $0{,}16 \cdot 0{,}59 \cdot 0{,}89 = 0{,}084016$.
+</Cau>
+
+<Cau so="9">
+
+Xác suất Merry tham dự bữa tiệc là $1 - 0{,}8 = 0{,}2$. Vì ba người quyết định độc lập nhau nên xác suất cả ba cùng tham dự là $0{,}4 \cdot 0{,}6 \cdot 0{,}2 = 0{,}048$.
+</Cau>
+
+<Cau so="10">
+
+Hai phép thử tung đồng xu ($2$ kết quả) và tung xúc xắc $12$ mặt ($12$ kết quả) độc lập nhau.
+
+a) Xác suất xuất hiện mặt ngửa và mặt số chẵn là $\frac{1}{2} \cdot \frac{6}{12} = \frac{1}{4}$.
+
+b) Các số chia hết cho $3$ trên xúc xắc là $\{3; 6; 9; 12\}$ ($4$ số). Xác suất xuất hiện mặt ngửa và mặt là bội của $3$ là $\frac{1}{2} \cdot \frac{4}{12} = \frac{1}{6}$.
+</Cau>
+
+<Cau so="11">
+
+Gọi $p$ là xác suất bắn trúng vòng $10$ trong một lần bắn. Ta có $p^3 = 0{,}008 \Rightarrow p = 0{,}2$. Suy ra xác suất bắn trúng vòng $9$ là $1 - 0{,}2 - 0{,}15 - 0{,}4 = 0{,}25$. Để đạt ít nhất $28$ điểm trong $3$ lần bắn, vận động viên có thể đạt $30$ điểm ($0{,}2^3 = 0{,}008$), $29$ điểm ($3 \cdot 0{,}2^2 \cdot 0{,}25 = 0{,}030$) hoặc $28$ điểm ($3 \cdot 0{,}2^2 \cdot 0{,}15 + 3 \cdot 0{,}2 \cdot 0{,}25^2 = 0{,}018 + 0{,}0375 = 0{,}0555$). Tổng xác suất cần tìm là $0{,}008 + 0{,}030 + 0{,}0555 = 0{,}0935$.
+</Cau>
+
+<Cau so="12">
+
+Xác suất cả ba xạ thủ đều bắn trượt bia là $(1 - 0{,}7)(1 - 0{,}6)(1 - 0{,}5) = 0{,}3 \cdot 0{,}4 \cdot 0{,}5 = 0{,}06$. Vậy xác suất có ít nhất một xạ thủ bắn trúng bia là $1 - 0{,}06 = 0{,}94$.
+</Cau>
+
+<Cau so="13">
+
+Xác suất cả hai người $X$ và $Y$ đều không câu được cá là $(1 - 0{,}1)(1 - 0{,}15) = 0{,}9 \cdot 0{,}85 = 0{,}765$. Vậy xác suất để hai bạn không trở về tay không (ít nhất một người câu được cá) là $1 - 0{,}765 = 0{,}235$.
+</Cau>
+
+<Cau so="14">
+
+Để cô giáo chỉ kiểm tra đúng $3$ bạn An, Bình, Cường rồi dừng lại, trong hai bạn An và Bình phải có đúng $1$ bạn thuộc bài và bạn Cường phải thuộc bài. Xác suất cần tìm là $(0{,}9 \cdot 0{,}3 + 0{,}1 \cdot 0{,}7) \cdot 0{,}8 = (0{,}27 + 0{,}07) \cdot 0{,}8 = 0{,}34 \cdot 0{,}8 = 0{,}272$.
+</Cau>
+
+<Cau so="15">
+
+Để đạt $6$ điểm, thí sinh phải trả lời đúng $6 : 0{,}2 = 30$ câu và sai $20$ câu. Mỗi câu có xác suất đúng là $\frac{1}{4}$ và sai là $\frac{3}{4}$. Xác suất đạt $6$ điểm là $C_{50}^{30} \left(\frac{1}{4}\right)^{30} \left(\frac{3}{4}\right)^{20} \approx 1{,}296 \cdot 10^{-7}$.
+</Cau>
+
+<Cau so="16">
+
+Xác suất cả ba xạ thủ đều bắn trượt mục tiêu là $(1 - 0{,}7)(1 - 0{,}6)(1 - 0{,}5) = 0{,}06$. Vậy xác suất có ít nhất một xạ thủ bắn trúng mục tiêu là $1 - 0{,}06 = 0{,}94$.
+</Cau>
+
+<Cau so="17">
+
+Xác suất trong $3$ lần bắn độc lập, người đó bắn trúng tâm đúng $1$ lần là $C_3^1 \cdot \frac{3}{7} \cdot \left(1 - \frac{3}{7}\right)^2 = 3 \cdot \frac{3}{7} \cdot \frac{16}{49} = \frac{144}{343}$.
+</Cau>
+
+<Cau so="18">
+
+Gọi $k$ là số câu trả lời đúng ($0 \le k \le 10$). Số điểm đạt được là $5k - (10 - k) = 26 \Leftrightarrow 6k = 36 \Leftrightarrow k = 6$. Xác suất đạt $26$ điểm là $C_{10}^6 \left(\frac{1}{4}\right)^6 \left(\frac{3}{4}\right)^4 = \frac{210 \cdot 81}{4^{10}} = \frac{8505}{524288} \approx 0{,}0162$.
+</Cau>
+
+<Cau so="19">
+
+Đồng thứ nhất cân đối có xác suất sấp là $\frac{1}{2}$. Đồng thứ hai và thứ ba có $P(S) = 3P(N)$ nên $P(N) = \frac{1}{4}$, $P(S) = \frac{3}{4}$. Xác suất cả ba đồng đều sấp là $\frac{1}{2} \cdot \frac{3}{4} \cdot \frac{3}{4} = \frac{9}{32}$. Vậy xác suất có ít nhất một đồng xu xuất hiện mặt ngửa là $1 - \frac{9}{32} = \frac{23}{32}$.
+</Cau>
+
+<Cau so="20">
+
+Ta chỉ xét thứ tự xuất hiện của $6$ bi đỏ và $5$ bi xanh (vì bi trắng không ảnh hưởng đến việc có bi xanh nào được rút trước bi đỏ đầu tiên hay không). Không có bi xanh nào được rút ra trước khi dừng tương đương với viên bi đầu tiên trong số $6 + 5 = 11$ viên (đỏ và xanh) là bi đỏ. Vậy xác suất cần tìm là $\frac{6}{6 + 5} = \frac{6}{11}$.
+</Cau>
+
+<Cau so="21">
+
+Xác suất để có đúng một học sinh giải đúng bài hóa học là $0{,}5 \cdot (1 - 0{,}8) + (1 - 0{,}5) \cdot 0{,}8 = 0{,}1 + 0{,}4 = 0{,}5$.
+</Cau>
+
+<Cau so="22">
+
+Vì hai người ngang tài nên xác suất thắng mỗi ván là $\frac{1}{2}$. Người chơi thứ nhất chỉ thua chung cuộc nếu người chơi thứ hai thắng liên tiếp $3$ ván tiếp theo với xác suất $\left(\frac{1}{2}\right)^3 = \frac{1}{8}$. Vậy xác suất người thứ nhất giành chiến thắng là $1 - \frac{1}{8} = \frac{7}{8}$.
+</Cau>
+
+<Cau so="23">
+
+Trong một ván gieo $3$ con xúc xắc ($6^3 = 216$ kết quả), số kết quả có ít nhất $2$ mặt $6$ chấm là $C_3^2 \cdot 5 + 1 = 16$, nên xác suất thắng mỗi ván là $p = \frac{16}{216} = \frac{2}{27}$ và thua là $q = \frac{25}{27}$. Xác suất trong $4$ ván thắng ít nhất $3$ ván là $C_4^3 \left(\frac{2}{27}\right)^3 \left(\frac{25}{27}\right) + \left(\frac{2}{27}\right)^4 = \frac{800 + 16}{27^4} = \frac{272}{177147} \approx 0{,}00154$.
+</Cau>
+
+<Cau so="24">
+
+Xác suất trong $3$ xạ thủ có đúng $1$ xạ thủ bắn trúng mục tiêu là $C_3^1 \cdot 0{,}6 \cdot (1 - 0{,}6)^2 = 3 \cdot 0{,}6 \cdot 0{,}16 = 0{,}288$.
+</Cau>
+
+<Cau so="25">
+
+Xác suất cả hai xạ thủ đều không bắn trúng vòng $10$ là $(1 - 0{,}9)(1 - 0{,}8) = 0{,}02$. Vậy xác suất có ít nhất một xạ thủ bắn trúng vòng $10$ là $1 - 0{,}02 = 0{,}98$.
+</Cau>
+
+<Cau so="26">
+
+Xác suất bắn $2$ viên độc lập có $1$ viên trúng và $1$ viên trượt là $2 \cdot 0{,}6 \cdot (1 - 0{,}6) = 0{,}48$.
+</Cau>
+
+<Cau so="27">
+
+Xác suất chỉ có một người bắn trúng mục tiêu là $0{,}35 \cdot 0{,}6 \cdot 0{,}7 + 0{,}65 \cdot 0{,}4 \cdot 0{,}7 + 0{,}65 \cdot 0{,}6 \cdot 0{,}3 = 0{,}147 + 0{,}182 + 0{,}117 = 0{,}446$.
+</Cau>
+
+<Cau so="28">
+
+Xác suất cả hai người đều bắn trượt là $(1 - 0{,}8)(1 - 0{,}7) = 0{,}06$. Vậy xác suất có ít nhất một người bắn trúng bia là $1 - 0{,}06 = 0{,}94$.
+</Cau>
+
+<Cau so="29">
+
+Nếu $9$ thẻ được đánh số $\{1; 2; \dots; 9\}$ hoặc $\{11; 22; \dots; 99\}$ (gồm $5$ số lẻ và $4$ số chẵn) thì xác suất tích hai số là số chẵn bằng $1 - \frac{C_5^2}{C_9^2} = 1 - \frac{10}{36} = \frac{13}{18}$. (Nếu hiểu là tất cả $89$ thẻ từ $11$ đến $99$ gồm $45$ số lẻ và $44$ số chẵn thì xác suất là $1 - \frac{C_{45}^2}{C_{89}^2} = \frac{133}{178}$).
+</Cau>
+
+<Cau so="30">
+
+Tổng số quả cầu là $15$. Xác suất chọn $3$ quả cầu gồm $2$ quả xanh và $1$ quả đỏ là $\frac{C_6^2 \cdot C_9^1}{C_{15}^3} = \frac{15 \cdot 9}{455} = \frac{27}{91}$.
+</Cau>
+
+<Cau so="31">
+
+Số bạn đăng ký chơi ít nhất một môn thể thao là $5 + 4 - 2 = 7$. Vậy xác suất chọn được một bạn đăng ký chơi thể thao là $\frac{7}{10} = 0{,}7$.
+</Cau>
+
+<Cau so="32">
+
+Mỗi người có $12$ khả năng tháng sinh nên $n(\Omega) = 12 \cdot 12 = 144$. Có $12$ trường hợp hai người sinh cùng tháng, nên xác suất là $\frac{12}{144} = \frac{1}{12}$.
+</Cau>
+
+<Cau so="33">
+
+Số độc giả thích ít nhất một trong hai thể loại là $50 - 12 = 38$. Số độc giả thích cả hai thể loại là $31 + 20 - 38 = 13$.
+
+A. Biểu đồ Venn gồm hai tập hợp $A$ (khoa học viễn tưởng, $31$), $B$ (trinh thám, $20$) có phần giao $n(A \cap B) = 13$, phần chỉ thuộc $A$ là $18$, phần chỉ thuộc $B$ là $7$ và phần ngoài là $12$.
+
+B. Xác suất người được chọn thích cả hai thể loại là $\frac{13}{50} = 0{,}26$. Xác suất người đó thích chính xác một trong hai thể loại là $\frac{18 + 7}{50} = \frac{25}{50} = \frac{1}{2} = 0{,}5$.
+</Cau>
+
+<Cau so="34">
+
+Số học sinh học ít nhất một trong hai môn Sinh học hoặc Hóa học là $24 - 5 = 19$. Số học sinh học cả hai môn là $10 + 12 - 19 = 3$.
+
+a) Biểu đồ Venn gồm hai tập hợp $S$ (Sinh học, $10$), $H$ (Hóa học, $12$) có phần giao là $3$, phần chỉ học Sinh học là $7$, phần chỉ học Hóa học là $9$ và phần ngoài là $5$.
+
+b) Xác suất chọn được học sinh học Hóa học nhưng không học Sinh học là $\frac{9}{24} = \frac{3}{8}$. Xác suất chọn được học sinh học cả Hóa học và Sinh học là $\frac{3}{24} = \frac{1}{8}$.
+</Cau>
+
+<Cau so="35">
+
+Vì mỗi du khách thực hiện ít nhất một hoạt động nên số người tham gia cả hai hoạt động là $40 + 21 - 50 = 11$.
+
+a) Xác suất du khách được chọn tham gia cả hai hoạt động là $\frac{11}{50} = 0{,}22$.
+
+b) Số người đi bè vượt thác nhưng không chơi dù lượn là $40 - 11 = 29$, nên xác suất là $\frac{29}{50} = 0{,}58$.
+</Cau>
+
+<Cau so="36">
+
+Túi $X$ có $5$ bi ($3$ trắng, $2$ đỏ), túi $Y$ có $4$ bi ($1$ trắng, $3$ đỏ). Lấy mỗi túi $1$ viên bi một cách độc lập, xác suất lấy được $2$ bi cùng màu là $\frac{3}{5} \cdot \frac{1}{4} + \frac{2}{5} \cdot \frac{3}{4} = \frac{3 + 6}{20} = \frac{9}{20} = 0{,}45$.
+</Cau>
+
+<Cau so="37">
+
+Trong $15$ quyển sách có $5$ quyển văn nghệ và $10$ quyển loại khác. Xác suất lấy $3$ quyển có ít nhất một quyển văn nghệ là $1 - \frac{C_{10}^3}{C_{15}^3} = 1 - \frac{120}{455} = \frac{335}{455} = \frac{67}{91}$.
+</Cau>
+
+<Cau so="38">
+
+Số học sinh có tham gia phong trào là $50 \cdot 0{,}4 = 20$. Số học sinh tham gia cả hai phong trào là $15 + 13 - 20 = 8$.
+</Cau>
+
+<Cau so="39">
+
+Xác suất cả hai xạ thủ đều bắn trúng bia là $\frac{1}{2} \cdot \frac{1}{3} = \frac{1}{6}$. Vậy xác suất để có ít nhất một xạ thủ không bắn trúng bia là $1 - \frac{1}{6} = \frac{5}{6}$.
+</Cau>

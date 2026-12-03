@@ -1,0 +1,36 @@
+{
+  "id": "toan11-chu-de-35",
+  "grade": 11,
+  "topicNumber": 35,
+  "slug": "quy-tac-nhan-xac-suat",
+  "title": "Biến cố giao – Quy tắc nhân xác suất",
+  "description": "Kiến thức cần nhớ, bài tập tự luận theo dạng, trắc nghiệm nhiều lựa chọn, trắc nghiệm đúng sai và trả lời ngắn: Biến cố giao – Quy tắc nhân xác suất.",
+  "subject": "Toán học",
+  "chapter": "Chương 8. Các quy tắc tính xác suất",
+  "type": "chuyen-de",
+  "level": [
+    "Cơ bản",
+    "Vận dụng",
+    "Nâng cao"
+  ],
+  "sections": [
+    "A. KIẾN THỨC CẦN NHỚ",
+    "B. TỰ LUẬN",
+    "C. TRẮC NGHIỆM KHÁCH QUAN",
+    "D. TRẮC NGHIỆM ĐÚNG SAI",
+    "E. TRẢ LỜI NGẮN",
+    "F. BÀI TẬP NÂNG CAO"
+  ],
+  "source": {
+    "file": "Toán 11.pdf",
+    "pages": [
+      1048,
+      1070
+    ]
+  },
+  "cover": "",
+  "order": 35,
+  "status": "published",
+  "featured": false,
+  "updatedAt": "2026-11-30"
+}

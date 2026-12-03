@@ -1,0 +1,36 @@
+{
+  "id": "toan11-chu-de-18",
+  "grade": 11,
+  "topicNumber": 18,
+  "slug": "gioi-han-day-so",
+  "title": "Giới hạn của dãy số",
+  "description": "Kiến thức cần nhớ, bài tập tự luận theo dạng, trắc nghiệm nhiều lựa chọn, trắc nghiệm đúng sai và trả lời ngắn: Giới hạn của dãy số.",
+  "subject": "Toán học",
+  "chapter": "Chương 5. Giới hạn – Hàm số liên tục",
+  "type": "chuyen-de",
+  "level": [
+    "Cơ bản",
+    "Vận dụng",
+    "Nâng cao"
+  ],
+  "sections": [
+    "A. KIẾN THỨC CẦN NHỚ",
+    "B. TỰ LUẬN",
+    "C. TRẮC NGHIỆM KHÁCH QUAN",
+    "D. TRẮC NGHIỆM ĐÚNG SAI",
+    "E. TRẢ LỜI NGẮN",
+    "F. BÀI TẬP NÂNG CAO"
+  ],
+  "source": {
+    "file": "Toán 11.pdf",
+    "pages": [
+      535,
+      563
+    ]
+  },
+  "cover": "",
+  "order": 18,
+  "status": "published",
+  "featured": false,
+  "updatedAt": "2026-11-30"
+}

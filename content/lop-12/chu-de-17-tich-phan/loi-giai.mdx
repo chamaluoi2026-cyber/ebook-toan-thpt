@@ -1,0 +1,2784 @@
+<ChuY>
+**Lời giải tham khảo.** Đề bài xem ở tab **Đề bài** (bản gốc). Số thứ tự câu theo đúng từng phần của tài liệu. Quy ước: $\mathbb{N} = \{0; 1; 2; \ldots\}$, $\mathbb{N}^* = \{1; 2; 3; \ldots\}$. Chỗ đề có thể in nhầm hoặc có nhiều cách hiểu được đánh dấu <CanKiemTra>Cần kiểm tra</CanKiemTra>.
+</ChuY>
+
+## B. Tự luận
+
+<DeBai trang="2" />
+
+<Cau so="1">
+
+a) Xét hàm số $y = \sqrt{4 - x^2}$ trên đoạn $[0; 2]$. Ta có $y \ge 0$ và $x^2 + y^2 = 4$, nên đồ thị hàm số là một phần tư đường tròn tâm $O(0; 0)$, bán kính $R = 2$ nằm ở góc phần tư thứ nhất. Do đó $\int_0^2 \sqrt{4 - x^2}\,dx = \frac{1}{4}\pi R^2 = \frac{1}{4}\pi \cdot 2^2 = \pi$. b) Xét hàm số $y = 1 - \left|\frac{1}{2}x\right|$ trên đoạn $[-2; 2]$. Với $x \in [-2; 2]$ thì $y \ge 0$, đồ thị cùng với trục $Ox$ tạo thành một tam giác cân có đáy nằm trên đoạn $[-2; 2]$ (độ dài bằng $4$) và chiều cao bằng $1$ (tại $x = 0$). Do đó $\int_{-2}^2 \left(1 - \left|\frac{1}{2}x\right|\right)\,dx = \frac{1}{2} \cdot 4 \cdot 1 = 2$.
+</Cau>
+
+<Cau so="2">
+
+a) Xét hàm số $y = 2x + 1$ trên đoạn $[0; 3]$. Đồ thị hàm số là đoạn thẳng đi qua hai điểm $(0; 1)$ và $(3; 7)$, nằm phía trên trục hoành. Hình phẳng giới hạn bởi đồ thị, trục $Ox$ và hai đường thẳng $x = 0$, $x = 3$ là hình thang vuông có hai đáy bằng $1$ và $7$, chiều cao bằng $3$. Do đó $\int_0^3 (2x + 1)\,dx = \frac{(1 + 7) \cdot 3}{2} = 12$. b) Xét hàm số $y = \sqrt{16 - x^2}$ trên đoạn $[0; 4]$. Ta có $y \ge 0$ và $x^2 + y^2 = 16$, nên đồ thị là một phần tư đường tròn tâm $O(0; 0)$, bán kính $R = 4$ nằm ở góc phần tư thứ nhất. Do đó $\int_0^4 \sqrt{16 - x^2}\,dx = \frac{1}{4}\pi \cdot 4^2 = 4\pi$.
+</Cau>
+
+<Cau so="3">
+
+a) Ta có $\int_0^5 [2f(x) + 3g(x)]\,dx = 2\int_0^5 f(x)\,dx + 3\int_0^5 g(x)\,dx = 2 \cdot 6 + 3 \cdot 2 = 18$. b) Ta có $\int_0^5 [2f(x) - 3g(x)]\,dx = 2\int_0^5 f(x)\,dx - 3\int_0^5 g(x)\,dx = 2 \cdot 6 - 3 \cdot 2 = 6$.
+</Cau>
+
+<Cau so="4">
+
+a) $\int_0^1 (1 - 2x)^2\,dx = \int_0^1 (4x^2 - 4x + 1)\,dx = \left(\frac{4}{3}x^3 - 2x^2 + x\right)\Big|_0^1 = \frac{4}{3} - 2 + 1 = \frac{1}{3}$. b) $\int_1^4 \frac{x - 2}{\sqrt{x}}\,dx = \int_1^4 \left(x^{\frac{1}{2}} - 2x^{-\frac{1}{2}}\right)\,dx = \left(\frac{2}{3}x^{\frac{3}{2}} - 4x^{\frac{1}{2}}\right)\Big|_1^4 = \left(\frac{16}{3} - 8\right) - \left(\frac{2}{3} - 4\right) = -\frac{8}{3} + \frac{10}{3} = \frac{2}{3}$.
+</Cau>
+
+<Cau so="5">
+
+a) Ta có $2x - 1 = 0 \Leftrightarrow x = \frac{1}{2}$. Do đó $\int_0^2 |2x - 1|\,dx = \int_0^{\frac{1}{2}} (1 - 2x)\,dx + \int_{\frac{1}{2}}^2 (2x - 1)\,dx = (x - x^2)\Big|_0^{\frac{1}{2}} + (x^2 - x)\Big|_{\frac{1}{2}}^2 = \frac{1}{4} + \left(2 - \left(-\frac{1}{4}\right)\right) = \frac{5}{2}$. b) Ta có $x - 1 = 0 \Leftrightarrow x = 1$. Do đó $\int_{-2}^3 |x - 1|\,dx = \int_{-2}^1 (1 - x)\,dx + \int_1^3 (x - 1)\,dx = \left(x - \frac{x^2}{2}\right)\Big|_{-2}^1 + \left(\frac{x^2}{2} - x\right)\Big|_1^3 = \left(\frac{1}{2} - (-4)\right) + \left(\frac{3}{2} - \left(-\frac{1}{2}\right)\right) = \frac{9}{2} + 2 = \frac{13}{2}$.
+</Cau>
+
+<Cau so="6">
+
+a) $\int_0^{\frac{\pi}{2}} (3\cos x + 2\sin x)\,dx = (3\sin x - 2\cos x)\Big|_0^{\frac{\pi}{2}} = (3 - 0) - (0 - 2) = 5$. b) $\int_{\frac{\pi}{6}}^{\frac{\pi}{4}} \left(\frac{1}{\cos^2 x} - \frac{1}{\sin^2 x}\right)\,dx = (\tan x + \cot x)\Big|_{\frac{\pi}{6}}^{\frac{\pi}{4}} = (1 + 1) - \left(\frac{\sqrt{3}}{3} + \sqrt{3}\right) = 2 - \frac{4\sqrt{3}}{3}$.
+</Cau>
+
+<Cau so="7">
+
+a) $\int_0^1 (3^x - 2e^x)\,dx = \left(\frac{3^x}{\ln 3} - 2e^x\right)\Big|_0^1 = \left(\frac{3}{\ln 3} - 2e\right) - \left(\frac{1}{\ln 3} - 2\right) = \frac{2}{\ln 3} - 2e + 2$. b) $\int_0^1 \frac{(e^x - 1)^2}{2e^x}\,dx = \frac{1}{2}\int_0^1 (e^x - 2 + e^{-x})\,dx = \frac{1}{2}(e^x - 2x - e^{-x})\Big|_0^1 = \frac{1}{2}[(e - 2 - e^{-1}) - (1 - 0 - 1)] = \frac{e - e^{-1}}{2} - 1$.
+</Cau>
+
+<Cau so="8">
+
+a) $\int_0^1 (3x^2 - 2e^x)\,dx = (x^3 - 2e^x)\Big|_0^1 = (1 - 2e) - (0 - 2) = 3 - 2e$. b) $\int_1^2 \frac{3x^3 + 5x^2 - 6x + 4}{2x}\,dx = \int_1^2 \left(\frac{3}{2}x^2 + \frac{5}{2}x - 3 + \frac{2}{x}\right)\,dx = \left(\frac{1}{2}x^3 + \frac{5}{4}x^2 - 3x + 2\ln|x|\right)\Big|_1^2 = (4 + 5 - 6 + 2\ln 2) - \left(\frac{1}{2} + \frac{5}{4} - 3\right) = \frac{17}{4} + 2\ln 2$. c) $\int_1^e \frac{x^2 - 3\sqrt{x} + x \cdot 2^x}{x}\,dx = \int_1^e \left(x - 3x^{-\frac{1}{2}} + 2^x\right)\,dx = \left(\frac{x^2}{2} - 6\sqrt{x} + \frac{2^x}{\ln 2}\right)\Big|_1^e = \left(\frac{e^2}{2} - 6\sqrt{e} + \frac{2^e}{\ln 2}\right) - \left(\frac{1}{2} - 6 + \frac{2}{\ln 2}\right) = \frac{e^2}{2} - 6\sqrt{e} + \frac{2^e - 2}{\ln 2} + \frac{11}{2}$. d) Trên $\left[0; \frac{\pi}{4}\right]$ thì $\cos x \ge \sin x$; trên $\left[\frac{\pi}{4}; \frac{\pi}{3}\right]$ thì $\cos x \le \sin x$. Do đó $\int_0^{\frac{\pi}{3}} |\cos x - \sin x|\,dx = \int_0^{\frac{\pi}{4}} (\cos x - \sin x)\,dx + \int_{\frac{\pi}{4}}^{\frac{\pi}{3}} (\sin x - \cos x)\,dx = (\sin x + \cos x)\Big|_0^{\frac{\pi}{4}} + (-\cos x - \sin x)\Big|_{\frac{\pi}{4}}^{\frac{\pi}{3}} = (\sqrt{2} - 1) + \left(-\frac{1}{2} - \frac{\sqrt{3}}{2} + \sqrt{2}\right) = 2\sqrt{2} - \frac{\sqrt{3} + 3}{2}$.
+</Cau>
+
+<Cau so="9">
+
+a) $\int_0^1 x^6\,dx = \frac{x^7}{7}\Big|_0^1 = \frac{1}{7}$. b) $\int_1^4 \frac{x^3}{\sqrt{x}}\,dx = \int_1^4 x^{\frac{5}{2}}\,dx = \frac{2}{7}x^{\frac{7}{2}}\Big|_1^4 = \frac{2}{7}(128 - 1) = \frac{254}{7}$.
+</Cau>
+
+<Cau so="10">
+
+a) $\int_2^4 \frac{2}{x}\,dx = 2\ln|x|\Big|_2^4 = 2(\ln 4 - \ln 2) = 2\ln 2$. b) $\int_{\frac{\pi}{6}}^{\frac{\pi}{3}} (\sin x + \cos x)\,dx = (-\cos x + \sin x)\Big|_{\frac{\pi}{6}}^{\frac{\pi}{3}} = \left(-\frac{1}{2} + \frac{\sqrt{3}}{2}\right) - \left(-\frac{\sqrt{3}}{2} + \frac{1}{2}\right) = \sqrt{3} - 1$. c) $\int_{-\frac{\pi}{4}}^{\frac{\pi}{4}} \frac{-1}{\cos^2 x}\,dx = (-\tan x)\Big|_{-\frac{\pi}{4}}^{\frac{\pi}{4}} = -1 - 1 = -2$.
+</Cau>
+
+<Cau so="11">
+
+a) $\int_0^1 e^{-2x}\,dx = -\frac{1}{2}e^{-2x}\Big|_0^1 = \frac{1 - e^{-2}}{2}$. b) $\int_{-1}^0 \frac{1}{2^{3x}}\,dx = \int_{-1}^0 8^{-x}\,dx = -\frac{8^{-x}}{\ln 8}\Big|_{-1}^0 = \frac{8 - 1}{3\ln 2} = \frac{7}{3\ln 2}$. c) $\int_0^1 (2^{2x} \cdot 3^{x - 1})\,dx = \frac{1}{3}\int_0^1 12^x\,dx = \frac{12^x}{3\ln 12}\Big|_0^1 = \frac{11}{3\ln 12}$. d) $\int_0^1 \frac{2^{x + 1}}{3^x}\,dx = 2\int_0^1 \left(\frac{2}{3}\right)^x\,dx = \frac{2}{\ln\frac{2}{3}}\left(\frac{2}{3} - 1\right) = \frac{2}{3\ln\frac{3}{2}}$.
+</Cau>
+
+<Cau so="12">
+
+Ta có $\int_{-2}^5 f(x)\,dx = \int_{-2}^1 f(x)\,dx + \int_1^5 f(x)\,dx = -4 + 6 = 2$.
+</Cau>
+
+<Cau so="13">
+
+Chọn $[a; b] = [1; 2]$, $f(x) = 1$, $g(x) = x$. Hai hàm số liên tục trên $[1; 2]$ và $g(x) \ne 0$ với mọi $x \in [1; 2]$. Khi đó $\int_1^2 \frac{f(x)}{g(x)}\,dx = \int_1^2 \frac{1}{x}\,dx = \ln 2$, còn $\frac{\int_1^2 f(x)\,dx}{\int_1^2 g(x)\,dx} = \frac{\int_1^2 1\,dx}{\int_1^2 x\,dx} = \frac{1}{\frac{3}{2}} = \frac{2}{3}$. Vì $\ln 2 \ne \frac{2}{3}$ nên $\int_a^b \frac{f(x)}{g(x)}\,dx \ne \frac{\int_a^b f(x)\,dx}{\int_a^b g(x)\,dx}$.
+</Cau>
+
+<Cau so="14">
+
+Ta có $\int_{-1}^2 g(x)\,dx = G(2) - G(-1) \Rightarrow G(2) = G(-1) + \int_{-1}^2 g(x)\,dx = 8 + 6 = 14$.
+</Cau>
+
+<Cau so="15">
+
+a) $\int_1^{-2} f(x)\,dx = -\int_{-2}^1 f(x)\,dx = -5$. b) $\int_{-2}^1 (-4f(x))\,dx = -4\int_{-2}^1 f(x)\,dx = -4 \cdot 5 = -20$. c) $\int_{-2}^1 \frac{-2g(x)}{3}\,dx = -\frac{2}{3}\int_{-2}^1 g(x)\,dx = -\frac{2}{3}(-4) = \frac{8}{3}$. d) $\int_{-2}^1 [f(x) + g(x)]\,dx = 5 + (-4) = 1$. e) $\int_{-2}^1 [f(x) - g(x)]\,dx = 5 - (-4) = 9$. g) $\int_{-2}^1 [3f(x) - 5g(x)]\,dx = 3 \cdot 5 - 5(-4) = 35$.
+</Cau>
+
+<Cau so="16">
+
+Ta có $\int_{-1}^2 f(x)\,dx = \int_{-1}^3 f(x)\,dx - \int_2^3 f(x)\,dx = 2 - (-5) = 7$.
+</Cau>
+
+<Cau so="17">
+
+a) $\int_{-1}^1 (x + 1)(x^2 - x + 1)\,dx = \int_{-1}^1 (x^3 + 1)\,dx = \left(\frac{x^4}{4} + x\right)\Big|_{-1}^1 = \frac{5}{4} - \left(-\frac{3}{4}\right) = 2$. b) $\int_1^2 \frac{(1 + \sqrt{x})^2}{x}\,dx = \int_1^2 \left(\frac{1}{x} + \frac{2}{\sqrt{x}} + 1\right)\,dx = (\ln|x| + 4\sqrt{x} + x)\Big|_1^2 = (\ln 2 + 4\sqrt{2} + 2) - (0 + 4 + 1) = \ln 2 + 4\sqrt{2} - 3$. c) $\int_0^1 \frac{4^x - 1}{2^x - 1}\,dx = \int_0^1 (2^x + 1)\,dx = \left(\frac{2^x}{\ln 2} + x\right)\Big|_0^1 = \left(\frac{2}{\ln 2} + 1\right) - \frac{1}{\ln 2} = \frac{1}{\ln 2} + 1$. d) $\int_0^{\frac{\pi}{4}} \frac{2\cos^3 x - 3}{\cos^2 x}\,dx = \int_0^{\frac{\pi}{4}} \left(2\cos x - \frac{3}{\cos^2 x}\right)\,dx = (2\sin x - 3\tan x)\Big|_0^{\frac{\pi}{4}} = \sqrt{2} - 3$.
+</Cau>
+
+<Cau so="18">
+
+Ta có $F'(x) = \left(\sqrt{1 + x^2}\right)' = \frac{(1 + x^2)'}{2\sqrt{1 + x^2}} = \frac{x}{\sqrt{1 + x^2}}$. Do đó $F(x)$ là một nguyên hàm của $\frac{x}{\sqrt{1 + x^2}}$, suy ra $\int_0^1 \frac{x}{\sqrt{1 + x^2}}\,dx = F(1) - F(0) = \sqrt{2} - 1$.
+</Cau>
+
+<Cau so="19">
+
+a) $\int_0^2 (3x - 2)(3x + 2)\,dx = \int_0^2 (9x^2 - 4)\,dx = (3x^3 - 4x)\Big|_0^2 = 24 - 8 = 16$. b) $\int_1^2 t^2(5t^2 - 2)\,dt = \int_1^2 (5t^4 - 2t^2)\,dt = \left(t^5 - \frac{2}{3}t^3\right)\Big|_1^2 = \left(32 - \frac{16}{3}\right) - \left(1 - \frac{2}{3}\right) = \frac{79}{3}$. c) $\int_{-1}^1 (x - 2)(x^2 + 2x + 4)\,dx = \int_{-1}^1 (x^3 - 8)\,dx = \left(\frac{x^4}{4} - 8x\right)\Big|_{-1}^1 = \left(\frac{1}{4} - 8\right) - \left(\frac{1}{4} + 8\right) = -16$.
+</Cau>
+
+<Cau so="20">
+
+a) $\int_1^2 \frac{1 - 2x}{x^2}\,dx = \int_1^2 \left(x^{-2} - \frac{2}{x}\right)\,dx = \left(-\frac{1}{x} - 2\ln|x|\right)\Big|_1^2 = \left(-\frac{1}{2} - 2\ln 2\right) - (-1) = \frac{1}{2} - 2\ln 2$. b) $\int_1^2 \left(\sqrt{x} + \frac{1}{\sqrt{x}}\right)^2\,dx = \int_1^2 \left(x + 2 + \frac{1}{x}\right)\,dx = \left(\frac{x^2}{2} + 2x + \ln|x|\right)\Big|_1^2 = (2 + 4 + \ln 2) - \left(\frac{1}{2} + 2\right) = \frac{7}{2} + \ln 2$. c) $\int_1^4 \frac{x - 4}{\sqrt{x} + 2}\,dx = \int_1^4 (\sqrt{x} - 2)\,dx = \left(\frac{2}{3}x\sqrt{x} - 2x\right)\Big|_1^4 = \left(\frac{16}{3} - 8\right) - \left(\frac{2}{3} - 2\right) = -\frac{4}{3}$.
+</Cau>
+
+<Cau so="21">
+
+a) $\int_1^3 e^{x - 2}\,dx = e^{x - 2}\Big|_1^3 = e - e^{-1}$. b) $\int_0^1 (2^x - 1)^2\,dx = \int_0^1 (4^x - 2 \cdot 2^x + 1)\,dx = \left(\frac{4^x}{\ln 4} - \frac{2 \cdot 2^x}{\ln 2} + x\right)\Big|_0^1 = \left(\frac{4}{2\ln 2} - \frac{4}{\ln 2} + 1\right) - \left(\frac{1}{2\ln 2} - \frac{2}{\ln 2}\right) = 1 - \frac{1}{2\ln 2}$. c) $\int_0^1 \frac{e^{2x} - 1}{e^x + 1}\,dx = \int_0^1 (e^x - 1)\,dx = (e^x - x)\Big|_0^1 = (e - 1) - 1 = e - 2$.
+</Cau>
+
+<Cau so="22">
+
+a) $\int_0^\pi (2\cos x + 1)\,dx = (2\sin x + x)\Big|_0^\pi = \pi$. b) $\int_0^\pi (1 + \cot x)\sin x\,dx = \int_0^\pi (\sin x + \cos x)\,dx = (-\cos x + \sin x)\Big|_0^\pi = 1 - (-1) = 2$. c) $\int_0^{\frac{\pi}{4}} \tan^2 x\,dx = \int_0^{\frac{\pi}{4}} \left(\frac{1}{\cos^2 x} - 1\right)\,dx = (\tan x - x)\Big|_0^{\frac{\pi}{4}} = 1 - \frac{\pi}{4}$.
+</Cau>
+
+<Cau so="23">
+
+Ta có $f(4) - f(1) = \int_1^4 f'(x)\,dx = \int_1^4 \frac{\sqrt{x} - 1}{x}\,dx = \int_1^4 \left(x^{-\frac{1}{2}} - \frac{1}{x}\right)\,dx = (2\sqrt{x} - \ln|x|)\Big|_1^4 = (4 - \ln 4) - 2 = 2 - 2\ln 2$.
+</Cau>
+
+<Cau so="24">
+
+a) $A = \int_{-1}^2 [(x - 4x^2) + 4(x^2 - 1)]\,dx = \int_{-1}^2 (x - 4)\,dx = \left(\frac{x^2}{2} - 4x\right)\Big|_{-1}^2 = (2 - 8) - \left(\frac{1}{2} + 4\right) = -\frac{21}{2}$. b) Vì tích phân không phụ thuộc biến số nên $B = \int_{-1}^0 (x^3 - 6x)\,dx + \int_0^1 (x^3 - 6x)\,dx = \int_{-1}^1 (x^3 - 6x)\,dx = \left(\frac{x^4}{4} - 3x^2\right)\Big|_{-1}^1 = \left(\frac{1}{4} - 3\right) - \left(\frac{1}{4} - 3\right) = 0$.
+</Cau>
+
+<Cau so="25">
+
+Ta có $\int_4^5 f(x)\,dx = \int_0^5 f(x)\,dx - \int_0^4 f(x)\,dx = \int_0^5 f(t)\,dt - \int_0^4 f(x)\,dx = 4 - (-2) = 6$.
+</Cau>
+
+<Cau so="26">
+
+a) Ta có $x^2 + x - 2 = 0 \Leftrightarrow x = 1$ hoặc $x = -2$. Trên $[-1; 1]$ thì $x^2 + x - 2 \le 0$, trên $[1; 2]$ thì $x^2 + x - 2 \ge 0$. Do đó $\int_{-1}^2 |x^2 + x - 2|\,dx = \int_{-1}^1 (-x^2 - x + 2)\,dx + \int_1^2 (x^2 + x - 2)\,dx = \left(-\frac{x^3}{3} - \frac{x^2}{2} + 2x\right)\Big|_{-1}^1 + \left(\frac{x^3}{3} + \frac{x^2}{2} - 2x\right)\Big|_1^2 = \frac{10}{3} + \frac{11}{6} = \frac{31}{6}$. b) Ta có $e^x - 1 = 0 \Leftrightarrow x = 0$. Trên $[-1; 0]$ thì $e^x - 1 \le 0$, trên $[0; 1]$ thì $e^x - 1 \ge 0$. Do đó $\int_{-1}^1 |e^x - 1|\,dx = \int_{-1}^0 (1 - e^x)\,dx + \int_0^1 (e^x - 1)\,dx = (x - e^x)\Big|_{-1}^0 + (e^x - x)\Big|_0^1 = (-1 - (-1 - e^{-1})) + (e - 1 - 1) = e + e^{-1} - 2$.
+</Cau>
+
+<Cau so="27">
+
+Ta có $F'(x) = \left(\sqrt{4x + 1}\right)' = \frac{4}{2\sqrt{4x + 1}} = \frac{2}{\sqrt{4x + 1}}$. Do đó $\frac{1}{2}F(x)$ là một nguyên hàm của $\frac{1}{\sqrt{4x + 1}}$, suy ra $\int_0^1 \frac{1}{\sqrt{4x + 1}}\,dx = \frac{1}{2}[F(1) - F(0)] = \frac{\sqrt{5} - 1}{2}$.
+</Cau>
+
+<Cau so="28">
+
+a) Trên khoảng $(-\infty; 1)$, $f(x) = x^2$ là hàm đa thức nên liên tục; trên khoảng $(1; +\infty)$, $f(x) = \frac{1}{x}$ là hàm phân thức hữu tỉ xác định nên liên tục. Tại $x = 1$, ta có $\lim_{x \to 1^-} f(x) = \lim_{x \to 1^-} x^2 = 1$, $\lim_{x \to 1^+} f(x) = \lim_{x \to 1^+} \frac{1}{x} = 1$, và $f(1) = 1^2 = 1$. Vì $\lim_{x \to 1^-} f(x) = \lim_{x \to 1^+} f(x) = f(1)$ nên hàm số liên tục tại $x = 1$. Vậy $f(x)$ liên tục trên $\mathbb{R}$. b) $\int_{-1}^2 f(x)\,dx = \int_{-1}^1 x^2\,dx + \int_1^2 \frac{1}{x}\,dx = \frac{x^3}{3}\Big|_{-1}^1 + \ln|x|\Big|_1^2 = \frac{2}{3} + \ln 2$.
+</Cau>
+
+<Cau so="29">
+
+Quãng đường vật chuyển động trong khoảng thời gian từ $t = 0$ đến $t = \frac{\pi}{2}$ là $S = \int_0^{\frac{\pi}{2}} (5 - 2\cos t)\,dt = (5t - 2\sin t)\Big|_0^{\frac{\pi}{2}} = \frac{5\pi}{2} - 2$ (m).
+</Cau>
+
+<Cau so="30">
+
+a) Từ $t = 1$ (s) đến $t = 3$ (s), đồ thị $v(t)$ là đoạn thẳng nằm ngang $v(t) = 1$. Quãng đường vật đi được là diện tích hình chữ nhật kích thước $2 \times 1$: $S = \int_1^3 1\,dt = 2$ (m). b) Trong $4$ giây đầu tiên, hình phẳng giới hạn bởi đồ thị $v(t)$ và trục $Ot$ trên $[0; 4]$ là hình thang có đáy lớn bằng $4$, đáy nhỏ bằng $2$ và chiều cao bằng $1$. Quãng đường vật đi được là $S = \frac{(4 + 2) \cdot 1}{2} = 3$ (m).
+</Cau>
+
+<Cau so="31">
+
+Ô tô dừng hẳn khi $v(t) = 0 \Leftrightarrow -6t + 18 = 0 \Leftrightarrow t = 3$ (giây). Quãng đường ô tô di chuyển được từ lúc đạp phanh đến khi dừng hẳn là $S = \int_0^3 (-6t + 18)\,dt = (-3t^2 + 18t)\Big|_0^3 = -27 + 54 = 27$ (m).
+</Cau>
+
+<Cau so="32">
+
+a) Trong $5$ giây đầu tiên, hình phẳng giới hạn bởi đồ thị $v(t)$ và trục $Ot$ trên $[0; 5]$ là tam giác vuông có hai cạnh góc vuông bằng $5$ và $10$. Quãng đường vật di chuyển được là $S = \frac{1}{2} \cdot 5 \cdot 10 = 25$ (m). b) Đồ thị là đoạn thẳng đi qua $(0; 0)$ và $(5; 10)$ nên $v(t) = 2t$. Tại $t = 1$ thì $v(1) = 2$. Quãng đường vật di chuyển được từ $t = 1$ đến $t = 5$ là diện tích hình thang vuông có hai đáy $2$ và $10$, chiều cao $4$: $S = \frac{(2 + 10) \cdot 4}{2} = 24$ (m).
+</Cau>
+
+<Cau so="33">
+
+Với $t \in [0; 1]$ thì $0 \le t \le 1 < \frac{\pi}{2}$ nên $\cos t > 0$, suy ra $|v(t)| = 2\cos t$. Quãng đường con lắc lò xo di chuyển được sau $1$ giây là $S = \int_0^1 |2\cos t|\,dt = \int_0^1 2\cos t\,dt = 2\sin t\Big|_0^1 = 2\sin 1 \approx 1{,}68$ (cm).
+</Cau>
+
+<Cau so="34">
+
+Hệ số góc tiếp tuyến tại điểm có hoành độ $x$ là $f'(x) = 2x - 3$. Vì đồ thị đi qua $(0; 2)$ nên $f(0) = 2$. Ta có $f(4) = f(0) + \int_0^4 f'(x)\,dx = 2 + \int_0^4 (2x - 3)\,dx = 2 + (x^2 - 3x)\Big|_0^4 = 2 + (16 - 12) = 6$.
+</Cau>
+
+<Cau so="35">
+
+a) Hiệu số tọa độ (độ dịch chuyển) của vật giữa hai thời điểm $t = 2$ và $t = 5$ là $\Delta x = \int_2^5 v(t)\,dt = \int_2^5 (12 - 4t)\,dt = (12t - 2t^2)\Big|_2^5 = (60 - 50) - (24 - 8) = 10 - 16 = -6$ (m). b) Ta có $v(t) = 0 \Leftrightarrow 12 - 4t = 0 \Leftrightarrow t = 3$. Trên $[2; 3]$ thì $v(t) \ge 0$, trên $[3; 5]$ thì $v(t) \le 0$. Quãng đường vật di chuyển được là $S = \int_2^5 |12 - 4t|\,dt = \int_2^3 (12 - 4t)\,dt + \int_3^5 (4t - 12)\,dt = (12t - 2t^2)\Big|_2^3 + (2t^2 - 12t)\Big|_3^5 = (18 - 16) + (-10 - (-18)) = 2 + 8 = 10$ (m).
+</Cau>
+
+<Cau so="36">
+
+a) Ta có $h(t) = \int h'(t)\,dt = \int \left(\frac{t}{50} - \frac{2}{5}\right)\,dt = \frac{t^2}{100} - \frac{2}{5}t + C$. Vì lúc đầu bình chứa đầy nước nên $h(0) = 4 \Rightarrow C = 4$. Vậy $h(t) = \frac{t^2}{100} - \frac{2}{5}t + 4$ (m). b) Bồn xả hết nước khi $h(t) = 0 \Leftrightarrow \frac{t^2}{100} - \frac{2}{5}t + 4 = 0 \Leftrightarrow (t - 20)^2 = 0 \Leftrightarrow t = 20$ (phút). c) Sau $5$ phút, chiều cao mực nước là $h(5) = \frac{25}{100} - \frac{2}{5} \cdot 5 + 4 = 2{,}25$ (m). Thể tích nước còn lại trong bồn là $V = \pi R^2 h(5) = \pi \cdot (0{,}5)^2 \cdot 2{,}25 = \frac{9\pi}{16}\,\mathrm{m}^3 = 562{,}5\pi$ lít $\approx 1767{,}15$ lít.
+</Cau>
+
+<Cau so="37">
+
+Hệ số góc tiếp tuyến tại điểm có hoành độ $x$ là $f'(x) = 3x^2 - 4x + 1$. Vì đồ thị đi qua $(-1; 3)$ nên $f(-1) = 3$. Ta có $f(2) = f(-1) + \int_{-1}^2 (3x^2 - 4x + 1)\,dx = 3 + (x^3 - 2x^2 + x)\Big|_{-1}^2 = 3 + [2 - (-4)] = 9$.
+</Cau>
+
+<Cau so="38">
+
+Tại thời điểm $t = 3$ phút, nhiệt độ của vật là $T(3) = T(0) + \int_0^3 T'(t)\,dt = 100 + \int_0^3 (-140e^{-2t})\,dt = 100 + 70e^{-2t}\Big|_0^3 = 100 + 70(e^{-6} - 1) = 30 + 70e^{-6} \approx 30{,}2^\circ\mathrm{C}$.
+</Cau>
+
+<Cau so="39">
+
+a) Tại thời điểm $t = 3$, độ cao của vật so với mặt đất là $h(3) = \int_0^3 (20 - 10t)\,dt = (20t - 5t^2)\Big|_0^3 = 60 - 45 = 15$ (m). b) Ta có $v(t) = 0 \Leftrightarrow 20 - 10t = 0 \Leftrightarrow t = 2$. Trong $3$ giây đầu, quãng đường vật đi được là $S = \int_0^3 |20 - 10t|\,dt = \int_0^2 (20 - 10t)\,dt + \int_2^3 (10t - 20)\,dt = (20t - 5t^2)\Big|_0^2 + (5t^2 - 20t)\Big|_2^3 = 20 + (-15 - (-20)) = 25$ (m).
+</Cau>
+
+<Cau so="40">
+
+Lượng nước chảy ra khỏi bể trong $10$ phút đầu tiên là $V = \int_0^{10} (200 - 4t)\,dt = (200t - 2t^2)\Big|_0^{10} = 2000 - 200 = 1800$ (lít).
+</Cau>
+
+<Cau so="41">
+
+Mật độ khối lượng trung bình trên toàn bộ chiều dài $4$ mét của thanh kim loại là $\overline{\rho} = \frac{1}{4}\int_0^4 (1000 + x - \sqrt{x})\,dx = \frac{1}{4}\left(1000x + \frac{x^2}{2} - \frac{2}{3}x^{\frac{3}{2}}\right)\Big|_0^4 = \frac{1}{4}\left(4000 + 8 - \frac{16}{3}\right) = \frac{3002}{3} \approx 1000{,}67\text{ (kg/m}^3)$.
+</Cau>
+
+<Cau so="42">
+
+a) Sự thay đổi lợi nhuận khi doanh số bán hàng tăng từ $100$ lên $101$ đơn vị là $\Delta P = \int_{100}^{101} (-0{,}0005x + 12{,}2)\,dx = (-0{,}00025x^2 + 12{,}2x)\Big|_{100}^{101} = 12{,}14975$. b) Sự thay đổi lợi nhuận khi doanh số bán hàng tăng từ $100$ lên $110$ đơn vị là $\Delta P = \int_{100}^{110} (-0{,}0005x + 12{,}2)\,dx = (-0{,}00025x^2 + 12{,}2x)\Big|_{100}^{110} = 121{,}475$.
+</Cau>
+
+<Cau so="43">
+
+Hai năm ứng với $24$ tháng. Chi phí trung bình trên mỗi đơn vị sản phẩm trong khoảng thời gian hai năm là $\overline{c} = \frac{1}{24}\int_0^{24} (0{,}005t^2 + 0{,}02t + 12{,}5)\,dt = \frac{1}{24}\left(\frac{0{,}005}{3}t^3 + 0{,}01t^2 + 12{,}5t\right)\Big|_0^{24} = \frac{1}{24}(23{,}04 + 5{,}76 + 300) = \frac{328{,}8}{24} = 13{,}7$.
+</Cau>
+
+<Cau so="44">
+
+Ta có $\int_0^x t^{\frac{1}{4}}\,dt = \frac{4}{5}x^{\frac{5}{4}}$, nên $C(x) = 5000\left(25 + \frac{12}{5}x^{\frac{5}{4}}\right) = 125000 + 12000x^{\frac{5}{4}}$. a) Sau $1$ năm ($x = 1$): $C(1) = 125000 + 12000 = 137000$. b) Sau $5$ năm ($x = 5$): $C(5) = 125000 + 12000 \cdot 5\sqrt[4]{5} \approx 214720{,}93$. c) Sau $10$ năm ($x = 10$): $C(10) = 125000 + 12000 \cdot 10\sqrt[4]{10} \approx 338393{,}53$.
+</Cau>
+
+<Cau so="45">
+
+a) Vì $v(t) = 9{,}8t \ge 0$ với mọi $t \ge 0$ nên quãng đường vật đi được trong $T$ giây đầu tiên là $S(T) = \int_0^T 9{,}8t\,dt$. b) Quãng đường vật đi được trong $5$ giây đầu tiên là $S(5) = \int_0^5 9{,}8t\,dt = 4{,}9t^2\Big|_0^5 = 4{,}9 \cdot 25 = 122{,}5$ (m).
+</Cau>
+
+## C. Trắc nghiệm khách quan
+
+<DeBai trang="8" />
+
+<Cau so="1">
+
+**Chọn B.** Ta có $\int_0^\pi f(x)\,dx = \int_0^a f(x)\,dx + \int_a^\pi f(x)\,dx = 1 + 1 = 2$.
+</Cau>
+
+<Cau so="2">
+
+**Chọn C.** Ta có $\int_1^2 f(x)\,dx = \int_0^2 f(x)\,dx - \int_0^1 f(x)\,dx = -4 - 1 = -5$.
+</Cau>
+
+<Cau so="3">
+
+**Chọn D.** Dựa vào đồ thị hàm số $y = f'(x)$ trên $[0; 5]$: trên $[0; 3]$ thì $f'(x) \le 0$ nên $f(3) < f(0)$; trên $[3; 5]$ thì $f'(x) \ge 0$ nên $f(3) < f(5)$. Ngoài ra phần diện tích hình phẳng dưới $Ox$ trên $[0; 3]$ lớn hơn phần trên $Ox$ trên $[3; 5]$ nên $\int_0^5 f'(x)\,dx < 0 \Rightarrow f(5) < f(0)$. Vậy $f(3) < f(5) < f(0)$.
+</Cau>
+
+<Cau so="4">
+
+**Chọn B.** Ta có $J = 4\int_0^2 f(x)\,dx - \int_0^2 3\,dx = 4 \cdot 3 - 3 \cdot 2 = 6$.
+</Cau>
+
+<Cau so="5">
+
+**Chọn A.** Ta có $\int_a^c f(x)\,dx = \int_a^b f(x)\,dx + \int_b^c f(x)\,dx = -5 + 10 = 5$.
+</Cau>
+
+<Cau so="6">
+
+**Chọn D.** Quãng đường vật đi được là $S = \int_8^{10} (4t + 8)\,dt = (2t^2 + 8t)\Big|_8^{10} = 280 - 192 = 88$ (m).
+</Cau>
+
+<Cau so="7">
+
+**Chọn B.** Ta có $\int_a^b f'(x)\,dx = f(b) - f(a)$. Theo giả thiết $f(b) = 3$ và $f(a) = -1$ (đề in nhầm $f(3) = -1$) nên $\int_a^b f'(x)\,dx = 3 - (-1) = 4$.
+
+<CanKiemTra>Đề gốc có chỗ in nhầm hoặc thiếu dữ kiện (xem ghi chú trong lời giải); cần đối chiếu lại với tài liệu gốc.</CanKiemTra>
+</Cau>
+
+<Cau so="8">
+
+**Chọn B.** Ta có $3\int_0^9 f(x)\,dx - 2\int_0^9 g(x)\,dx = 61 \Rightarrow 3 \cdot 37 - 2\int_0^9 g(x)\,dx = 61 \Rightarrow \int_0^9 g(x)\,dx = \frac{111 - 61}{2} = 25$.
+</Cau>
+
+<Cau so="9">
+
+**Chọn B.** Ta có $\int_c^b f(x)\,dx = \int_a^b f(x)\,dx - \int_a^c f(x)\,dx = 3 - 8 = -5$.
+</Cau>
+
+<Cau so="10">
+
+**Chọn D.** Ta có $\int_1^4 [f(x) + 2]\,dx = [F(4) - F(1)] + 2(4 - 1) = (9 - 3) + 6 = 12$.
+</Cau>
+
+<Cau so="11">
+
+**Chọn A.** Ta có $\int_{-3}^1 [2 - 5f(x)]\,dx = 2(1 - (-3)) - 5\int_{-3}^1 f(x)\,dx = 8 - 5(-2) = 18$.
+</Cau>
+
+<Cau so="12">
+
+**Chọn C.** Ta có $\int_0^2 f(x)\,dx - \int_0^2 3x^2\,dx = 4 \Rightarrow \int_0^2 f(x)\,dx = 4 + x^3\Big|_0^2 = 4 + 8 = 12$.
+</Cau>
+
+<Cau so="13">
+
+**Chọn C.** Ta có $\int_9^5 f(x)\,dx = -\int_5^9 f(x)\,dx = -25$.
+</Cau>
+
+<Cau so="14">
+
+**Chọn B.** Ta có $\int_1^0 f(x)\,dx = \int_1^4 f(x)\,dx + \int_4^0 f(x)\,dx = -5 - 6 = -11$.
+</Cau>
+
+<Cau so="15">
+
+**Chọn C.** Ta có $\int_0^2 [f(x) + 2]\,dx = \int_0^2 f(x)\,dx + \int_0^2 2\,dx = 3 + 4 = 7$.
+</Cau>
+
+<Cau so="16">
+
+**Chọn B.** Ta có $\int_1^5 f(x)\,dx = F(5) - F(1) = 2$.
+</Cau>
+
+<Cau so="17">
+
+**Chọn A.** Ta có $\int_1^2 (g(x) + 2f(x))\,dx = \int_1^2 g(x)\,dx + 2\int_1^2 f(x)\,dx = 4 + 2(-3) = -2$.
+</Cau>
+
+<Cau so="18">
+
+**Chọn A.** Ta có $\int_0^3 \left[f(x) + \frac{2}{3}\right]\,dx = \int_0^3 f(x)\,dx + \int_0^3 \frac{2}{3}\,dx = 6 + 2 = 8$.
+</Cau>
+
+<Cau so="19">
+
+**Chọn D.** Ta có $\int_1^3 f(x)\,dx = \int_0^3 f(x)\,dx - \int_0^1 f(x)\,dx = 7 - 2 = 5$.
+</Cau>
+
+<Cau so="20">
+
+**Chọn A.** Ta có $\int_0^{\frac{\pi}{2}} [f(x) + \sin x]\,dx = -5 + (-\cos x)\Big|_0^{\frac{\pi}{2}} = -5 + 1 = -4$.
+</Cau>
+
+<Cau so="21">
+
+**Chọn B.** Ta có $\int_0^2 f(x)\,dx = \int_0^4 f(x)\,dx - \int_2^4 f(x)\,dx = 9 - 4 = 5$.
+</Cau>
+
+<Cau so="22">
+
+**Chọn D.** Ta có $\int_0^2 \left[\frac{1}{2}f(x) - 2\right]\,dx = \frac{1}{2}\int_0^2 f(x)\,dx - \int_0^2 2\,dx = \frac{1}{2} \cdot 4 - 4 = -2$.
+</Cau>
+
+<Cau so="23">
+
+**Chọn A.** Ta có $\int_1^2 [2 + f(x)]\,dx = 2(2 - 1) + [F(2) - F(1)] = 2 + (8 - 1) = 9$.
+</Cau>
+
+<Cau so="24">
+
+**Chọn D.** Ta có $\int_a^b 2f(x)\,dx = 2\int_a^b f(x)\,dx = 2 \cdot 2025 = 4050$.
+</Cau>
+
+<Cau so="25">
+
+**Chọn A.** Ta có $\int_0^1 3f(x)\,dx = 3\int_0^1 f(x)\,dx = 3 \cdot 7 = 21$.
+</Cau>
+
+<Cau so="26">
+
+**Chọn D.** Ta có $I = \int_{-2}^1 f(x)\,dx = F(1) - F(-2) = -3 - 12 = -15$.
+</Cau>
+
+<Cau so="27">
+
+**Chọn C.** Theo định nghĩa tích phân, $\int_a^b f(x)\,dx = F(b) - F(a)$.
+</Cau>
+
+<Cau so="28">
+
+**Chọn A.** Ta có $\int_1^4 f'(x)\,dx = f(4) - f(1) \Rightarrow f(4) = f(1) + 15 = 1 + 15 = 16$.
+</Cau>
+
+<Cau so="29">
+
+**Chọn B.** Ta có $\int_0^3 (4x^3 - 5x - 2)\,dx = \left(x^4 - \frac{5}{2}x^2 - 2x\right)\Big|_0^3 = 81 - \frac{45}{2} - 6 = \frac{105}{2}$.
+</Cau>
+
+<Cau so="30">
+
+**Chọn C.** Ta có $\int_2^5 f(x)\,dx = \int_1^5 f(x)\,dx - \int_1^2 f(x)\,dx = 3 - (-2) = 5$. Do đó $I = 3 \cdot 5 = 15$.
+</Cau>
+
+<Cau so="31">
+
+**Chọn C.** Ta có $\int_0^9 f(x)\,dx = F(9) - F(0) \Rightarrow F(9) = F(0) + 9 = 3 + 9 = 12$.
+</Cau>
+
+<Cau so="32">
+
+**Chọn B.** Ta có $\int_a^b f'(x)\,dx = f(b) - f(a) = -4 - (-2) = -2$.
+</Cau>
+
+<Cau so="33">
+
+**Chọn B.** Ta có $\int_2^4 f(x)\,dx = \frac{3}{8}$ và $\int_2^3 f(y)\,dy = \frac{7}{4}$. Do đó $\int_3^4 f(z)\,dz = \int_2^4 f(x)\,dx - \int_2^3 f(x)\,dx = \frac{3}{8} - \frac{7}{4} = -\frac{11}{8}$.
+</Cau>
+
+<Cau so="34">
+
+**Chọn B.** Vì $|x^2 - 1|$ là hàm chẵn nên $\int_{-2}^2 |x^2 - 1|\,dx = 2\int_0^2 |x^2 - 1|\,dx = 2\left[\int_0^1 (1 - x^2)\,dx + \int_1^2 (x^2 - 1)\,dx\right] = 2\left(\frac{2}{3} + \frac{4}{3}\right) = 4$.
+</Cau>
+
+<Cau so="35">
+
+**Chọn D.** Ta có $\int_1^3 f(x)\,dx = F(3) - F(1) = 5 - 1 = 4$.
+</Cau>
+
+<Cau so="36">
+
+**Chọn B.** Ta có $\int_0^1 [f(x) - 2g(x)]\,dx = \int_0^1 f(x)\,dx - 2\int_0^1 g(x)\,dx = 2 - 2 \cdot 5 = -8$.
+</Cau>
+
+<Cau so="37">
+
+**Chọn A.** Ta có $\int_0^1 [f(x) + g(x)]\,dx = \int_0^1 f(x)\,dx + \int_0^1 g(x)\,dx = 3 + (-2) = 1$.
+</Cau>
+
+<Cau so="38">
+
+**Chọn B.** Ta có $\int_0^2 f'(x)\,dx = f(2) - f(0) \Rightarrow f(2) = f(0) - 3 = 1 - 3 = -2$.
+</Cau>
+
+<Cau so="39">
+
+**Chọn D.** Ta có $\int_1^2 [f(x) + g(x)]\,dx = \int_1^2 f(x)\,dx + \int_1^2 g(x)\,dx = 3 + 2 = 5$.
+</Cau>
+
+<Cau so="40">
+
+**Chọn D.** Ta có $\int_{-1}^1 f(x)\,dx - \int_{-1}^1 x\,dx = 3 \Rightarrow \int_{-1}^1 f(x)\,dx = 3 + \frac{x^2}{2}\Big|_{-1}^1 = 3$.
+</Cau>
+
+<Cau so="41">
+
+**Chọn C.** Với $\alpha \ne -1$, ta có $\int_a^b x^\alpha\,dx = \frac{x^{\alpha + 1}}{\alpha + 1}\Big|_a^b = \frac{b^{\alpha + 1} - a^{\alpha + 1}}{\alpha + 1}$.
+</Cau>
+
+<Cau so="42">
+
+**Chọn C.** Ta có $\int_a^b \sin x\,dx = (-\cos x)\Big|_a^b = \cos a - \cos b$.
+</Cau>
+
+<Cau so="43">
+
+**Chọn A.** Ta có $\int_a^b \frac{1}{\sin^2 x}\,dx = (-\cot x)\Big|_a^b = \cot a - \cot b$.
+</Cau>
+
+<Cau so="44">
+
+**Chọn C.** Ta có $\int_a^b e^x\,dx = e^x\Big|_a^b = e^b - e^a$.
+</Cau>
+
+<Cau so="45">
+
+**Chọn C.** Ta có $\int_a^b \frac{1}{x}\,dx = \ln|x|\Big|_a^b = \ln|b| - \ln|a|$.
+</Cau>
+
+<Cau so="46">
+
+**Chọn A.** Ta có $\int_0^1 [3 + f(x)]\,dx = 3(1 - 0) + [F(1) - F(0)] = 3 + (e - 1) = 2 + e$.
+</Cau>
+
+<Cau so="47">
+
+**Chọn B.** Ta có $\int_a^b \cos x\,dx = \sin x\Big|_a^b = \sin b - \sin a$.
+</Cau>
+
+<Cau so="48">
+
+**Chọn D.** Ta có $\int_a^b \frac{1}{\cos^2 x}\,dx = \tan x\Big|_a^b = \tan b - \tan a$.
+</Cau>
+
+<Cau so="49">
+
+**Chọn C.** Với $m > 0$, $m \ne 1$, ta có $\int_a^b m^x\,dx = \frac{m^x}{\ln m}\Big|_a^b = \frac{m^b}{\ln m} - \frac{m^a}{\ln m}$.
+</Cau>
+
+<Cau so="50">
+
+**Chọn D.** Ta có $\int_1^2 \frac{-3}{x^3}\,dx = \frac{3}{2x^2}\Big|_1^2 = \frac{3}{8} - \frac{3}{2} = -\frac{9}{8}$.
+</Cau>
+
+<Cau so="51">
+
+**Chọn A.** Ta có $\int_1^2 \frac{1}{x\sqrt{x}}\,dx = \int_1^2 x^{-\frac{3}{2}}\,dx = \left(-\frac{2}{\sqrt{x}}\right)\Big|_1^2 = -\sqrt{2} + 2 = 2 - \sqrt{2}$.
+</Cau>
+
+<Cau so="52">
+
+**Chọn A.** Ta có $\int_1^3 f(x)\,dx - \int_8^3 f(x)\,dx = \int_1^3 f(x)\,dx + \int_3^8 f(x)\,dx = \int_1^8 4x^{\frac{1}{3}}\,dx = 3x^{\frac{4}{3}}\Big|_1^8 = 3(16 - 1) = 45$.
+</Cau>
+
+<Cau so="53">
+
+**Chọn C.** Ta có $\int_0^1 f^2(x)\,dx = \int_0^1 (9x^2 - 6x + 1)\,dx = (3x^3 - 3x^2 + x)\Big|_0^1 = 1$, và $\int_0^1 f(x)\,dx = \left(\frac{3}{2}x^2 - x\right)\Big|_0^1 = \frac{1}{2}$. Do đó $1 = a\left(\frac{1}{2}\right)^2 \Rightarrow a = 4$.
+</Cau>
+
+<Cau so="54">
+
+**Chọn A.** Ta có $\int_1^3 [3x^2 - 2f'(x)]\,dx = (x^3 - 2f(x))\Big|_1^3 = (27 - 2f(3)) - (1 - 2f(1)) = 26 - 2f(3) - 4 = 4 \Rightarrow 2f(3) = 18 \Rightarrow f(3) = 9$.
+</Cau>
+
+<Cau so="55">
+
+**Chọn A.** Ta có $\int_1^2 f(x)\,dx = F(2) - F(1) = 4 - (-2) = 6$.
+</Cau>
+
+<Cau so="56">
+
+**Chọn D.** Ta có $\int_1^2 f(x)\,dx = F(2) - F(1) = 3 - (-2) = 5$.
+</Cau>
+
+<Cau so="57">
+
+**Chọn D.** Ta có $\int_1^2 x^3\,dx = \frac{x^4}{4}\Big|_1^2 = 4 - \frac{1}{4} = \frac{15}{4}$.
+</Cau>
+
+<Cau so="58">
+
+**Chọn A.** Ta có $I = \int_{-1}^0 (2x + 1)\,dx = (x^2 + x)\Big|_{-1}^0 = 0 - (1 - 1) = 0$.
+</Cau>
+
+<Cau so="59">
+
+**Chọn D.** Ta có $\int_1^4 \frac{1}{2\sqrt{x}}\,dx = \sqrt{x}\Big|_1^4 = 2 - 1 = 1$.
+</Cau>
+
+<Cau so="60">
+
+**Chọn B.** Ta có $\int_0^1 (3x + 1)(x + 3)\,dx = \int_0^1 (3x^2 + 10x + 3)\,dx = (x^3 + 5x^2 + 3x)\Big|_0^1 = 1 + 5 + 3 = 9$.
+</Cau>
+
+<Cau so="61">
+
+**Chọn A.** Ta có $\int_0^1 x(1 + x)\,dx = \int_0^1 (x + x^2)\,dx = \left(\frac{x^2}{2} + \frac{x^3}{3}\right)\Big|_0^1$.
+</Cau>
+
+<Cau so="62">
+
+**Chọn A.** Ta có $\int_1^2 3\sqrt{x}\,dx = 2x\sqrt{x}\Big|_1^2 = 4\sqrt{2} - 2$.
+</Cau>
+
+<Cau so="63">
+
+**Chọn B.** Ta có $\int_0^{\frac{\pi}{2}} \sin x\,dx = (-\cos x)\Big|_0^{\frac{\pi}{2}} = 0 - (-1) = 1$.
+</Cau>
+
+<Cau so="64">
+
+**Chọn B.** Ta có $I = \int_0^2 (2x + 1)\,dx = (x^2 + x)\Big|_0^2 = 4 + 2 = 6$.
+</Cau>
+
+<Cau so="65">
+
+**Chọn A.** Ta có $\int_0^b (3x^2 - 2ax - 1)\,dx = (x^3 - ax^2 - x)\Big|_0^b = b^3 - b^2 a - b$.
+</Cau>
+
+<Cau so="66">
+
+**Chọn A.** Ta có $I = \int_1^2 \left(1 - \frac{1}{x}\right)\,dx = (x - \ln|x|)\Big|_1^2 = (2 - \ln 2) - 1 = 1 - \ln 2$.
+</Cau>
+
+<Cau so="67">
+
+**Chọn B.** Ta có $\int_2^4 f(x)\,dx = F(4) - F(2) = 12 - 6 = 6$.
+</Cau>
+
+<Cau so="68">
+
+**Chọn A.** Ta có $\int_0^{\frac{\pi}{2}} \cos x\,dx = \sin x\Big|_0^{\frac{\pi}{2}} = 1$.
+</Cau>
+
+<Cau so="69">
+
+**Chọn D.** Ta có $\int_1^2 \left(\frac{1}{x} + 2\right)\,dx = (\ln|x| + 2x)\Big|_1^2 = (\ln 2 + 4) - 2 = \ln 2 + 2$.
+</Cau>
+
+<Cau so="70">
+
+**Chọn A.** Ta có $I = 4[f(5) - f(-3)] = 4(9 - 1) = 32$.
+</Cau>
+
+<Cau so="71">
+
+**Chọn B.** Ta có $\int_a^b 3^x\,dx = \frac{3^x}{\ln 3}\Big|_a^b = \frac{3^b - 3^a}{\ln 3}$.
+</Cau>
+
+<Cau so="72">
+
+**Chọn D.** Ta có $\int_{\frac{\pi}{7}}^{\frac{\pi}{5}} \sin x\,dx = (-\cos x)\Big|_{\frac{\pi}{7}}^{\frac{\pi}{5}} = \cos\frac{\pi}{7} - \cos\frac{\pi}{5}$.
+</Cau>
+
+<Cau so="73">
+
+**Chọn B.** Ta có $\int_0^1 e^x\,dx = e^x\Big|_0^1 = e - 1$.
+</Cau>
+
+<Cau so="74">
+
+**Chọn D.** Ta có $\int_0^3 x^{2027}\,dx = \frac{x^{2028}}{2028}\Big|_0^3 = \frac{3^{2028}}{2028}$.
+</Cau>
+
+<Cau so="75">
+
+**Chọn B.** Ta có $\int_0^1 \frac{3^x}{2}\,dx = \frac{3^x}{2\ln 3}\Big|_0^1 = \frac{3 - 1}{2\ln 3} = \frac{1}{\ln 3}$.
+</Cau>
+
+<Cau so="76">
+
+**Chọn C.** Ta có $I = \int_0^{2016} 7^x\,dx = \frac{7^x}{\ln 7}\Big|_0^{2016} = \frac{7^{2016} - 1}{\ln 7}$.
+</Cau>
+
+<Cau so="77">
+
+**Chọn B.** Hình phẳng giới hạn bởi đồ thị $v(t)$ và trục $Ot$ trên $[0; 2]$ là hình thang vuông có đáy lớn bằng $2$, đáy nhỏ bằng $1$ và chiều cao bằng $2$. Quãng đường vật đi được là $S = \frac{(2 + 1) \cdot 2}{2} = 3$ (m).
+</Cau>
+
+<Cau so="78">
+
+**Chọn B.** Ta có $\int_1^2 (x + 3)^2\,dx = \frac{(x + 3)^3}{3}\Big|_1^2 = \frac{125 - 64}{3} = \frac{61}{3}$.
+</Cau>
+
+<Cau so="79">
+
+**Chọn A.** Ta có $\int_0^1 (2019x^{2018} - 1)\,dx = (x^{2019} - x)\Big|_0^1 = (1 - 1) - 0 = 0$.
+</Cau>
+
+<Cau so="80">
+
+**Chọn B.** Ta có $\int_1^3 \frac{x + 2}{x}\,dx = \int_1^3 \left(1 + \frac{2}{x}\right)\,dx = (x + 2\ln|x|)\Big|_1^3 = 2 + 2\ln 3$. Suy ra $a = 2$, $b = 2$, $c = 3$, nên $S = 2 + 2 + 3 = 7$.
+</Cau>
+
+<Cau so="81">
+
+**Chọn C.** Ta có $\int_1^4 \frac{x + 1}{\sqrt{x}}\,dx = \int_1^4 \left(x^{\frac{1}{2}} + x^{-\frac{1}{2}}\right)\,dx = \left(\frac{2}{3}x\sqrt{x} + 2\sqrt{x}\right)\Big|_1^4 = \left(\frac{16}{3} + 4\right) - \left(\frac{2}{3} + 2\right) = \frac{20}{3}$.
+</Cau>
+
+<Cau so="82">
+
+**Chọn D.** Ta có $\int_0^{\frac{\pi}{3}} \left(2\sin x + \frac{1}{\cos^2 x}\right)\,dx = (-2\cos x + \tan x)\Big|_0^{\frac{\pi}{3}} = (-1 + \sqrt{3}) - (-2 + 0) = 1 + \sqrt{3}$.
+</Cau>
+
+<Cau so="83">
+
+**Chọn C.** Ta có $\int_{\frac{\pi}{6}}^{\frac{\pi}{3}} \cot^2 x\,dx = \int_{\frac{\pi}{6}}^{\frac{\pi}{3}} \left(\frac{1}{\sin^2 x} - 1\right)\,dx = (-\cot x - x)\Big|_{\frac{\pi}{6}}^{\frac{\pi}{3}} = \left(-\frac{\sqrt{3}}{3} - \frac{\pi}{3}\right) - \left(-\sqrt{3} - \frac{\pi}{6}\right) = \frac{2\sqrt{3}}{3} - \frac{\pi}{6}$.
+</Cau>
+
+<Cau so="84">
+
+**Chọn D.** Ta có $\int_0^1 \frac{2e^{2x} + 3}{e^x}\,dx = \int_0^1 (2e^x + 3e^{-x})\,dx = (2e^x - 3e^{-x})\Big|_0^1 = 2e - \frac{3}{e} + 1 = \frac{2e^2 + e - 3}{e}$. Suy ra $m = 2$, $n = 1$, $p = -3$, nên $m + 2n - p = 2 + 2 \cdot 1 - (-3) = 7$.
+</Cau>
+
+<Cau so="85">
+
+**Chọn B.** Ta có $\int_{-2}^2 f(x)\,dx = \int_{-2}^1 (3x^2 + 2)\,dx + \int_1^2 (8x - 3)\,dx = (x^3 + 2x)\Big|_{-2}^1 + (4x^2 - 3x)\Big|_1^2 = (3 - (-12)) + (10 - 1) = 15 + 9 = 24$.
+</Cau>
+
+<Cau so="86">
+
+**Chọn B.** Dựa vào đồ thị, $f(0) = 4$ và $f(3) = 2$. Vậy $I = \int_0^3 f'(x)\,dx = f(3) - f(0) = 2 - 4 = -2$.
+</Cau>
+
+<Cau so="87">
+
+**Chọn D.** Vì đồ thị $y = f(x)$ nằm phía dưới trục $Ox$ trên $[-2; 3]$ và diện tích phần tô đậm là $S = 11$ nên $\int_{-2}^3 f(x)\,dx = -11$. Do đó $F(3) - F(-2) = -11 \Rightarrow F(3) = 2 - 11 = -9$.
+</Cau>
+
+<Cau so="88">
+
+**Chọn A.** Vì đồ thị nằm hoàn toàn phía trên $Ox$ trên $[-2; 3]$ nên $\int_{-2}^3 f(x)\,dx$ bằng tổng diện tích hai tam giác vuông: trên $[-2; 1]$ có diện tích $\frac{1}{2} \cdot 3 \cdot 3 = \frac{9}{2}$, trên $[1; 3]$ có diện tích $\frac{1}{2} \cdot 2 \cdot 2 = 2$. Tổng bằng $\frac{9}{2} + 2 = \frac{13}{2}$.
+</Cau>
+
+<Cau so="89">
+
+**Chọn A.** Trên $[-3; 4]$, phần diện tích $A_1$ nằm phía trên $Ox$ và phần diện tích $A_2$ nằm phía dưới $Ox$ nên $\int_{-3}^4 f(x)\,dx = A_1 - A_2$.
+</Cau>
+
+<Cau so="90">
+
+**Chọn C.** Ta có $\int_2^5 [f(x) + g(x)]\,dx = \int_2^5 f(x)\,dx + \int_2^5 g(x)\,dx = 3 + (-2) = 1$.
+</Cau>
+
+<Cau so="91">
+
+**Chọn B.** Ta có $\int_1^3 [f(x) + 2x]\,dx = \int_1^3 f(x)\,dx + x^2\Big|_1^3 = 2 + (9 - 1) = 10$.
+</Cau>
+
+<Cau so="92">
+
+**Chọn A.** Ta có $\int_0^2 \left[\frac{1}{2}f(x) + 2\right]\,dx = \frac{1}{2}\int_0^2 f(x)\,dx + \int_0^2 2\,dx = \frac{1}{2} \cdot 4 + 4 = 6$.
+</Cau>
+
+<Cau so="93">
+
+**Chọn D.** Ta có $\int_5^{-1} f(x)\,dx = -\int_{-1}^5 f(x)\,dx = -(-3) = 3$.
+</Cau>
+
+<Cau so="94">
+
+**Chọn B.** Ta có $\int_{-1}^5 f(x)\,dx = \int_{-1}^2 f(x)\,dx + \int_2^5 f(x)\,dx = 2 + (-5) = -3$.
+</Cau>
+
+<Cau so="95">
+
+**Chọn C.** Ta có $\int_0^2 [2x - f(x)]\,dx = x^2\Big|_0^2 - \int_0^2 f(x)\,dx = 4 - 3 = 1$.
+</Cau>
+
+<Cau so="96">
+
+**Chọn B.** Ta có $\int_1^3 f(x)\,dx = \int_1^2 f(x)\,dx + \int_2^3 f(x)\,dx = -2 + 1 = -1$.
+</Cau>
+
+<Cau so="97">
+
+**Chọn B.** Ta có $\int_1^2 [f(x) - g(x)]\,dx = \int_1^2 f(x)\,dx - \int_1^2 g(x)\,dx = 3 - 2 = 1$.
+</Cau>
+
+<Cau so="98">
+
+**Chọn A.** Ta có $\int_0^1 f(x)\,dx + x^2\Big|_0^1 = 4 \Rightarrow \int_0^1 f(x)\,dx = 4 - 1 = 3$.
+</Cau>
+
+<Cau so="99">
+
+**Chọn B.** Ta có $\int_1^2 [f(x) + g(x)]\,dx = \int_1^2 f(x)\,dx + \int_1^2 g(x)\,dx = 2 + 3 = 5$.
+</Cau>
+
+<Cau so="100">
+
+**Chọn D.** Ta có $\int_0^1 f(x)\,dx + x^2\Big|_0^1 = 5 \Rightarrow \int_0^1 f(x)\,dx = 5 - 1 = 4$.
+</Cau>
+
+<Cau so="101">
+
+**Chọn B.** Ta có $\int_1^2 [f(x) - g(x)]\,dx = \int_1^2 f(x)\,dx - \int_1^2 g(x)\,dx = 2 - 6 = -4$.
+</Cau>
+
+<Cau so="102">
+
+**Chọn A.** Theo tính chất tuyến tính của tích phân, $\int_a^b [f(x) + 2g(x)]\,dx = \int_a^b f(x)\,dx + 2\int_a^b g(x)\,dx$.
+</Cau>
+
+<Cau so="103">
+
+**Chọn D.** Ta có $\int_2^4 f(y)\,dy = \int_{-2}^4 f(t)\,dt - \int_{-2}^2 f(x)\,dx = -4 - 1 = -5$.
+</Cau>
+
+<Cau so="104">
+
+**Chọn A.** Ta có $\int_5^{-2} g(x)\,dx = 3 \Rightarrow \int_{-2}^5 g(x)\,dx = -3$. Do đó $I = 8 - 4(-3) - (5 - (-2)) = 8 + 12 - 7 = 13$.
+</Cau>
+
+<Cau so="105">
+
+**Chọn A.** Ta có $\int_{-1}^2 [x + 2f(x) + 3g(x)]\,dx = \frac{x^2}{2}\Big|_{-1}^2 + 2 \cdot 2 + 3(-1) = \frac{3}{2} + 4 - 3 = \frac{5}{2}$.
+</Cau>
+
+<Cau so="106">
+
+**Chọn D.** Ta có $\int_0^2 [f(x) - 5g(x) + x]\,dx = 3 - 5(-1) + \frac{x^2}{2}\Big|_0^2 = 3 + 5 + 2 = 10$.
+</Cau>
+
+<Cau so="107">
+
+**Chọn A.** Trên $[0; 4]$ là nửa đường tròn bán kính $R = 2$ có diện tích $\frac{1}{2}\pi \cdot 2^2 = 2\pi$. Trên $[4; 7]$ là hình thang vuông có đáy lớn $3$, đáy nhỏ $1$, chiều cao $2$, diện tích $\frac{(3 + 1) \cdot 2}{2} = 4$. Vậy $\int_0^7 f(x)\,dx = 2\pi + 4$.
+</Cau>
+
+<Cau so="108">
+
+**Chọn C.** Trên $[0; 3]$ hình phẳng gồm hình chữ nhật kích thước $2 \times 2$ và tam giác vuông kích thước $1 \times 2$ nên $\int_0^3 f(x)\,dx = 4 + 1 = 5$. Trên $[3; 5]$, $\int_3^5 (x^2 - 8x + 15)\,dx = \left(\frac{x^3}{3} - 4x^2 + 15x\right)\Big|_3^5 = -\frac{4}{3}$. Vậy $\int_0^5 f(x)\,dx = 5 - \frac{4}{3} = \frac{11}{3}$.
+</Cau>
+
+<Cau so="109">
+
+**Chọn B.** Ta có $H = f(3) - f(-2) = \int_{-2}^3 f'(x)\,dx$. Dựa vào hình vẽ (nếu đường gấp khúc đi qua $(-2; 1)$, $(1; 3)$, $(3; 1)$ thì $H = \frac{1 + 3}{2} \cdot 3 + \frac{3 + 1}{2} \cdot 2 = 6 + 4 = 10$; còn với giá trị hình học nằm dưới $y = 3$ trên đoạn $[-2; 3]$ thì $H < 15$ nên loại A và C). Chọn $H = 10$.
+</Cau>
+
+<Cau so="110">
+
+**Chọn A.** Ta có $\int_0^2 |2x - 1|\,dx = \int_0^{\frac{1}{2}} (1 - 2x)\,dx + \int_{\frac{1}{2}}^2 (2x - 1)\,dx = \frac{1}{4} + \frac{9}{4} = \frac{5}{2}$.
+</Cau>
+
+<Cau so="111">
+
+**Chọn B.** Ta có $\int_{-2}^3 |x - 1|\,dx = \int_{-2}^1 (1 - x)\,dx + \int_1^3 (x - 1)\,dx = \frac{9}{2} + 2 = \frac{13}{2}$.
+</Cau>
+
+<Cau so="112">
+
+**Chọn A.** Vì $|\sin x|$ là hàm chẵn nên $\int_{-\frac{\pi}{2}}^{\frac{\pi}{2}} |\sin x|\,dx = 2\int_0^{\frac{\pi}{2}} \sin x\,dx = 2(-\cos x)\Big|_0^{\frac{\pi}{2}} = 2$.
+</Cau>
+
+<Cau so="113">
+
+**Chọn A.** Ta có $\int_0^4 |x^2 - 4|\,dx = \int_0^2 (4 - x^2)\,dx + \int_2^4 (x^2 - 4)\,dx = \left(4x - \frac{x^3}{3}\right)\Big|_0^2 + \left(\frac{x^3}{3} - 4x\right)\Big|_2^4 = \frac{16}{3} + \frac{32}{3} = 16$.
+</Cau>
+
+<Cau so="114">
+
+**Chọn C.** Ta có $\int_{-2}^1 |2x + 2|\,dx = \int_{-2}^{-1} (-2x - 2)\,dx + \int_{-1}^1 (2x + 2)\,dx = 1 + 4 = 5$.
+</Cau>
+
+<Cau so="115">
+
+**Chọn B.** Trên $[0; 3]$ thì $3 - x \ge 0$, nên $\int_0^3 |3 - x|\,dx = \int_0^3 (3 - x)\,dx = \left(3x - \frac{x^2}{2}\right)\Big|_0^3 = \frac{9}{2}$.
+</Cau>
+
+<Cau so="116">
+
+**Chọn A.** Với $0 < a < 1 < b$, trên $[a; 1]$ thì $x^2 - x \le 0$, trên $[1; b]$ thì $x^2 - x \ge 0$. Vậy $I = -\int_a^1 (x^2 - x)\,dx + \int_1^b (x^2 - x)\,dx$.
+</Cau>
+
+<Cau so="117">
+
+**Chọn C.** Giá trị trung bình là $m = \frac{1}{3 - 0}\int_0^3 (x^2 + 2x)\,dx = \frac{1}{3}\left(\frac{x^3}{3} + x^2\right)\Big|_0^3 = \frac{18}{3} = 6$.
+</Cau>
+
+<Cau so="118">
+
+**Chọn D.** Lượng dầu tiêu thụ trong khoảng $10$ năm là $\int_0^{10} r(t)\,dt$.
+</Cau>
+
+<Cau so="119">
+
+**Chọn C.** Ta có $\int_1^4 |x - 2|\,dx = \int_1^2 (2 - x)\,dx + \int_2^4 (x - 2)\,dx = \frac{1}{2} + 2 = \frac{5}{2}$, và $\int_1^4 |x - 3|\,dx = \int_1^3 (3 - x)\,dx + \int_3^4 (x - 3)\,dx = 2 + \frac{1}{2} = \frac{5}{2}$. Tổng bằng $\frac{5}{2} + \frac{5}{2} = 5$.
+</Cau>
+
+<Cau so="120">
+
+**Chọn A.** Vì $|2^x - 2^{-x}|$ là hàm chẵn nên $I = 2\int_0^1 (2^x - 2^{-x})\,dx = 2\left(\frac{2^x}{\ln 2} + \frac{2^{-x}}{\ln 2}\right)\Big|_0^1 = 2\left(\frac{2 + \frac{1}{2}}{\ln 2} - \frac{2}{\ln 2}\right) = \frac{1}{\ln 2}$.
+</Cau>
+
+
+<DapAnNhanh title="Đáp án nhanh – Phần C">
+
+| Câu | Đáp án | Câu | Đáp án | Câu | Đáp án | Câu | Đáp án | Câu | Đáp án |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | **B** | 2 | **C** | 3 | **D** | 4 | **B** | 5 | **A** |
+| 6 | **D** | 7 | **B** | 8 | **B** | 9 | **B** | 10 | **D** |
+| 11 | **A** | 12 | **C** | 13 | **C** | 14 | **B** | 15 | **C** |
+| 16 | **B** | 17 | **A** | 18 | **A** | 19 | **D** | 20 | **A** |
+| 21 | **B** | 22 | **D** | 23 | **A** | 24 | **D** | 25 | **A** |
+| 26 | **D** | 27 | **C** | 28 | **A** | 29 | **B** | 30 | **C** |
+| 31 | **C** | 32 | **B** | 33 | **B** | 34 | **B** | 35 | **D** |
+| 36 | **B** | 37 | **A** | 38 | **B** | 39 | **D** | 40 | **D** |
+| 41 | **C** | 42 | **C** | 43 | **A** | 44 | **C** | 45 | **C** |
+| 46 | **A** | 47 | **B** | 48 | **D** | 49 | **C** | 50 | **D** |
+| 51 | **A** | 52 | **A** | 53 | **C** | 54 | **A** | 55 | **A** |
+| 56 | **D** | 57 | **D** | 58 | **A** | 59 | **D** | 60 | **B** |
+| 61 | **A** | 62 | **A** | 63 | **B** | 64 | **B** | 65 | **A** |
+| 66 | **A** | 67 | **B** | 68 | **A** | 69 | **D** | 70 | **A** |
+| 71 | **B** | 72 | **D** | 73 | **B** | 74 | **D** | 75 | **B** |
+| 76 | **C** | 77 | **B** | 78 | **B** | 79 | **A** | 80 | **B** |
+| 81 | **C** | 82 | **D** | 83 | **C** | 84 | **D** | 85 | **B** |
+| 86 | **B** | 87 | **D** | 88 | **A** | 89 | **A** | 90 | **C** |
+| 91 | **B** | 92 | **A** | 93 | **D** | 94 | **B** | 95 | **C** |
+| 96 | **B** | 97 | **B** | 98 | **A** | 99 | **B** | 100 | **D** |
+| 101 | **B** | 102 | **A** | 103 | **D** | 104 | **A** | 105 | **A** |
+| 106 | **D** | 107 | **A** | 108 | **C** | 109 | **B** | 110 | **A** |
+| 111 | **B** | 112 | **A** | 113 | **A** | 114 | **C** | 115 | **B** |
+| 116 | **A** | 117 | **C** | 118 | **D** | 119 | **C** | 120 | **A** |
+
+</DapAnNhanh>
+
+## D. Trắc nghiệm đúng sai
+
+<DeBai trang="24" />
+
+<Cau so="1">
+
+Tính nguyên hàm và tích phân hàm phân thức trên khoảng $(0;+\infty)$. 
+
+a) **Đúng.** Ta có $f(x)=\dfrac{x^2+2}{x}=x+\dfrac{2}{x}$ với mọi $x\in(0;+\infty)$.
+
+b) **Đúng.** Trên khoảng $(0;+\infty)$ (nên $x>0$), $\displaystyle\int f(x)\,\mathrm{d}x=\int\left(x+\frac{2}{x}\right)\mathrm{d}x=\frac{x^2}{2}+2\ln x+C$.
+
+c) **Đúng.** Vì $F(1)=\dfrac{3}{2}$ nên $\dfrac{1}{2}+2\ln 1+C=\dfrac{3}{2}\Rightarrow C=1$. Suy ra $F(4)=\dfrac{4^2}{2}+2\ln 4+1=9+4\ln 2$.
+
+d) **Sai.** Ta có $\displaystyle\int_1^4 kf(x)\,\mathrm{d}x=k\bigl(F(4)-F(1)\bigr)=k\left(9+4\ln 2-\frac{3}{2}\right)=k\left(\frac{15}{2}+4\ln 2\right)=5$, suy ra $k=\dfrac{10}{15+8\ln 2}\approx 0{,}49\notin(1;2)$.
+</Cau>
+
+<Cau so="2">
+
+Tính nguyên hàm và tích phân xác định của hàm phân thức $f(x)$ với $x\ne 0$. 
+
+a) **Đúng.** Theo định nghĩa nguyên hàm, $F'(x)=f(x)=\dfrac{2x^3-2x-1}{x^2}$ với mọi $x\ne 0$.
+
+b) **Sai.** Ta có $f(x)=2x-\dfrac{2}{x}-\dfrac{1}{x^2}$, suy ra $\displaystyle\int f(x)\,\mathrm{d}x=x^2-2\ln|x|+\frac{1}{x}+C$ (dấu trước $\dfrac{1}{x}$ phải là dấu cộng).
+
+c) **Đúng.** Trên $(0;+\infty)$, $F(x)=x^2-2\ln x+\dfrac{1}{x}+C$. Do $F(1)=1-0+1+C=-1\Rightarrow C=-3$, nên $F(3)=9-2\ln 3+\dfrac{1}{3}-3=\dfrac{19}{3}-2\ln 3$.
+
+d) **Đúng.** $\displaystyle\int_1^2 f(x)\,\mathrm{d}x=\left[x^2-2\ln x+\frac{1}{x}\right]_1^2=\left(4-2\ln 2+\frac{1}{2}\right)-(1+1)=\frac{5}{2}-\ln 4$. Suy ra $a=5$, $b=2$, $c=4$, do đó $a+b-c=5+2-4=3$.
+</Cau>
+
+<Cau so="3">
+
+Ứng dụng định nghĩa tích phân, nguyên hàm hàm đa thức và hàm mũ. 
+
+a) **Đúng.** Theo định nghĩa tích phân, $\displaystyle\int_{-1}^2 f(x)\,\mathrm{d}x=F(2)-F(-1)$.
+
+b) **Sai.** $F(x)=\dfrac{2}{3}x^3-3x+C$. Với $F(0)=1$ ta có $C=1$, suy ra $F(2)=\dfrac{16}{3}-6+1=\dfrac{1}{3}\ne 12$.
+
+c) **Sai.** $\displaystyle\int_0^2 af(x)\,\mathrm{d}x=a\left[\frac{2}{3}x^3-3x\right]_0^2=a\left(\frac{16}{3}-6\right)=-\frac{2}{3}a=32\Rightarrow a=-48\ne 6$.
+
+d) **Đúng.** Để $g(x)=(ax^2+bx+c)e^{3x}$ là nguyên hàm của $e^{3x}(2x^2-3)$, ta lấy đạo hàm $g'(x)=\bigl(3ax^2+(2a+3b)x+(b+3c)\bigr)e^{3x}$. Đồng nhất hệ số: $3a=2\Rightarrow a=\dfrac{2}{3}$; $2a+3b=0\Rightarrow b=-\dfrac{4}{9}$; $b+3c=-3\Rightarrow c=-\dfrac{23}{27}$. Do đó $\displaystyle\int_0^2 e^{3x}f(x)\,\mathrm{d}x=g(2)-g(0)=\left(\frac{8}{3}-\frac{8}{9}-\frac{23}{27}\right)e^6-\left(-\frac{23}{27}\right)=\frac{23}{27}+\frac{25e^6}{27}$. Với $a=\dfrac{23}{27}$ và $b=25$, ta có $27a-b=23-25=-2$.
+</Cau>
+
+<Cau so="4">
+
+Bài toán chuyển động thẳng tăng tốc nhập làn cao tốc. 
+
+a) **Đúng.** Tốc độ ban đầu $36\text{ km/h}=10\text{ m/s}$. Trong $2$ giây đầu trước khi tăng tốc, xe đi được $2\cdot 10=20\text{ m}$, nên quãng đường còn lại từ khi bắt đầu tăng tốc đến khi nhập làn là $200-20=180\text{ m}$.
+
+b) **Đúng.** Tại $t=0$ (lúc bắt đầu tăng tốc), vận tốc của xe vẫn là $10\text{ m/s}$, suy ra $v(0)=b=10$.
+
+c) **Sai.** Quãng đường đi được trong $t$ giây ($0\le t\le 24$) phải là $\displaystyle S(t)=\int_0^t v(u)\,\mathrm{d}u$ (cận trên là $t$, không phải hằng số $24$).
+
+d) **Sai.** Ta có $\displaystyle\int_0^{12}(at+10)\,\mathrm{d}t=72a+120=180\Rightarrow a=\frac{5}{6}\text{ m/s}^2$. Sau $24$ giây kể từ khi tăng tốc, vận tốc là $v(24)=\dfrac{5}{6}\cdot 24+10=30\text{ m/s}=108\text{ km/h} > 100\text{ km/h}$.
+</Cau>
+
+<Cau so="5">
+
+Áp dụng tính chất tuyến tính và tính chất cộng của tích phân. 
+
+a) **Đúng.** $\displaystyle\int_1^3 3f(x)\,\mathrm{d}x=3\int_1^3 f(x)\,\mathrm{d}x=3\cdot 2=6$.
+
+b) **Sai.** $\displaystyle\int_1^2 f(x)\,\mathrm{d}x=\int_1^3 f(x)\,\mathrm{d}x-\int_2^3 f(x)\,\mathrm{d}x=2-(-1)=3\ne 1$.
+
+c) **Sai.** $F(3)-F(1)=\displaystyle\int_1^3 f(x)\,\mathrm{d}x=2\Rightarrow F(3)=F(1)+2=3+2=5\ne 1$.
+
+d) **Đúng.** $\displaystyle\int_1^3\frac{xf(x)+x^2-1}{x}\,\mathrm{d}x=\int_1^3 f(x)\,\mathrm{d}x+\int_1^3 x\,\mathrm{d}x-\int_1^3\frac{1}{x}\,\mathrm{d}x=2+\left[\frac{x^2}{2}\right]_1^3-[\ln x]_1^3=2+4-\ln 3=6-\ln 3$. Suy ra $a=6$, $b=-1$ và $a+b=5$.
+</Cau>
+
+<Cau so="6">
+
+Xét tập xác định, nguyên hàm và tích phân của hàm lượng giác kết hợp đa thức. 
+
+a) **Sai.** Hàm số $f(x)=\dfrac{x}{2}+\cos x$ có tập xác định là $\mathbb{R}$, không phải $[-1;1]$.
+
+b) **Sai.** $\displaystyle\int\left(\frac{x}{2}+\cos x\right)\mathrm{d}x=\frac{x^2}{4}+\sin x+C$, không phải $x^2+\sin x$.
+
+c) **Đúng.** $\displaystyle\int_0^2 f(x)\,\mathrm{d}x=\left[\frac{x^2}{4}+\sin x\right]_0^2=1+\sin 2$.
+
+d) **Sai.** $F(x)=\dfrac{x^2}{4}+\sin x+C$. Từ $F(0)=1\Rightarrow C=1$, nên $F(1)=\dfrac{1}{4}+\sin 1+1=\dfrac{5}{4}+\sin 1\ne\dfrac{1}{4}$.
+</Cau>
+
+<Cau so="7">
+
+Tính nguyên hàm trên từng khoảng xác định của hàm phân thức $f(x)=\dfrac{x^2+5x-7}{x}$. 
+
+a) **Sai.** Ta có $f(x)=x+5-\dfrac{7}{x}$ nên $\displaystyle\int f(x)\,\mathrm{d}x=\frac{x^2}{2}+5x-7\ln|x|+C$ (thiếu giá trị tuyệt đối ở $\ln|x|$).
+
+b) **Đúng.** Với $x\ne 0$, $f'(x)=1+\dfrac{7}{x^2}=\dfrac{x^2+7}{x^2}=g(x)$, nên $f(x)$ là một nguyên hàm của $g(x)$.
+
+c) **Đúng.** $\displaystyle\int_{-2}^{-1}\left(x+5-\frac{7}{x}\right)\mathrm{d}x=\left[\frac{x^2}{2}+5x-7\ln(-x)\right]_{-2}^{-1}=\left(\frac{1}{2}-5\right)-(2-10-7\ln 2)=\frac{7}{2}+7\ln 2$. Vậy $m=7$, $n=2$ và $m+2025n=7+4050=4057$.
+
+d) **Sai.** Trên $(0;+\infty)$, $G(x)=\dfrac{x^2}{2}+5x-7\ln x+C_1$. Từ $G(1)=4\Rightarrow C_1=-\dfrac{3}{2}$, suy ra $G(3)=18-7\ln 3$. Trên $(-\infty;0)$, $G(x)=\dfrac{x^2}{2}+5x-7\ln(-x)+C_2$, suy ra $G(-9)=-\dfrac{9}{2}-14\ln 3+C_2$. Do $G(3)+G(-9)=20\Rightarrow C_2=\dfrac{13}{2}+21\ln 3$. Khi đó $G(-6)=-12-7\ln 6+\dfrac{13}{2}+21\ln 3=-7\ln 2+14\ln 3-\dfrac{11}{2}$. Vậy $a=-7$, $b=14$, $c=-\dfrac{11}{2}$ và $a+b+c=\dfrac{3}{2}\ne\dfrac{2}{3}$.
+</Cau>
+
+<Cau so="8">
+
+Bài toán chuyển động thẳng nhiều giai đoạn khi nhập làn cao tốc. 
+
+a) **Đúng.** Tốc độ ban đầu $36\text{ km/h}=10\text{ m/s}$. Trong $2$ giây đầu đi được $20\text{ m}$, nên từ khi tăng tốc đến khi nhập làn xe đi được $200-20=180\text{ m}$.
+
+b) **Đúng.** Tại $t=0$, $v(0)=b=10$. Do $\displaystyle\int_0^{12}(at+10)\,\mathrm{d}t=72a+120=180\Rightarrow a=\frac{5}{6}\text{ m/s}^2$. Tại $t=12$, $v(12)=\dfrac{5}{6}\cdot 12+10=20\text{ m/s}=72\text{ km/h}$.
+
+c) **Đúng.** Trong $30$ giây kể từ lúc cách điểm nhập làn $200\text{ m}$, xe đi $2$ giây đầu với vận tốc $10\text{ m/s}$, $24$ giây tăng tốc và $4$ giây cuối với vận tốc tối đa $v(24)=30\text{ m/s}$. Quãng đường là $20+\displaystyle\int_0^{24}\left(\frac{5}{6}t+10\right)\mathrm{d}t+4\cdot 30=20+480+120=620\text{ m}$.
+
+d) **Sai.** Khi đạp phanh từ vận tốc $30\text{ m/s}$ với gia tốc $a=-3\text{ m/s}^2$, xe dừng lại sau $10$ giây và đi thêm quãng đường $\dfrac{30^2}{2\cdot 3}=150\text{ m}$. Khoảng cách từ chỗ dừng đến chướng ngại vật là $300-150=150\text{ m}\ne 10\text{ m}$.
+</Cau>
+
+<Cau so="9">
+
+Bài toán chuyển động nhanh dần đều rồi phanh gấp chậm dần đều. 
+
+a) **Đúng.** Trong $6$ giây đầu, $v(6)=5\cdot 6=30\text{ m/s}$. Sau khi đạp phanh với $a=-5\text{ m/s}^2$, vận tốc là $v_{\text{p}}(u)=30-5u$ (với $u=t-6$). Tại $t=10$ ($u=4$), tốc độ là $30-5\cdot 4=10\text{ m/s}$.
+
+b) **Sai.** Quãng đường đi được trong $6$ giây đầu là $\displaystyle\int_0^6 5t\,\mathrm{d}t=90\text{ m}\ne 80\text{ m}$.
+
+c) **Đúng.** Kể từ lúc đạp phanh, vận tốc của xe là $30-5t$ và xe dừng lại khi $30-5t=0\Leftrightarrow t=6\text{ s}$, nên quãng đường đi được đến khi dừng lại là $\displaystyle S=\int_0^6(30-5t)\,\mathrm{d}t$.
+
+d) **Sai.** Quãng đường đi được trong $6$ giây đầu là $90\text{ m}$ và trong $6$ giây phanh là $\displaystyle\int_0^6(30-5t)\,\mathrm{d}t=90\text{ m}$, nên tổng quãng đường là $90+90=180\text{ m}\ne 170\text{ m}$.
+</Cau>
+
+<Cau so="10">
+
+Bài toán chuyển động của hai tên lửa theo vận tốc và gia tốc biến thiên. 
+
+a) **Sai.** Hàm $v(t)=\dfrac{1}{90000000}t^3+\dfrac{1}{500}t+1$ là vận tốc của tên lửa Triều Tiên, không phải nguyên hàm của gia tốc $a(t_1)=\dfrac{1}{4500}t_1+\dfrac{n}{100}$ của tên lửa tầm trung.
+
+b) **Đúng.** Từ $t=3600\text{ s}$ ($1$ giờ) đến $t=5400\text{ s}$ ($1$ giờ $30$ phút), quãng đường tên lửa Triều Tiên đi được là $\displaystyle\int_{3600}^{5400}\left(\frac{t^3}{90000000}+\frac{t}{500}+1\right)\mathrm{d}t=1913400\text{ m}=1913{,}4\text{ km}$.
+
+c) **Đúng.** Trong $15$ phút tiếp theo ($t$ từ $5400\text{ s}$ đến $6300\text{ s}$), tên lửa Triều Tiên đi được $S_{\text{TT}}\approx 2025292{,}5\text{ m}$. Tên lửa tầm trung có $v_1(t_1)=\dfrac{t_1^2}{9000}+\dfrac{n}{100}t_1$ nên sau $900\text{ s}$ đi được $\displaystyle\int_0^{900}v_1(t_1)\,\mathrm{d}t=27000+4050n=\frac{1}{2}S_{\text{TT}}\Rightarrow n\approx 243{,}37 > 100$.
+
+d) **Sai.** Hàm độ cao $h(t)=-\dfrac{5m}{648}t^2+\dfrac{500m}{9}t+a$ ($m>0$) đạt cực đại tại $t=\dfrac{500m/9}{2\cdot(5m/648)}=3600\text{ s}$. Quãng đường đi được đến $t=3600\text{ s}$ là $\displaystyle\int_0^{3600}\left(\frac{t^3}{90000000}+\frac{t}{500}+1\right)\mathrm{d}t=483120\text{ m}=483{,}12\text{ km}\ne 493{,}12\text{ km}$.
+</Cau>
+
+<Cau so="11">
+
+Đọc đồ thị vận tốc gồm các đoạn thẳng và cung parabol để tính quãng đường và vận tốc trung bình. 
+
+a) **Đúng.** Từ đồ thị, tại $t=15$ ta có $v(15)=21\text{ m/s}$.
+
+b) **Đúng.** Trong khoảng $0\le t\le 3$, đồ thị là đoạn thẳng nằm ngang $v(t)=11$, nên quãng đường là $\displaystyle S=\int_0^3 11\,\mathrm{d}t$.
+
+c) **Đúng.** Trong khoảng $8\le t\le 15$, đồ thị là đoạn thẳng nối $(8;21)$ và $(15;0)$, nên quãng đường bằng diện tích tam giác vuông $\dfrac{1}{2}\cdot 7\cdot 21=73{,}5\text{ m}$.
+
+d) **Sai.** Parabol trên $[3;8]$ có đỉnh $A(5;3)$ và qua $(3;11)$ nên $v(t)=2(t-5)^2+3$. Vận tốc trung bình trên $[3;8]$ là $\displaystyle v_{\text{tb}}=\frac{1}{5}\int_3^8\bigl(2(t-5)^2+3\bigr)\mathrm{d}t=\frac{23}{3}\approx 7{,}67\text{ m/s} > 7\text{ m/s}$.
+</Cau>
+
+<Cau so="12">
+
+Phân tích đồ thị vận tốc parabol và hàm vận tốc bậc ba của hai vận động viên. 
+
+a) **Sai.** Xét $v_A(t)=\dfrac{1}{450}t^3-\dfrac{47}{450}t^2+\dfrac{64}{65}t$ trên $[0;20]$, ta có $v_A'(t)=\dfrac{1}{150}t^2-\dfrac{47}{225}t+\dfrac{64}{65}=0$ có nghiệm $t\approx 6{,}19\in[0;20]$, tại đó $v_A\approx 2{,}63\text{ m/s}\ne 6\text{ m/s}$.
+
+b) **Sai.** Parabol $v_B(t)=at^2+bt$ đi qua $(5;6)$ và $(25;10)$ cho hệ $25a+5b=6$ và $625a+25b=10$, giải ra $a=-\dfrac{1}{25}$, $b=\dfrac{7}{5}$. Sau $30$ giây, $S_B(30)=\displaystyle\int_0^{30}\left(-\frac{1}{25}t^2+\frac{7}{5}t\right)\mathrm{d}t=270\text{ m}$, còn $\displaystyle\int_0^{30}v_A(t)\,\mathrm{d}t\approx -46{,}92\text{ m}$ (nên khoảng cách hai người khác $120\text{ m}$).
+
+c) **Sai.** Hệ số tìm được là $a=-\dfrac{1}{25}\ne-\dfrac{1}{5}$.
+
+d) **Sai.** Quãng đường vận động viên $B$ chạy được trong $30$ giây là $S_B(30)=270\text{ m}\ne 250\text{ m}$.
+</Cau>
+
+<Cau so="13">
+
+Bài toán xe công thức I tăng tốc đều, chuyển động đều và giảm tốc đều. 
+
+a) **Đúng.** Tăng tốc từ $0$ đến $80\text{ m/s}$ với gia tốc $a$ mất thời gian $t_1=\dfrac{80}{a}\text{ (s)}$.
+
+b) **Sai.** Trong $56$ giây chuyển động đều với vận tốc $80\text{ m/s}$, xe đi được $80\cdot 56=4480\text{ m}=4{,}48\text{ km}\ne 4{,}5\text{ km}$.
+
+c) **Đúng.** Tổng thời gian tăng tốc và giảm tốc là $t_1+t_2=74-56=18\text{ s}$, mà $t_1=\dfrac{80}{a}$ và $t_2=\dfrac{80}{b}$, suy ra $\dfrac{80}{a}+\dfrac{80}{b}=18\Leftrightarrow\dfrac{40}{a}+\dfrac{40}{b}=9$.
+
+d) **Sai.** Tổng quãng đường xe đi được là $\dfrac{1}{2}\cdot 80t_1+4480+\dfrac{1}{2}\cdot 80t_2=40(t_1+t_2)+4480=40\cdot 18+4480=5200\text{ m}=5{,}2\text{ km}\ne 5{,}6\text{ km}$.
+</Cau>
+
+<Cau so="14">
+
+Tính quãng đường từ đồ thị vận tốc gồm đoạn thẳng và cung parabol. 
+
+a) **Sai.** Từ đồ thị, tại $t=19$ thì $v(19)=0\ne 16$.
+
+b) **Đúng.** Từ $0$ đến $4$ giây, quãng đường bằng diện tích tam giác $\dfrac{1}{2}\cdot 4\cdot 12=24\text{ m}$.
+
+c) **Đúng.** Parabol trên $[13;19]$ có đỉnh $(15;16)$ và đi qua $(13;12)$, $(19;0)$ nên có phương trình $v(t)=-(t-15)^2+16=-t^2+30t-209$.
+
+d) **Đúng.** Tổng quãng đường đi được là $24+(13-4)\cdot 12+\displaystyle\int_{13}^{19}(-t^2+30t-209)\,\mathrm{d}t=24+108+72=204\text{ m}$.
+</Cau>
+
+<Cau so="15">
+
+Bài toán đuổi kịp giữa xe Taxi và xe Cứu thương. 
+
+a) **Sai.** Quãng đường xe Taxi đi được sau $20$ giây là $\displaystyle\int_0^{20}\left(-\frac{1}{180}t^2+\frac{116}{135}t\right)\mathrm{d}t\approx 157{,}04\text{ m}$ (làm tròn $157\text{ m}\ne 187\text{ m}$).
+
+b) **Sai.** Khi xe Cứu thương đi được $17$ giây thì Taxi đã đi được $18$ giây, với quãng đường $S_{\text{T}}(18)=\displaystyle\int_0^{18}\left(-\frac{1}{180}t^2+\frac{116}{135}t\right)\mathrm{d}t=128{,}4\text{ m}$. Do đó $\dfrac{1}{2}a\cdot 17^2=128{,}4\Rightarrow a=\dfrac{256{,}8}{289}\ne\dfrac{300}{289}$.
+
+c) **Sai.** Vận tốc của xe Cứu thương lúc đuổi kịp là $v_{\text{CT}}(17)=17a=\dfrac{256{,}8}{17}\approx 15{,}11\text{ m/s}$ (làm tròn $15\text{ m/s}\ne 16\text{ m/s}$).
+
+d) **Đúng.** Từ $t=18$ đến $t=28$ (theo mốc Taxi), vận tốc trung bình của xe Cứu thương là $\dfrac{1}{10}\cdot\dfrac{1}{2}a(27^2-17^2)\approx 19{,}55\text{ m/s}$, lớn hơn vận tốc trung bình của Taxi là $\dfrac{1}{10}\displaystyle\int_{18}^{28}v(t)\,\mathrm{d}t\approx 16{,}78\text{ m/s}$.
+</Cau>
+
+<Cau so="16">
+
+Bài toán ô tô tăng tốc đuổi theo đoàn tàu. 
+
+a) **Đúng.** Tại $t=0$, vận tốc ô tô là $12{,}5\text{ m/s}$ nên $v(0)=b=12{,}5$.
+
+b) **Đúng.** Ô tô đạt $25\text{ m/s}$ khi $2{,}5t+12{,}5=25\Leftrightarrow t=5\text{ s}$.
+
+c) **Sai.** Sau $5$ giây, ô tô đi được $\displaystyle\int_0^5(2{,}5t+12{,}5)\,\mathrm{d}t=93{,}75\text{ m}$, lớn hơn quãng đường tàu đi được là $\dfrac{50}{3}\cdot 5\approx 83{,}33\text{ m}$.
+
+d) **Đúng.** Kể từ $t=5$ trở đi ô tô chạy đều với vận tốc $25\text{ m/s}$, nên $93{,}75+25(t-5)=100+\dfrac{50}{3}t\Leftrightarrow\dfrac{25}{3}t=131{,}25\Leftrightarrow t=15{,}75\text{ s}$.
+</Cau>
+
+<Cau so="17">
+
+Bài toán độ cao và vận tốc bay của khinh khí cầu. 
+
+a) **Đúng.** Tại thời điểm xuất phát $t=0$, độ cao khinh khí cầu là $h(0)=520\text{ m}$.
+
+b) **Sai.** Độ cao tại thời điểm $t$ là $h(t)=h(0)+\displaystyle\int_0^t v(u)\,\mathrm{d}u=520+\int_0^t v(u)\,\mathrm{d}u$, đề thiếu $520$.
+
+c) **Đúng.** Từ $h(5)=530$ và $h(15)=520$, ta có hệ $\dfrac{125}{3}a+\dfrac{25}{2}b=10$ và $1125a+112{,}5b=0$, suy ra $a=-\dfrac{3}{25}$, $b=\dfrac{6}{5}$. Khi đó $v(t)=-\dfrac{3}{25}t^2+\dfrac{6}{5}t\ge 0\Leftrightarrow 0\le t\le 10$, nên giai đoạn tăng độ cao kéo dài $10$ phút.
+
+d) **Đúng.** Độ cao tối đa đạt tại $t=10$: $h(10)=520+\displaystyle\int_0^{10}\left(-\frac{3}{25}t^2+\frac{6}{5}t\right)\mathrm{d}t=520+20=540\text{ m}$.
+</Cau>
+
+<Cau so="18">
+
+Đọc đồ thị vận tốc của ca nô trong $51$ giây. 
+
+a) **Đúng.** Tại $t=10\text{ s}$, đồ thị cho thấy $v(10)=13\text{ m/s}$.
+
+b) **Sai.** Từ $40\text{ s}$ đến $51\text{ s}$, vận tốc của ca nô giảm từ $13\text{ m/s}$ về $0$.
+
+c) **Sai.** Quãng đường ca nô đi được trong $10\text{ s}$ đầu bằng diện tích tam giác $\dfrac{1}{2}\cdot 10\cdot 13=65\text{ m}\ne\sqrt{269}\text{ m}$.
+
+d) **Đúng.** Quãng đường trong $51\text{ s}$ đầu bằng diện tích hình thang $\dfrac{(30+51)\cdot 13}{2}=526{,}5\text{ m}$.
+</Cau>
+
+<Cau so="19">
+
+Xác định phương trình parabol vận tốc và tính quãng đường theo đồ thị. 
+
+a) **Sai.** Parabol có đỉnh $I(2;3)$ và đi qua $(0;11)$ nên $v(t)=2(t-2)^2+3=2t^2-8t+11$. Tại $t=5$, $v(5)=21$. Diện tích hình phẳng trên $[0;10]$ là $\displaystyle\int_0^5(2t^2-8t+11)\,\mathrm{d}t+\frac{1}{2}\cdot 5\cdot 21=\frac{115}{3}+\frac{105}{2}=\frac{545}{6}\ne\frac{395}{6}$.
+
+b) **Sai.** Quãng đường từ giây thứ $5$ đến giây thứ $10$ là $\dfrac{1}{2}\cdot 5\cdot 21=\dfrac{105}{2}\text{ m}\ne\dfrac{385}{2}\text{ m}$.
+
+c) **Đúng.** Quãng đường từ $0$ đến $5$ giây là $\displaystyle\int_0^5(2t^2-8t+11)\,\mathrm{d}t=\frac{115}{3}\text{ m}$.
+
+d) **Sai.** Phương trình parabol là $v(t)=2t^2-8t+11$, không phải $2t^2-8t+10$.
+</Cau>
+
+<Cau so="20">
+
+Bài toán robot tự hành tăng tốc, chạy đều và giảm tốc trên băng chuyền. 
+
+a) **Đúng.** Với $a=0{,}5\text{ m/s}^2$, thời gian tăng tốc là $t_1=\dfrac{10}{0{,}5}=20\text{ s} < 21\text{ s}$.
+
+b) **Sai.** Với $b=0{,}8\text{ m/s}^2$, thời gian giảm tốc là $t_2=\dfrac{10}{0{,}8}=12{,}5\text{ s} < 13\text{ s}$.
+
+c) **Sai.** Ta có $t_1+t_2=70-40=30\Rightarrow\dfrac{10}{a}+\dfrac{10}{b}=30\Rightarrow\dfrac{1}{a}+\dfrac{1}{b}=3$. Áp dụng bất đẳng thức Cauchy-Schwarz, $a+b=\dfrac{1}{3}(a+b)\left(\dfrac{1}{a}+\dfrac{1}{b}\right)\ge\dfrac{4}{3}$, nên $a+b\le\dfrac{3}{4}$ là sai.
+
+d) **Đúng.** Tổng quãng đường là $\dfrac{1}{2}\cdot 10t_1+10\cdot 40+\dfrac{1}{2}\cdot 10t_2=5(t_1+t_2)+400=5\cdot 30+400=550\text{ m}$.
+</Cau>
+
+<Cau so="21">
+
+Bài toán hai chất điểm xuất phát lệch nhau $3$ giây từ trạng thái nghỉ. 
+
+a) **Đúng.** Gia tốc của $A$ là $\dfrac{12}{6}=2\text{ m/s}^2$, nên quãng đường $A$ đi được trong $6$ giây đầu là $\dfrac{1}{2}\cdot 2\cdot 6^2=36\text{ m}$.
+
+b) **Đúng.** Quãng đường $B$ đi được trong $t$ giây kể từ lúc $B$ xuất phát là $S_B(t)=\displaystyle\int_0^t 4u\,\mathrm{d}u=2t^2$.
+
+c) **Sai.** Khi $B$ đi được $T_0$ giây ($T_0\ge 3$) thì $A$ đã đi được $T_0+3$ giây, nên $A$ đi đều trong $(T_0+3)-6=T_0-3$ giây. Quãng đường $A$ đi được là $36+12(T_0-3)=12T_0$, không phải $12T_0+36$.
+
+d) **Đúng.** Hai chất điểm gặp nhau khi $2T_0^2=12T_0\Rightarrow T_0=6 > 5$.
+</Cau>
+
+<Cau so="22">
+
+Bài toán đoàn tàu khởi hành đi qua cái cây và đi qua cầu. 
+
+a) **Sai.** Ta có $v(t)=\displaystyle\int_0^t 0{,}004u\,\mathrm{d}u=0{,}002t^2=2\cdot 10^{-3}t^2\ne 4\cdot 10^{-3}t^2$.
+
+b) **Đúng.** Sau $90$ giây, $v(90)=0{,}002\cdot 90^2=16{,}2\text{ m/s}=58{,}32\text{ km/h}$.
+
+c) **Sai.** Chiều dài tàu là $l=144\text{ m}$. Để đi qua hết cây cầu dài $486\text{ m}$, tàu cần đi quãng đường $486+144=630\text{ m}$, mất thời gian $\dfrac{630}{16{,}2}=\dfrac{350}{9}\approx 38{,}89\text{ s}\ne 30\text{ s}$.
+
+d) **Đúng.** Chiều dài đoàn tàu bằng quãng đường đi trong $60$ giây đầu: $l=\displaystyle\int_0^{60}0{,}002t^2\,\mathrm{d}t=144\text{ m}$.
+</Cau>
+
+<Cau so="23">
+
+Ứng dụng tích phân tính lợi nhuận từ hàm lợi nhuận biên. 
+
+a) **Sai.** Nguyên hàm của $P'(x)=-0{,}0008x+10{,}4$ là $P(x)=-0{,}0004x^2+10{,}4x+C$, không phải $-0{,}0008x^2+10{,}4x$.
+
+b) **Đúng.** Lợi nhuận khi bán $50$ sản phẩm đầu tiên là $\displaystyle\int_0^{50}(-0{,}0008x+10{,}4)\,\mathrm{d}x=519$ triệu đồng.
+
+c) **Sai.** Ta có $\displaystyle\int_{50}^a(-0{,}0008x+10{,}4)\,\mathrm{d}x > 517\Leftrightarrow -0{,}0004a^2+10{,}4a-1036 > 0\Leftrightarrow 100 < a < 25900$. Vì $a$ là số nguyên dương nên giá trị nhỏ nhất của $a$ là $101$, không phải $100$.
+
+d) **Sai.** $\displaystyle\int_{50}^{55}(-0{,}0008x+10{,}4)\,\mathrm{d}x=51{,}79$ triệu đồng $\ne 49{,}79$ triệu đồng.
+</Cau>
+
+<Cau so="24">
+
+Bài toán doanh thu, chi phí và tuổi thọ hữu ích của máy công nghiệp. 
+
+a) **Đúng.** Doanh thu sau $12$ năm là $\displaystyle\int_0^{12}(650-3t^2)\,\mathrm{d}t$.
+
+b) **Đúng.** Tổng chi phí trong $6$ năm là $\displaystyle\int_0^6(48+12t^2)\,\mathrm{d}t=[48t+4t^3]_0^6=1152$ triệu đồng.
+
+c) **Sai.** Lợi nhuận bắt đầu giảm khi $R'(t)-C'(t)=602-15t^2=0\Leftrightarrow t=\sqrt{\dfrac{602}{15}}\approx 6{,}34$ năm $\ne 8$ năm.
+
+d) **Sai.** Lợi nhuận trong suốt thời gian tuổi thọ hữu ích $T=\sqrt{\dfrac{602}{15}}$ là $\displaystyle\int_0^T(602-15t^2)\,\mathrm{d}t\approx 2542{,}48$ triệu đồng (và tại $T=8$ là $2256$ triệu đồng), đều khác $2532$ triệu đồng.
+</Cau>
+
+<Cau so="25">
+
+Phân tích tốc độ gia tăng dân số của hai khu vực từ đồ thị. 
+
+a) **Đúng.** Tại $t=4$, $P_A'(4)=-\dfrac{1}{2}\cdot 16+2\cdot 4+8=8$ ngàn người/năm $=8000$ người/năm.
+
+b) **Đúng.** Nhìn vào đồ thị tại $t=0$, ta thấy $P_B'(0)=8\Rightarrow a=8$.
+
+c) **Sai.** Số dân tăng thêm của khu vực $A$ từ $t=0$ đến $t=5$ là $\displaystyle\int_0^5\left(-\frac{1}{2}t^2+2t+8\right)\mathrm{d}t=\frac{265}{6}\approx 44{,}17$ ngàn người $\approx 44167$ người $\ne 33000$ người.
+
+d) **Sai.** Phần diện tích tô đậm là $\displaystyle\int_0^5\left[\left(-\frac{1}{2}t^2+2t+8\right)-\left(8-\frac{1}{2}t\right)\right]\mathrm{d}t=\frac{125}{12}\approx 10{,}42$ ngàn người $\approx 10417$ người $\ne 9000$ người.
+</Cau>
+
+<Cau so="26">
+
+Đọc đồ thị vận tốc ba đoạn thẳng và tính quãng đường. 
+
+a) **Đúng.** Quãng đường bằng diện tích hình phẳng dưới đồ thị: $2\cdot 10+\dfrac{10+30}{2}\cdot 14+\dfrac{1}{2}\cdot 8\cdot 30=20+280+120=420\text{ m}$.
+
+b) **Đúng.** Tại $t=2\text{ s}$, đồ thị cho thấy $v(2)=10\text{ m/s}$.
+
+c) **Đúng.** Đường thẳng qua $(2;10)$ và $(16;30)$ có phương trình $v(t)=\dfrac{10}{7}t+\dfrac{50}{7}$.
+
+d) **Sai.** Hàm $v(t)$ gồm $3$ đoạn khác nhau trên $[0;24]$ nên không thể viết $s(t)=\displaystyle\int_0^t\left(\frac{10}{7}t+\frac{50}{7}\right)\mathrm{d}t$ cho mọi $t\in[0;24]$.
+</Cau>
+
+<Cau so="27">
+
+Xác định các giá trị từ đồ thị vận tốc gồm đoạn thẳng và parabol. 
+
+a) **Sai.** Tại $t=19\text{ s}$, $v(19)=0\ne 16\text{ m/s}$.
+
+b) **Sai.** Quãng đường từ $0$ đến $4$ giây bằng $\dfrac{1}{2}\cdot 4\cdot 12=24\text{ m}\ne 48\text{ m}$.
+
+c) **Sai.** Parabol đỉnh $(15;16)$ qua $(13;12)$ và $(19;0)$ là $v(t)=-(t-15)^2+16=-t^2+30t-209$, không phải $+209$.
+
+d) **Đúng.** Tổng quãng đường đi được là $24+9\cdot 12+\displaystyle\int_{13}^{19}(-t^2+30t-209)\,\mathrm{d}t=24+108+72=204\text{ m}$.
+</Cau>
+
+<Cau so="28">
+
+Bài toán ô tô tăng tốc nhập làn cao tốc từ vận tốc $45\text{ km/h}$. 
+
+a) **Đúng.** Đổi $45\text{ km/h}=12{,}5\text{ m/s}$, nên $v(t)=at+12{,}5\text{ (m/s)}$.
+
+b) **Sai.** Công thức $S(t)$ cho $t\in[0;10]$ phải có cận trên là $t$, không phải hằng số $10$.
+
+c) **Đúng.** Trong $4$ giây đầu xe đi được $4\cdot 12{,}5=50\text{ m}$, nên $10$ giây tăng tốc đi được $250-50=200\text{ m}$. Ta có $\displaystyle\int_0^{10}(at+12{,}5)\,\mathrm{d}t=50a+125=200\Rightarrow a=1{,}5\text{ m/s}^2$. Khi nhập làn, $v(10)=15+12{,}5=27{,}5\text{ m/s}=99\text{ km/h}\in[60;100]$, không vi phạm quy định.
+
+d) **Đúng.** Quãng đường từ khi tăng tốc đến khi nhập làn là $250-50=200\text{ m}$.
+</Cau>
+
+<Cau so="29">
+
+Bài toán chuyển động đi xe đạp và hãm phanh trước công trường. 
+
+a) **Đúng.** Tại $t=10$ phút, $v(10)=2\cdot 10^2+10=210$ mét/phút.
+
+b) **Sai.** Quãng đường trong $5$ phút đầu là $\displaystyle\int_0^5(2t^2+t)\,\mathrm{d}t=\frac{575}{6}\approx 95{,}83\text{ m}\ne 97\text{ m}$.
+
+c) **Đúng.** $\displaystyle\int_0^{18}(2t^2+t)\,\mathrm{d}t=\frac{2\cdot 18^3}{3}+\frac{18^2}{2}=3888+162=4050\text{ m}$.
+
+d) **Đúng.** Sau $12$ phút, Quyết đi được $\displaystyle\int_0^{12}(2t^2+t)\,\mathrm{d}t=1224\text{ m}$ và đạt vận tốc $v(12)=300$ mét/phút. Trong $15\text{ s}=0{,}25$ phút cuối, Quyết đi thêm $1274-1224=50\text{ m}$ theo chuyển động chậm dần đều nên $\dfrac{300+v_2}{2}\cdot 0{,}25=50\Rightarrow v_2=100$ mét/phút.
+</Cau>
+
+<Cau so="30">
+
+Khảo sát hàm nhịp tim và tốc độ thay đổi nhịp tim của vận động viên. 
+
+a) **Đúng.** Ta có $P(t)=\dfrac{150\sqrt{2}\sqrt{t^2+4t+50}}{t+25}$. Với $t\ge 0$, $(t+25)^2=t^2+50t+625 > t^2+4t+50$, nên $P(t) < 150\sqrt{2}$.
+
+b) **Sai.** Sau $2$ phút ($t=120\text{ s}$), $P(120)\approx 178{,}76 > 175$, vượt ngưỡng cho phép của bác sĩ.
+
+c) **Đúng.** Lấy đạo hàm của $P(t)$, ta được $P'(t)=\dfrac{3450\sqrt{2}t}{(t+25)^2\sqrt{t^2+4t+50}}$.
+
+d) **Sai.** Tại $1{,}5$ phút ($t=90\text{ s}$) và $0{,}5$ phút ($t=30\text{ s}$), tỉ số tốc độ thay đổi là $\dfrac{P'(90)}{P'(30)}\approx 0{,}24\ne 2{,}63$.
+</Cau>
+
+<Cau so="31">
+
+Bài toán kinh tế về điểm cân bằng, thặng dư sản xuất, thặng dư tiêu dùng và lợi nhuận. 
+
+a) **Đúng.** Giải $-0{,}36x+9=0{,}14x+2\Leftrightarrow 0{,}5x=7\Leftrightarrow x_0=14$, suy ra $p_0=3{,}96$.
+
+b) **Đúng.** Thặng dư sản xuất là $\displaystyle\int_0^{14}\bigl(3{,}96-(0{,}14x+2)\bigr)\,\mathrm{d}x=13{,}72$.
+
+c) **Sai.** Thặng dư tiêu dùng là $\displaystyle\int_0^{14}\bigl((-0{,}36x+9)-3{,}96\bigr)\,\mathrm{d}x=35{,}28\ne 90{,}72$.
+
+d) **Sai.** Lợi nhuận là $L(x)=x(-0{,}36x+9)-(0{,}8x+0{,}5)=-0{,}36x^2+8{,}2x-0{,}5$, đạt cực đại tại $x=\dfrac{8{,}2}{0{,}72}=\dfrac{205}{18}$ với giá trị $\approx 46{,}19\ne 17{,}96$.
+</Cau>
+
+<Cau so="32">
+
+Bài toán tốc độ tăng trưởng chiều cao của cây cà chua. 
+
+a) **Sai.** Cây tăng trưởng khi $v(t)=-0{,}1t^3+t^2\ge 0\Leftrightarrow 0\le t\le 10$, tức kéo dài $10$ tuần, không phải $9$ tuần.
+
+b) **Đúng.** Chiều cao tối đa đạt tại $t=10$: $h(10)=6+\displaystyle\int_0^{10}(-0{,}1t^3+t^2)\,\mathrm{d}t=6-250+\frac{1000}{3}=\frac{268}{3}\approx 89{,}33\text{ cm}\ge 89\text{ cm}$.
+
+c) **Sai.** Cây phát triển nhanh nhất khi $v'(t)=-0{,}3t^2+2t=0\Leftrightarrow t=\dfrac{20}{3}$. Khi đó $h\left(\dfrac{20}{3}\right)\approx 55{,}38\text{ cm} > 55\text{ cm}$.
+
+d) **Đúng.** Ở tuần thứ nhất ($t=1$), $v(1)=-0{,}1+1=0{,}9$ cm/tuần.
+</Cau>
+
+<Cau so="33">
+
+Bài toán số công nhân và tổng số ngày công của một công trình xây dựng. 
+
+a) **Sai.** Ta có $m'(t)=\dfrac{6}{\sqrt{t}}-2=0\Leftrightarrow t=9$, nên số công nhân nhiều nhất vào ngày thứ $9$, không phải ngày thứ $10$.
+
+b) **Đúng.** Tại $t=4$, $m(4)=100+12\sqrt{4}-2\cdot 4=116$ công nhân.
+
+c) **Đúng.** Tổng số ngày công trong $100$ ngày là $M(100)=\displaystyle\int_0^{100}(100+12\sqrt{t}-2t)\,\mathrm{d}t=\left[100t+8t\sqrt{t}-t^2\right]_0^{100}=8000$. Tổng tiền công là $8000\cdot 500000=4000000000$ đồng $=4$ tỷ đồng.
+
+d) **Đúng.** Trong $16$ ngày đầu tiên, số ngày công là $M(16)=\left[100t+8t\sqrt{t}-t^2\right]_0^{16}=1600+512-256=1856$ ngày công.
+</Cau>
+
+
+<DapAnNhanh title="Đáp án nhanh – Phần D (theo thứ tự a, b, c, d)">
+
+| Câu | Đáp án | Câu | Đáp án | Câu | Đáp án |
+|---|---|---|---|---|---|
+| 1 | **ĐĐĐS** | 2 | **ĐSĐĐ** | 3 | **ĐSSĐ** |
+| 4 | **ĐĐSS** | 5 | **ĐSSĐ** | 6 | **SSĐS** |
+| 7 | **SĐĐS** | 8 | **ĐĐĐS** | 9 | **ĐSĐS** |
+| 10 | **SĐĐS** | 11 | **ĐĐĐS** | 12 | **SSSS** |
+| 13 | **ĐSĐS** | 14 | **SĐĐĐ** | 15 | **SSSĐ** |
+| 16 | **ĐĐSĐ** | 17 | **ĐSĐĐ** | 18 | **ĐSSĐ** |
+| 19 | **SSĐS** | 20 | **ĐSSĐ** | 21 | **ĐĐSĐ** |
+| 22 | **SĐSĐ** | 23 | **SĐSS** | 24 | **ĐĐSS** |
+| 25 | **ĐĐSS** | 26 | **ĐĐĐS** | 27 | **SSSĐ** |
+| 28 | **ĐSĐĐ** | 29 | **ĐSĐĐ** | 30 | **ĐSĐS** |
+| 31 | **ĐĐSS** | 32 | **SĐSĐ** | 33 | **SĐĐĐ** |
+
+</DapAnNhanh>
+
+## E. Trả lời ngắn
+
+<DeBai trang="37" />
+
+<Cau so="1">
+
+**Đáp số: 11.** Ta có $\displaystyle I=\int_0^2 2x\,\mathrm{d}x+3\int_0^2 f(x)\,\mathrm{d}x-2\int_0^2 g(x)\,\mathrm{d}x=\left[x^2\right]_0^2+3\cdot 1-2\cdot(-2)=4+3+4=11$.
+</Cau>
+
+<Cau so="2">
+
+**Đáp số: 11.** Ta có $\displaystyle\int_1^3\frac{3x+2}{x}\,\mathrm{d}x=\int_1^3\left(3+\frac{2}{x}\right)\mathrm{d}x=\bigl[3x+2\ln x\bigr]_1^3=6+2\ln 3$. Vì $a,b,c\in\mathbb{Z}$ và $0 < c < 9$ nên $a=6$, $b=2$, $c=3$. Suy ra $S=a+b+c=6+2+3=11$.
+</Cau>
+
+<Cau so="3">
+
+**Đáp số: 1.** Với $a < 0 < b$, ta có $\displaystyle\int_a^b|x|\,\mathrm{d}x=\int_a^0(-x)\,\mathrm{d}x+\int_0^b x\,\mathrm{d}x=\left[-\frac{x^2}{2}\right]_a^0+\left[\frac{x^2}{2}\right]_0^b=\frac{1}{2}a^2+\frac{1}{2}b^2$. Suy ra $m=\dfrac{1}{2}$, $n=\dfrac{1}{2}$, do đó $m+n=1$.
+</Cau>
+
+<Cau so="4">
+
+**Đáp số: 4.** Ta có $\displaystyle\int_0^1(mx+n)\,\mathrm{d}x=\frac{m}{2}+n=3$ và $\displaystyle\int_0^2(mx+n)\,\mathrm{d}x=2m+2n=8$. Chia phương trình thứ hai cho $2$ ta được $m+n=4$.
+</Cau>
+
+<Cau so="5">
+
+**Đáp số: 13.** Ta có $\displaystyle\int_1^a(2x-3)\,\mathrm{d}x=\left[x^2-3x\right]_1^a=a^2-3a+2=0\Leftrightarrow a=1$ hoặc $a=2$. Do $0 < a_1 < a_2$ nên $a_1=1$, $a_2=2$. Khi đó $T=3^1+3^2+\log_2\left(\dfrac{2}{1}\right)=3+9+1=13$.
+</Cau>
+
+<Cau so="6">
+
+**Đáp số: 39.** Đặt $A=\displaystyle\int_1^2 f(t)\,\mathrm{d}t$, khi đó $f(x)=16x^3-15x^2+2Ax-21$. Lấy tích phân hai vế từ $1$ đến $2$: $A=\displaystyle\int_1^2(16x^3-15x^2+2Ax-21)\,\mathrm{d}x=\left[4x^4-5x^3+Ax^2-21x\right]_1^2=4+3A\Rightarrow A=-2$. Suy ra $f(x)=16x^3-15x^2-4x-21$, nên $f(2)=128-60-8-21=39$.
+</Cau>
+
+<Cau so="7">
+
+**Đáp số: 2,1.** Ta có $f'(x)=\dfrac{1}{x}+\dfrac{1}{x^2}$, suy ra $f(x)=\ln|x|-\dfrac{1}{x}+C_1$ với $x < 0$ và $f(x)=\ln x-\dfrac{1}{x}+C_2$ với $x > 0$. Từ $f(-2)=\dfrac{3}{2}\Rightarrow\ln 2+\dfrac{1}{2}+C_1=\dfrac{3}{2}\Rightarrow C_1=1-\ln 2$, nên $f(-1)=1+1-\ln 2=2-\ln 2$. Từ $f(2)=2\ln 2-\dfrac{3}{2}\Rightarrow\ln 2-\dfrac{1}{2}+C_2=2\ln 2-\dfrac{3}{2}\Rightarrow C_2=\ln 2-1$, nên $f(4)=2\ln 2-\dfrac{1}{4}+\ln 2-1=3\ln 2-\dfrac{5}{4}$. Vậy $f(-1)+f(4)=\dfrac{3}{4}+2\ln 2\approx 2{,}14$, làm tròn đến hàng phần mười được $2{,}1$.
+</Cau>
+
+<Cau so="8">
+
+**Đáp số: 7.** Ta có $f(x)=\begin{cases}-2 & \text{khi } x < -1\\ 2x & \text{khi } -1\le x\le 1\\ 2 & \text{khi } x > 1.\end{cases}$ Do $F(x)$ là nguyên hàm liên tục trên $\mathbb{R}$ và $F(1)=3$ nên $F(x)=x^2+2$ trên $[-1;1]$ và $F(x)=2x+1$ trên $[1;+\infty)$. Vậy $F(0)+F(2)=2+5=7$.
+</Cau>
+
+<Cau so="9">
+
+**Đáp số: 9.** Đồ thị $y=f(x)$ là đường gấp khúc qua $(0;4)$, $(2;0)$, $(3;-2)$, $(4;0)$, $(5;2)$ và $(6;2)$. Ta có $\displaystyle\int_0^5|f(x)|\,\mathrm{d}x=\frac{1}{2}\cdot 2\cdot 4+\frac{1}{2}\cdot 2\cdot 2+\frac{1}{2}\cdot 1\cdot 2=4+2+1=7$ và $\displaystyle\int_3^6 f(x)\,\mathrm{d}x=-\frac{1}{2}\cdot 1\cdot 2+\frac{1}{2}\cdot 1\cdot 2+1\cdot 2=-1+1+2=2$. Tổng bằng $7+2=9$.
+</Cau>
+
+<Cau so="10">
+
+**Đáp số: 6.** Ta có $\displaystyle\int_1^2\bigl[m^2+(4-4m)x+4x^3\bigr]\mathrm{d}x=\left[m^2x+(2-2m)x^2+x^4\right]_1^2=m^2-6m+21$, còn $\displaystyle\int_2^4 2x\,\mathrm{d}x=\left[x^2\right]_2^4=12$. Suy ra $m^2-6m+21=12\Leftrightarrow(m-3)^2=0\Leftrightarrow m=3$. Khi đó $\log_3(x+3)=2\Leftrightarrow x+3=9\Leftrightarrow x=6$.
+</Cau>
+
+<Cau so="11">
+
+**Đáp số: -0,5.** Ta có $\displaystyle\int_0^{m+1}2x\,\mathrm{d}x=(m+1)^2$ và $\displaystyle\int_0^m 6x^5\,\mathrm{d}x=m^6$. Phương trình trở thành $(m+1)^6=m^6\Leftrightarrow m+1=-m\Leftrightarrow m=-\dfrac{1}{2}=-0{,}5$.
+</Cau>
+
+<Cau so="12">
+
+**Đáp số: 0,11.** Ta có $\displaystyle\int_0^{12}\frac{1}{4}t(12-t)\,\mathrm{d}t=\frac{1}{4}\left[6t^2-\frac{t^3}{3}\right]_0^{12}=\frac{1}{4}(864-576)=72$. Hiệu suất của tim là $F=\dfrac{8}{72}=\dfrac{1}{9}\approx 0{,}11$ l/s.
+</Cau>
+
+<Cau so="13">
+
+**Đáp số: 24,5.** Nhiệt độ trung bình từ $6$ giờ đến $12$ giờ là $\displaystyle\frac{1}{12-6}\int_6^{12}\bigl(20+1{,}5(t-6)\bigr)\mathrm{d}t=\frac{1}{6}\left[20t+0{,}75(t-6)^2\right]_6^{12}=\frac{1}{6}(240+27-120)=24{,}5^\circ\text{C}$.
+</Cau>
+
+<Cau so="14">
+
+**Đáp số: 5.** Đổi $R_1=6370\text{ km}=6{,}37\cdot 10^6\text{ m}$ và $R_2=6370+35780=42150\text{ km}=4{,}215\cdot 10^7\text{ m}$. Công tối thiểu là $\displaystyle W=\int_{R_1}^{R_2}\frac{GMm}{h^2}\,\mathrm{d}h=GMm\left(\frac{1}{R_1}-\frac{1}{R_2}\right)=6{,}67\cdot 10^{-11}\cdot 6\cdot 10^{24}\cdot 1000\left(\frac{1}{6{,}37\cdot 10^6}-\frac{1}{4{,}215\cdot 10^7}\right)\approx 5{,}33\cdot 10^{10}\text{ J}$. Suy ra $a\approx 5{,}33$, làm tròn đến hàng đơn vị là $5$.
+</Cau>
+
+<Cau so="15">
+
+**Đáp số: 12295.** Lớp nước cách đỉnh bể $x\text{ m}$ ($2\le x\le 10$) là hình tròn có bán kính $r(x)=\dfrac{4}{10}x=0{,}4x$, nên $S(x)=\pi(0{,}4x)^2=0{,}16\pi x^2$. Công để bơm hết nước là $\displaystyle W=9{,}8\int_2^{10}x\cdot 0{,}16\pi x^2\,\mathrm{d}x=1{,}568\pi\left[\frac{x^4}{4}\right]_2^{10}=1{,}568\pi\cdot\frac{9984}{4}\approx 12295{,}34\text{ kJ}$, làm tròn đến hàng đơn vị là $12295$.
+</Cau>
+
+<Cau so="16">
+
+**Đáp số: 496.** Từ $c'(t)=-0{,}0005c(t)$ và $c(0)=0{,}05$, suy ra $c(t)=0{,}05e^{-0{,}0005t}$. Nồng độ trung bình từ $10\text{ s}$ đến $20\text{ s}$ là $\displaystyle\frac{1}{10}\int_{10}^{20}0{,}05e^{-0{,}0005t}\,\mathrm{d}t=\frac{0{,}05}{10\cdot(-0{,}0005)}\left(e^{-0{,}01}-e^{-0{,}005}\right)=10\left(e^{-0{,}005}-e^{-0{,}01}\right)\approx 496{,}26\cdot 10^{-4}\text{ mol/L}$. Làm tròn đến hàng đơn vị ta được $a=496$.
+</Cau>
+
+<Cau so="17">
+
+**Đáp số: 0,05.** Từ $y'(x)=-7\cdot 10^{-4}y(x)$ và $y(0)=0{,}05$, suy ra $y(x)=0{,}05e^{-0{,}0007x}$. Nồng độ trung bình từ $15\text{ s}$ đến $30\text{ s}$ là $\displaystyle\frac{1}{15}\int_{15}^{30}0{,}05e^{-0{,}0007x}\,\mathrm{d}x=\frac{0{,}05}{15\cdot 0{,}0007}\left(e^{-0{,}0105}-e^{-0{,}021}\right)\approx 0{,}0492\text{ mol/L}$, làm tròn đến hàng phần trăm được $0{,}05$.
+</Cau>
+
+<Cau so="18">
+
+**Đáp số: 700.** Lượng nước trong bể lúc $6$ giờ chiều ($t=12$) là $\displaystyle 250+\int_0^3 100t\,\mathrm{d}t+\int_3^6(900-200t)\,\mathrm{d}t+\int_6^{12}(100t-900)\,\mathrm{d}t=250+450+0+0=700$ gallon.
+</Cau>
+
+<Cau so="19">
+
+**Đáp số: 64.** Quãng đường xe đi được trong $24$ giây là $\displaystyle\int_0^8\frac{1}{2}t\,\mathrm{d}t+\int_8^{16}4\,\mathrm{d}t+\int_{16}^{24}\left(-\frac{1}{2}t+12\right)\mathrm{d}t=16+32+16=64\text{ dm}$.
+</Cau>
+
+<Cau so="20">
+
+**Đáp số: 50.** Xe dừng hẳn khi $-4t+20=0\Leftrightarrow t=5\text{ s}$. Quãng đường đi được là $\displaystyle\int_0^5(-4t+20)\,\mathrm{d}t=\left[-2t^2+20t\right]_0^5=50\text{ m}$.
+</Cau>
+
+<Cau so="21">
+
+**Đáp số: 168.** Trong $12$ giây đầu, xe đi được $s_1=\displaystyle\int_0^{12}2t\,\mathrm{d}t=144\text{ m}$ và đạt vận tốc $v_1(12)=24\text{ m/s}$. Khi phanh với gia tốc $a=-12\text{ m/s}^2$, vận tốc là $v_2(u)=24-12u$, xe dừng sau $2$ giây và đi thêm $s_2=\displaystyle\int_0^2(24-12u)\,\mathrm{d}u=24\text{ m}$. Tổng quãng đường là $144+24=168\text{ m}$.
+</Cau>
+
+<Cau so="22">
+
+**Đáp số: 4,07.** Hàm bậc ba có hai cực trị tại $x=-2$ và $x=0$ nên $f'(x)=k(x^2+2x)$, suy ra $f(x)=k\left(\dfrac{x^3}{3}+x^2\right)+C$. Từ $f(0)=1{,}2\Rightarrow C=1{,}2$ và $f(-2)=\dfrac{4}{3}k+1{,}2=1\Rightarrow k=-0{,}15$. Độ dài đường cong $AB$ là $\displaystyle T=\int_{-3}^1\sqrt{1+\bigl(-0{,}15(x^2+2x)\bigr)^2}\,\mathrm{d}x\approx 4{,}0674\text{ m}$, làm tròn đến hàng phần trăm là $4{,}07$.
+</Cau>
+
+<Cau so="23">
+
+**Đáp số: 6,41.** Chiều cao cây tăng thêm từ năm thứ $20$ đến năm thứ $30$ là $\displaystyle\int_{20}^{30}\bigl(\log_{1{,}2}(20t+1)+30\bigr)\mathrm{d}t\approx 640{,}60\text{ cm}\approx 6{,}41\text{ m}$.
+</Cau>
+
+<Cau so="24">
+
+**Đáp số: 84.** Khi đạp phanh, xe dừng sau thời gian $t$ thỏa mãn $-2t+12=0\Leftrightarrow t=6\text{ s}$. Trong $10$ giây cuối cùng, $4$ giây đầu xe chạy đều với vận tốc $12\text{ m/s}$ và $6$ giây sau xe đạp phanh, nên quãng đường là $4\cdot 12+\displaystyle\int_0^6(-2t+12)\,\mathrm{d}t=48+36=84\text{ m}$.
+</Cau>
+
+<Cau so="25">
+
+**Đáp số: 9000.** Tổng lượng nước chảy ra trong $20$ phút đầu tiên là $\displaystyle\int_0^{20}(500-5t)\,\mathrm{d}t=\left[500t-2{,}5t^2\right]_0^{20}=10000-1000=9000$ lít.
+</Cau>
+
+<Cau so="26">
+
+**Đáp số: 12,9.** Chi phí trung bình trong $12$ tháng là $\displaystyle\frac{1}{12}\int_0^{12}(0{,}005t^2+0{,}02t+12{,}5)\,\mathrm{d}t=\frac{1}{12}\left[\frac{0{,}005}{3}t^3+0{,}01t^2+12{,}5t\right]_0^{12}=12{,}86$ nghìn đồng, làm tròn đến hàng phần mười là $12{,}9$.
+</Cau>
+
+<Cau so="27">
+
+**Đáp số: 4.** Đặt $u=2x-1\Rightarrow\mathrm{d}u=2\,\mathrm{d}x$, ta có $\displaystyle\int_0^1|f'(2x-1)|\,\mathrm{d}x=\frac{1}{2}\int_{-1}^1|f'(u)|\,\mathrm{d}u$. Trên $[-1;0]$, hàm số nghịch biến từ $1$ xuống $-2$ nên $\displaystyle\int_{-1}^0|f'(u)|\,\mathrm{d}u=1-(-2)=3$. Trên $[0;1]$, hàm số đồng biến từ $-2$ lên $3$ nên $\displaystyle\int_0^1|f'(u)|\,\mathrm{d}u=3-(-2)=5$. Vậy tích phân bằng $\dfrac{1}{2}(3+5)=4$.
+</Cau>
+
+<Cau so="28">
+
+**Đáp số: 15.** Năm $2025$ ứng với $t=0$, năm $2040$ ứng với $t=15$. Nhiệt độ tăng thêm là $\displaystyle T(15)-T(0)=\int_0^{15}0{,}005(200+20x-2x^2)\,\mathrm{d}x=0{,}005\left[200x+10x^2-\frac{2}{3}x^3\right]_0^{15}=15^\circ\text{C}$.
+</Cau>
+
+<Cau so="29">
+
+**Đáp số: 53.** Trong giờ đầu, parabol có đỉnh $I(2;22)$ và đi qua $(0;10)$ nên $v(t)=-3(t-2)^2+22$, suy ra $v(1)=19\text{ km/h}$. Trong $2$ giờ còn lại vật chạy đều với vận tốc $19\text{ km/h}$. Tổng quãng đường là $\displaystyle\int_0^1\bigl(-3(t-2)^2+22\bigr)\mathrm{d}t+2\cdot 19=15+38=53\text{ km}$.
+</Cau>
+
+<Cau so="30">
+
+**Đáp số: 1,2.** Theo định luật Hooke $F=kx$, ta có $30=k\cdot 0{,}04\Rightarrow k=750\text{ N/m}$. Kéo giãn từ $20\text{ cm}$ đến $24\text{ cm}$ ứng với độ giãn $x$ từ $0{,}02\text{ m}$ đến $0{,}06\text{ m}$, nên công cần thiết là $\displaystyle W=\int_{0{,}02}^{0{,}06}750x\,\mathrm{d}x=375(0{,}06^2-0{,}02^2)=1{,}2\text{ J}$.
+</Cau>
+
+<Cau so="31">
+
+**Đáp số: 2.** Số lượng rắn tăng thêm trong $20$ năm qua là $\displaystyle\int_0^{20}\frac{1}{30}(23-2t)\,\mathrm{d}t=\frac{1}{30}\left[23t-t^2\right]_0^{20}=\frac{460-400}{30}=2$ nghìn con.
+</Cau>
+
+<Cau so="32">
+
+**Đáp số: 400.** Độ biến thiên độ cao sau $200\text{ s}$ bằng diện tích đại số dưới đồ thị: $50\cdot 2+\dfrac{1}{2}\cdot 50\cdot 2-\dfrac{1}{2}\cdot 100\cdot 2=100+50-100=50\text{ m}$. Vậy độ cao sau $200\text{ s}$ là $350+50=400\text{ m}$.
+</Cau>
+
+<Cau so="33">
+
+**Đáp số: 636.** Chiều cao mực nước giảm sau $90$ phút là $\displaystyle\left|\int_0^{90}\left(\frac{t}{54}-\frac{10}{3}\right)\mathrm{d}t\right|=\left|\frac{90^2}{108}-300\right|=225\text{ cm}$. Bán kính đáy bồn là $30\text{ cm}$, nên lượng nước đã mất là $\pi\cdot 30^2\cdot 225=202500\pi\text{ cm}^3=202{,}5\pi\text{ dm}^3\approx 636{,}17$ lít, làm tròn đến hàng đơn vị là $636$.
+</Cau>
+
+<Cau so="34">
+
+**Đáp số: 1,85.** Quãng đường đi được trong $10$ giây đầu bằng tổng diện tích các hình phẳng dưới đồ thị: $\dfrac{1}{2}\cdot 2\cdot 1+\dfrac{1+3}{2}\cdot 2+3\cdot 3+\dfrac{1}{2}\cdot 3\cdot 3=1+4+9+4{,}5=18{,}5\text{ m}$. Vận tốc trung bình là $\dfrac{18{,}5}{10}=1{,}85\text{ m/s}$.
+</Cau>
+
+<Cau so="35">
+
+**Đáp số: 4,4.** Độ cao nước là $h_0=20-4=16\text{ m}$. Tại vị trí cách đáy $x\text{ m}$, chiều dài lớp nước là $h(x)=30+\dfrac{50-30}{20}x=30+x$ và độ sâu là $k(x)=16-x$. Áp suất thủy tĩnh là $\displaystyle F=9800\int_0^{16}(30+x)(16-x)\,\mathrm{d}x=9800\left[480x-7x^2-\frac{x^3}{3}\right]_0^{16}\approx 4{,}43\cdot 10^7\text{ N}$, làm tròn đến hàng phần mười được $a=4{,}4$.
+</Cau>
+
+<Cau so="36">
+
+**Đáp số: 1720.** Khi chạm đất tại $t=40$, ta có $h(40)=0$. Độ cao ban đầu là $\displaystyle h(0)=-\int_0^{40}h'(t)\,\mathrm{d}t=-\left(\int_0^{19}(-80)\,\mathrm{d}t+\int_{19}^{21}(37t-783)\,\mathrm{d}t+\int_{21}^{40}(-6)\,\mathrm{d}t\right)=-(-1520-86-114)=1720\text{ m}$.
+</Cau>
+
+<Cau so="37">
+
+**Đáp số: 470.** Tổng chi phí khi sản xuất $100$ tấn sản phẩm là $\displaystyle C(100)=C(0)+\int_0^{100}(5-0{,}06x+0{,}00072x^2)\,\mathrm{d}x=30+\left[5x-0{,}03x^2+0{,}00024x^3\right]_0^{100}=30+500-300+240=470$ triệu đồng.
+</Cau>
+
+<Cau so="38">
+
+**Đáp số: 740.** Vận tốc đạt $400$ dặm/giờ khi $30(16-t^2)=400\Leftrightarrow t^2=\dfrac{8}{3}\Leftrightarrow t=\sqrt{\dfrac{8}{3}}$ giờ. Quãng đường đi được là $\displaystyle\int_0^{\sqrt{8/3}}30(16-t^2)\,\mathrm{d}t=30\left[16t-\frac{t^3}{3}\right]_0^{\sqrt{8/3}}\approx 740{,}29$ dặm, làm tròn đến hàng đơn vị là $740$.
+</Cau>
+
+<Cau so="39">
+
+**Đáp số: 1334.** Lợi nhuận thu được khi bán $90$ tấn sản phẩm là $\displaystyle P(90)=P(0)+\int_0^{90}(16-0{,}02x)\,\mathrm{d}x=-25+\left[16x-0{,}01x^2\right]_0^{90}=-25+1440-81=1334$ triệu đồng.
+</Cau>
+
+<Cau so="40">
+
+**Đáp số: 141,37.** Nhiệt độ mặt ngoài ($x=8$) là $\displaystyle T(8)=T(6)+\int_6^8\left(-\frac{30}{x}\right)\mathrm{d}x=150-30\ln\frac{8}{6}\approx 141{,}3695^\circ\text{C}$, làm tròn đến hàng phần trăm là $141{,}37$.
+</Cau>
+
+<Cau so="41">
+
+**Đáp số: 448.** Năm $2004$ ứng với $t=0$, năm $2015$ ứng với $t=11$. GDP đầu năm $2015$ là $\displaystyle 100+\int_0^{11}\left(30+\frac{1}{2}\sqrt{5+t}\right)\mathrm{d}t=100+\left[30t+\frac{1}{3}(5+t)^{3/2}\right]_0^{11}=100+330+\frac{64-5\sqrt{5}}{3}\approx 447{,}61$ tỉ USD, làm tròn đến hàng đơn vị là $448$.
+</Cau>
+
+<Cau so="42">
+
+**Đáp số: 2075.** Hàm cầu bậc nhất đi qua $(6000;331)$ và $(8000;303)$ có phương trình $p=-0{,}014x+415$. Điểm cân bằng thỏa mãn $-0{,}014x+415=0{,}0275x\Leftrightarrow x_0=10000$. Tổng thặng dư tiêu dùng và thặng dư sản xuất là $\displaystyle\int_0^{10000}\bigl((-0{,}014x+415)-0{,}0275x\bigr)\,\mathrm{d}x=\frac{1}{2}\cdot 10000\cdot 415=2075000\text{ USD}=2075$ nghìn USD.
+</Cau>
+
+<Cau so="43">
+
+**Đáp số: 17.** Từ năm $2020$ ($t=0$) đến năm $2030$ ($t=10$), số tiền tiết kiệm được là $\displaystyle\int_0^{10}(C_1-C_2)\,\mathrm{d}t=\int_0^{10}(0{,}9+0{,}16t)\,\mathrm{d}t=\left[0{,}9t+0{,}08t^2\right]_0^{10}=9+8=17$ triệu đô.
+</Cau>
+
+<Cau so="44">
+
+**Đáp số: 4531.** Số người vắc xin đã ngăn ngừa khỏi dịch bệnh trong giai đoạn từ tuần $25$ đến tuần $50$ được ước tính bằng $\displaystyle\int_{25}^{50}\bigl(N_1(t)-N_2(t)\bigr)\,\mathrm{d}t=\int_{25}^{50}(0{,}3t^2-5{,}5t-50)\,\mathrm{d}t=\left[0{,}1t^3-2{,}75t^2-50t\right]_{25}^{50}=4531{,}25\approx 4531$ người.
+</Cau>
+
+<Cau so="45">
+
+**Đáp số: 60.** Điểm cân bằng thỏa mãn $-0{,}2x+8=0{,}1x+2\Leftrightarrow x_0=20$. Tổng thặng dư tiêu dùng và thặng dư sản xuất là $\displaystyle\int_0^{20}\bigl((-0{,}2x+8)-(0{,}1x+2)\bigr)\,\mathrm{d}x=\int_0^{20}(6-0{,}3x)\,\mathrm{d}x=60$ triệu đồng.
+</Cau>
+
+<Cau so="46">
+
+**Đáp số: 337.** Lợi nhuận trong $10$ năm là $\displaystyle\int_0^{10}\bigl(R(t)-C(t)\bigr)\,\mathrm{d}t=\int_0^{10}(40+0{,}08t-0{,}2t^2)\,\mathrm{d}t=\left[40t+0{,}04t^2-\frac{0{,}2}{3}t^3\right]_0^{10}=400+4-\frac{200}{3}\approx 337{,}33$ triệu đô la, làm tròn đến hàng đơn vị là $337$.
+</Cau>
+
+<Cau so="47">
+
+**Đáp số: 80.** Tại độ cao $x\text{ (m)}$ ($0\le x\le 20$), trọng lượng của xô là $3\text{ N}$ và trọng lượng nước còn lại theo đồ thị là $2-0{,}1x\text{ (N)}$. Công thực hiện là $\displaystyle W=\int_0^{20}(3+2-0{,}1x)\,\mathrm{d}x=\left[5x-0{,}05x^2\right]_0^{20}=100-20=80\text{ J}$.
+</Cau>
+
+
+<DapAnNhanh title="Đáp án nhanh – Phần E">
+
+| Câu | Đáp án | Câu | Đáp án | Câu | Đáp án | Câu | Đáp án | Câu | Đáp án |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | **11** | 2 | **11** | 3 | **1** | 4 | **4** | 5 | **13** |
+| 6 | **39** | 7 | **2,1** | 8 | **7** | 9 | **9** | 10 | **6** |
+| 11 | **-0,5** | 12 | **0,11** | 13 | **24,5** | 14 | **5** | 15 | **12295** |
+| 16 | **496** | 17 | **0,05** | 18 | **700** | 19 | **64** | 20 | **50** |
+| 21 | **168** | 22 | **4,07** | 23 | **6,41** | 24 | **84** | 25 | **9000** |
+| 26 | **12,9** | 27 | **4** | 28 | **15** | 29 | **53** | 30 | **1,2** |
+| 31 | **2** | 32 | **400** | 33 | **636** | 34 | **1,85** | 35 | **4,4** |
+| 36 | **1720** | 37 | **470** | 38 | **740** | 39 | **1334** | 40 | **141,37** |
+| 41 | **448** | 42 | **2075** | 43 | **17** | 44 | **4531** | 45 | **60** |
+| 46 | **337** | 47 | **80** |  |  |  |  |  |  |
+
+</DapAnNhanh>
+
+## F. Bài tập nâng cao
+
+<DeBai trang="45" />
+
+### Dạng 1. Phương pháp tính tích phân
+
+<Cau so="1">
+
+Ta có $I = \int_0^1 \dfrac{\pi x^3 + e x^3 \cdot 2^x + 2^x}{\pi + e \cdot 2^x}\,\mathrm{d}x = \int_0^1 x^3\,\mathrm{d}x + \int_0^1 \dfrac{2^x}{\pi + e \cdot 2^x}\,\mathrm{d}x = \dfrac{1}{4} + \dfrac{1}{e\ln 2}\ln\left(\pi + e \cdot 2^x\right)\Big|_0^1 = \dfrac{1}{4} + \dfrac{1}{e\ln 2}\ln\left(\dfrac{\pi + 2e}{\pi + e}\right) = \dfrac{1}{4} + \dfrac{1}{e\ln 2}\ln\left(1 + \dfrac{e}{e + \pi}\right)$. Suy ra $m = 4,\ n = 2,\ p = 1$, nên $S = m + n + p = 7$.
+</Cau>
+
+<Cau so="2">
+
+Đặt $t = 2x$ trong tích phân thứ nhất được $\int_0^2 f(t)\,\mathrm{d}t = 4$. Đặt $t = 6x$ trong tích phân thứ hai được $\int_0^{12} f(t)\,\mathrm{d}t = 84$. Suy ra $\int_2^{12} f(t)\,\mathrm{d}t = 84 - 4 = 80$. Vì $f(5|x|+2)$ là hàm chẵn nên $\int_{-2}^2 f(5|x|+2)\,\mathrm{d}x = 2\int_0^2 f(5x+2)\,\mathrm{d}x = \dfrac{2}{5}\int_2^{12} f(t)\,\mathrm{d}t = \dfrac{2}{5}\cdot 80 = 32$.
+</Cau>
+
+<Cau so="3">
+
+Ta có $I = \int_{-1}^{-1/2} f(-2x - 1)\,\mathrm{d}x + \int_{-1/2}^1 f(2x + 1)\,\mathrm{d}x$. Đổi biến $t = -2x - 1$ ở tích phân đầu và $t = 2x + 1$ ở tích phân sau, thu được $I = \dfrac{1}{2}\int_0^1 f(t)\,\mathrm{d}t + \dfrac{1}{2}\int_0^3 f(t)\,\mathrm{d}t = \dfrac{4}{2} + \dfrac{6}{2} = 5$.
+</Cau>
+
+<Cau so="4">
+
+Đặt $x = \pi - t$, ta có $I = \int_0^\pi \dfrac{(\pi - t)\sin^{2018} t}{\sin^{2018} t + \cos^{2018} t}\,\mathrm{d}t = \pi\int_0^\pi \dfrac{\sin^{2018} t}{\sin^{2018} t + \cos^{2018} t}\,\mathrm{d}t - I$, suy ra $2I = \pi\int_0^\pi \dfrac{\sin^{2018} x}{\sin^{2018} x + \cos^{2018} x}\,\mathrm{d}x$. Lại đặt $x = \dfrac{\pi}{2} - u$ trên từng nửa hoặc $x = \pi - u$ thấy $\int_0^\pi \dfrac{\sin^{2018} x}{\sin^{2018} x + \cos^{2018} x}\,\mathrm{d}x = \dfrac{\pi}{2}$. Vậy $I = \dfrac{\pi^2}{4}$, suy ra $a = 2,\ b = 4$ và $P = 2a + b = 8$.
+</Cau>
+
+<Cau so="5">
+
+Ta có $\int_{-1}^1 f(|2x - 1|)\,\mathrm{d}x = \int_{-1}^{1/2} f(1 - 2x)\,\mathrm{d}x + \int_{1/2}^1 f(2x - 1)\,\mathrm{d}x = \dfrac{1}{2}\int_0^3 f(t)\,\mathrm{d}t + \dfrac{1}{2}\int_0^1 f(t)\,\mathrm{d}t = \dfrac{8}{2} + \dfrac{2}{2} = 5$.
+</Cau>
+
+<Cau so="6">
+
+Ta có $I = \int_{\sqrt{3}}^{2\sqrt{2}} \left(\dfrac{1}{x^2\sqrt{x^2 + 1}} + \dfrac{1}{x}\right)\mathrm{d}x$. Với $\int \dfrac{\mathrm{d}x}{x^2\sqrt{x^2 + 1}}$, đặt $x = \dfrac{1}{t}$ được $-\int \dfrac{t\,\mathrm{d}t}{\sqrt{t^2 + 1}} = -\sqrt{t^2 + 1} = -\dfrac{\sqrt{x^2 + 1}}{x}$. Do đó $I = \left(\ln|x| - \dfrac{\sqrt{x^2 + 1}}{x}\right)\Bigg|_{\sqrt{3}}^{2\sqrt{2}} = \ln\dfrac{2\sqrt{2}}{\sqrt{3}} - \dfrac{3}{2\sqrt{2}} + \dfrac{2}{\sqrt{3}} = \dfrac{1}{2}\ln\dfrac{8}{3} + \dfrac{2}{\sqrt{3}} - \dfrac{3}{\sqrt{8}}$. Suy ra $a = 3,\ b = 8$, nên $P = 4a - b = 4$.
+</Cau>
+
+<Cau so="7">
+
+Ta có $f(a) - f(b) = -\int_a^b f'(x)\,\mathrm{d}x$ với $a < b \le 1$. Để $f(a) - f(b)$ nhỏ nhất thì $\int_a^b f'(x)\,\mathrm{d}x$ lớn nhất. Lập bảng xét dấu $f'(x) = x(x^2 - 1)\sqrt{x^2 + 3}$: $f'(x) \le 0$ trên $(-\infty; -1]$, $f'(x) \ge 0$ trên $[-1; 0]$, $f'(x) \le 0$ trên $[0; 1]$. Vậy $\int_a^b f'(x)\,\mathrm{d}x$ đạt giá trị lớn nhất khi $a = -1,\ b = 0$. Đặt $u = \sqrt{x^2 + 3}$, ta được $-\int_{-1}^0 f'(x)\,\mathrm{d}x = -\int_2^{\sqrt{3}} (u^2 - 4)u^2\,\mathrm{d}u = \left(\dfrac{u^5}{5} - \dfrac{4u^3}{3}\right)\Bigg|_{\sqrt{3}}^2 = \dfrac{33\sqrt{3} - 64}{15}$.
+</Cau>
+
+<Cau so="8">
+
+Hàm số $f(x)$ liên tục và có đạo hàm tại $x = 1$ nên $\begin{cases} a + 1 = 1 + b \\ a = 2 \cdot 1 \end{cases} \Leftrightarrow a = b = 2$. Khi đó $I = \int_{-1}^1 (x^2 + 2)\,\mathrm{d}x + \int_1^2 (2x + 1)\,\mathrm{d}x = \dfrac{14}{3} + 4 = \dfrac{26}{3}$.
+</Cau>
+
+<Cau so="9">
+
+Đặt $u = x - \dfrac{1}{x^2} \Rightarrow \mathrm{d}u = \left(1 + \dfrac{2}{x^3}\right)\mathrm{d}x$. Ta có $\sqrt[3]{\dfrac{1}{x^8} - \dfrac{1}{x^{11}}} = \dfrac{1}{x^3}\sqrt[3]{x - \dfrac{1}{x^2}}$. Khi $x = 1 \Rightarrow u = 0$; khi $x = 2 \Rightarrow u = \dfrac{7}{4}$. Do đó $I = \int_0^{7/4} u^{1/3}\,\mathrm{d}u = \dfrac{3}{4}u^{4/3}\Big|_0^{7/4} = \dfrac{3}{4}\cdot\dfrac{7}{4}\sqrt[3]{\dfrac{7}{4}} = \dfrac{21}{32}\sqrt[3]{14}$. Suy ra $a = 21,\ b = 32,\ c = 14$ và $S = 21 + 32 - 14 = 39$.
+</Cau>
+
+<Cau so="10">
+
+Đặt $t = 1 - 3x \Rightarrow \mathrm{d}x = -\dfrac{1}{3}\mathrm{d}t$. Ta có $\int_0^2 [f(1 - 3x) + 9]\,\mathrm{d}x = \dfrac{1}{3}\int_{-5}^1 f(t)\,\mathrm{d}t + 18 = \dfrac{9}{3} + 18 = 21$.
+</Cau>
+
+<Cau so="11">
+
+Ta có $\int_0^2 f(x)\,\mathrm{d}x = \int_0^{10} f(x)\,\mathrm{d}x - \int_2^{10} f(x)\,\mathrm{d}x = 7 - 1 = 6$. Đặt $t = 2x$, suy ra $P = \int_0^1 f(2x)\,\mathrm{d}x = \dfrac{1}{2}\int_0^2 f(t)\,\mathrm{d}t = 3$.
+</Cau>
+
+<Cau so="12">
+
+Ta có $f'(x) = 2\cos^2 x + 1 = \cos 2x + 2 \Rightarrow f(x) = \dfrac{1}{2}\sin 2x + 2x + C$. Vì $f(0) = 4 \Rightarrow C = 4$. Khi đó $\int_0^{\pi/4} f(x)\,\mathrm{d}x = \left(-\dfrac{1}{4}\cos 2x + x^2 + 4x\right)\Bigg|_0^{\pi/4} = \dfrac{\pi^2}{16} + \pi + \dfrac{1}{4}$.
+</Cau>
+
+<Cau so="13">
+
+Ta có $f'(x) = 6x + 12x^2 + xe^{-x} \Rightarrow f(x) = 3x^2 + 4x^3 - (x + 1)e^{-x} + C$. Vì $f(0) = -1 \Rightarrow -1 + C = -1 \Rightarrow C = 0$. Khi đó $\int_0^1 f(x)\,\mathrm{d}x = \left[x^3 + x^4 + (x + 2)e^{-x}\right]_0^1 = 1 + 1 + \dfrac{3}{e} - 2 = \dfrac{3}{e}$.
+</Cau>
+
+<Cau so="14">
+
+Đặt $t = \ln x \Rightarrow \mathrm{d}t = \dfrac{\mathrm{d}x}{x}$. Tích phân trở thành $\int_0^1 \dfrac{2t + 1}{(t + 1)^2}\,\mathrm{d}t = \int_0^1 \left(\dfrac{2}{t + 1} - \dfrac{1}{(t + 1)^2}\right)\mathrm{d}t = \left(2\ln|t + 1| + \dfrac{1}{t + 1}\right)\Bigg|_0^1 = 2\ln 2 - \dfrac{1}{2}$. Suy ra $a = 2,\ b = 1,\ c = 2$ và $S = 2 + 1 + 2 = 5$.
+</Cau>
+
+<Cau so="15">
+
+Đặt $t = x^2 + 1 \Rightarrow x\,\mathrm{d}x = \dfrac{1}{2}\mathrm{d}t$. Khi đó $J = \dfrac{1}{2}\int_1^5 f(t)\,\mathrm{d}t + \int_0^2 x\,\mathrm{d}x = \dfrac{26}{2} + 2 = 15$.
+</Cau>
+
+<Cau so="16">
+
+Đặt $t = x^2 + 9 \Rightarrow x\,\mathrm{d}x = \dfrac{1}{2}\mathrm{d}t$. Ta có $I = \dfrac{1}{2}\int_9^{25} \ln t\,\mathrm{d}t = \dfrac{1}{2}(t\ln t - t)\Big|_9^{25} = 25\ln 5 - 9\ln 3 - 8$. Suy ra $a = 25,\ b = -9,\ c = -8$ và $T = a + b + c = 8$.
+</Cau>
+
+<Cau so="17">
+
+Đặt $x = -t$, cộng hai tích phân ta được $2I = \int_{-2}^2 \left(\dfrac{x^{2020}}{e^x + 1} + \dfrac{x^{2020}}{e^{-x} + 1}\right)\mathrm{d}x = \int_{-2}^2 x^{2020}\,\mathrm{d}x = 2\int_0^2 x^{2020}\,\mathrm{d}x = \dfrac{2^{2022}}{2021}$. Suy ra $I = \dfrac{2^{2021}}{2021}$, nên $a = 2021,\ b = 2021$ và $S = a + b = 4042$.
+</Cau>
+
+<Cau so="18">
+
+Đặt $t = x^2 + 3x + 1 \Rightarrow \mathrm{d}t = (2x + 3)\,\mathrm{d}x$. Với $x \ge 0$, khi $t = 1 \Rightarrow x = 0$; khi $t = 5 \Rightarrow x = 1$. Do đó $I = \int_1^5 f(t)\,\mathrm{d}t = \int_0^1 f(x^2 + 3x + 1)(2x + 3)\,\mathrm{d}x = \int_0^1 (x + 2)(2x + 3)\,\mathrm{d}x = \int_0^1 (2x^2 + 7x + 6)\,\mathrm{d}x = \dfrac{2}{3} + \dfrac{7}{2} + 6 = \dfrac{61}{6}$.
+</Cau>
+
+<Cau so="19">
+
+Ta có $\sin^4 x = \dfrac{3 - 4\cos 2x + \cos 4x}{8} \Rightarrow f(x) = \dfrac{3}{8}x - \dfrac{1}{4}\sin 2x + \dfrac{1}{32}\sin 4x$ (do $f(0) = 0$). Suy ra $\int_0^{\pi/2} f(x)\,\mathrm{d}x = \left(\dfrac{3}{16}x^2 + \dfrac{1}{8}\cos 2x - \dfrac{1}{128}\cos 4x\right)\Bigg|_0^{\pi/2} = \dfrac{3\pi^2}{64} - \dfrac{1}{4}$.
+</Cau>
+
+<Cau so="20">
+
+Đặt $t = \sin x \Rightarrow \mathrm{d}t = \cos x\,\mathrm{d}x$. Tích phân trở thành $\int_0^1 \dfrac{\mathrm{d}t}{t^2 - 5t + 6} = \int_0^1 \left(\dfrac{1}{t - 3} - \dfrac{1}{t - 2}\right)\mathrm{d}t = \ln\left|\dfrac{t - 3}{t - 2}\right|\Bigg|_0^1 = \ln 2 - \ln\dfrac{3}{2} = \ln\dfrac{4}{3}$. Suy ra $a = 1,\ b = 3$ và $a + b = 4$.
+</Cau>
+
+<Cau so="21">
+
+Ta có $f'(x) = \dfrac{1}{x + 1} - \dfrac{1}{(x + 1)^2} \Rightarrow f(x) = \ln(x + 1) + \dfrac{1}{x + 1} + C$. Vì $f(1) = \dfrac{1}{2} \Rightarrow C = -\ln 2$. Khi đó $\int_1^2 f(x)\,\mathrm{d}x = \left[(x + 1)\ln(x + 1) - (x + 1) + \ln(x + 1) - x\ln 2\right]_1^2 = 4\ln 3 - 4\ln 2 - 1 = 4\ln\dfrac{3}{2} - 1$. Suy ra $a = 4,\ b = 3,\ c = 2,\ d = 1$ và $a + b + c + d = 10$.
+</Cau>
+
+<Cau so="22">
+
+Đặt $t = \sqrt{2x - 3} \Rightarrow x = \dfrac{t^2 + 3}{2},\ \mathrm{d}x = t\,\mathrm{d}t$. Ta có $f(x) = \int \dfrac{t^2 + 17}{2}\,\mathrm{d}t = \dfrac{t^3}{6} + \dfrac{17t}{2} + C$. Với $x = 2 \Rightarrow t = 1$, từ $f(2) = 0 \Rightarrow C = -\dfrac{26}{3}$. Đặt $u = \dfrac{x}{2}$, khi đó $\int_4^7 f\left(\dfrac{x}{2}\right)\mathrm{d}x = 2\int_2^{7/2} f(u)\,\mathrm{d}u = 2\int_1^2 \left(\dfrac{t^3}{6} + \dfrac{17t}{2} - \dfrac{26}{3}\right)t\,\mathrm{d}t = 2\left(\dfrac{t^5}{30} + \dfrac{17t^3}{6} - \dfrac{13t^2}{3}\right)\Bigg|_1^2 = \dfrac{236}{15}$. Suy ra $a = 236,\ b = 15$ và $a + b = 251$.
+</Cau>
+
+<Cau so="23">
+
+Tích phân từng phần với $u = f(x),\ \mathrm{d}v = \mathrm{d}x$ (do $f(1) = 0$): $\int_0^1 f(x)\,\mathrm{d}x = \left[x f(x)\right]_0^1 - \int_0^1 x f'(x)\,\mathrm{d}x = -2019\cdot 2020\int_0^1 x^2(x - 1)^{2018}\,\mathrm{d}x$. Đặt $t = 1 - x$, ta được $-2019\cdot 2020\int_0^1 (1 - t)^2 t^{2018}\,\mathrm{d}t = -2019\cdot 2020\left(\dfrac{1}{2019} - \dfrac{2}{2020} + \dfrac{1}{2021}\right) = -\dfrac{2}{2021}$.
+</Cau>
+
+<Cau so="24">
+
+Ta có $\left(\dfrac{\sin^{2017} x \cos 2017x}{2017}\right)' = \sin^{2016} x \cos x \cos 2017x - \sin^{2017} x \sin 2017x = \sin^{2016} x (\cos x \cos 2017x - \sin x \sin 2017x) = \sin^{2016} x \cos 2018x$. Vậy $I = \dfrac{\sin^{2017} a \cos 2017a}{2017}$.
+</Cau>
+
+<Cau so="25">
+
+Đặt $t = x^2 + 1 \Rightarrow x\,\mathrm{d}x = \dfrac{1}{2}\mathrm{d}t$. Tích phân trở thành $\dfrac{1}{2}\int_1^2 \ln t\,\mathrm{d}t = \dfrac{1}{2}(t\ln t - t)\Big|_1^2 = \ln 2 - \dfrac{1}{2}$. Suy ra $a = 1,\ b = 1,\ c = 2$, nên $P = 13(1) + 10(1) + 84(2) = 191$.
+</Cau>
+
+<Cau so="26">
+
+Ta có $f(x) = -\sqrt{6 - x^2} + C$. Vì $f(\sqrt{2}) = -2 \Rightarrow C = 0$, suy ra $f(x) = -\sqrt{6 - x^2}$. Đặt $x = \sqrt{6}\sin t$, khi đó $\int_0^{\sqrt{3}} f(x)\,\mathrm{d}x = -6\int_0^{\pi/4} \cos^2 t\,\mathrm{d}t = -3\int_0^{\pi/4} (1 + \cos 2t)\,\mathrm{d}t = -\dfrac{3\pi}{4} - \dfrac{3}{2}$.
+</Cau>
+
+<Cau so="27">
+
+Ta có $f'(x) = \tan x(\tan^2 x + 1) = \dfrac{\tan x}{\cos^2 x} \Rightarrow f(x) = \dfrac{1}{2}\tan^2 x + C$. Vì $f(0) = 1 \Rightarrow C = 1$, nên $f(x) = \dfrac{1}{2\cos^2 x} + \dfrac{1}{2}$. Khi đó $\int_0^{\pi/4} f(x)\,\mathrm{d}x = \left(\dfrac{1}{2}\tan x + \dfrac{x}{2}\right)\Bigg|_0^{\pi/4} = \dfrac{1}{2} + \dfrac{\pi}{8} = \dfrac{4 + \pi}{8}$. Suy ra $a = 4,\ b = 8$ và $b - a = 4$.
+</Cau>
+
+<Cau so="28">
+
+Tích phân từng phần: $I = 16\left[x f(x)\right]_0^\pi - 16\int_0^\pi x f'(x)\,\mathrm{d}x = 16\pi f(\pi) - 16\int_0^\pi x f'(x)\,\mathrm{d}x$. Nhận xét $f'(\pi - x) = f'(x)$ nên $\int_0^\pi x f'(x)\,\mathrm{d}x = \dfrac{\pi}{2}\int_0^\pi f'(x)\,\mathrm{d}x = \dfrac{\pi}{2}f(\pi)$. Do đó $I = 8\pi f(\pi)$. Mặt khác $\int_0^\pi \sin^8 x\,\mathrm{d}x = \int_0^\pi \cos^8 x\,\mathrm{d}x$ nên $f(\pi) = -4\int_0^\pi \sin^6 x\,\mathrm{d}x = -4\cdot\pi\cdot\dfrac{5\cdot 3\cdot 1}{6\cdot 4\cdot 2} = -\dfrac{5\pi}{4}$. Vậy $I = 8\pi\left(-\dfrac{5\pi}{4}\right) = -10\pi^2$.
+</Cau>
+
+<Cau so="29">
+
+Ta có $\int_0^{\pi/4} \dfrac{x\,\mathrm{d}x}{\cos^2 x} = \left[x\tan x\right]_0^{\pi/4} - \int_0^{\pi/4} \tan x\,\mathrm{d}x = \dfrac{\pi}{4} + \ln|\cos x|\Big|_0^{\pi/4} = \dfrac{\pi}{4} - \ln\sqrt{2} = \dfrac{\pi}{4} - \ln 2 + \ln\sqrt{2}$. Suy ra $a = 4,\ b = 2$, nên $a + 3b = 10$.
+</Cau>
+
+<Cau so="30">
+
+Tích phân từng phần với $u = \ln x,\ \mathrm{d}v = \dfrac{\mathrm{d}x}{x^2}$: $\int_1^2 \dfrac{\ln x}{x^2}\,\mathrm{d}x = \left(-\dfrac{\ln x}{x} - \dfrac{1}{x}\right)\Bigg|_1^2 = \dfrac{1}{2} - \dfrac{1}{2}\ln 2$. Suy ra $b = 1,\ c = 2,\ a = -\dfrac{1}{2}$, nên $T = 2\left(-\dfrac{1}{2}\right) + 3(1) + 2 = 4$.
+</Cau>
+
+<Cau so="31">
+
+Đặt $t = \sqrt{3x + 1} \Rightarrow x = \dfrac{t^2 - 1}{3},\ \mathrm{d}x = \dfrac{2t}{3}\,\mathrm{d}t$. Tích phân trở thành $\int_1^2 \dfrac{2t}{(t + 1)(t + 2)}\,\mathrm{d}t = \int_1^2 \left(\dfrac{4}{t + 2} - \dfrac{2}{t + 1}\right)\mathrm{d}t = \left(4\ln(t + 2) - 2\ln(t + 1)\right)\Big|_1^2 = 10\ln 2 - 6\ln 3$. Suy ra $a = 10,\ b = -6,\ c = 0$, nên $a + b + c = 4$.
+</Cau>
+
+<Cau so="32">
+
+Đặt $t = 5 - 3x \Rightarrow \mathrm{d}x = -\dfrac{1}{3}\mathrm{d}t$. Khi đó $P = \dfrac{1}{3}\int_{-1}^5 f(t)\,\mathrm{d}t + \int_0^2 7\,\mathrm{d}x = \dfrac{15}{3} + 14 = 19$.
+</Cau>
+
+<Cau so="33">
+
+Ta có $I = \int_{-2}^{1/2} f(1 - 2x)\,\mathrm{d}x + \int_{1/2}^2 f(2x - 1)\,\mathrm{d}x = \dfrac{1}{2}\int_0^5 f(t)\,\mathrm{d}t + \dfrac{1}{2}\int_0^3 f(t)\,\mathrm{d}t = \dfrac{5}{2} - \dfrac{1}{2} = 2$.
+</Cau>
+
+<Cau so="34">
+
+Đặt $t = e^x \Rightarrow \mathrm{d}x = \dfrac{\mathrm{d}t}{t}$. Tích phân trở thành $\int_3^6 \dfrac{\mathrm{d}t}{t^2 - 3t + 2} = \int_3^6 \left(\dfrac{1}{t - 2} - \dfrac{1}{t - 1}\right)\mathrm{d}t = \ln\left|\dfrac{t - 2}{t - 1}\right|\Bigg|_3^6 = \ln\dfrac{4}{5} - \ln\dfrac{1}{2} = \ln\dfrac{8}{5} = 3\ln 2 - \ln 5$. Suy ra $a = 2,\ b = 5$ và $P = ab = 10$.
+</Cau>
+
+<Cau so="35">
+
+Đặt $t = x^3 + 3x + 1 \Rightarrow \mathrm{d}t = (3x^2 + 3)\,\mathrm{d}x$. Khi $t = -3 \Rightarrow x = -1$; khi $t = 1 \Rightarrow x = 0$. Do đó $I = \int_{-1}^0 (2x - 3)(3x^2 + 3)\,\mathrm{d}x = 3\int_{-1}^0 (2x^3 - 3x^2 + 2x - 3)\,\mathrm{d}x = 3\left(\dfrac{x^4}{2} - x^3 + x^2 - 3x\right)\Bigg|_{-1}^0 = -\dfrac{33}{2}$.
+</Cau>
+
+<Cau so="36">
+
+Từ $\int_1^3 f(2x)\,\mathrm{d}x = 10 \Rightarrow \int_2^6 f(t)\,\mathrm{d}t = 20$. Suy ra $\int_0^6 f(t)\,\mathrm{d}t = -5 + 20 = 15$. Do đó $I = \int_0^2 f(3x)\,\mathrm{d}x = \dfrac{1}{3}\int_0^6 f(t)\,\mathrm{d}t = 5$.
+</Cau>
+
+<Cau so="37">
+
+Đặt $t = 4x \Rightarrow \mathrm{d}x = \dfrac{1}{4}\mathrm{d}t$. Khi đó $I = \int_0^1 f(4x)\,\mathrm{d}x = \dfrac{1}{4}\int_0^4 f(t)\,\mathrm{d}t = \dfrac{3}{4}$.
+</Cau>
+
+<Cau so="38">
+
+Lấy tích phân hai vế trên $[1; 4]$: $\int_1^4 f(x)\,\mathrm{d}x = \int_1^4 \dfrac{f(2\sqrt{x} - 1)}{\sqrt{x}}\,\mathrm{d}x + \int_1^4 \dfrac{\ln x}{x}\,\mathrm{d}x$. Đặt $t = 2\sqrt{x} - 1 \Rightarrow \mathrm{d}t = \dfrac{\mathrm{d}x}{\sqrt{x}}$, thu được $\int_1^4 \dfrac{f(2\sqrt{x} - 1)}{\sqrt{x}}\,\mathrm{d}x = \int_1^3 f(t)\,\mathrm{d}t$. Còn $\int_1^4 \dfrac{\ln x}{x}\,\mathrm{d}x = \dfrac{\ln^2 x}{2}\Big|_1^4 = 2\ln^2 2$. Vậy $I = \int_3^4 f(x)\,\mathrm{d}x = \int_1^4 f(x)\,\mathrm{d}x - \int_1^3 f(x)\,\mathrm{d}x = 2\ln^2 2$.
+</Cau>
+
+<Cau so="39">
+
+Đặt $t = \sin x \Rightarrow \mathrm{d}t = \cos x\,\mathrm{d}x$. Tích phân trở thành $\int_0^1 \dfrac{\mathrm{d}t}{(t - 2)(t - 3)} = \ln\left|\dfrac{t - 3}{t - 2}\right|\Bigg|_0^1 = \ln\dfrac{4}{3}$. Suy ra $a = 1,\ b = 0,\ c = 3$ và $S = a + b + c = 4$.
+</Cau>
+
+<Cau so="40">
+
+Nhân tử và mẫu với $e^x$: $\int_0^1 \dfrac{x e^x \cdot (x + 1)e^x}{x e^x + 1}\,\mathrm{d}x$. Đặt $u = x e^x \Rightarrow \mathrm{d}u = (x + 1)e^x\,\mathrm{d}x$. Khi $x = 0 \Rightarrow u = 0$; khi $x = 1 \Rightarrow u = e$. Tích phân trở thành $\int_0^e \dfrac{u}{u + 1}\,\mathrm{d}u = \left[u - \ln(u + 1)\right]_0^e = e - \ln(e + 1)$. Suy ra $a = 1,\ b = -1,\ c = 1$, nên $P = 1 + 2(-1) - 1 = -2$.
+</Cau>
+
+<Cau so="41">
+
+Ta có $\dfrac{1}{(x + 1)\sqrt{x} + x\sqrt{x + 1}} = \dfrac{1}{\sqrt{x(x + 1)}(\sqrt{x + 1} + \sqrt{x})} = \dfrac{\sqrt{x + 1} - \sqrt{x}}{\sqrt{x(x + 1)}} = \dfrac{1}{\sqrt{x}} - \dfrac{1}{\sqrt{x + 1}}$. Do đó $\int_1^2 \left(\dfrac{1}{\sqrt{x}} - \dfrac{1}{\sqrt{x + 1}}\right)\mathrm{d}x = \left(2\sqrt{x} - 2\sqrt{x + 1}\right)\Big|_1^2 = 4\sqrt{2} - 2\sqrt{3} - 2 = \sqrt{32} - \sqrt{12} - 2$. Suy ra $a = 32,\ b = 12,\ c = 2$ và $P = 46$.
+</Cau>
+
+<Cau so="42">
+
+Ta có $f(x) = -\dfrac{2}{\sin 2x} + C$. Vì $f\left(\dfrac{\pi}{4}\right) = -2 \Rightarrow C = 0$. Khi đó $\int_{\pi/6}^{\pi/3} \left(-\dfrac{2}{\sin 2x}\right)\mathrm{d}x = -\ln|\tan x|\Big|_{\pi/6}^{\pi/3} = -\ln\sqrt{3} + \ln\dfrac{1}{\sqrt{3}} = -\ln 3$.
+</Cau>
+
+<Cau so="43">
+
+Ta có $f'(x) = 4 - \cos 2x \Rightarrow f(x) = 4x - \dfrac{1}{2}\sin 2x + C$. Vì $f(0) = 4 \Rightarrow C = 4$. Khi đó $\int_0^{\pi/4} f(x)\,\mathrm{d}x = \left(2x^2 + \dfrac{1}{4}\cos 2x + 4x\right)\Bigg|_0^{\pi/4} = \dfrac{\pi^2}{8} + \pi - \dfrac{1}{4}$.
+</Cau>
+
+<Cau so="44">
+
+Đặt $u = f(x)$, từ $u^5 + 3u = 5 - x \Rightarrow x = 5 - u^5 - 3u \Rightarrow \mathrm{d}x = -(5u^4 + 3)\,\mathrm{d}u$. Khi $x = 1 \Rightarrow u = 1$; khi $x = 5 \Rightarrow u = 0$. Do đó $\int_1^5 f(x)\,\mathrm{d}x = \int_1^0 u(-5u^4 - 3)\,\mathrm{d}u = \int_0^1 (5u^5 + 3u)\,\mathrm{d}u = \dfrac{5}{6} + \dfrac{3}{2} = \dfrac{7}{3}$.
+</Cau>
+
+<Cau so="45">
+
+Đặt $t = 3x \Rightarrow I = \dfrac{1}{9}\int_0^3 t f'(t)\,\mathrm{d}t = \dfrac{1}{9}\left(\left[t f(t)\right]_0^3 - \int_0^3 f(t)\,\mathrm{d}t\right) = \dfrac{1}{9}(3 \cdot 21 - 9) = 6$.
+</Cau>
+
+<Cau so="46">
+
+Từ hệ $\begin{cases} \int_0^2 [f(x) + g(x)]\,\mathrm{d}x = 10 \\ \int_0^2 [3f(x) - g(x)]\,\mathrm{d}x = 6 \end{cases} \Rightarrow \int_0^2 f(x)\,\mathrm{d}x = 4$ và $\int_0^2 g(x)\,\mathrm{d}x = 6$. Đổi biến $t = 2021 - x$ và $u = 2x$, ta có $\int_{2019}^{2021} f(2021 - x)\,\mathrm{d}x + 3\int_0^1 g(2x)\,\mathrm{d}x = \int_0^2 f(t)\,\mathrm{d}t + \dfrac{3}{2}\int_0^2 g(u)\,\mathrm{d}u = 4 + \dfrac{3}{2}\cdot 6 = 13$.
+</Cau>
+
+<Cau so="47">
+
+Đặt $t = 4\sin x - 2$ ở tích phân đầu và $u = x + 2$ ở tích phân sau, biểu thức trở thành $\dfrac{1}{4}\int_{-2}^2 f'(t)\,\mathrm{d}t + \dfrac{1}{4}\int_2^4 f'(u)\,\mathrm{d}u = \dfrac{1}{4}\int_{-2}^4 f'(t)\,\mathrm{d}t = \dfrac{f(4) - f(-2)}{4}$. (Lưu ý: đề gốc trong tài liệu bị thiếu hình vẽ đồ thị hàm số $y = f(x)$ nên kết quả dừng ở dạng $\dfrac{f(4) - f(-2)}{4}$).
+
+<CanKiemTra>Đề gốc có chỗ in nhầm hoặc thiếu dữ kiện (xem ghi chú trong lời giải); cần đối chiếu lại với tài liệu gốc.</CanKiemTra>
+</Cau>
+
+<Cau so="48">
+
+Đặt $t = x^2 + 9 \Rightarrow x\,\mathrm{d}x = \dfrac{1}{2}\mathrm{d}t$. Ta có $\dfrac{1}{2}\int_9^{25} \ln t\,\mathrm{d}t = 25\ln 5 - 9\ln 3 - 8$. Suy ra $a = 25,\ b = -9,\ c = -8$ và $T = a + b + c = 8$.
+</Cau>
+
+<Cau so="49">
+
+Đặt $t = \sqrt{3x + 1} \Rightarrow \mathrm{d}x = \dfrac{2t}{3}\,\mathrm{d}t$. Tích phân trở thành $\dfrac{2}{3}\int_1^4 f(t)\,\mathrm{d}t = \dfrac{2}{3}\left[\int_1^2 (2 + t)\,\mathrm{d}t + \int_2^4 t^2\,\mathrm{d}t\right] = \dfrac{2}{3}\left(\dfrac{7}{2} + \dfrac{56}{3}\right) = \dfrac{133}{9}$.
+</Cau>
+
+<Cau so="50">
+
+Nhân hai vế với $2x$ rồi lấy tích phân từ $1$ đến $4$: $\int_1^4 2x f(x^2 + 1)\,\mathrm{d}x + \int_1^4 \dfrac{f(\sqrt{x})}{2\sqrt{x}}\,\mathrm{d}x = \int_1^4 2\ln x\,\mathrm{d}x$. Đổi biến $t = x^2 + 1$ ở tích phân đầu và $t = \sqrt{x}$ ở tích phân sau, vế trái bằng $\int_2^{17} f(t)\,\mathrm{d}t + \int_1^2 f(t)\,\mathrm{d}t = \int_1^{17} f(t)\,\mathrm{d}t$. Vế phải bằng $2(x\ln x - x)\Big|_1^4 = 8\ln 4 - 6$. Suy ra $a = 8,\ b = 6$ và $a + 2b = 20$.
+</Cau>
+
+<Cau so="51">
+
+Tích phân từng phần với $u = \ln x,\ \mathrm{d}v = \dfrac{\mathrm{d}x}{(1 + x)^2}$: $I = -\dfrac{\ln x}{1 + x}\Bigg|_1^e + \int_1^e \dfrac{\mathrm{d}x}{x(1 + x)} = -\dfrac{1}{e + 1} + \ln\dfrac{x}{1 + x}\Bigg|_1^e = -\dfrac{1}{e + 1} + 1 + \ln\dfrac{2}{e + 1}$. Suy ra $a = -1,\ b = 1,\ c = 1$ và $a + b + c = 1$.
+</Cau>
+
+<Cau so="52">
+
+Tích phân từng phần với $u = \ln(x + 1),\ \mathrm{d}v = x^2\,\mathrm{d}x$ (chọn $v = \dfrac{x^3 + 1}{3}$): $\int_3^5 x^2\ln(x + 1)\,\mathrm{d}x = \dfrac{x^3 + 1}{3}\ln(x + 1)\Bigg|_3^5 - \dfrac{1}{3}\int_3^5 (x^2 - x + 1)\,\mathrm{d}x = 42\ln 6 - \dfrac{28}{3}\ln 4 - \dfrac{80}{9} = \dfrac{126\ln 3 + 70\ln 2}{3} - \dfrac{80}{9}$. Suy ra $a = 126,\ b = 70,\ c = 80$, nên $b + c - a = 24$.
+</Cau>
+
+<Cau so="53">
+
+Đặt $t = e^x + 1 \Rightarrow e^x\,\mathrm{d}x = \mathrm{d}t$. Ta có $\int_2^{e+1} f(t)\,\mathrm{d}t = \int_2^3 (at - 3a + 7)\,\mathrm{d}t + \int_3^{e+1} (2t + 1)\,\mathrm{d}t = \left(-\dfrac{a}{2} + 7\right) + (e^2 + 3e - 10) = e^2 + 3e - 3 - \dfrac{a}{2}$. Theo giả thiết $e^2 + 3e - 3 - \dfrac{a}{2} = e^2 \Rightarrow a = 6e - 6$.
+</Cau>
+
+<Cau so="54">
+
+Đặt $t = \sqrt{e^x} \Rightarrow x = 2\ln t,\ \mathrm{d}x = \dfrac{2}{t}\,\mathrm{d}t$. Tích phân trở thành $\int_1^2 \dfrac{2}{t(t + 1)}\,\mathrm{d}t = 2\ln\dfrac{t}{t + 1}\Bigg|_1^2 = 2\ln\dfrac{2}{3} - 2\ln\dfrac{1}{2} = 4\ln 2 - 2\ln 3$. Suy ra $a = 0,\ b = 4,\ c = -2$, nên $T = a + b + c = 2$.
+</Cau>
+
+<Cau so="55">
+
+Tách $I = \int_1^2 \dfrac{x\,\mathrm{d}x}{(x + 1)^2} + \int_1^2 \dfrac{\ln x\,\mathrm{d}x}{(x + 1)^2}$. Ta có $\int_1^2 \dfrac{x\,\mathrm{d}x}{(x + 1)^2} = \left(\ln(x + 1) + \dfrac{1}{x + 1}\right)\Bigg|_1^2 = \ln\dfrac{3}{2} - \dfrac{1}{6}$; và $\int_1^2 \dfrac{\ln x\,\mathrm{d}x}{(x + 1)^2} = -\dfrac{\ln x}{x + 1}\Bigg|_1^2 + \ln\dfrac{x}{x + 1}\Bigg|_1^2 = \dfrac{5}{3}\ln 2 - \ln 3$. Cộng lại được $I = \dfrac{2}{3}\ln 2 - \dfrac{1}{6}$. Suy ra $a = 2,\ b = 3,\ c = 6$, nên $S = \dfrac{2 + 3}{6} = \dfrac{5}{6}$.
+</Cau>
+
+<Cau so="56">
+
+Đặt $t = 2\cos x - 1 \Rightarrow \sin x\,\mathrm{d}x = -\dfrac{1}{2}\mathrm{d}t$. Khi đó $I = \dfrac{1}{2}\int_{-1}^1 f(|t|)\,\mathrm{d}t = \int_0^1 f(t)\,\mathrm{d}t = \int_0^1 (t^2 - 1)\,\mathrm{d}t = -\dfrac{2}{3}$.
+</Cau>
+
+<Cau so="57">
+
+Đặt $u = x^2 \Rightarrow \mathrm{d}u = 2x\,\mathrm{d}x$, tích phân thành $\dfrac{1}{2}\int_0^1 u\ln\dfrac{4 - u}{4 + u}\,\mathrm{d}u$. Tích phân từng phần với $\mathrm{d}v = u\,\mathrm{d}u$, chọn $v = \dfrac{u^2 - 16}{2}$: $I = \dfrac{u^2 - 16}{4}\ln\dfrac{4 - u}{4 + u}\Bigg|_0^1 - \dfrac{1}{4}\int_0^1 (u^2 - 16)\cdot\dfrac{-8}{16 - u^2}\,\mathrm{d}u = -2 - \dfrac{15}{4}\ln\dfrac{3}{5}$. Vì $p < q$ nên $a = -2,\ b = -\dfrac{15}{4},\ p = 3,\ q = 5$, suy ra $S = ab + pq = \dfrac{15}{2} + 15 = \dfrac{45}{2}$.
+</Cau>
+
+<Cau so="58">
+
+Đặt $t = e^x \Rightarrow \mathrm{d}x = \dfrac{\mathrm{d}t}{t}$. Tích phân trở thành $\int_3^6 \dfrac{\mathrm{d}t}{t^2 - 3t + 2} = \ln\left|\dfrac{t - 2}{t - 1}\right|\Bigg|_3^6 = 3\ln 2 - \ln 5$. Suy ra $a = 2,\ b = 5$ và $P = ab = 10$.
+</Cau>
+
+### Dạng 2. Tích phân hàm ẩn
+
+<DeBai trang="50" />
+
+<Cau so="1">
+
+Viết lại bất đẳng thức: $\int_0^1 \left(3f'(x)[f(x)]^2 - 2\sqrt{f'(x)}f(x) + \dfrac{1}{3}\right)\mathrm{d}x \le 0 \Leftrightarrow 3\int_0^1 \left(\sqrt{f'(x)}f(x) - \dfrac{1}{3}\right)^2 \mathrm{d}x \le 0$. Do đó $\sqrt{f'(x)}f(x) = \dfrac{1}{3} \Rightarrow f'(x)[f(x)]^2 = \dfrac{1}{9} \Rightarrow \left([f(x)]^3\right)' = \dfrac{1}{3}$. Suy ra $[f(x)]^3 = \dfrac{x}{3} + C$. Vì $f(0) = 1 \Rightarrow C = 1$, nên $[f(x)]^3 = \dfrac{x}{3} + 1$. Vậy $\int_0^1 [f(x)]^3\,\mathrm{d}x = \int_0^1 \left(\dfrac{x}{3} + 1\right)\mathrm{d}x = \dfrac{1}{6} + 1 = \dfrac{7}{6}$.
+</Cau>
+
+<Cau so="2">
+
+Đặt $t = \sqrt{x} \Rightarrow \int_0^1 f(\sqrt{x})\,\mathrm{d}x = 2\int_0^1 t f(t)\,\mathrm{d}t = \dfrac{2}{5} \Rightarrow \int_0^1 x f(x)\,\mathrm{d}x = \dfrac{1}{5}$. Tích phân từng phần: $\int_0^1 x f(x)\,\mathrm{d}x = \dfrac{x^2}{2}f(x)\Big|_0^1 - \dfrac{1}{2}\int_0^1 x^2 f'(x)\,\mathrm{d}x = \dfrac{1}{2} - \dfrac{1}{2}\int_0^1 x^2 f'(x)\,\mathrm{d}x = \dfrac{1}{5} \Rightarrow \int_0^1 x^2 f'(x)\,\mathrm{d}x = \dfrac{3}{5}$. Ta thấy $\left(\int_0^1 x^2 f'(x)\,\mathrm{d}x\right)^2 = \dfrac{9}{25} = \left(\int_0^1 x^4\,\mathrm{d}x\right)\left(\int_0^1 [f'(x)]^2\,\mathrm{d}x\right)$, nên theo bất đẳng thức Cauchy-Schwarz, $f'(x) = k x^2$. Thay vào được $\dfrac{k}{5} = \dfrac{3}{5} \Rightarrow k = 3 \Rightarrow f(x) = x^3 + C$. Vì $f(1) = 1 \Rightarrow C = 0 \Rightarrow f(x) = x^3$. Vậy $I = \int_0^1 x^3\,\mathrm{d}x = \dfrac{1}{4}$.
+</Cau>
+
+<Cau so="3">
+
+Đặt $t = a - x$, ta có $I = \int_0^a \dfrac{\mathrm{d}t}{k + f(a - t)} = \int_0^a \dfrac{\mathrm{d}t}{k + \dfrac{k^2}{f(t)}} = \int_0^a \dfrac{f(t)}{k(k + f(t))}\,\mathrm{d}t = \dfrac{1}{k}\int_0^a \left(1 - \dfrac{k}{k + f(t)}\right)\mathrm{d}t = \dfrac{a}{k} - I$. Suy ra $2I = \dfrac{a}{k} \Rightarrow I = \dfrac{a}{2k}$.
+</Cau>
+
+<Cau so="4">
+
+Ta có $\sqrt{2 + 2\cos 2x} = 2|\cos x| = 2\cos x$ trên $\left[-\dfrac{\pi}{2}; \dfrac{\pi}{2}\right]$. Đặt $x = -t$, cộng hai tích phân thu được $2I = \int_{-\pi/2}^{\pi/2} [f(x) + f(-x)]\,\mathrm{d}x = \int_{-\pi/2}^{\pi/2} 2\cos x\,\mathrm{d}x = 4$, suy ra $I = 2$.
+</Cau>
+
+<Cau so="5">
+
+Từ giả thiết suy ra $\dfrac{f'(x)}{2\sqrt{f(x) + 1}} = \dfrac{x}{\sqrt{x^2 + 1}}$. Lấy nguyên hàm hai vế: $\sqrt{f(x) + 1} = \sqrt{x^2 + 1} + C$. Vì $f(0) = 0 \Rightarrow C = 0$, nên $f(x) = x^2$. Vậy $f(\sqrt{3}) = 3$.
+</Cau>
+
+<Cau so="6">
+
+Tích phân từng phần: $\int_0^1 \cos\left(\dfrac{\pi}{2}x\right)f(x)\,\mathrm{d}x = \dfrac{2}{\pi}\sin\left(\dfrac{\pi}{2}x\right)f(x)\Bigg|_0^1 - \dfrac{2}{\pi}\int_0^1 \sin\left(\dfrac{\pi}{2}x\right)f'(x)\,\mathrm{d}x = \dfrac{1}{2}$ (vì $f(1) = 0$), suy ra $\int_0^1 \sin\left(\dfrac{\pi}{2}x\right)f'(x)\,\mathrm{d}x = -\dfrac{\pi}{4}$. Mặt khác $\int_0^1 \sin^2\left(\dfrac{\pi}{2}x\right)\mathrm{d}x = \dfrac{1}{2}$, nên $\int_0^1 \left[f'(x) + \dfrac{\pi}{2}\sin\left(\dfrac{\pi}{2}x\right)\right]^2 \mathrm{d}x = \dfrac{\pi^2}{8} + 2\cdot\dfrac{\pi}{2}\left(-\dfrac{\pi}{4}\right) + \dfrac{\pi^2}{4}\cdot\dfrac{1}{2} = 0$. Suy ra $f'(x) = -\dfrac{\pi}{2}\sin\left(\dfrac{\pi}{2}x\right) \Rightarrow f(x) = \cos\left(\dfrac{\pi}{2}x\right)$ (do $f(1) = 0$). Vậy $\int_0^1 f(x)\,\mathrm{d}x = \dfrac{2}{\pi}$.
+</Cau>
+
+<Cau so="7">
+
+Chia hai vế cho $[f(x)]^2$ (vì $f(x)$ đồng biến và $f(0) = 1 > 0$ nên $f(x) > 0$ trên $[0; 2]$): $\dfrac{f(x)f''(x) - [f'(x)]^2}{[f(x)]^2} = 1 \Leftrightarrow \left(\dfrac{f'(x)}{f(x)}\right)' = 1 \Leftrightarrow (\ln f(x))'' = 1$. Suy ra $\ln f(x) = \dfrac{x^2}{2} + ax + b$. Từ $f(0) = 1 \Rightarrow b = 0$; từ $f(2) = e^6 \Rightarrow 2 + 2a = 6 \Rightarrow a = 2$. Vậy $f(1) = e^{1/2 + 2} = e^{5/2}$.
+</Cau>
+
+<Cau so="8">
+
+Tích phân từng phần: $\int_0^1 (x + 1)e^x f(x)\,\mathrm{d}x = \left[x e^x f(x)\right]_0^1 - \int_0^1 x e^x f'(x)\,\mathrm{d}x = -\int_0^1 x e^x f'(x)\,\mathrm{d}x = \dfrac{e^2 - 1}{4}$ (do $f(1) = 0$). Mặt khác $\int_0^1 x^2 e^{2x}\,\mathrm{d}x = \dfrac{e^2 - 1}{4}$, suy ra $\int_0^1 \left[f'(x) + x e^x\right]^2 \mathrm{d}x = 0 \Rightarrow f'(x) = -x e^x \Rightarrow f(x) = (1 - x)e^x$ (vì $f(1) = 0$). Vậy $\int_0^1 f(x)\,\mathrm{d}x = \left[(2 - x)e^x\right]_0^1 = e - 2$.
+</Cau>
+
+<Cau so="9">
+
+Tích phân từng phần: $\int_1^2 (x - 1)^2 f(x)\,\mathrm{d}x = \dfrac{(x - 1)^3}{3}f(x)\Bigg|_1^2 - \dfrac{1}{3}\int_1^2 (x - 1)^3 f'(x)\,\mathrm{d}x = -\dfrac{1}{3}$ (vì $f(2) = 0$), suy ra $\int_1^2 (x - 1)^3 f'(x)\,\mathrm{d}x = 1$. Lại có $\int_1^2 (x - 1)^6\,\mathrm{d}x = \dfrac{1}{7}$, nên $\int_1^2 \left[f'(x) - 7(x - 1)^3\right]^2 \mathrm{d}x = 7 - 14\cdot 1 + 49\cdot\dfrac{1}{7} = 0$. Suy ra $f'(x) = 7(x - 1)^3 \Rightarrow f(x) = \dfrac{7}{4}\left[(x - 1)^4 - 1\right]$ (do $f(2) = 0$). Vậy $I = \int_1^2 f(x)\,\mathrm{d}x = \dfrac{7}{4}\left(\dfrac{1}{5} - 1\right) = -\dfrac{7}{5}$.
+</Cau>
+
+<Cau so="10">
+
+Đặt $t = \sqrt{x}$ trong tích phân đầu được $32\int_1^4 f(t)\,\mathrm{d}t = 6 \Rightarrow \int_1^4 f(t)\,\mathrm{d}t = \dfrac{3}{16}$. Đặt $t = \sin x$ trong tích phân sau được $\int_0^1 f(t)\,\mathrm{d}t = 3$. Vậy $I = \int_0^4 f(x)\,\mathrm{d}x = 3 + \dfrac{3}{16} = \dfrac{51}{16}$.
+</Cau>
+
+<Cau so="11">
+
+Tích phân từng phần: $\int_0^1 x^2 f(x)\,\mathrm{d}x = \dfrac{x^3}{3}f(x)\Big|_0^1 - \dfrac{1}{3}\int_0^1 x^3 f'(x)\,\mathrm{d}x = \dfrac{1}{3} \Rightarrow \int_0^1 x^3 f'(x)\,\mathrm{d}x = -1$ (vì $f(1) = 0$). Mặt khác $\int_0^1 x^6\,\mathrm{d}x = \dfrac{1}{7}$, suy ra $\int_0^1 \left[f'(x) + 7x^3\right]^2 \mathrm{d}x = 7 + 14(-1) + 49\cdot\dfrac{1}{7} = 0$. Do đó $f'(x) = -7x^3 \Rightarrow f(x) = \dfrac{7}{4}(1 - x^4)$ (do $f(1) = 0$). Vậy $I = \int_0^1 f(x)\,\mathrm{d}x = \dfrac{7}{4}\left(1 - \dfrac{1}{5}\right) = \dfrac{7}{5}$.
+</Cau>
+
+<Cau so="12">
+
+Tích phân từng phần: $\int_0^1 x^4 f(x)\,\mathrm{d}x = \dfrac{x^5}{5}f(x)\Big|_0^1 - \dfrac{1}{5}\int_0^1 x^5 f'(x)\,\mathrm{d}x = \dfrac{3}{5} - \dfrac{1}{5}\int_0^1 x^5 f'(x)\,\mathrm{d}x = \dfrac{7}{11} \Rightarrow \int_0^1 x^5 f'(x)\,\mathrm{d}x = -\dfrac{2}{11}$. Ta có $\int_0^1 \left[f'(x) + 2x^5\right]^2 \mathrm{d}x = \dfrac{4}{11} + 4\left(-\dfrac{2}{11}\right) + 4\cdot\dfrac{1}{11} = 0 \Rightarrow f'(x) = -2x^5 \Rightarrow f(x) = -\dfrac{x^6}{3} + \dfrac{10}{3}$ (vì $f(1) = 3$). Vậy $\int_0^1 f(x)\,\mathrm{d}x = -\dfrac{1}{21} + \dfrac{10}{3} = \dfrac{23}{7}$.
+</Cau>
+
+<Cau so="13">
+
+Thay $f(3 - x) = \dfrac{1}{f(x)}$, ta có $I = \int_0^3 \dfrac{x f'(x)}{\left[1 + \dfrac{1}{f(x)}\right]^2 f^2(x)}\,\mathrm{d}x = \int_0^3 \dfrac{x f'(x)}{[1 + f(x)]^2}\,\mathrm{d}x$. Tích phân từng phần với $u = x,\ \mathrm{d}v = \dfrac{f'(x)\,\mathrm{d}x}{[1 + f(x)]^2}$: $I = -\dfrac{x}{1 + f(x)}\Bigg|_0^3 + \int_0^3 \dfrac{\mathrm{d}x}{1 + f(x)}$. Vì $f(0) = \dfrac{1}{2} \Rightarrow f(3) = 2$, nên $-\dfrac{3}{1 + 2} = -1$. Còn với $J = \int_0^3 \dfrac{\mathrm{d}x}{1 + f(x)}$, đặt $x = 3 - t$ được $J = \int_0^3 \dfrac{f(t)}{1 + f(t)}\,\mathrm{d}t$, suy ra $2J = 3 \Rightarrow J = \dfrac{3}{2}$. Vậy $I = -1 + \dfrac{3}{2} = \dfrac{1}{2}$.
+</Cau>
+
+<Cau so="14">
+
+Tích phân từng phần: $\int_0^1 x f(x)\,\mathrm{d}x = -\dfrac{1}{2}\int_0^1 x^2 f'(x)\,\mathrm{d}x = -2 \Rightarrow \int_0^1 x^2 f'(x)\,\mathrm{d}x = 4$ (vì $f(1) = 0$). Ta có $\int_0^1 \left[f'(x) - 20x^2\right]^2 \mathrm{d}x = 80 - 40\cdot 4 + 400\cdot\dfrac{1}{5} = 0 \Rightarrow f'(x) = 20x^2 \Rightarrow f(x) = \dfrac{20}{3}(x^3 - 1)$ (do $f(1) = 0$). Vậy $\int_0^1 f(x)\,\mathrm{d}x = \dfrac{20}{3}\left(\dfrac{1}{4} - 1\right) = -5$.
+</Cau>
+
+<Cau so="15">
+
+Tích phân từng phần: $\int_{\pi/2}^\pi \cos x f(x)\,\mathrm{d}x = \left[\sin x f(x)\right]_{\pi/2}^\pi - \int_{\pi/2}^\pi \sin x f'(x)\,\mathrm{d}x = -\int_{\pi/2}^\pi \sin x f'(x)\,\mathrm{d}x = \dfrac{\pi}{4}$ (vì $f\left(\dfrac{\pi}{2}\right) = 0$). Ta có $\int_{\pi/2}^\pi \left[f'(x) + \sin x\right]^2 \mathrm{d}x = \dfrac{\pi}{4} + 2\left(-\dfrac{\pi}{4}\right) + \dfrac{\pi}{4} = 0 \Rightarrow f'(x) = -\sin x \Rightarrow f(x) = \cos x$ (do $f\left(\dfrac{\pi}{2}\right) = 0$). Vậy $f(2018\pi) = \cos(2018\pi) = 1$.
+</Cau>
+
+<Cau so="16">
+
+Tích phân từng phần: $\int_0^{\pi/4} f'(x)\sin 2x\,\mathrm{d}x = \left[f(x)\sin 2x\right]_0^{\pi/4} - 2\int_0^{\pi/4} f(x)\cos 2x\,\mathrm{d}x = -\dfrac{\pi}{4} \Rightarrow \int_0^{\pi/4} f(x)\cos 2x\,\mathrm{d}x = \dfrac{\pi}{8}$ (vì $f\left(\dfrac{\pi}{4}\right) = 0$). Lại có $\int_0^{\pi/4} \cos^2 2x\,\mathrm{d}x = \dfrac{\pi}{8}$, suy ra $\int_0^{\pi/4} \left[f(x) - \cos 2x\right]^2 \mathrm{d}x = 0 \Rightarrow f(x) = \cos 2x$. Vậy $I = \int_0^{\pi/8} \cos 4x\,\mathrm{d}x = \dfrac{1}{4}\sin 4x\Big|_0^{\pi/8} = \dfrac{1}{4}$.
+</Cau>
+
+<Cau so="17">
+
+Tích phân từng phần với $u = f(x)$, $\mathrm{d}v = \dfrac{\mathrm{d}x}{(x + 1)^2}$ (chọn $v = -\dfrac{1}{x + 1} + \dfrac{1}{2} = \dfrac{x - 1}{2(x + 1)}$ để $v(1) = 0$): $\int_1^2 \dfrac{f(x)}{(x + 1)^2}\,\mathrm{d}x = -\int_1^2 \dfrac{x - 1}{2(x + 1)}f'(x)\,\mathrm{d}x = -\dfrac{5}{12} + \ln\dfrac{3}{2}$, suy ra $\int_1^2 \dfrac{x - 1}{2(x + 1)}f'(x)\,\mathrm{d}x = \dfrac{5}{12} + \ln\dfrac{2}{3}$. Mặt khác $\int_1^2 \left[\dfrac{x - 1}{2(x + 1)}\right]^2 \mathrm{d}x = \dfrac{1}{4}\int_1^2 \left(1 - \dfrac{4}{x + 1} + \dfrac{4}{(x + 1)^2}\right)\mathrm{d}x = \dfrac{5}{12} + \ln\dfrac{2}{3}$, nên $f'(x) = \dfrac{x - 1}{2(x + 1)} = \dfrac{1}{2} - \dfrac{1}{x + 1}$. Suy ra $f(x) = \dfrac{x}{2} - \ln(x + 1) + \ln 3 - 1$ (do $f(2) = 0$). Vậy $\int_1^2 f(x)\,\mathrm{d}x = \left[\dfrac{x^2}{4} - (x + 1)\ln(x + 1) + x\ln 3\right]_1^2 = \dfrac{3}{4} + 2\ln 2 - 2\ln 3$.
+</Cau>
+
+<Cau so="18">
+
+Tích phân từng phần với $u = f(x)$, $\mathrm{d}v = \dfrac{4\,\mathrm{d}x}{(2x + 1)^2}$ (chọn $v = \dfrac{4x}{2x + 1}$ để $v(0) = 0$, kết hợp $f(1) = 0$): $\int_0^1 \dfrac{4f(x)}{(2x + 1)^2}\,\mathrm{d}x = -\int_0^1 \dfrac{4x}{2x + 1}f'(x)\,\mathrm{d}x = 2\ln 3 - \dfrac{8}{3}$, suy ra $\int_0^1 \dfrac{2x}{2x + 1}f'(x)\,\mathrm{d}x = \dfrac{4}{3} - \ln 3$. Lại có $\int_0^1 \left(\dfrac{2x}{2x + 1}\right)^2 \mathrm{d}x = \dfrac{4}{3} - \ln 3$, nên $f'(x) = \dfrac{2x}{2x + 1} = 1 - \dfrac{1}{2x + 1}$. Vì $f(1) = 0$ nên $f(x) = x - \dfrac{1}{2}\ln(2x + 1) + \dfrac{1}{2}\ln 3 - 1$. Vậy $\int_0^1 \dfrac{f(x)}{4}\,\mathrm{d}x = -\dfrac{\ln 3}{16}$.
+</Cau>
+
+<Cau so="19">
+
+Tích phân từng phần với $u = f(x),\ \mathrm{d}v = (2x - 1)\,\mathrm{d}x$ (chọn $v = x^2 - x$ để $v(0) = v(1) = 0$): $\int_0^1 (2x - 1)f(x)\,\mathrm{d}x = -\int_0^1 (x^2 - x)f'(x)\,\mathrm{d}x = -\dfrac{1}{30} \Rightarrow \int_0^1 (x^2 - x)f'(x)\,\mathrm{d}x = \dfrac{1}{30}$. Mặt khác $\int_0^1 (x^2 - x)^2\,\mathrm{d}x = \dfrac{1}{30}$, nên $f'(x) = x^2 - x$. Vì $f(0) = 1$ nên $f(x) = \dfrac{x^3}{3} - \dfrac{x^2}{2} + 1$. Vậy $\int_0^1 f(x)\,\mathrm{d}x = \dfrac{1}{12} - \dfrac{1}{6} + 1 = \dfrac{11}{12}$.
+</Cau>
+
+<Cau so="20">
+
+Từ giả thiết có $[f'(x)]^3 = x^3(4f(x) + 1)$, vì $f'(x) > 0$ và $x \in [2; 4]$ nên $f'(x) = x\sqrt[3]{4f(x) + 1} \Rightarrow \dfrac{f'(x)}{\sqrt[3]{4f(x) + 1}} = x$. Lấy nguyên hàm hai vế: $\dfrac{3}{8}(4f(x) + 1)^{2/3} = \dfrac{x^2}{2} + C$. Thay $f(2) = \dfrac{7}{4}$ được $\dfrac{3}{8}\cdot 4 = 2 + C \Rightarrow C = -\dfrac{1}{2}$. Tại $x = 4$: $\dfrac{3}{8}(4f(4) + 1)^{2/3} = 8 - \dfrac{1}{2} = \dfrac{15}{2} \Rightarrow (4f(4) + 1)^{2/3} = 20 \Rightarrow 4f(4) + 1 = 40\sqrt{5} \Rightarrow f(4) = \dfrac{40\sqrt{5} - 1}{4}$.
+</Cau>
+
+<Cau so="21">
+
+Thay $x$ bởi $-x$ vào giả thiết $f'(x) + 2f'(-x) = \dfrac{2|x|}{x^6 + x^2 + 1}$ được $f'(-x) + 2f'(x) = \dfrac{2|x|}{x^6 + x^2 + 1}$. Trừ hai đẳng thức: $f'(x) - f'(-x) = 0$, tức $f'(x) = f'(-x)$ với mọi $x$.
+
+Khi đó $\left[f(x) + f(-x)\right]' = f'(x) - f'(-x) = 0$ nên $f(x) + f(-x) = C$ với mọi $x \in \mathbb{R}$. Suy ra $f(-2) = C - f(2) = C - m$ và $f(3) = C - f(-3) = C - n$. Vậy $T = f(-2) - f(3) = n - m$.
+</Cau>
+
+<Cau so="22">
+
+Nhân hai vế với $e^{-\cos x}$: $\left(e^{-\cos x}f(x)\right)' = \cos x \Rightarrow e^{-\cos x}f(x) = \sin x + C$. Với $f(0) = 2e \Rightarrow e^{-1}\cdot 2e = C \Rightarrow C = 2$. Suy ra $f(x) = (\sin x + 2)e^{\cos x}$. Vậy $I = \int_0^\pi (\sin x + 2)e^{\cos x}\,\mathrm{d}x \approx 10{,}31$.
+</Cau>
+
+<Cau so="23">
+
+Tích phân từng phần với $u = 2x^3 - 3x^2,\ \mathrm{d}v = \dfrac{f'(x)}{f(x)}\,\mathrm{d}x$: $I = \left[(2x^3 - 3x^2)\ln f(x)\right]_0^1 - \int_0^1 (6x^2 - 6x)\ln f(x)\,\mathrm{d}x = -6\int_0^1 (x^2 - x)\ln f(x)\,\mathrm{d}x$ (do $f(1) = 1 \Rightarrow \ln f(1) = 0$). Đặt $x = 1 - t$ được $I = -6\int_0^1 (t^2 - t)\ln f(1 - t)\,\mathrm{d}t$. Cộng hai biểu thức: $2I = -6\int_0^1 (x^2 - x)\ln[f(x)f(1 - x)]\,\mathrm{d}x = -6\int_0^1 (x^2 - x)^2\,\mathrm{d}x = -6\cdot\dfrac{1}{30} = -\dfrac{1}{5} \Rightarrow I = -\dfrac{1}{10}$.
+</Cau>
+
+<Cau so="24">
+
+Từ $(f'(x))^2 = e^x(f(x))^2$ và $f(x) > 0$, lấy căn hai vế được $\dfrac{f'(x)}{f(x)} = \pm e^{x/2}$. Lấy nguyên hàm: $\ln f(x) = \pm 2e^{x/2} + C$. Với $f(0) = 1 \Rightarrow C = \mp 2$, nên $f(x) = e^{\pm 2(e^{x/2} - 1)}$. Khi đó $f(3) = e^{2(e^{3/2} - 1)}$ (hoặc $e^{-2(e^{3/2} - 1)}$ nếu $f'(x) \le 0$).
+</Cau>
+
+<Cau so="25">
+
+Đặt $t = \cos^2 x$ ở tích phân đầu được $\dfrac{1}{2}\int_{1/4}^1 \dfrac{f(t)}{t}\,\mathrm{d}t = 6 \Rightarrow \int_{1/4}^1 \dfrac{f(t)}{t}\,\mathrm{d}t = 12$. Đặt $t = \sqrt[3]{x}$ ở tích phân sau được $3\int_1^2 \dfrac{f(t)}{t}\,\mathrm{d}t = 6 \Rightarrow \int_1^2 \dfrac{f(t)}{t}\,\mathrm{d}t = 2$. Đặt $t = x^2$ trong tích phân cần tính: $\int_{1/2}^{\sqrt{2}} \dfrac{f(x^2)}{x}\,\mathrm{d}x = \dfrac{1}{2}\int_{1/4}^2 \dfrac{f(t)}{t}\,\mathrm{d}t = \dfrac{1}{2}(12 + 2) = 7$.
+</Cau>
+
+<Cau so="26">
+
+Với $m = \dfrac{1}{3},\ M = 2$, ta có $(f(x) - m)(M - f(x)) \ge 0 \Rightarrow f(x) + \dfrac{mM}{f(x)} \le m + M$. Suy ra $\int_1^3 f(x)\,\mathrm{d}x + \dfrac{2}{3}\int_1^3 \dfrac{1}{f(x)}\,\mathrm{d}x \le 2\cdot\dfrac{7}{3} = \dfrac{14}{3}$. Theo BĐT AM-GM, $2\sqrt{\dfrac{2}{3}S} \le \dfrac{14}{3} \Rightarrow S \le \dfrac{49}{6}$. Dấu bằng xảy ra khi $\int_1^3 f(x)\,\mathrm{d}x = \dfrac{2}{3}\int_1^3 \dfrac{1}{f(x)}\,\mathrm{d}x = \dfrac{7}{3}$. Đặt $t = \sqrt{x + 1} \Rightarrow \mathrm{d}x = 2t\,\mathrm{d}t$, khi đó $\int_0^8 \dfrac{f(\sqrt{x + 1})}{\sqrt{x + 1}}\,\mathrm{d}x = 2\int_1^3 f(t)\,\mathrm{d}t = \dfrac{14}{3}$.
+</Cau>
+
+<Cau so="27">
+
+Lấy tích phân từ $0$ đến $1$ hai vế của $f(1 - x) + x^2 f''(x) = 2x$: $\int_0^1 f(1 - x)\,\mathrm{d}x + \int_0^1 x^2 f''(x)\,\mathrm{d}x = 1$. Ta có $\int_0^1 f(1 - x)\,\mathrm{d}x = \int_0^1 f(x)\,\mathrm{d}x = [x f(x)]_0^1 - I = 1 - I$, và $\int_0^1 x^2 f''(x)\,\mathrm{d}x = [x^2 f'(x)]_0^1 - 2I = 1 - 2I$. Do đó $(1 - I) + (1 - 2I) = 1 \Rightarrow I = \dfrac{1}{3}$.
+</Cau>
+
+<Cau so="28">
+
+Chia hai vế cho $[f(x)]^4$: $\dfrac{(1 + f(x))^2}{[f(x)]^4}f'(x) = (x - 1)^2 \Leftrightarrow \left(1 + \dfrac{1}{f(x)}\right)^2 \dfrac{f'(x)}{[f(x)]^2} = (x - 1)^2 \Leftrightarrow -\dfrac{1}{3}\left[\left(1 + \dfrac{1}{f(x)}\right)^3\right]' = (x - 1)^2$. Lấy nguyên hàm hai vế: $-\dfrac{1}{3}\left(1 + \dfrac{1}{f(x)}\right)^3 = \dfrac{(x - 1)^3}{3} + C$. Vì $f(1) = -1 \Rightarrow C = 0$, suy ra $1 + \dfrac{1}{f(x)} = 1 - x \Rightarrow f(x) = -\dfrac{1}{x}$. Khi đó $\int_1^3 f(x)\,\mathrm{d}x = -\ln 3$, nên $a = -1,\ b = 0$ và $S = a + b^2 = -1$.
+</Cau>
+
+<Cau so="29">
+
+Đặt $t = x^2 - 1$ trong tích phân thứ hai: $\int_0^3 f'(t)\,\mathrm{d}t = -3 \Rightarrow f(3) - f(0) = -3$. Đặt $t = x - 1$ trong tích phân đầu: $\int_0^3 (t + 1)f''(t)\,\mathrm{d}t = 7 \Rightarrow [(t + 1)f'(t)]_0^3 - \int_0^3 f'(t)\,\mathrm{d}t = 7 \Rightarrow 4f'(3) - f'(0) + 3 = 7 \Rightarrow 4f'(3) - f'(0) = 4$. Quan sát đồ thị hàm số bậc ba $y = f(x)$, điểm cực đại nằm trên trục $Oy$ tại $(0; 2)$, nên $f(0) = 2$ và $f'(0) = 0$. Suy ra $f(3) = -1$ và $f'(3) = 1$. Phương trình tiếp tuyến tại $x = 3$ là $y = 1(x - 3) - 1 = x - 4$.
+</Cau>
+
+<Cau so="30">
+
+Giải tương tự Câu 17 (Dạng 2): $\int_1^2 \dfrac{x - 1}{2(x + 1)}f'(x)\,\mathrm{d}x = \dfrac{5}{12} + \ln\dfrac{2}{3} = \int_1^2 \left[\dfrac{x - 1}{2(x + 1)}\right]^2 \mathrm{d}x$, suy ra $f'(x) = \dfrac{1}{2} - \dfrac{1}{x + 1}$ và $f(x) = \dfrac{x}{2} - \ln(x + 1) + \ln 3 - 1$. Vậy $\int_1^2 f(x)\,\mathrm{d}x = \dfrac{3}{4} + 2\ln 2 - 2\ln 3$.
+</Cau>
+
+<Cau so="31">
+
+Ta có $[f(x)\tan x]' = f'(x)\tan x + f(x)(\tan^2 x + 1)$, nên $I = \int_0^1 \left([f(x)\tan x]' - f(x)\right)\mathrm{d}x = [f(x)\tan x]_0^1 - \int_0^1 f(x)\,\mathrm{d}x = f(1)\tan 1 - 1 = \cot 1 \cdot \tan 1 - 1 = 0$.
+</Cau>
+
+<Cau so="32">
+
+Từ giả thiết về góc của tiếp tuyến: $f'(-1) = \tan 30^\circ = \dfrac{1}{\sqrt{3}}$, $f'(0) = \tan 45^\circ = 1$, $f'(1) = \tan 60^\circ = \sqrt{3}$. Khi đó $I = \dfrac{1}{2}[f'(x)]^2\Big|_{-1}^0 + [f'(x)]^4\Big|_0^1 = \dfrac{1}{2}\left(1 - \dfrac{1}{3}\right) + (9 - 1) = \dfrac{25}{3}$.
+</Cau>
+
+<Cau so="33">
+
+Đặt $t = \cos^2 x$ ở tích phân đầu được $\dfrac{1}{2}\int_{1/2}^1 \dfrac{f(t)}{t}\,\mathrm{d}t = 1 \Rightarrow \int_{1/2}^1 \dfrac{f(t)}{t}\,\mathrm{d}t = 2$. Đặt $t = \ln^2 x$ ở tích phân sau được $\dfrac{1}{2}\int_1^4 \dfrac{f(t)}{t}\,\mathrm{d}t = 1 \Rightarrow \int_1^4 \dfrac{f(t)}{t}\,\mathrm{d}t = 2$. Đặt $t = 2x$ trong tích phân cần tính: $I = \int_{1/2}^4 \dfrac{f(t)}{t}\,\mathrm{d}t = 2 + 2 = 4$.
+</Cau>
+
+<Cau so="34">
+
+Đặt $u(x) = f(x) + 1 > 0$. Phương trình trở thành $(2u - 1 - x^2)u' = 2x u \Leftrightarrow 2u u' - [(x^2 + 1)u' + 2x u] = 0 \Leftrightarrow \left[u^2 - (x^2 + 1)u\right]' = 0$. Do đó $u^2 - (x^2 + 1)u = C$. Thay $x = 1,\ u(1) = f(1) + 1 = 2$ được $4 - 4 = C \Rightarrow C = 0$. Vì $u > 0$ nên $u = x^2 + 1 \Rightarrow f(x) = x^2$. Vậy $\int_0^1 x^2\,\mathrm{d}x = \dfrac{1}{3}$.
+</Cau>
+
+<Cau so="35">
+
+Chia hai vế cho $2\sqrt{x}$: $\sqrt{x}f'(x) + \dfrac{1}{2\sqrt{x}}f(x) = \sqrt{x} \Leftrightarrow \left(\sqrt{x}f(x)\right)' = \sqrt{x}$. Lấy nguyên hàm: $\sqrt{x}f(x) = \dfrac{2}{3}x\sqrt{x} + C$. Vì $f(1) = 1 \Rightarrow C = \dfrac{1}{3}$, nên $f(x) = \dfrac{2}{3}x + \dfrac{1}{3\sqrt{x}}$. Vậy $f(4) = \dfrac{8}{3} + \dfrac{1}{6} = \dfrac{17}{6}$.
+</Cau>
+
+<Cau so="36">
+
+Thay $x = 0$ vào đẳng thức được $-f(0) = 0 \Rightarrow f(0) = 0$. Chia hai vế cho $\sqrt{x^3 + 1}$ rồi lấy tích phân từ $0$ đến $1$: $4\int_0^1 x f'(1 - x)\,\mathrm{d}x - \int_0^1 f(x)\,\mathrm{d}x = \int_0^1 \dfrac{x^5}{\sqrt{x^3 + 1}}\,\mathrm{d}x$. Tích phân từng phần: $\int_0^1 x f'(1 - x)\,\mathrm{d}x = [-x f(1 - x)]_0^1 + \int_0^1 f(1 - x)\,\mathrm{d}x = -f(0) + I = I$. Đặt $t = \sqrt{x^3 + 1}$ cho vế phải: $\int_1^{\sqrt{2}} \dfrac{2}{3}(t^2 - 1)\,\mathrm{d}t = \dfrac{4 - 2\sqrt{2}}{9}$. Vậy $3I = \dfrac{4 - 2\sqrt{2}}{9} \Rightarrow I = \dfrac{4 - 2\sqrt{2}}{27}$. Suy ra $a = 4,\ b = 2,\ c = 27$ và $T = a - 2b + 3c = 81$.
+</Cau>
+
+<Cau so="37">
+
+Nhân hai vế với $e^{2x}$: $\left(e^{2x}f(x)\right)' = (2x + 1)e^{2x}$. Lấy nguyên hàm: $e^{2x}f(x) = x e^{2x} + C$. Vì $f(0) = 1 \Rightarrow C = 1$, nên $f(x) = x + e^{-2x}$. Vậy $\int_0^1 (x + e^{-2x})\,\mathrm{d}x = \dfrac{1}{2} + \dfrac{1 - e^{-2}}{2} = 1 - \dfrac{1}{2e^2}$.
+</Cau>
+
+<Cau so="38">
+
+Từ $\lim_{x \to 0}\dfrac{2x + f'(x)}{2x} = 2 \Rightarrow f'(0) = 0$ và $f''(0) = 2$. Vì $f(x)$ là đa thức bậc bốn đạt cực trị tại $x = 1,\ x = 2$ và $f'(0) = 0$, nên $f'(x) = k x(x - 1)(x - 2) = k(x^3 - 3x^2 + 2x)$. Từ $f''(0) = 2k = 2 \Rightarrow k = 1$. Vậy $\int_0^1 f'(x)\,\mathrm{d}x = \int_0^1 (x^3 - 3x^2 + 2x)\,\mathrm{d}x = \dfrac{1}{4} - 1 + 1 = \dfrac{1}{4}$.
+</Cau>
+
+<Cau so="39">
+
+Giải tương tự Câu 28 (Dạng 2), ta tìm được $f(x) = -\dfrac{1}{x}$. Khi đó $\int_e^3 f(x)\,\mathrm{d}x = -\ln x\Big|_e^3 = -\ln 3 + 1$. Suy ra $a = -1,\ b = 1$ và $a + b^2 = 0$.
+</Cau>
+
+<Cau so="40">
+
+Giải tương tự Câu 9 (Dạng 2), ta tìm được $f'(x) = 7(x - 1)^3 \Rightarrow f(x) = \dfrac{7}{4}\left[(x - 1)^4 - 1\right]$. Vậy $I = \int_1^2 f(x)\,\mathrm{d}x = -\dfrac{7}{5}$.
+</Cau>
+
+<Cau so="41">
+
+Nhân hai vế với $f^2(x)e^{x^2 + 1}$: $3f^2(x)f'(x)e^{f^3(x)} = 2x e^{x^2 + 1} \Leftrightarrow \left(e^{f^3(x)}\right)' = \left(e^{x^2 + 1}\right)'$. Lấy nguyên hàm: $e^{f^3(x)} = e^{x^2 + 1} + C$. Với $f(0) = 1 \Rightarrow C = 0$, nên $f(x) = \sqrt[3]{x^2 + 1}$. Vậy $\int_0^{\sqrt{7}} x\sqrt[3]{x^2 + 1}\,\mathrm{d}x = \dfrac{1}{2}\int_1^8 u^{1/3}\,\mathrm{d}u = \dfrac{3}{8}(16 - 1) = \dfrac{45}{8}$.
+</Cau>
+
+<Cau so="42">
+
+Đặt $g(x) = f^3(x) - (2x^2 + x + 1)$, với $f(0) = 1 \Rightarrow g(0) = 0$. Phương trình trở thành $g'(x) + 4x + 1 = 4x e^{-g(x)} + 1 \Leftrightarrow e^{g(x)}g'(x) + 4x\left(e^{g(x)} - 1\right) = 0 \Leftrightarrow \left[e^{2x^2}\left(e^{g(x)} - 1\right)\right]' = 0$. Do $g(0) = 0$ nên $e^{g(x)} - 1 = 0 \Rightarrow g(x) = 0$, tức $f(x) = \sqrt[3]{2x^2 + x + 1}$. Đặt $u = 2x^2 + x + 1 \Rightarrow \mathrm{d}u = (4x + 1)\,\mathrm{d}x$. Khi $x = 0 \Rightarrow u = 1$; khi $x = \dfrac{-1 + \sqrt{4089}}{4} \Rightarrow u = 512$. Vậy $I = \int_1^{512} u^{1/3}\,\mathrm{d}u = \dfrac{3}{4}(8^4 - 1) = \dfrac{12285}{4}$, suy ra $a = 12285,\ b = 4$ và $T = a - 3b = 12273$.
+</Cau>
+
+<Cau so="43">
+
+Thử $f(x) = x^2 + 1$ thấy thỏa mãn $(2x)^2 + 4(x^2 + 1) = 8x^2 + 4$ và $f(1) = 2$. Khi đó $\int_0^1 f(x)\,\mathrm{d}x = \int_0^1 (x^2 + 1)\,\mathrm{d}x = \dfrac{4}{3}$.
+</Cau>
+
+<Cau so="44">
+
+Chia hai vế cho $2\sqrt{x}$: $\left(\sqrt{x}f(x)\right)' = 3\sqrt{x} \Rightarrow \sqrt{x}f(x) = 2x\sqrt{x} + C$. Vì $f(1) = 5 \Rightarrow C = 3$, nên $f(x) = 2x + \dfrac{3}{\sqrt{x}}$. Vậy $\int_4^9 \left(2x + \dfrac{3}{\sqrt{x}}\right)\mathrm{d}x = \left(x^2 + 6\sqrt{x}\right)\Big|_4^9 = 99 - 28 = 71$.
+</Cau>
+
+<Cau so="45">
+
+Tích phân từng phần: $\int_0^1 x f'(1 - x)\,\mathrm{d}x = \left[-x f(1 - x)\right]_0^1 + \int_0^1 f(1 - x)\,\mathrm{d}x = -f(0) + \int_0^1 f(x)\,\mathrm{d}x$. Suy ra $\int_0^1 \left[x f'(1 - x) - f(x)\right]\mathrm{d}x = -f(0) = \dfrac{1}{2} \Rightarrow f(0) = -\dfrac{1}{2}$.
+</Cau>
+
+<Cau so="46">
+
+Tích phân từng phần với $u = f(x)$, $\mathrm{d}v = (x - 2)^2\,\mathrm{d}x$ (chọn $v = \dfrac{(x - 2)^3}{3}$ để $v(2) = 0$, kết hợp $f(1) = 0$): $\int_1^2 (x - 2)^2 f(x)\,\mathrm{d}x = -\dfrac{1}{3}\int_1^2 (x - 2)^3 f'(x)\,\mathrm{d}x = -\dfrac{1}{21} \Rightarrow \int_1^2 (x - 2)^3 f'(x)\,\mathrm{d}x = \dfrac{1}{7}$. Mặt khác $\int_1^2 (x - 2)^6\,\mathrm{d}x = \dfrac{1}{7}$, nên $f'(x) = (x - 2)^3 \Rightarrow f(x) = \dfrac{(x - 2)^4 - 1}{4}$ (do $f(1) = 0$). Vậy $\int_1^2 x f(x)\,\mathrm{d}x = \dfrac{1}{4}\int_{-1}^0 (t + 2)(t^4 - 1)\,\mathrm{d}t = -\dfrac{19}{60}$.
+</Cau>
+
+<Cau so="47">
+
+Từ $g'(x) = 2f(x)$ và $f(x) \le \sqrt[3]{g(x)}$ suy ra $g'(x)\cdot [g(x)]^{-1/3} \le 2 \Leftrightarrow \left(\dfrac{3}{2}[g(x)]^{2/3}\right)' \le 2$. Lấy tích phân từ $0$ đến $x$ (với $g(0) = 1$): $\dfrac{3}{2}[g(x)]^{2/3} - \dfrac{3}{2} \le 2x \Rightarrow [g(x)]^{2/3} \le \dfrac{4}{3}x + 1$. Do đó $\int_0^1 \sqrt[3]{[g(x)]^2}\,\mathrm{d}x \le \int_0^1 \left(\dfrac{4}{3}x + 1\right)\mathrm{d}x = \dfrac{2}{3} + 1 = \dfrac{5}{3}$. Dấu bằng đạt khi $f(x) = \sqrt{\dfrac{4}{3}x + 1}$.
+</Cau>
+
+<Cau so="48">
+
+Chia hai vế cho $x^2$: $\dfrac{x^2 f'(x) - 2x f(x)}{x^4} = 2x \Leftrightarrow \left(\dfrac{f(x)}{x^2}\right)' = 2x \Rightarrow f(x) = x^4 + C x^2$. Thay vào điều kiện tích phân: $\int_2^3 \dfrac{x\,\mathrm{d}x}{(x^2 + C)^2} = \dfrac{1}{2}\left(\dfrac{1}{4 + C} - \dfrac{1}{9 + C}\right) = \dfrac{1}{20} \Leftrightarrow (4 + C)(9 + C) = 50 \Leftrightarrow C = 1$ hoặc $C = -14$. Vì $f(x) > 0$ trên $(0; +\infty)$ nên $C = 1$, suy ra $f(x) = x^4 + x^2$. Vậy $f(2) + f(3) = 20 + 90 = 110$.
+</Cau>
+
+<Cau so="49">
+
+Lấy tích phân từ $0$ đến $2$ hai vế: $3\int_0^2 f(x)\,\mathrm{d}x + \int_0^2 f(2 - x)\,\mathrm{d}x = \int_0^2 2(x - 1)e^{(x - 1)^2}\,\mathrm{d}x + \int_0^2 4\,\mathrm{d}x$. Vì $2(x - 1)e^{(x - 1)^2}$ lẻ đối với $x = 1$ nên tích phân bằng $0$, còn $\int_0^2 f(2 - x)\,\mathrm{d}x = I$. Suy ra $4I = 8 \Rightarrow I = 2$.
+</Cau>
+
+<Cau so="50">
+
+Đặt $t = \cos^2 x$ ở tích phân đầu được $\dfrac{1}{2}\int_{1/2}^1 \dfrac{f(t)}{t}\,\mathrm{d}t = 2 \Rightarrow \int_{1/2}^1 \dfrac{f(t)}{t}\,\mathrm{d}t = 4$. Đặt $t = \ln^2 x$ ở tích phân sau được $\dfrac{1}{2}\int_1^4 \dfrac{f(t)}{t}\,\mathrm{d}t = 2 \Rightarrow \int_1^4 \dfrac{f(t)}{t}\,\mathrm{d}t = 4$. Đặt $t = 2x$ trong tích phân cần tính: $\int_{1/4}^2 \dfrac{f(2x)}{x}\,\mathrm{d}x = \int_{1/2}^4 \dfrac{f(t)}{t}\,\mathrm{d}t = 4 + 4 = 8$.
+</Cau>
+
+<Cau so="51">
+
+Tích phân từng phần: $\int_0^1 f'(x)\cos(\pi x)\,\mathrm{d}x = \left[f(x)\cos(\pi x)\right]_0^1 + \pi\int_0^1 f(x)\sin(\pi x)\,\mathrm{d}x = -[f(1) + f(0)] + \pi\int_0^1 f(x)\sin(\pi x)\,\mathrm{d}x$. Do $f(0) + f(1) = 0$ nên $\int_0^1 f(x)\sin(\pi x)\,\mathrm{d}x = \dfrac{1}{2}$.
+
+Mà $\int_0^1 \sin^2(\pi x)\,\mathrm{d}x = \dfrac{1}{2}$, suy ra $\int_0^1 \left[f(x) - \sin(\pi x)\right]^2\mathrm{d}x = \dfrac{1}{2} - 2\cdot\dfrac{1}{2} + \dfrac{1}{2} = 0$. Do đó $f(x) = \sin(\pi x)$ và $\int_0^1 f(x)\,\mathrm{d}x = \left[-\dfrac{\cos(\pi x)}{\pi}\right]_0^1 = \dfrac{2}{\pi}$.
+</Cau>
+
+<Cau so="52">
+
+Tích phân từng phần: $\int_0^1 f'(x)\cos\dfrac{\pi x}{2}\,\mathrm{d}x = \left[f(x)\cos\dfrac{\pi x}{2}\right]_0^1 + \dfrac{\pi}{2}\int_0^1 f(x)\sin\dfrac{\pi x}{2}\,\mathrm{d}x = \dfrac{\pi}{2}\int_0^1 f(x)\sin\dfrac{\pi x}{2}\,\mathrm{d}x$ (vì $f(0) = 0$, $\cos\dfrac{\pi}{2} = 0$). Suy ra $\int_0^1 f(x)\sin\dfrac{\pi x}{2}\,\mathrm{d}x = \dfrac{3}{2}$.
+
+Mà $\int_0^1 \sin^2\dfrac{\pi x}{2}\,\mathrm{d}x = \dfrac{1}{2}$ nên $\int_0^1 \left[f(x) - 3\sin\dfrac{\pi x}{2}\right]^2\mathrm{d}x = \dfrac{9}{2} - 6\cdot\dfrac{3}{2} + 9\cdot\dfrac{1}{2} = 0$. Do đó $f(x) = 3\sin\dfrac{\pi x}{2}$ và $\int_0^1 f(x)\,\mathrm{d}x = \left[-\dfrac{6}{\pi}\cos\dfrac{\pi x}{2}\right]_0^1 = \dfrac{6}{\pi}$.
+</Cau>
+
+<Cau so="53">
+
+Đặt $g(x) = \dfrac{f(x)}{x}$ thì $g'(x) = \dfrac{xf'(x) - f(x)}{x^2}$. Giả thiết viết lại: $e^{g(x)} = \dfrac{x^3}{x^2 g'(x)} = \dfrac{x}{g'(x)}$, tức $g'(x)e^{g(x)} = x \Leftrightarrow \left(e^{g(x)}\right)' = x$. Suy ra $e^{g(x)} = \dfrac{x^2}{2} + C$. Vì $f(1) = 0$ nên $g(1) = 0$, $C = \dfrac{1}{2}$. Do đó $f(x) = x\ln\dfrac{x^2 + 1}{2}$.
+
+Đặt $u = x^2 + 1$: $I = \int_1^5 x\ln\dfrac{x^2 + 1}{2}\,\mathrm{d}x = \dfrac{1}{2}\int_2^{26}\ln\dfrac{u}{2}\,\mathrm{d}u = \dfrac{1}{2}\left[u\ln\dfrac{u}{2} - u\right]_2^{26} = \dfrac{1}{2}(26\ln 13 - 24) = 13\ln 13 - 12$.
+</Cau>
+
+<Cau so="54">
+
+Thay $x = 0$: $f^2(1) = 3f(1)$, mà $f(1) \ne 0$ nên $f(1) = 3$. Thay $x = 1$ và $x = -1$: $f^2(0) = 4f(2)$, $f^2(2) = 4f(0)$, suy ra $f^4(0) = 64f(0)$, $f(0) = 4$, $f(2) = 4$.
+
+Đạo hàm hai vế: $-2f(1 - x)f'(1 - x) = 2xf(x + 1) + (x^2 + 3)f'(x + 1)$.
+- $x = 0$: $-6f'(1) = 3f'(1) \Rightarrow f'(1) = 0$.
+- $x = 1$: $-8f'(0) = 8 + 4f'(2)$.
+- $x = -1$: $-8f'(2) = -8 + 4f'(0)$.
+
+Giải hệ được $f'(0) = -2$, $f'(2) = 2$. Tích phân từng phần:
+$$I = \left[(2x - 1)f'(x)\right]_0^2 - 2\int_0^2 f'(x)\,\mathrm{d}x = 3\cdot 2 - (-1)(-2) - 2[f(2) - f(0)] = 4.$$
+</Cau>
+
+<Cau so="55">
+
+Đặt $t = \tan x$ thì $\mathrm{d}x = \dfrac{\mathrm{d}t}{1 + t^2}$, nên $\int_0^{\frac{\pi}{4}} f(\tan x)\,\mathrm{d}x = \int_0^1 \dfrac{f(t)}{t^2 + 1}\,\mathrm{d}t = 4$. Cộng với $\int_0^1 \dfrac{x^2f(x)}{x^2 + 1}\,\mathrm{d}x = 2$ được $I = \int_0^1 f(x)\,\mathrm{d}x = 6$.
+</Cau>
+
+<Cau so="56">
+
+Nhân hai vế với $x^2 \ge 0$: $3x^2f(x) + x^3f'(x) \ge x^{2020} \Leftrightarrow \left(x^3f(x)\right)' \ge x^{2020}$. Lấy tích phân trên $[0; x]$: $x^3f(x) \ge \dfrac{x^{2021}}{2021}$, suy ra $f(x) \ge \dfrac{x^{2018}}{2021}$ với $x \in (0; 1]$. Do đó
+$$\int_0^1 f(x)\,\mathrm{d}x \ge \dfrac{1}{2021}\int_0^1 x^{2018}\,\mathrm{d}x = \dfrac{1}{2021 \cdot 2019} = \dfrac{1}{4080399}.$$
+Dấu bằng xảy ra khi $f(x) = \dfrac{x^{2018}}{2021}$. Giá trị nhỏ nhất là $\dfrac{1}{4080399}$.
+</Cau>
+
+<Cau so="57">
+
+Chia hai vế cho $(x + 1)^2$: $\dfrac{x}{x + 1}f'(x) + \dfrac{1}{(x + 1)^2}f(x) = \dfrac{x + 2}{x + 1} \Leftrightarrow \left[\dfrac{x}{x + 1}f(x)\right]' = 1 + \dfrac{1}{x + 1}$.
+
+Suy ra $\dfrac{x}{x + 1}f(x) = x + \ln|x + 1| + C$. Với $x = 1$: $\dfrac{1}{2}\cdot 2\ln 2 = 1 + \ln 2 + C \Rightarrow C = -1$. Với $x = 2$: $\dfrac{2}{3}f(2) = 1 + \ln 3 \Rightarrow f(2) = \dfrac{3}{2} + \dfrac{3}{2}\ln 3$.
+
+Vậy $a = b = \dfrac{3}{2}$, $a^2 + b^2 = \dfrac{9}{2}$.
+</Cau>
+
+<Cau so="58">
+
+Tích phân từng phần: $\int_0^1 x^4f(x)\,\mathrm{d}x = \left[\dfrac{x^5}{5}f(x)\right]_0^1 - \dfrac{1}{5}\int_0^1 x^5f'(x)\,\mathrm{d}x = \dfrac{3}{5} - \dfrac{1}{5}\int_0^1 x^5f'(x)\,\mathrm{d}x = \dfrac{7}{11}$, suy ra $\int_0^1 x^5f'(x)\,\mathrm{d}x = -\dfrac{2}{11}$.
+
+Ta có $\int_0^1 \left[f'(x) + 2x^5\right]^2\mathrm{d}x = \dfrac{4}{11} + 4\left(-\dfrac{2}{11}\right) + 4\cdot\dfrac{1}{11} = 0$, nên $f'(x) = -2x^5$, $f(x) = -\dfrac{x^6}{3} + C$. Từ $f(1) = 3$ được $C = \dfrac{10}{3}$. Vậy $\int_0^1 f(x)\,\mathrm{d}x = -\dfrac{1}{21} + \dfrac{10}{3} = \dfrac{23}{7}$.
+</Cau>
+
+<Cau so="59">
+
+Ta có $e^x[f(x) + f'(x)] = \left[e^xf(x)\right]'$ nên $\int_0^1 e^x[f(x) + f'(x)]\,\mathrm{d}x = e f(1) - f(0) = e - 1$. Suy ra $a = 1$, $b = -1$ và $a^{2019} + b^{2019} = 1 - 1 = 0$.
+</Cau>
+
+<Cau so="60">
+
+Đặt $x = 4 - t$: $\int_1^3 xf(x)\,\mathrm{d}x = \int_1^3 (4 - t)f(4 - t)\,\mathrm{d}t = \int_1^3 (4 - t)f(t)\,\mathrm{d}t = 4\int_1^3 f(x)\,\mathrm{d}x - \int_1^3 xf(x)\,\mathrm{d}x$.
+
+Suy ra $4\int_1^3 f(x)\,\mathrm{d}x = 2\int_1^3 xf(x)\,\mathrm{d}x = -4$, nên $\int_1^3 f(x)\,\mathrm{d}x = -1$ và $2\int_1^3 f(x)\,\mathrm{d}x = -2$.
+</Cau>
+
+<Cau so="61">
+
+Vì $f(0) = -1 \ne 0$ và $f$ liên tục, xét $f(x) \ne 0$: $\dfrac{f'(x)}{f^2(x)} = 2x + 1 \Rightarrow -\dfrac{1}{f(x)} = x^2 + x + C$. Từ $f(0) = -1$ được $C = 1$, nên $f(x) = -\dfrac{1}{x^2 + x + 1}$. Do đó
+$$\int_0^1 f(x)\,\mathrm{d}x = -\int_0^1 \dfrac{\mathrm{d}x}{\left(x + \frac{1}{2}\right)^2 + \frac{3}{4}} = -\dfrac{2}{\sqrt{3}}\left[\arctan\dfrac{2x + 1}{\sqrt{3}}\right]_0^1 = -\dfrac{2}{\sqrt{3}}\left(\dfrac{\pi}{3} - \dfrac{\pi}{6}\right) = -\dfrac{\pi\sqrt{3}}{9}.$$
+
+<CanKiemTra>Giả thiết "$f$ nhận giá trị không âm" mâu thuẫn với $f(0) = -1$; lời giải bỏ qua giả thiết này.</CanKiemTra>
+</Cau>
+
+<Cau so="62">
+
+Ta có $I = \int_{-1}^2 \sqrt{x + 2}\,\mathrm{d}x + \int_{-1}^2 xf(3 - x^2)\,\mathrm{d}x$. Tích phân thứ nhất bằng $\left[\dfrac{2}{3}(x + 2)^{\frac{3}{2}}\right]_{-1}^2 = \dfrac{14}{3}$. Đặt $u = 3 - x^2$ ở tích phân thứ hai: $\int_{-1}^2 xf(3 - x^2)\,\mathrm{d}x = \dfrac{1}{2}\int_{-1}^2 f(u)\,\mathrm{d}u = \dfrac{I}{2}$.
+
+Suy ra $I = \dfrac{14}{3} + \dfrac{I}{2} \Leftrightarrow I = \dfrac{28}{3}$.
+</Cau>
+
+<Cau so="63">
+
+Tích phân từng phần: $\int_0^1 xf'(x)\,\mathrm{d}x = \left[xf(x)\right]_0^1 - \int_0^1 f(x)\,\mathrm{d}x = -\dfrac{1}{18} - \int_0^1 f(x)\,\mathrm{d}x = \dfrac{1}{36}$. Vậy $\int_0^1 f(x)\,\mathrm{d}x = -\dfrac{1}{12}$.
+</Cau>
+
+<Cau so="64">
+
+Lấy tích phân hai vế trên $[0; 1]$. Đặt $u = x^2$: $\int_0^1 4xf(x^2)\,\mathrm{d}x = 2\int_0^1 f(u)\,\mathrm{d}u = 2I$. Đặt $u = 1 - x$: $\int_0^1 3f(1 - x)\,\mathrm{d}x = 3I$. Mặt khác $\int_0^1 \sqrt{1 - x^2}\,\mathrm{d}x = \dfrac{\pi}{4}$ (diện tích một phần tư hình tròn bán kính $1$).
+
+Suy ra $5I = \dfrac{\pi}{4} \Leftrightarrow I = \dfrac{\pi}{20}$.
+</Cau>
+
+<Cau so="65">
+
+Ta có $f(x) = \int xe^{x^2}\,\mathrm{d}x = \dfrac{1}{2}e^{x^2} + C$, mà $f(0) = \dfrac{1}{2}$ nên $C = 0$, $f(x) = \dfrac{1}{2}e^{x^2}$. Do đó $\int_0^1 xf(x)\,\mathrm{d}x = \dfrac{1}{2}\int_0^1 xe^{x^2}\,\mathrm{d}x = \dfrac{1}{4}\left[e^{x^2}\right]_0^1 = \dfrac{e - 1}{4}$.
+</Cau>
+
+<Cau so="66">
+
+Đặt $t = 2x + 1$ ($t > 1$) thì $x = \dfrac{t - 1}{2}$, giả thiết trở thành $\dfrac{t - 1}{2}f'(t) - f(t) = \dfrac{(t - 1)^3}{8}$, tức $\dfrac{f'(t)(t - 1) - 2f(t)}{(t - 1)^3} = \dfrac{1}{4} \Leftrightarrow \left[\dfrac{f(t)}{(t - 1)^2}\right]' = \dfrac{1}{4}$.
+
+Suy ra $\dfrac{f(t)}{(t - 1)^2} = \dfrac{t}{4} + C$; từ $f(3) = 3$ được $C = 0$, nên $f(t) = \dfrac{t(t - 1)^2}{4}$. Vậy
+$$\int_3^5 f(x)\,\mathrm{d}x = \dfrac{1}{4}\int_3^5 x(x - 1)^2\,\mathrm{d}x = \dfrac{1}{4}\int_2^4 (s^3 + s^2)\,\mathrm{d}s = \dfrac{1}{4}\left(60 + \dfrac{56}{3}\right) = \dfrac{59}{3}.$$
+</Cau>
+
+<Cau so="67">
+
+Vì $f$ đồng biến nên $f'(x) \ge 0$; từ $f(x) \ge f(1) > 0$ ta có $f'(x) = \sqrt{x\left[1 + 2f(x)\right]}$, tức $\dfrac{f'(x)}{\sqrt{1 + 2f(x)}} = \sqrt{x}$. Lấy nguyên hàm: $\sqrt{1 + 2f(x)} = \dfrac{2}{3}x\sqrt{x} + C$. Từ $f(1) = \dfrac{3}{2}$ được $C = \dfrac{4}{3}$. Suy ra
+$$f(x) = \dfrac{1}{2}\left[\left(\dfrac{2}{3}x\sqrt{x} + \dfrac{4}{3}\right)^2 - 1\right] = \dfrac{2}{9}x^3 + \dfrac{8}{9}x\sqrt{x} + \dfrac{7}{18}.$$
+Vậy $I = \int_1^4 f(x)\,\mathrm{d}x = \left[\dfrac{x^4}{18} + \dfrac{16}{45}x^2\sqrt{x} + \dfrac{7x}{18}\right]_1^4 = \dfrac{1186}{45}$.
+</Cau>
+
+<Cau so="68">
+
+Ta có $f(x)\tan^2 x + f'(x)\tan x = f(x)\left(\tan^2 x + 1\right) + f'(x)\tan x - f(x) = \left[f(x)\tan x\right]' - f(x)$. Do đó
+$$I = \left[f(x)\tan x\right]_0^1 - \int_0^1 f(x)\,\mathrm{d}x = f(1)\tan 1 - 10 = \cot 1 \cdot \tan 1 - 10 = -9.$$
+</Cau>
+
+<Cau so="69">
+
+Ta có $[f'(x)]^2 + f(x)f''(x) = \left[f(x)f'(x)\right]'$ nên $f(x)f'(x) = \dfrac{x^4}{4} - x^2 + C$; từ $f(0)f'(0) = 4$ được $C = 4$.
+
+Lại có $f(x)f'(x) = \left[\dfrac{f^2(x)}{2}\right]'$ nên $\dfrac{f^2(x)}{2} = \dfrac{x^5}{20} - \dfrac{x^3}{3} + 4x + D$; từ $f(0) = 2$ được $D = 2$. Vậy
+$$T = f^2(2) = 2\left(\dfrac{32}{20} - \dfrac{8}{3} + 8 + 2\right) = \dfrac{268}{15}.$$
+</Cau>
+
+<Cau so="70">
+
+Giả thiết $\Leftrightarrow f(x) + xf'(x) = x^2\cos x + 2x\sin x \Leftrightarrow \left[xf(x)\right]' = \left(x^2\sin x\right)'$. Suy ra $xf(x) = x^2\sin x + C$; thay $x = 0$ được $C = 0$, nên $f(x) = x\sin x$ (thỏa mãn $f\left(\frac{\pi}{2}\right) = \frac{\pi}{2}$). Khi đó $f'(x) = \sin x + x\cos x$ và
+$$\int_0^{\frac{\pi}{2}} xf''(x)\,\mathrm{d}x = \left[xf'(x)\right]_0^{\frac{\pi}{2}} - \int_0^{\frac{\pi}{2}} f'(x)\,\mathrm{d}x = \dfrac{\pi}{2}f'\left(\dfrac{\pi}{2}\right) - \left[f\left(\dfrac{\pi}{2}\right) - f(0)\right] = \dfrac{\pi}{2} - \dfrac{\pi}{2} = 0.$$
+</Cau>
+
+<Cau so="71">
+
+Đặt $u = \sqrt{x}$: $\int_1^9 \dfrac{f(\sqrt{x})}{\sqrt{x}}\,\mathrm{d}x = 2\int_1^3 f(u)\,\mathrm{d}u = 4 \Rightarrow \int_1^3 f(x)\,\mathrm{d}x = 2$. Đặt $u = \sin x$: $\int_0^{\frac{\pi}{2}} f(\sin x)\cos x\,\mathrm{d}x = \int_0^1 f(u)\,\mathrm{d}u = 2$. Vậy $I = \int_0^1 f(x)\,\mathrm{d}x + \int_1^3 f(x)\,\mathrm{d}x = 4$.
+</Cau>
+
+<Cau so="72">
+
+Xét $g(x) = 2\sqrt{x + 1} - 2$ thì $g'(x) = \dfrac{1}{\sqrt{x + 1}}$, $g(0) = 0$. Tích phân từng phần (với $f(3) = 0$):
+$$\int_0^3 \dfrac{f(x)}{\sqrt{x + 1}}\,\mathrm{d}x = \left[f(x)g(x)\right]_0^3 - \int_0^3 g(x)f'(x)\,\mathrm{d}x = -\int_0^3 g(x)f'(x)\,\mathrm{d}x,$$
+nên $\int_0^3 g(x)f'(x)\,\mathrm{d}x = \dfrac{7}{3}$. Lại có $\int_0^3 g^2(x)\,\mathrm{d}x = \int_0^3 \left[4(x + 1) - 8\sqrt{x + 1} + 4\right]\mathrm{d}x = \dfrac{14}{3}$. Suy ra
+$$\int_0^3 \left[f'(x) - \dfrac{1}{2}g(x)\right]^2\mathrm{d}x = \dfrac{7}{6} - \dfrac{7}{3} + \dfrac{1}{4}\cdot\dfrac{14}{3} = 0,$$
+do đó $f'(x) = \sqrt{x + 1} - 1$, $f(x) = \dfrac{2}{3}(x + 1)^{\frac{3}{2}} - x + C$. Từ $f(3) = 0$ được $C = -\dfrac{7}{3}$. Vậy
+$$\int_0^3 f(x)\,\mathrm{d}x = \left[\dfrac{4}{15}(x + 1)^{\frac{5}{2}} - \dfrac{x^2}{2} - \dfrac{7x}{3}\right]_0^3 = \dfrac{124}{15} - \dfrac{9}{2} - 7 = -\dfrac{97}{30}.$$
+</Cau>
+
+<Cau so="73">
+
+Ta có $f'(x) = \dfrac{1}{\sqrt{x} + \sqrt{x + 1}} = \sqrt{x + 1} - \sqrt{x}$ (xét $x \ge 0$), nên $f(x) = \dfrac{2}{3}(x + 1)^{\frac{3}{2}} - \dfrac{2}{3}x^{\frac{3}{2}} + C$. Từ $f(0) = \dfrac{2}{3}$ được $C = 0$. Do đó
+$$\int_0^1 f(x)\,\mathrm{d}x = \dfrac{4}{15}\left[(x + 1)^{\frac{5}{2}} - x^{\frac{5}{2}}\right]_0^1 = \dfrac{4}{15}\left(4\sqrt{2} - 2\right) = \dfrac{16\sqrt{2} - 8}{15}.$$
+Suy ra $a = 16$, $b = -8$ và $T = a + b = 8$.
+</Cau>
+
+<Cau so="74">
+
+Ta có $I = \int_0^{\frac{\pi}{2}} 2\sin x\cos x\,f'(\sin x)\,\mathrm{d}x$. Đặt $t = \sin x$: $I = 2\int_0^1 tf'(t)\,\mathrm{d}t = 2\left(\left[tf(t)\right]_0^1 - \int_0^1 f(t)\,\mathrm{d}t\right) = 2\left(1 - \dfrac{1}{3}\right) = \dfrac{4}{3}$.
+</Cau>
+
+<Cau so="75">
+
+Đặt $u = \sqrt{x}$: $\int_1^9 \dfrac{f(\sqrt{x})}{\sqrt{x}}\,\mathrm{d}x = 2\int_1^3 f(u)\,\mathrm{d}u = 4 \Rightarrow \int_1^3 f(x)\,\mathrm{d}x = 2$. Đặt $u = \sin x$: $\int_0^{\frac{\pi}{2}} f(\sin x)\cos x\,\mathrm{d}x = \int_0^1 f(u)\,\mathrm{d}u = 2$. Vậy $I = 2 + 2 = 4$.
+</Cau>
+
+<Cau so="76">
+
+Đặt $x = -t$ thì $\int_{-\ln 2}^{\ln 2} f(x)\,\mathrm{d}x = \int_{-\ln 2}^{\ln 2} f(-x)\,\mathrm{d}x$. Do đó
+$$2\int_{-\ln 2}^{\ln 2} f(x)\,\mathrm{d}x = \int_{-\ln 2}^{\ln 2} \dfrac{\mathrm{d}x}{e^x + 1} = \int_{-\ln 2}^{\ln 2} \left(1 - \dfrac{e^x}{e^x + 1}\right)\mathrm{d}x = \left[x - \ln(e^x + 1)\right]_{-\ln 2}^{\ln 2} = \ln 2.$$
+Suy ra $\int_{-\ln 2}^{\ln 2} f(x)\,\mathrm{d}x = \dfrac{1}{2}\ln 2$, tức $a = \dfrac{1}{2}$, $b = 0$ và $P = \dfrac{1}{2}$.
+</Cau>
+
+<Cau so="77">
+
+Ta có $\int_0^1 f(x)(6x - 1)\,\mathrm{d}x = 6\cdot\dfrac{3}{2} - 2 = 7$ và $\int_0^1 (6x - 1)^2\,\mathrm{d}x = 7$. Do đó
+$$0 \le \int_0^1 \left[f(x) - (6x - 1)\right]^2\mathrm{d}x = \int_0^1 f^2(x)\,\mathrm{d}x - 14 + 7 \Rightarrow \int_0^1 f^2(x)\,\mathrm{d}x \ge 7.$$
+Dấu bằng xảy ra khi $f(x) = 6x - 1$ (thỏa mãn các giả thiết). Giá trị nhỏ nhất bằng $7$.
+</Cau>
+
+<Cau so="78">
+
+Đặt $x = 2020 - t$ (đoạn $[3; 2017]$ biến thành chính nó):
+$$\int_3^{2017} xf(x)\,\mathrm{d}x = \int_3^{2017} (2020 - t)f(2020 - t)\,\mathrm{d}t = 2020\int_3^{2017} f(t)\,\mathrm{d}t - \int_3^{2017} tf(t)\,\mathrm{d}t.$$
+Suy ra $2\int_3^{2017} xf(x)\,\mathrm{d}x = 2020 \cdot 4$, nên $\int_3^{2017} xf(x)\,\mathrm{d}x = 4040$.
+</Cau>
+
+<Cau so="79">
+
+Vì $f(x) > 0$ nên $\dfrac{f'(x)}{2\sqrt{f(x)}} = \dfrac{1}{2(x + 1)(x + 2)} \Leftrightarrow \left(\sqrt{f(x)}\right)' = \dfrac{1}{2}\left(\dfrac{1}{x + 1} - \dfrac{1}{x + 2}\right)$. Suy ra $\sqrt{f(x)} = \dfrac{1}{2}\ln\dfrac{x + 1}{x + 2} + C$ (xét $x > -1$).
+
+Từ $f(0) = \left(\dfrac{\ln 2}{2}\right)^2$: $\dfrac{\ln 2}{2} = -\dfrac{\ln 2}{2} + C \Rightarrow C = \ln 2$. Do đó $\sqrt{f(3)} = \dfrac{1}{2}\ln\dfrac{4}{5} + \ln 2 = \dfrac{1}{2}\ln\dfrac{16}{5}$ và
+$$f(3) = \dfrac{1}{4}\ln^2\dfrac{16}{5} = \left(2\ln 2 - \dfrac{1}{2}\ln 5\right)^2.$$
+</Cau>
+
+<Cau so="80">
+
+Ta có $\left(\dfrac{e^{2x}}{x}\right)' = \dfrac{2xe^{2x} - e^{2x}}{x^2} = \dfrac{(2x - 1)e^{2x}}{x^2}$ nên $f(x) = \dfrac{e^{2x}}{x} + C$. Từ $f(1) = e^2$ được $C = 0$. Vậy
+$$\int_1^{\ln 3} xf(x)\,\mathrm{d}x = \int_1^{\ln 3} e^{2x}\,\mathrm{d}x = \dfrac{1}{2}\left(e^{2\ln 3} - e^2\right) = \dfrac{9 - e^2}{2}.$$
+</Cau>
+
+<Cau so="81">
+
+Nhân hai vế với $2x$: $2xf(x^2 + 1) + \dfrac{f(\sqrt{x})}{2\sqrt{x}} = (2x + 1)\ln(x + 1)$. Lấy tích phân trên $[1; 4]$; đặt $u = x^2 + 1$ ở số hạng đầu và $v = \sqrt{x}$ ở số hạng thứ hai:
+$$\int_2^{17} f(u)\,\mathrm{d}u + \int_1^2 f(v)\,\mathrm{d}v = \int_1^{17} f(x)\,\mathrm{d}x.$$
+Vế phải: tích phân từng phần với $\mathrm{d}\left(x^2 + x\right) = (2x + 1)\,\mathrm{d}x$:
+$$\int_1^4 (2x + 1)\ln(x + 1)\,\mathrm{d}x = \left[x(x + 1)\ln(x + 1)\right]_1^4 - \int_1^4 x\,\mathrm{d}x = 20\ln 5 - 2\ln 2 - \dfrac{15}{2}.$$
+Suy ra $a = 20$, $b = 2$, $c = -\dfrac{15}{2}$ và $a + b + 2c = 7$.
+</Cau>
+
+<Cau so="82">
+
+Đặt $t = 2 - \sqrt{x}$ thì $\mathrm{d}t = -\dfrac{\mathrm{d}x}{2\sqrt{x}}$, $1 + 3\sqrt{x} = 7 - 3t$: $\int_1^4 \dfrac{1 + 3\sqrt{x}}{2\sqrt{x}}f(2 - \sqrt{x})\,\mathrm{d}x = \int_0^1 (7 - 3t)f(t)\,\mathrm{d}t = 4$.
+
+Tích phân từng phần: $\int_0^1 x^2f'(x)\,\mathrm{d}x = f(1) - 2\int_0^1 xf(x)\,\mathrm{d}x = 4 \Rightarrow \int_0^1 xf(x)\,\mathrm{d}x = -1$.
+
+Suy ra $7\int_0^1 f(x)\,\mathrm{d}x + 3 = 4 \Rightarrow \int_0^1 f(x)\,\mathrm{d}x = \dfrac{1}{7}$.
+</Cau>
+
+<Cau so="83">
+
+Đặt $g(x) = f'(x) < 0$ thì $g'(x) = g^2(x) \Rightarrow \dfrac{g'(x)}{g^2(x)} = 1 \Rightarrow -\dfrac{1}{g(x)} = x + C$. Từ $g(0) = -1$ được $C = 1$, nên $f'(x) = -\dfrac{1}{x + 1}$. Do đó
+$$f(0) - f(1) = -\int_0^1 f'(x)\,\mathrm{d}x = \int_0^1 \dfrac{\mathrm{d}x}{x + 1} = \ln 2 \approx 0{,}69.$$
+</Cau>
+
+<Cau so="84">
+
+Đặt $x = \pi - t$: $I = \int_0^\pi (\pi - t)f(\sin t)\,\mathrm{d}t = \pi\int_0^\pi f(\sin x)\,\mathrm{d}x - I$, nên $I = \dfrac{\pi}{2}\int_0^\pi f(\sin x)\,\mathrm{d}x$. Mà $\int_0^\pi f(\sin x)\,\mathrm{d}x = 2\int_0^{\frac{\pi}{2}} f(\sin x)\,\mathrm{d}x = 10$ (đặt $x = \pi - t$ trên $\left[\frac{\pi}{2}; \pi\right]$). Vậy $I = 5\pi$.
+</Cau>
+
+<Cau so="85">
+
+Ta có $f'(x) = \sin x\left(2 - 3\sin^2 x\right) = \sin x\left(3\cos^2 x - 1\right)$ nên $f(x) = -\cos^3 x + \cos x + C$. Từ $f(\pi) = 0$ được $C = 0$, nên $f(x) = \cos x\left(1 - \cos^2 x\right) = \cos x\sin^2 x$. Đặt $t = \sin x$:
+$$\int_0^{\frac{\pi}{2}} \dfrac{f(x)}{\sin^2 x + 1}\,\mathrm{d}x = \int_0^1 \dfrac{t^2}{t^2 + 1}\,\mathrm{d}t = \left[t - \arctan t\right]_0^1 = 1 - \dfrac{\pi}{4}.$$
+Suy ra $a = 1$, $b = 1$, $c = 4$ và $S = 6$.
+</Cau>
+
+<Cau so="86">
+
+Lấy tích phân hai vế trên $[0; 1]$. Đặt $u = x^3$: $\int_0^1 6x^2f(x^3)\,\mathrm{d}x = 2\int_0^1 f(u)\,\mathrm{d}u$. Đặt $u = 1 - x$: $\int_0^1 4f(1 - x)\,\mathrm{d}x = 4\int_0^1 f(u)\,\mathrm{d}u$. Mặt khác $\int_0^1 3\sqrt{1 - x^2}\,\mathrm{d}x = \dfrac{3\pi}{4}$.
+
+Suy ra $6\int_0^1 f(x)\,\mathrm{d}x = \dfrac{3\pi}{4} \Leftrightarrow \int_0^1 f(x)\,\mathrm{d}x = \dfrac{\pi}{8}$.
+</Cau>
+
+<Cau so="87">
+
+Đa thức $p(x) = \dfrac{4}{63}x^3 + \dfrac{2}{3}x + 2$ thỏa mãn $p(4x) = p(x) + 4x^3 + 2x$ và $p(0) = 2$. Đặt $g(x) = f(x) - p(x)$ thì $g$ liên tục, $g(4x) = g(x)$ và $g(0) = 0$. Do đó $g(x) = g\left(\dfrac{x}{4^n}\right) \to g(0) = 0$ khi $n \to +\infty$, tức $g(x) = 0$ và $f(x) = p(x)$. Vậy
+$$I = \int_0^2 \left(\dfrac{4}{63}x^3 + \dfrac{2}{3}x + 2\right)\mathrm{d}x = \dfrac{16}{63} + \dfrac{4}{3} + 4 = \dfrac{352}{63}.$$
+</Cau>
+
+<Cau so="88">
+
+Tích phân từng phần (với $f(2) = 0$): $\int_1^2 (x - 1)^2f(x)\,\mathrm{d}x = \left[\dfrac{(x - 1)^3}{3}f(x)\right]_1^2 - \dfrac{1}{3}\int_1^2 (x - 1)^3f'(x)\,\mathrm{d}x = -\dfrac{1}{3}$, nên $\int_1^2 (x - 1)^3f'(x)\,\mathrm{d}x = 1$.
+
+Mà $\int_1^2 (x - 1)^6\,\mathrm{d}x = \dfrac{1}{7}$ nên $\int_1^2 \left[f'(x) - 7(x - 1)^3\right]^2\mathrm{d}x = 7 - 14 + 7 = 0$, suy ra $f'(x) = 7(x - 1)^3$, $f(x) = \dfrac{7}{4}(x - 1)^4 - \dfrac{7}{4}$ (do $f(2) = 0$). Vậy
+$$I = \int_1^2 f(x)\,\mathrm{d}x = \dfrac{7}{20} - \dfrac{7}{4} = -\dfrac{7}{5}.$$
+</Cau>
+
+<Cau so="89">
+
+Lấy tích phân hai vế trên $\left[0; \dfrac{\pi}{2}\right]$. Đặt $u = \cos x$ và $u = \sin x$: $\int_0^{\frac{\pi}{2}} \sin x\,f(\cos x)\,\mathrm{d}x = \int_0^{\frac{\pi}{2}} \cos x\,f(\sin x)\,\mathrm{d}x = \int_0^1 f(u)\,\mathrm{d}u = I$. Vế phải:
+$$\int_0^{\frac{\pi}{2}} \sin 2x\,\mathrm{d}x - \dfrac{1}{3}\int_0^{\frac{\pi}{2}} \sin^3 2x\,\mathrm{d}x = 1 - \dfrac{1}{3}\cdot\dfrac{2}{3} = \dfrac{7}{9}.$$
+Suy ra $2I = \dfrac{7}{9} \Leftrightarrow I = \dfrac{7}{18}$.
+</Cau>
+
+<Cau so="90">
+
+Lấy tích phân hai vế trên $[0; 1]$, với $\int_0^1 f(1 - x)\,\mathrm{d}x = \int_0^1 f(x)\,\mathrm{d}x$ và $\int_0^1 \sqrt{1 - x^2}\,\mathrm{d}x = \dfrac{\pi}{4}$: $5\int_0^1 f(x)\,\mathrm{d}x = \dfrac{\pi}{4}$. Vậy $\int_0^1 f(x)\,\mathrm{d}x = \dfrac{\pi}{20}$.
+</Cau>
+
+<Cau so="91">
+
+Giả thiết $\Leftrightarrow xf'(x) - f(x) = -x\sin x - \cos x \Leftrightarrow \dfrac{xf'(x) - f(x)}{x^2} = \dfrac{-x\sin x - \cos x}{x^2} \Leftrightarrow \left[\dfrac{f(x)}{x}\right]' = \left[\dfrac{\cos x}{x}\right]'$.
+
+Suy ra $f(x) = \cos x + Cx$. Từ $f\left(\dfrac{\pi}{2}\right) = \dfrac{\pi}{2}$ được $C = 1$. Vậy $f(\pi) = \pi - 1$.
+</Cau>
+
+<Cau so="92">
+
+Hàm $g(t) = t^3 + t$ đồng biến nên với mỗi $x$ có duy nhất $f(x)$; ta có $f(0) = 0$, $f(2) = 1$. Đặt $y = f(x)$ thì $x = y^3 + y$, $\mathrm{d}x = (3y^2 + 1)\,\mathrm{d}y$:
+$$\int_0^2 f(x)\,\mathrm{d}x = \int_0^1 y(3y^2 + 1)\,\mathrm{d}y = \dfrac{3}{4} + \dfrac{1}{2} = \dfrac{5}{4}.$$
+</Cau>
+
+<Cau so="93">
+
+Lấy tích phân hai vế trên $[0; 1]$. Đặt $u = 5x^2 - 4x$ thì $\mathrm{d}u = 2(5x - 2)\,\mathrm{d}x$, khi $x = 0$ thì $u = 0$, khi $x = 1$ thì $u = 1$: $\int_0^1 (5x - 2)f(5x^2 - 4x)\,\mathrm{d}x = \dfrac{1}{2}\int_0^1 f(u)\,\mathrm{d}u$. Vế phải: $\int_0^1 \left(50x^3 - 60x^2 + 23x - 1\right)\mathrm{d}x = 3$.
+
+Suy ra $\dfrac{3}{2}\int_0^1 f(x)\,\mathrm{d}x = 3 \Leftrightarrow \int_0^1 f(x)\,\mathrm{d}x = 2$.
+</Cau>
+
+<Cau so="94">
+
+Vì $f$ đồng biến nên $f'(x) \ge 0$; từ $f(x) \ge f(1) > 0$ ta có $f'(x) = \sqrt{x\left[1 + 2f(x)\right]}$, tức $\dfrac{f'(x)}{\sqrt{1 + 2f(x)}} = \sqrt{x}$. Lấy nguyên hàm: $\sqrt{1 + 2f(x)} = \dfrac{2}{3}x\sqrt{x} + C$; từ $f(1) = \dfrac{3}{2}$ được $C = \dfrac{4}{3}$. Suy ra $f(x) = \dfrac{2}{9}x^3 + \dfrac{8}{9}x\sqrt{x} + \dfrac{7}{18}$ và
+$$I = \int_1^4 f(x)\,\mathrm{d}x = \left[\dfrac{x^4}{18} + \dfrac{16}{45}x^2\sqrt{x} + \dfrac{7x}{18}\right]_1^4 = \dfrac{1186}{45}.$$
+</Cau>
+
+<Cau so="95">
+
+Chia hai vế cho $\sqrt{x}$: $2x^2f(x^3) - \dfrac{f(3\sqrt{x} - 2)}{\sqrt{x}} = 2\ln(x + 1)$. Lấy tích phân trên $[1; 4]$; đặt $u = x^3$ và $v = 3\sqrt{x} - 2$:
+$$\dfrac{2}{3}\int_1^{64} f(u)\,\mathrm{d}u - \dfrac{2}{3}\int_1^4 f(v)\,\mathrm{d}v = \dfrac{2}{3}\int_4^{64} f(x)\,\mathrm{d}x.$$
+Vế phải: $2\int_1^4 \ln(x + 1)\,\mathrm{d}x = 2\left[(x + 1)\ln(x + 1) - x\right]_1^4 = 2(5\ln 5 - 2\ln 2 - 3)$.
+
+Suy ra $\int_4^{64} f(x)\,\mathrm{d}x = 15\ln 5 - 6\ln 2 - 9$, tức $a = 15$, $b = 2$, $c = -9$ và $a - b + c = 4$.
+</Cau>
+
+<Cau so="96">
+
+Đặt $t = 2 - \ln x$ thì $\mathrm{d}t = -\dfrac{\mathrm{d}x}{x}$, $\ln x = 2 - t$: $2\int_e^{e^2} \dfrac{\ln x}{x}f(2 - \ln x)\,\mathrm{d}x = 2\int_0^1 (2 - t)f(t)\,\mathrm{d}t = 6$, nên $2\int_0^1 f(x)\,\mathrm{d}x - \int_0^1 xf(x)\,\mathrm{d}x = 3$.
+
+Tích phân từng phần: $\int_0^1 x^2f'(x)\,\mathrm{d}x = f(1) - 2\int_0^1 xf(x)\,\mathrm{d}x = 6 \Rightarrow \int_0^1 xf(x)\,\mathrm{d}x = -2$.
+
+Vậy $2\int_0^1 f(x)\,\mathrm{d}x = 1 \Leftrightarrow \int_0^1 f(x)\,\mathrm{d}x = \dfrac{1}{2}$.
+</Cau>
+
+<Cau so="97">
+
+Tích phân từng phần với $\mathrm{d}(x - 1) = \mathrm{d}x$: $\int_0^1 f(x)\,\mathrm{d}x = \left[(x - 1)f(x)\right]_0^1 - \int_0^1 (x - 1)f'(x)\,\mathrm{d}x = -\int_0^1 (x - 1)f'(x)\,\mathrm{d}x$ (vì $f(0) = 0$), nên $\int_0^1 (x - 1)f'(x)\,\mathrm{d}x = \dfrac{1}{3}$.
+
+Mà $\int_0^1 (x - 1)^2\,\mathrm{d}x = \dfrac{1}{3}$ nên $\int_0^1 \left[f'(x) - (x - 1)\right]^2\mathrm{d}x = \dfrac{1}{3} - \dfrac{2}{3} + \dfrac{1}{3} = 0$. Suy ra $f'(x) = x - 1$, $f(x) = \dfrac{x^2}{2} - x$ và
+$$\int_0^{\frac{1}{2}} f(x)\,\mathrm{d}x = \left[\dfrac{x^3}{6} - \dfrac{x^2}{2}\right]_0^{\frac{1}{2}} = \dfrac{1}{48} - \dfrac{1}{8} = -\dfrac{5}{48}.$$
+</Cau>
+
+<Cau so="98">
+
+Lấy tích phân hai vế trên $[0; 1]$: $2\int_0^1 f(x)\,\mathrm{d}x + \int_0^1 xf'(x)\,\mathrm{d}x = \int_0^1 (2x + 1)\,\mathrm{d}x = 2$. Tích phân từng phần: $\int_0^1 xf'(x)\,\mathrm{d}x = f(1) - \int_0^1 f(x)\,\mathrm{d}x = -3 - \int_0^1 f(x)\,\mathrm{d}x$.
+
+Suy ra $\int_0^1 f(x)\,\mathrm{d}x - 3 = 2 \Leftrightarrow \int_0^1 f(x)\,\mathrm{d}x = 5$.
+
+<CanKiemTra>Giả thiết mâu thuẫn: từ $\left(x^2f(x)\right)' = 2x^2 + x$ và $f$ liên tục trên $\mathbb{R}$ suy ra $f(x) = \dfrac{2x}{3} + \dfrac{1}{2}$, khi đó $f(1) = \dfrac{7}{6} \ne -3$. Đáp số $5$ là kết quả theo cách làm dự kiến của đề (tích phân hai vế).</CanKiemTra>
+</Cau>
+
+<Cau so="99">
+
+Nhân hai vế với $3x^2 + 1$ rồi lấy tích phân trên $[-1; 1]$. Đặt $u = x^3 + x - 1$ ($u$ chạy từ $-3$ đến $1$) và $v = -x^3 - x - 1$ ($v$ chạy từ $1$ đến $-3$, $\mathrm{d}v = -(3x^2 + 1)\,\mathrm{d}x$):
+$$\int_{-1}^1 (3x^2 + 1)\left[f(x^3 + x - 1) + f(-x^3 - x - 1)\right]\mathrm{d}x = 2\int_{-3}^1 f(x)\,\mathrm{d}x = 2I.$$
+Vế phải: $\int_{-1}^1 (3x^2 + 1)\left(-6x^6 - 12x^4 - 6x^2 - 2\right)\mathrm{d}x = -40$. Vậy $I = -20$.
+</Cau>
+
+<Cau so="100">
+
+Hàm $g(t) = t^3 + 2t$ đồng biến nên $f(x)$ xác định duy nhất; $f(-2) = 1$ (vì $1 + 2 = 3$) và $f(1) = 0$. Đặt $y = f(x)$ thì $x = 1 - y^3 - 2y$, $\mathrm{d}x = -(3y^2 + 2)\,\mathrm{d}y$:
+$$\int_{-2}^1 f(x)\,\mathrm{d}x = \int_1^0 y\left[-(3y^2 + 2)\right]\mathrm{d}y = \int_0^1 (3y^3 + 2y)\,\mathrm{d}y = \dfrac{3}{4} + 1 = \dfrac{7}{4}.$$
+Suy ra $a = 7$, $b = 4$ và $a^2 + b^2 = 65$.
+</Cau>
+
+<Cau so="101">
+
+Tích phân từng phần: $\int_0^1 f(x)\,\mathrm{d}x = \left[(x - 1)f(x)\right]_0^1 - \int_0^1 (x - 1)f'(x)\,\mathrm{d}x = -\int_0^1 (x - 1)f'(x)\,\mathrm{d}x$, nên $\int_0^1 (x - 1)f'(x)\,\mathrm{d}x = \dfrac{1}{3}$. Mà $\int_0^1 (x - 1)^2\,\mathrm{d}x = \dfrac{1}{3}$, do đó $\int_0^1 \left[f'(x) - (x - 1)\right]^2\mathrm{d}x = 0$, suy ra $f'(x) = x - 1$, $f(x) = \dfrac{x^2}{2} - x$. Vậy $\int_0^{\frac{1}{2}} f(x)\,\mathrm{d}x = \dfrac{1}{48} - \dfrac{1}{8} = -\dfrac{5}{48}$.
+</Cau>
+
+<Cau so="102">
+
+Tích phân từng phần: $\int_0^1 xf(x)\,\mathrm{d}x = \left[\dfrac{x^2}{2}f(x)\right]_0^1 - \dfrac{1}{2}\int_0^1 x \cdot xf'(x)\,\mathrm{d}x = -\dfrac{1}{2}\int_0^1 x\left(e^{x^2} - 1\right)\mathrm{d}x$ (vì $f(1) = 0$). Mà $\int_0^1 x\left(e^{x^2} - 1\right)\mathrm{d}x = \dfrac{e - 1}{2} - \dfrac{1}{2} = \dfrac{e - 2}{2}$. Vậy $\int_0^1 xf(x)\,\mathrm{d}x = \dfrac{2 - e}{4}$.
+</Cau>
+
+<Cau so="103">
+
+Thay $x = 0$: $f(0) + f(2) = 2 \Rightarrow f(2) = -1$. Lấy tích phân trên $[0; 2]$ với $\int_0^2 f(2 - x)\,\mathrm{d}x = \int_0^2 f(x)\,\mathrm{d}x$: $2\int_0^2 f(x)\,\mathrm{d}x = \int_0^2 (x^2 - 2x + 2)\,\mathrm{d}x = \dfrac{8}{3}$, nên $\int_0^2 f(x)\,\mathrm{d}x = \dfrac{4}{3}$. Tích phân từng phần:
+$$I = \left[xf(x)\right]_0^2 - \int_0^2 f(x)\,\mathrm{d}x = 2f(2) - \dfrac{4}{3} = -2 - \dfrac{4}{3} = -\dfrac{10}{3}.$$
+</Cau>
+
+<Cau so="104">
+
+Chia hai vế cho $f^4(x) \ne 0$: $f'(x)\left[\dfrac{1}{f^4(x)} + \dfrac{2}{f^3(x)} + \dfrac{1}{f^2(x)}\right] = (x - 1)^2$. Vì $\left[-\dfrac{1}{3}\left(\dfrac{1}{f(x)} + 1\right)^3\right]' = f'(x)\left[\dfrac{1}{f^4(x)} + \dfrac{2}{f^3(x)} + \dfrac{1}{f^2(x)}\right]$ nên
+$$\left(\dfrac{1}{f(x)} + 1\right)^3 = -(x - 1)^3 + C.$$
+Từ $f(1) = -1$ được $C = 0$, suy ra $\dfrac{1}{f(x)} + 1 = 1 - x$, tức $f(x) = -\dfrac{1}{x}$. Do đó $\int_1^3 f(x)\,\mathrm{d}x = -\ln 3$, nên $a = -1$, $b = 0$ và $S = a + b^2 = -1$.
+</Cau>
+
+<Cau so="105">
+
+Đặt $g(x) = xf(x) + 1 \ne 0$ thì $g'(x) = f(x) + xf'(x)$. Giả thiết viết lại: $x^2f^2(x) + 2xf(x) + 1 = f(x) + xf'(x) \Leftrightarrow g^2(x) = g'(x)$, suy ra $\dfrac{g'(x)}{g^2(x)} = 1 \Rightarrow -\dfrac{1}{g(x)} = x + C$. Từ $g(1) = f(1) + 1 = -1$ được $C = 0$, nên $g(x) = -\dfrac{1}{x}$ và $f(x) = -\dfrac{1}{x} - \dfrac{1}{x^2}$. Vậy
+$$\int_1^4 f(x)\,\mathrm{d}x = \left[-\ln x + \dfrac{1}{x}\right]_1^4 = -\ln 4 - \dfrac{3}{4} = -2\ln 2 - \dfrac{3}{4}.$$
+</Cau>
+
+<Cau so="106">
+
+Thay $x = 0$: $f^2(1) = 3f(1)$, mà $f(1) \ne 0$ nên $f(1) = 3$. Thay $x = 1$ và $x = -1$: $f^2(0) = 4f(2)$, $f^2(2) = 4f(0)$, suy ra $f(0) = f(2) = 4$.
+
+Đạo hàm hai vế: $-2f(1 - x)f'(1 - x) = 2xf(x + 1) + (x^2 + 3)f'(x + 1)$. Thay $x = 1$: $-8f'(0) = 8 + 4f'(2)$; thay $x = -1$: $-8f'(2) = -8 + 4f'(0)$. Giải được $f'(0) = -2$, $f'(2) = 2$. Tích phân từng phần:
+$$I = \left[(2x - 1)f'(x)\right]_0^2 - 2\int_0^2 f'(x)\,\mathrm{d}x = 6 - 2 - 2[f(2) - f(0)] = 4.$$
+</Cau>
+
+<Cau so="107">
+
+Chia hai vế cho $f^4(x) \ne 0$ và nhận xét $\left[-\dfrac{1}{3}\left(\dfrac{1}{f(x)} + 1\right)^3\right]' = f'(x)\dfrac{\left(1 + f(x)\right)^2}{f^4(x)}$, ta được $\left(\dfrac{1}{f(x)} + 1\right)^3 = -(x - 1)^3 + C$. Từ $f(1) = -1$ được $C = 0$, nên $f(x) = -\dfrac{1}{x}$. Do đó $\int_1^3 f(x)\,\mathrm{d}x = -\ln 3$, $a = -1$, $b = 0$ và $S = -1$.
+</Cau>
+
+<Cau so="108">
+
+Giả thiết $\Leftrightarrow 3f^2(x)f'(x)e^{f^3(x)} = 2xe^{x^2 + 1} \Leftrightarrow \left(e^{f^3(x)}\right)' = \left(e^{x^2 + 1}\right)'$. Suy ra $e^{f^3(x)} = e^{x^2 + 1} + C$; từ $f(0) = 1$ được $C = 0$, nên $f^3(x) = x^2 + 1$, $f(x) = \sqrt[3]{x^2 + 1}$. Vậy
+$$\int_0^{\sqrt{7}} x\sqrt[3]{x^2 + 1}\,\mathrm{d}x = \left[\dfrac{3}{8}\left(x^2 + 1\right)^{\frac{4}{3}}\right]_0^{\sqrt{7}} = \dfrac{3}{8}(16 - 1) = \dfrac{45}{8}.$$
+</Cau>
+
+<Cau so="109">
+
+Đồ thị nhận $I(2; 2)$ làm tâm đối xứng nên $f(x) + f(4 - x) = 4$; đồ thị đi qua $A(1; 0)$ nên $f(1) = 0$, $f(3) = 4$. Tích phân từng phần:
+$$\int_1^3 x(x - 2)f'(x)\,\mathrm{d}x = \left[x(x - 2)f(x)\right]_1^3 - \int_1^3 (2x - 2)f(x)\,\mathrm{d}x = 12 - \int_1^3 (2x - 2)f(x)\,\mathrm{d}x.$$
+Do đó tích phân cần tính bằng $12 + \int_1^3 g(x)f(x)\,\mathrm{d}x$ với $g(x) = x^2 - 4x + 2$. Vì $g(4 - x) = g(x)$, đặt $x = 4 - t$:
+$$\int_1^3 g(x)f(x)\,\mathrm{d}x = \int_1^3 g(x)\left[4 - f(x)\right]\mathrm{d}x \Rightarrow \int_1^3 g(x)f(x)\,\mathrm{d}x = 2\int_1^3 g(x)\,\mathrm{d}x = -\dfrac{20}{3}.$$
+Vậy giá trị cần tìm là $12 - \dfrac{20}{3} = \dfrac{16}{3}$.
+</Cau>
+
+<Cau so="110">
+
+Đặt $h(x) = x^2f(x) > 0$ thì $h'(x) = x\left[2f(x) + xf'(x)\right]$. Giả thiết trở thành $\dfrac{\left[h'(x)\right]^2}{x^2} = \dfrac{h(x)}{x^3}$, tức $\left|h'(x)\right| = \sqrt{\dfrac{h(x)}{x}}$.
+
+Nếu $h'(x) = -\sqrt{\dfrac{h(x)}{x}}$ thì $\sqrt{h(x)} = 2 - \sqrt{x}$, khi đó $h(4) = 0$, trái với $f(x) > 0$. Vậy $\dfrac{h'(x)}{2\sqrt{h(x)}} = \dfrac{1}{2\sqrt{x}}$, suy ra $\sqrt{h(x)} = \sqrt{x} + C$; từ $h(1) = 1$ được $C = 0$, nên $h(x) = x$ và $f(x) = \dfrac{1}{x}$. Do đó $\int_1^4 f(x)\,\mathrm{d}x = \ln 4 = 2\ln 2$.
+</Cau>
+
+<Cau so="111">
+
+Thay $x = 0$: $f(0) + f(2) = 2 \Rightarrow f(2) = -1$. Lấy tích phân trên $[0; 2]$: $2\int_0^2 f(x)\,\mathrm{d}x = \int_0^2 (x^2 - 2x + 2)\,\mathrm{d}x = \dfrac{8}{3}$, nên $\int_0^2 f(x)\,\mathrm{d}x = \dfrac{4}{3}$. Vậy
+$$I = \left[xf(x)\right]_0^2 - \int_0^2 f(x)\,\mathrm{d}x = -2 - \dfrac{4}{3} = -\dfrac{10}{3}.$$
+</Cau>
+
+<Cau so="112">
+
+Tích phân từng phần: $\int_0^3 x^3f(x)\,\mathrm{d}x = \left[\dfrac{x^4}{4}f(x)\right]_0^3 - \dfrac{1}{4}\int_0^3 x^4f'(x)\,\mathrm{d}x = 81 - \dfrac{1}{4}\int_0^3 x^4f'(x)\,\mathrm{d}x = \dfrac{333}{4}$, nên $\int_0^3 x^4f'(x)\,\mathrm{d}x = -9$.
+
+Mà $\int_0^3 x^8\,\mathrm{d}x = 2187$ nên $\int_0^3 \left[f'(x) + \dfrac{x^4}{243}\right]^2\mathrm{d}x = \dfrac{1}{27} + \dfrac{2}{243}(-9) + \dfrac{2187}{243^2} = 0$. Suy ra $f'(x) = -\dfrac{x^4}{243}$, $f(x) = -\dfrac{x^5}{1215} + \dfrac{21}{5}$ (do $f(3) = 4$). Vậy
+$$\int_0^3 f(x)\,\mathrm{d}x = -\dfrac{3^6}{6 \cdot 1215} + \dfrac{63}{5} = -\dfrac{1}{10} + \dfrac{63}{5} = \dfrac{25}{2}.$$
+</Cau>
+
+<Cau so="113">
+
+Thay $x = 0$: $f(2) = 2 - f(0) = -1$. Lấy tích phân trên $[0; 2]$ hai vế của giả thiết: $2\int_0^2 f(x)\,\mathrm{d}x = \dfrac{8}{3}$, nên $\int_0^2 f(x)\,\mathrm{d}x = \dfrac{4}{3}$. Vậy
+$$\int_0^2 xf'(x)\,\mathrm{d}x = \left[xf(x)\right]_0^2 - \int_0^2 f(x)\,\mathrm{d}x = -2 - \dfrac{4}{3} = -\dfrac{10}{3}.$$
+</Cau>
+
+<Cau so="114">
+
+Lấy logarit: $\ln f(x) + \ln f(2 - x) = 2x^2 - 4x$; thay $x = 0$ được $f(2) = 1$. Tích phân từng phần với $u = x^3 - 3x^2$, $\mathrm{d}v = \dfrac{f'(x)}{f(x)}\,\mathrm{d}x$:
+$$I = \left[(x^3 - 3x^2)\ln f(x)\right]_0^2 - \int_0^2 (3x^2 - 6x)\ln f(x)\,\mathrm{d}x = -J,$$
+với $J = \int_0^2 (3x^2 - 6x)\ln f(x)\,\mathrm{d}x$. Vì $g(x) = 3x^2 - 6x$ thỏa mãn $g(2 - x) = g(x)$, đặt $x = 2 - t$ được $J = \int_0^2 g(x)\ln f(2 - x)\,\mathrm{d}x$. Cộng lại:
+$$2J = \int_0^2 (3x^2 - 6x)(2x^2 - 4x)\,\mathrm{d}x = 6\int_0^2 (x^2 - 2x)^2\,\mathrm{d}x = \dfrac{32}{5}.$$
+Vậy $J = \dfrac{16}{5}$ và $I = -\dfrac{16}{5}$.
+</Cau>
+
+<Cau so="115">
+
+Nhận thấy $f_0(x) = x^2$ thỏa mãn $x^2f_0'(x) + f_0(x) = 2x^3 + x^2$. Đặt $g(x) = f(x) - x^2$ thì $x^2g'(x) + g(x) = 0 \Leftrightarrow \left[g(x)e^{-\frac{1}{x}}\right]' = e^{-\frac{1}{x}}\cdot\dfrac{x^2g'(x) + g(x)}{x^2} = 0$, nên $g(x) = Ce^{\frac{1}{x}}$ và $f(x) = x^2 + Ce^{\frac{1}{x}}$.
+
+Từ $f(1) = 0$ được $C = -\dfrac{1}{e}$, nên $f(x) = x^2 - e^{\frac{1}{x} - 1}$. Vậy $f\left(\dfrac{1}{2}\right) = \dfrac{1}{4} - e$.
+</Cau>
+
+<Cau so="116">
+
+Đặt $A = \int_{-1}^1 f(t)\,\mathrm{d}t$, $B = \int_{-1}^1 e^tf(t)\,\mathrm{d}t$ (là các hằng số), thì $f(x) = Ax + 1 + B$. Khi đó
+$$A = \int_{-1}^1 (At + 1 + B)\,\mathrm{d}t = 2(1 + B),$$
+$$B = \int_{-1}^1 e^t(At + 1 + B)\,\mathrm{d}t = A\left[(t - 1)e^t\right]_{-1}^1 + (1 + B)\left(e - \dfrac{1}{e}\right) = \dfrac{2A}{e} + (1 + B)\left(e - \dfrac{1}{e}\right).$$
+Thay $A = 2(1 + B)$: $B = (1 + B)\left(e + \dfrac{3}{e}\right) \Leftrightarrow B = \dfrac{e^2 + 3}{e - e^2 - 3}$. Vậy
+$$I = B = -\dfrac{e^2 + 3}{e^2 - e + 3}.$$
+</Cau>
+
+<Cau so="117">
+
+Ta có $f^2(x) - 2f(x)(x + 2) = \left[f(x) - (x + 2)\right]^2 - (x + 2)^2$ và $\int_{-2}^2 (x + 2)^2\,\mathrm{d}x = \dfrac{64}{3}$. Do đó $\int_{-2}^2 \left[f(x) - (x + 2)\right]^2\mathrm{d}x = -\dfrac{64}{3} + \dfrac{64}{3} = 0$, suy ra $f(x) = x + 2$. Vậy
+$$I = \int_0^1 \dfrac{x + 2}{x^2 + 1}\,\mathrm{d}x = \left[\dfrac{1}{2}\ln(x^2 + 1) + 2\arctan x\right]_0^1 = \dfrac{\ln 2}{2} + \dfrac{\pi}{2}.$$
+</Cau>
+
+<Cau so="118">
+
+Đặt $u = 2x$: $\int_{\frac{1}{4}}^{\frac{1}{2}} f(2x)\,\mathrm{d}x = \dfrac{1}{2}\int_{\frac{1}{2}}^1 f(u)\,\mathrm{d}u = 10 \Rightarrow \int_{\frac{1}{2}}^1 f(x)\,\mathrm{d}x = 20$. Đặt $u = \sin x$: $I = \int_0^1 f(u)\,\mathrm{d}u = 5 + 20 = 25$.
+</Cau>
+
+<Cau so="119">
+
+Đặt $u = 2x - 4$: $\int_0^3 xf'(2x - 4)\,\mathrm{d}x = \dfrac{1}{4}\int_{-4}^2 (u + 4)f'(u)\,\mathrm{d}u = 8$, nên $\int_{-4}^2 (u + 4)f'(u)\,\mathrm{d}u = 32$. Tích phân từng phần: $\left[(u + 4)f(u)\right]_{-4}^2 - \int_{-4}^2 f(u)\,\mathrm{d}u = 6f(2) - \int_{-4}^2 f(u)\,\mathrm{d}u = 32$, suy ra $\int_{-4}^2 f(u)\,\mathrm{d}u = -20$.
+
+Đặt $u = 2x$: $I = \int_{-2}^1 f(2x)\,\mathrm{d}x = \dfrac{1}{2}\int_{-4}^2 f(u)\,\mathrm{d}u = -10$.
+</Cau>
+
+<Cau so="120">
+
+Chia hai vế cho $f^2(x) > 0$ và đặt $g(x) = \dfrac{1}{f(x)}$ (khi đó $g'(x) = -\dfrac{f'(x)}{f^2(x)}$): $3xg(x) = -x^2g'(x) + 2 \Leftrightarrow x^2g'(x) + 3xg(x) = 2 \Leftrightarrow \left[x^3g(x)\right]' = 2x$.
+
+Suy ra $x^3g(x) = x^2 + C$; từ $g(1) = 2$ được $C = 1$, nên $f(x) = \dfrac{x^3}{x^2 + 1}$. Vậy
+$$\int_1^2 \dfrac{f(x)}{x^2}\,\mathrm{d}x = \int_1^2 \dfrac{x}{x^2 + 1}\,\mathrm{d}x = \dfrac{1}{2}\ln\dfrac{5}{2}.$$
+</Cau>
+
+<Cau so="121">
+
+Tích phân từng phần: $\int_0^1 x^3f(x)\,\mathrm{d}x = \left[\dfrac{x^4}{4}f(x)\right]_0^1 - \dfrac{1}{4}\int_0^1 x^4f'(x)\,\mathrm{d}x = \dfrac{3}{20} - \dfrac{1}{4}\int_0^1 x^4f'(x)\,\mathrm{d}x = \dfrac{37}{180}$, nên $\int_0^1 x^4f'(x)\,\mathrm{d}x = -\dfrac{2}{9}$.
+
+Mà $\int_0^1 x^8\,\mathrm{d}x = \dfrac{1}{9}$ nên $\int_0^1 \left[f'(x) + 2x^4\right]^2\mathrm{d}x = \dfrac{4}{9} - \dfrac{8}{9} + \dfrac{4}{9} = 0$. Suy ra $f'(x) = -2x^4$, $f(x) = -\dfrac{2x^5}{5} + 1$ (do $f(1) = \dfrac{3}{5}$). Vậy $\int_0^1 f(x)\,\mathrm{d}x = -\dfrac{1}{15} + 1 = \dfrac{14}{15}$.
+</Cau>
+
+<Cau so="122">
+
+Đặt $g(x) = xf(x) - 1 \ne 0$ thì $g'(x) = f(x) + xf'(x)$. Giả thiết viết lại: $x^2f^2(x) - 2xf(x) + 1 = xf'(x) + f(x) \Leftrightarrow g^2(x) = g'(x)$, suy ra $-\dfrac{1}{g(x)} = x + C$. Từ $g(1) = -1$ được $C = 0$, nên $g(x) = -\dfrac{1}{x}$ và $f(x) = \dfrac{1}{x} - \dfrac{1}{x^2}$. Vậy
+$$I = \int_1^2 \left(\dfrac{1}{x} - \dfrac{1}{x^2}\right)\mathrm{d}x = \ln 2 - \dfrac{1}{2}.$$
+</Cau>
+
+<Cau so="123">
+
+Thay $x = 0$: $f(0) + f\left(\dfrac{\pi}{2}\right) = 0 \Rightarrow f\left(\dfrac{\pi}{2}\right) = 0$. Lấy tích phân hai vế trên $\left[0; \dfrac{\pi}{2}\right]$ với $\int_0^{\frac{\pi}{2}} f\left(\dfrac{\pi}{2} - x\right)\mathrm{d}x = \int_0^{\frac{\pi}{2}} f(x)\,\mathrm{d}x$: $2\int_0^{\frac{\pi}{2}} f(x)\,\mathrm{d}x = \int_0^{\frac{\pi}{2}} \sin x\cos x\,\mathrm{d}x = \dfrac{1}{2}$. Vậy
+$$\int_0^{\frac{\pi}{2}} xf'(x)\,\mathrm{d}x = \left[xf(x)\right]_0^{\frac{\pi}{2}} - \int_0^{\frac{\pi}{2}} f(x)\,\mathrm{d}x = 0 - \dfrac{1}{4} = -\dfrac{1}{4}.$$
+</Cau>
+
+<Cau so="124">
+
+Giả thiết $\Leftrightarrow f(x)f'(x) - \left[f(x) + (x - 2)f'(x)\right] = 4 - x \Leftrightarrow \left[\dfrac{f^2(x)}{2} - (x - 2)f(x)\right]' = 4 - x$. Suy ra $\dfrac{f^2(x)}{2} - (x - 2)f(x) = 4x - \dfrac{x^2}{2} + C$; từ $f(1) = 1$ được $C = -2$. Do đó
+$$f^2(x) - 2(x - 2)f(x) + x^2 - 8x + 4 = 0 \Leftrightarrow f(x) = x - 2 \pm 2\sqrt{x}.$$
+Vì $f$ liên tục và $f(1) = 1$ nên $f(x) = x - 2 + 2\sqrt{x}$. Vậy
+$$\int_1^3 f(x)\,\mathrm{d}x = \left[\dfrac{x^2}{2} - 2x + \dfrac{4}{3}x\sqrt{x}\right]_1^3 = -\dfrac{4}{3} + 4\sqrt{3} = -\dfrac{4}{3} + 2\sqrt{12}.$$
+Suy ra $a = 4$, $b = 3$, $c = 12$ và $a + b + c = 19$.
+</Cau>
+
+<Cau so="125">
+
+Tích phân từng phần: $\int_0^3 xf(x)\,\mathrm{d}x = \left[\dfrac{x^2}{2}f(x)\right]_0^3 - \dfrac{1}{2}\int_0^3 x^2f'(x)\,\mathrm{d}x = 63 - \dfrac{1}{2}\int_0^3 x^2f'(x)\,\mathrm{d}x = \dfrac{531}{20}$, nên $\int_0^3 x^2f'(x)\,\mathrm{d}x = \dfrac{729}{10}$.
+
+Mà $\int_0^3 x^4\,\mathrm{d}x = \dfrac{243}{5}$ nên $\int_0^3 \left[f'(x) - \dfrac{3}{2}x^2\right]^2\mathrm{d}x = \dfrac{2187}{20} - 3\cdot\dfrac{729}{10} + \dfrac{9}{4}\cdot\dfrac{243}{5} = 0$. Suy ra $f'(x) = \dfrac{3}{2}x^2$, $f(x) = \dfrac{x^3}{2} + \dfrac{1}{2}$ (do $f(3) = 14$). Vậy
+$$\int_0^3 \left[f(x) - 1\right]\mathrm{d}x = \int_0^3 \left(\dfrac{x^3}{2} - \dfrac{1}{2}\right)\mathrm{d}x = \dfrac{81}{8} - \dfrac{3}{2} = \dfrac{69}{8}.$$
+</Cau>
+
+<Cau so="126">
+
+Đặt $P(x) = \dfrac{x}{x + 1}g(x)$, $Q(x) = \dfrac{x + 1}{x}f(x)$. Từ hai giả thiết (chia lần lượt cho $x$ và $x^2$): $\dfrac{x + 1}{x}f'(x) = \dfrac{g(x)}{(x + 1)^2} + 2020$ và $\dfrac{x}{x + 1}g'(x) = 2021 - \dfrac{f(x)}{x^2}$. Do đó
+$$P'(x) = \dfrac{g(x)}{(x + 1)^2} + \dfrac{x}{x + 1}g'(x) = \dfrac{g(x)}{(x + 1)^2} + 2021 - \dfrac{f(x)}{x^2},$$
+$$Q'(x) = -\dfrac{f(x)}{x^2} + \dfrac{x + 1}{x}f'(x) = -\dfrac{f(x)}{x^2} + \dfrac{g(x)}{(x + 1)^2} + 2020.$$
+Suy ra $P'(x) - Q'(x) = 1$, nên $P(x) - Q(x) = x + C$. Vì $f(2021) = g(2021) = 0$ nên $C = -2021$. Vậy
+$$\int_1^{2021} \left[\dfrac{x}{x + 1}g(x) - \dfrac{x + 1}{x}f(x)\right]\mathrm{d}x = \int_1^{2021} (x - 2021)\,\mathrm{d}x = -\dfrac{2020^2}{2} = -2040200.$$
+</Cau>
+
+<Cau so="127">
+
+Lấy tích phân hai vế trên $[0; 1]$, đặt $I = \int_0^1 f(x)\,\mathrm{d}x$. Tích phân từng phần:
+- $\int_0^1 xf'(x)\,\mathrm{d}x = f(1) - I = -I$;
+- $\int_0^1 x^2f''(x)\,\mathrm{d}x = \left[x^2f'(x)\right]_0^1 - 2\int_0^1 xf'(x)\,\mathrm{d}x = 1 + 2I$.
+
+Suy ra $10I + 5I + 1 + 2I = 0 \Leftrightarrow I = -\dfrac{1}{17}$.
+</Cau>
+
+<Cau so="128">
+
+Đặt $t = \ln^2 x$ thì $\mathrm{d}t = \dfrac{2\ln x}{x}\,\mathrm{d}x$, nên $\dfrac{\mathrm{d}x}{x\ln x} = \dfrac{\mathrm{d}t}{2t}$; khi $x = e^2$ thì $t = 4$, khi $x = e^4$ thì $t = 16$. Do đó
+$$I = \dfrac{1}{2}\int_4^{16} \dfrac{f(t)}{t}\,\mathrm{d}t = \dfrac{1}{2}\left[\int_4^8 (t - 3)\,\mathrm{d}t + \int_8^{16} \dfrac{40}{t(t - 7)}\,\mathrm{d}t\right] = \dfrac{1}{2}\left[12 + \dfrac{40}{7}\ln\dfrac{t - 7}{t}\Bigg|_8^{16}\right] = 6 + \dfrac{20}{7}\ln\dfrac{9}{2}.$$
+</Cau>
+
+<Cau so="129">
+
+Chia hai vế cho $\sqrt{x^2 + 1}$: $\sqrt{x^2 + 1}\,f'(x) + \dfrac{x}{\sqrt{x^2 + 1}}f(x) = -\dfrac{x}{\sqrt{x^2 + 1}} \Leftrightarrow \left[\sqrt{x^2 + 1}\,f(x)\right]' = \left[-\sqrt{x^2 + 1}\right]'$.
+
+Suy ra $\sqrt{x^2 + 1}\,f(x) = -\sqrt{x^2 + 1} + C$; từ $f(0) = -2$ được $C = -1$, nên $f(x) = -1 - \dfrac{1}{\sqrt{x^2 + 1}}$. Vậy
+$$I = \int_0^{\sqrt{3}} \left(-x - \dfrac{x}{\sqrt{x^2 + 1}}\right)\mathrm{d}x = -\dfrac{3}{2} - \left[\sqrt{x^2 + 1}\right]_0^{\sqrt{3}} = -\dfrac{5}{2}.$$
+</Cau>
+
+<Cau so="130">
+
+Thay $x = 0$: $f(2) = 0$. Đặt $J = \int_0^2 xf'(x)\,\mathrm{d}x = \left[xf(x)\right]_0^2 - \int_0^2 f(x)\,\mathrm{d}x = -\int_0^2 f(x)\,\mathrm{d}x$.
+
+Lấy tích phân hai vế trên $[0; 2]$: $\int_0^2 f(2 - x)\,\mathrm{d}x = \int_0^2 f(x)\,\mathrm{d}x = -J$ và $\int_0^2 x^2f''(x)\,\mathrm{d}x = \left[x^2f'(x)\right]_0^2 - 2J = 8 - 2J$. Suy ra $-J + 8 - 2J = \int_0^2 2x\,\mathrm{d}x = 4 \Leftrightarrow J = \dfrac{4}{3}$.
+</Cau>
+
+<Cau so="131">
+
+Thay $x = 0$: $f(2) = 0$, nên $J = \int_0^2 xf'(x)\,\mathrm{d}x = -\int_0^2 f(x)\,\mathrm{d}x$. Lấy tích phân hai vế trên $[0; 2]$: $\int_0^2 f(2 - x)\,\mathrm{d}x = -J$, $\int_0^2 x^2f''(x)\,\mathrm{d}x = 4f'(2) - 2J = 8 - 2J$. Suy ra $-3J + 8 = 4 \Leftrightarrow J = \dfrac{4}{3}$.
+</Cau>
+
+<Cau so="132">
+
+$f'(x) = 3x^2 + 2ax + b$ là tam thức bậc hai có hệ số $x^2$ bằng $3$ và $f'(t) = f'(t + 5) = 2$, nên $f'(x) - 2 = 3(x - t)(x - t - 5)$. Đặt $s = x - t$:
+$$\int_t^{t + 5} f'(x)\,\mathrm{d}x = \int_0^5 \left[3s(s - 5) + 2\right]\mathrm{d}s = 3\left(\dfrac{125}{3} - \dfrac{125}{2}\right) + 10 = -\dfrac{105}{2}.$$
+</Cau>
+
+<Cau so="133">
+
+Lấy tích phân hai vế trên $[0; 1]$ với $\int_0^1 f(1 - x)\,\mathrm{d}x = \int_0^1 f(x)\,\mathrm{d}x$: $2I = \int_0^1 x^2(1 - x)^2\,\mathrm{d}x = \int_0^1 \left(x^2 - 2x^3 + x^4\right)\mathrm{d}x = \dfrac{1}{30}$. Vậy $I = \dfrac{1}{60}$.
+</Cau>
+
+<Cau so="134">
+
+Lấy tích phân hai vế trên $[0; 1]$ với $\int_0^1 f(1 - x)\,\mathrm{d}x = \int_0^1 f(x)\,\mathrm{d}x$:
+$$2\int_0^1 f(x)\,\mathrm{d}x = \int_0^1 \left(x + 1 + \dfrac{2}{x + 1}\right)\mathrm{d}x = \dfrac{3}{2} + 2\ln 2.$$
+Vậy $\int_0^1 f(x)\,\mathrm{d}x = \dfrac{3}{4} + \ln 2$.
+</Cau>
+
+<Cau so="135">
+
+Đặt $u = 2x$: $I = \int_0^2 \dfrac{f(u)}{\left(\frac{u}{2} + 1\right)^2}\cdot\dfrac{\mathrm{d}u}{2} = 2\int_0^2 \dfrac{f(u)}{(u + 2)^2}\,\mathrm{d}u$. Tích phân từng phần:
+$$\int_0^2 \dfrac{f(u)}{(u + 2)^2}\,\mathrm{d}u = \left[-\dfrac{f(u)}{u + 2}\right]_0^2 + \int_0^2 \dfrac{f'(u)}{u + 2}\,\mathrm{d}u = -\dfrac{f(2) - 2f(0)}{4} + 3 = -1 + 3 = 2.$$
+Vậy $I = 4$.
+</Cau>
+
+<Cau so="136">
+
+Thay $x$ bởi $1 - x$: $5f(1 - x) - 7f(x) = 3(x^2 - 1)$. Giải hệ với giả thiết $5f(x) - 7f(1 - x) = 3(x^2 - 2x)$ được $f(x) = \dfrac{-12x^2 + 10x + 7}{8}$. Khi đó $f(1) = \dfrac{5}{8}$, $\int_0^1 f(x)\,\mathrm{d}x = \dfrac{-4 + 5 + 7}{8} = 1$ và
+$$I = \left[xf(x)\right]_0^1 - \int_0^1 f(x)\,\mathrm{d}x = \dfrac{5}{8} - 1 = -\dfrac{3}{8}.$$
+Suy ra $a = 3$, $b = 8$ và $T = 3a - b = 1$.
+</Cau>
+
+<Cau so="137">
+
+Thay $x = 1$: $f(2) - f(1) = 2 \Rightarrow f(2) = 3$. Lấy tích phân hai vế trên $[0; 1]$: $\int_0^1 f(2x)\,\mathrm{d}x = \dfrac{1}{2}\int_0^2 f(u)\,\mathrm{d}u$, $\int_0^1 xf(x^2)\,\mathrm{d}x = \dfrac{1}{2}\int_0^1 f(u)\,\mathrm{d}u$. Suy ra $\dfrac{1}{2}\int_1^2 f(x)\,\mathrm{d}x = \int_0^1 \left(5x - 2x^3 - 1\right)\mathrm{d}x = 1$, tức $\int_1^2 f(x)\,\mathrm{d}x = 2$. Vậy
+$$I = \left[xf(x)\right]_1^2 - \int_1^2 f(x)\,\mathrm{d}x = 2 \cdot 3 - 1 - 2 = 3.$$
+</Cau>
+
+<Cau so="138">
+
+Đặt $u = x - 1$: $\int_1^2 f(x - 1)\,\mathrm{d}x = \int_0^1 f(u)\,\mathrm{d}u = 2$. Đặt $t = x^2$ ($\mathrm{d}t = 2x\,\mathrm{d}x$):
+$$I = \dfrac{1}{2}\int_0^1 tf'(t)\,\mathrm{d}t = \dfrac{1}{2}\left(\left[tf(t)\right]_0^1 - \int_0^1 f(t)\,\mathrm{d}t\right) = \dfrac{1}{2}(4 - 2) = 1.$$
+</Cau>
+
+<Cau so="139">
+
+Trên $\left[\dfrac{\pi}{4}; \dfrac{\pi}{2}\right]$ có $\sin x > 0$. Chia hai vế cho $\sin^2 x$: $\left[\dfrac{f(x)}{\sin x}\right]' = -\dfrac{1}{\sin^2 x} = (\cot x)'$, nên $\dfrac{f(x)}{\sin x} = \cot x + C$; từ $f\left(\dfrac{\pi}{4}\right) = 0$ được $C = -1$. Do đó $f(x) = \cos x - \sin x$ và
+$$I = \int_{\frac{\pi}{4}}^{\frac{\pi}{2}} x(\cos x - \sin x)\,\mathrm{d}x = \left[x\sin x + \cos x + x\cos x - \sin x\right]_{\frac{\pi}{4}}^{\frac{\pi}{2}} = \dfrac{\pi}{2} - 1 - \dfrac{\pi\sqrt{2}}{4}.$$
+</Cau>
+
+<Cau so="140">
+
+Thay $x = 0$: $f\left(\dfrac{\pi}{2}\right) = -f(0) = 0$. Lấy tích phân hai vế trên $\left[0; \dfrac{\pi}{2}\right]$: $2\int_0^{\frac{\pi}{2}} f(x)\,\mathrm{d}x = \int_0^{\frac{\pi}{2}} \sin x\cos x\,\mathrm{d}x = \dfrac{1}{2}$, nên $\int_0^{\frac{\pi}{2}} f(x)\,\mathrm{d}x = \dfrac{1}{4}$. Vậy
+$$I = \left[xf(x)\right]_0^{\frac{\pi}{2}} - \int_0^{\frac{\pi}{2}} f(x)\,\mathrm{d}x = -\dfrac{1}{4}.$$
+</Cau>
+
+<Cau so="141">
+
+Đặt $u = 1 - x^2$ ($\mathrm{d}u = -2x\,\mathrm{d}x$).
+- Tích phân hai vế trên $[0; 1]$: $\int_0^1 f(x)\,\mathrm{d}x + \dfrac{1}{2}\int_0^1 f(u)\,\mathrm{d}u = \int_0^1 (2x + 3)\,\mathrm{d}x = 4$, nên $\int_0^1 f(x)\,\mathrm{d}x = \dfrac{8}{3}$.
+- Tích phân hai vế trên $[-1; 0]$ (khi đó $u$ chạy từ $0$ đến $1$): $\int_{-1}^0 f(x)\,\mathrm{d}x - \dfrac{1}{2}\int_0^1 f(u)\,\mathrm{d}u = \int_{-1}^0 (2x + 3)\,\mathrm{d}x = 2$.
+
+Vậy $\int_{-1}^0 f(x)\,\mathrm{d}x = 2 + \dfrac{4}{3} = \dfrac{10}{3}$.
+</Cau>
+
+<Cau so="142">
+
+Tích phân từng phần: $\int_0^1 x^3f(x)\,\mathrm{d}x = \dfrac{1}{4}f(1) - \dfrac{1}{4}\int_0^1 x^4f'(x)\,\mathrm{d}x = \dfrac{1}{2}$, nên $\int_0^1 x^4f'(x)\,\mathrm{d}x = -1$. Mà $\int_0^1 x^8\,\mathrm{d}x = \dfrac{1}{9}$ nên $\int_0^1 \left[f'(x) + 9x^4\right]^2\mathrm{d}x = 9 - 18 + 9 = 0$. Suy ra $f'(x) = -9x^4$, $f(x) = -\dfrac{9x^5}{5} + \dfrac{14}{5}$ (do $f(1) = 1$). Vậy
+$$\int_0^1 xf(x)\,\mathrm{d}x = -\dfrac{9}{35} + \dfrac{7}{5} = \dfrac{8}{7}.$$
+</Cau>
+
+<Cau so="143">
+
+Từ đồ thị, $f'(x)$ là hàm bậc ba đạt cực đại tại $x = -1$ ($f'(-1) = 3$), cực tiểu tại $x = 1$ ($f'(1) = -1$) và $f'(0) = 1$. Suy ra $f''(x) = k(x^2 - 1)$, $f'(x) = k\left(\dfrac{x^3}{3} - x\right) + 1$; từ $f'(1) = -1$ được $k = 3$. Vậy $f'(x) = x^3 - 3x + 1$ và $f(x) = \dfrac{x^4}{4} - \dfrac{3x^2}{2} + x + \dfrac{1}{8}$.
+
+Ta có $g''(x) = 2021\left[f(x)f'(x)\right]' - f''(x)$ nên $g'(x) = 2021f(x)f'(x) - f'(x) + C$. Từ $g'(0) = \dfrac{2021}{8} - 1 + C = \dfrac{2013}{8}$ được $C = 0$. Do đó
+$$g'(x) = 0 \Leftrightarrow f'(x)\left[2021f(x) - 1\right] = 0,$$
+tức $f'(x) = 0$ hoặc $f(x) = \dfrac{1}{2021}$.
+- $f'(x) = 0$ có $3$ nghiệm (đồ thị cắt $Ox$ tại $3$ điểm), là $x_1 \approx -1{,}88$; $x_2 \approx 0{,}35$; $x_3 \approx 1{,}53$.
+- Bảng biến thiên của $f$: cực tiểu $f(x_1) \approx -3{,}93$, cực đại $f(x_2) \approx 0{,}295$, cực tiểu $f(x_3) \approx -0{,}49$, và $f(x) \to +\infty$ khi $x \to \pm\infty$. Vì $f(x_1), f(x_3) < \dfrac{1}{2021} < f(x_2)$ nên phương trình $f(x) = \dfrac{1}{2021}$ có $4$ nghiệm, khác $x_1, x_2, x_3$.
+
+Vậy phương trình $g'(x) = 0$ có $7$ nghiệm.
+</Cau>

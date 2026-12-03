@@ -1,0 +1,35 @@
+{
+  "id": "toan11-chu-de-22",
+  "grade": 11,
+  "topicNumber": 22,
+  "slug": "luy-thua",
+  "title": "Lũy thừa với số mũ thực",
+  "description": "Kiến thức cần nhớ, bài tập tự luận theo dạng, trắc nghiệm nhiều lựa chọn, trắc nghiệm đúng sai và trả lời ngắn: Lũy thừa với số mũ thực.",
+  "subject": "Toán học",
+  "chapter": "Chương 6. Hàm số mũ và hàm số lôgarit",
+  "type": "chuyen-de",
+  "level": [
+    "Cơ bản",
+    "Vận dụng",
+    "Nâng cao"
+  ],
+  "sections": [
+    "A. KIẾN THỨC CẦN NHỚ",
+    "B. TỰ LUẬN",
+    "C. TRẮC NGHIỆM KHÁCH QUAN",
+    "D. TRẮC NGHIỆM ĐÚNG SAI",
+    "E. TRẢ LỜI NGẮN"
+  ],
+  "source": {
+    "file": "Toán 11.pdf",
+    "pages": [
+      657,
+      680
+    ]
+  },
+  "cover": "",
+  "order": 22,
+  "status": "published",
+  "featured": false,
+  "updatedAt": "2026-11-30"
+}

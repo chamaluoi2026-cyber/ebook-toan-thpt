@@ -1,0 +1,36 @@
+{
+  "id": "toan12-chu-de-17",
+  "grade": 12,
+  "topicNumber": 17,
+  "slug": "tich-phan",
+  "title": "Tích phân",
+  "description": "Kiến thức cần nhớ, bài tập tự luận theo dạng, trắc nghiệm nhiều lựa chọn, trắc nghiệm đúng sai và trả lời ngắn: Tích phân.",
+  "subject": "Toán học",
+  "chapter": "Chương 4. Nguyên hàm và tích phân",
+  "type": "chuyen-de",
+  "level": [
+    "Cơ bản",
+    "Vận dụng",
+    "Nâng cao"
+  ],
+  "sections": [
+    "A. KIẾN THỨC CẦN NHỚ",
+    "B. TỰ LUẬN",
+    "C. TRẮC NGHIỆM KHÁCH QUAN",
+    "D. TRẮC NGHIỆM ĐÚNG SAI",
+    "E. TRẢ LỜI NGẮN",
+    "F. BÀI TẬP NÂNG CAO"
+  ],
+  "source": {
+    "file": "Toán 12.pdf",
+    "pages": [
+      688,
+      751
+    ]
+  },
+  "cover": "",
+  "order": 17,
+  "status": "published",
+  "featured": false,
+  "updatedAt": "2026-11-30"
+}

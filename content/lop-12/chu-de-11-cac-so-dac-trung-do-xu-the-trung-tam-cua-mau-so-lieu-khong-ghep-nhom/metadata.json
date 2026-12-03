@@ -1,0 +1,35 @@
+{
+  "id": "toan12-chu-de-11",
+  "grade": 12,
+  "topicNumber": 11,
+  "slug": "cac-so-dac-trung-do-xu-the-trung-tam-cua-mau-so-lieu-khong-ghep-nhom",
+  "title": "Các số đặc trưng đo xu thế trung tâm của mẫu số liệu không ghép nhóm",
+  "description": "Kiến thức cần nhớ, bài tập tự luận theo dạng, trắc nghiệm nhiều lựa chọn, trắc nghiệm đúng sai và trả lời ngắn: Các số đặc trưng đo xu thế trung tâm của mẫu số liệu không ghép nhóm.",
+  "subject": "Toán học",
+  "chapter": "Chương 3. Các số đặc trưng đo mức độ phân tán của mẫu số liệu ghép nhóm",
+  "type": "chuyen-de",
+  "level": [
+    "Cơ bản",
+    "Vận dụng",
+    "Nâng cao"
+  ],
+  "sections": [
+    "A. KIẾN THỨC CẦN NHỚ",
+    "B. BÀI TẬP TỰ LUẬN",
+    "C. TRẮC NGHIỆM KHÁCH QUAN",
+    "D. TRẮC NGHIỆM ĐÚNG SAI",
+    "E. TRẢ LỜI NGẮN"
+  ],
+  "source": {
+    "file": "Toán 12.pdf",
+    "pages": [
+      439,
+      482
+    ]
+  },
+  "cover": "",
+  "order": 11,
+  "status": "published",
+  "featured": false,
+  "updatedAt": "2026-11-30"
+}

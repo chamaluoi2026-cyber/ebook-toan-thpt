@@ -1,0 +1,765 @@
+<ChuY>
+**Lời giải tham khảo.** Đề bài xem ở tab **Đề bài** (bản gốc). Số thứ tự câu theo đúng từng phần của tài liệu. Quy ước: $\mathbb{N} = \{0; 1; 2; \ldots\}$, $\mathbb{N}^* = \{1; 2; 3; \ldots\}$. Chỗ đề có thể in nhầm hoặc có nhiều cách hiểu được đánh dấu <CanKiemTra>Cần kiểm tra</CanKiemTra>.
+</ChuY>
+
+## B. Tự luận
+
+<DeBai trang="2" />
+
+### Dạng 1. Tính đạo hàm của hàm số bằng định nghĩa
+
+<Cau so="1">
+Với $\Delta x = x - 1$, ta có $\Delta y = f(1 + \Delta x) - f(1) = 3(1 + \Delta x)^3 - 1 - 2 = 9\Delta x + 9(\Delta x)^2 + 3(\Delta x)^3$.
+Do đó $f'(1) = \lim_{\Delta x \to 0} \frac{\Delta y}{\Delta x} = \lim_{\Delta x \to 0} \left[9 + 9\Delta x + 3(\Delta x)^2\right] = 9$.
+</Cau>
+
+<Cau so="2">
+a) Với $x_0$ bất kì, $\frac{f(x_0 + \Delta x) - f(x_0)}{\Delta x} = \frac{\Delta x}{\Delta x} = 1 \Rightarrow f'(x) = 1$.
+b) $\frac{g(x_0 + \Delta x) - g(x_0)}{\Delta x} = \frac{4(x_0 + \Delta x)^2 - 4x_0^2}{\Delta x} = 8x_0 + 4\Delta x \xrightarrow{\Delta x \to 0} 8x_0 \Rightarrow g'(x) = 8x$.
+c) Với $x_0 \ne 1$, $\frac{h(x_0 + \Delta x) - h(x_0)}{\Delta x} = \frac{-\Delta x}{\Delta x(x_0 + \Delta x - 1)(x_0 - 1)} \xrightarrow{\Delta x \to 0} -\frac{1}{(x_0 - 1)^2} \Rightarrow h'(x) = -\frac{1}{(x - 1)^2}$.
+</Cau>
+
+<Cau so="3">
+Tại $x_0 = 2$: $\lim_{x \to 2^+} \frac{|x - 2| - 0}{x - 2} = 1$ và $\lim_{x \to 2^-} \frac{|x - 2| - 0}{x - 2} = -1$. Vì giới hạn phải và trái khác nhau nên hàm số không có đạo hàm tại $x_0 = 2$.
+Với $x > 2$, $f(x) = x - 2 \Rightarrow f'(x) = 1$; với $x < 2$, $f(x) = 2 - x \Rightarrow f'(x) = -1$. Vậy hàm số có đạo hàm tại mọi $x \ne 2$.
+</Cau>
+
+<Cau so="4">
+a) Với $x_0 > 0$, $\frac{f(x) - f(x_0)}{x - x_0} = x + x_0 + \frac{1}{\sqrt{x} + \sqrt{x_0}} \xrightarrow{x \to x_0} 2x_0 + \frac{1}{2\sqrt{x_0}}$. Vậy $f'(x) = 2x + \frac{1}{2\sqrt{x}}$.
+b) Với $x_0 \ne 1$, $\frac{f(x) - f(x_0)}{x - x_0} = \frac{-1}{(x - 1)(x_0 - 1)} \xrightarrow{x \to x_0} -\frac{1}{(x_0 - 1)^2}$. Vậy $f'(x) = -\frac{1}{(x - 1)^2}$.
+</Cau>
+
+<Cau so="5">
+a) Tại $x = 2$: $\lim_{x \to 2^-} f(x) = 4 = f(2)$, còn $\lim_{x \to 2^+} f(x) = \frac{1}{3} \ne 4$, nên hàm số gián đoạn tại $x = 2$ và không có đạo hàm tại $x = 2$. Với $x < 2$, $f'(x) = 2x - 1$; với $x > 2$, $f'(x) = -\frac{1}{(x + 1)^2}$.
+b) Tại $x = 1$: $\lim_{x \to 1^-} f(x) = 3 = f(1) = \lim_{x \to 1^+} f(x)$ nên hàm số liên tục tại $x = 1$. Tuy nhiên $\lim_{x \to 1^-} \frac{f(x) - 3}{x - 1} = 4$ còn $\lim_{x \to 1^+} \frac{f(x) - 3}{x - 1} = -2$, nên hàm số không có đạo hàm tại $x = 1$. Với $x < 1$, $f'(x) = 2x + 2$; với $x > 1$, $f'(x) = -\frac{2}{x^2}$.
+</Cau>
+
+<Cau so="6">
+Với $x_0 \ne 0$, ta có $\frac{\sqrt[3]{x} - \sqrt[3]{x_0}}{x - x_0} = \frac{1}{\sqrt[3]{x^2} + \sqrt[3]{xx_0} + \sqrt[3]{x_0^2}} \xrightarrow{x \to x_0} \frac{1}{3\sqrt[3]{x_0^2}}$.
+Vậy $y'(x) = \frac{1}{3\sqrt[3]{x^2}}$ với $x \ne 0$.
+</Cau>
+
+<Cau so="7">
+Ta có $f(0) = 0 \Rightarrow f'(0) = \lim_{x \to 0} \frac{x(2x - 1)^2}{x} = \lim_{x \to 0} (2x - 1)^2 = 1$.
+Ta có $f(1) = 1 \Rightarrow f'(1) = \lim_{x \to 1} \frac{4x^3 - 4x^2 + x - 1}{x - 1} = \lim_{x \to 1} (4x^2 + 1) = 5$.
+</Cau>
+
+<Cau so="8">
+Ta có $f(0) = 1$.
+Giới hạn phải: $\lim_{x \to 0^+} \frac{(x - 1)^2 - 1}{x} = \lim_{x \to 0^+} (x - 2) = -2$.
+Giới hạn trái: $\lim_{x \to 0^-} \frac{(1 - 2x) - 1}{x} = -2$.
+Vì hai giới hạn bằng nhau nên $f'(0) = -2$.
+</Cau>
+
+<Cau so="9">
+Ta có $y(2) = 3$.
+$y'(2) = \lim_{x \to 2} \frac{x + \sqrt{x - 1} - 3}{x - 2} = \lim_{x \to 2} \left(1 + \frac{1}{\sqrt{x - 1} + 1}\right) = 1 + \frac{1}{2} = \frac{3}{2}$.
+</Cau>
+
+<Cau so="10">
+Tại $x_0 = 1$, $y(1) = 0$.
+Ta có $\lim_{x \to 1^+} \frac{(x - 1)x^2}{x - 1} = 1$ và $\lim_{x \to 1^-} \frac{-(x - 1)x^2}{x - 1} = -1$.
+Vì hai giới hạn một bên khác nhau nên hàm số không có đạo hàm tại $x_0 = 1$.
+</Cau>
+
+### Dạng 2. Xác định tiếp tuyến của đồ thị hàm số tại một điểm
+
+<Cau so="1">
+Ta có $y' = 2x$.
+a) Tại điểm $(-1; 1)$, hệ số góc tiếp tuyến là $k = y'(-1) = -2$.
+b) Hoành độ giao điểm thỏa mãn $x^2 = -3x + 2 \Leftrightarrow x^2 + 3x - 2 = 0 \Leftrightarrow x = \frac{-3 \pm \sqrt{17}}{2}$.
+Hệ số góc tiếp tuyến tại các giao điểm là $k = 2x = -3 \pm \sqrt{17}$.
+</Cau>
+
+<Cau so="2">
+Ta có $f'(x) = 2x$.
+a) Hệ số góc tại $x_0 = \frac{1}{2}$ là $k = f'\left(\frac{1}{2}\right) = 1$.
+b) Với $x_0 = \frac{1}{2}$, $y_0 = \frac{1}{4}$. Phương trình tiếp tuyến là $y = 1\left(x - \frac{1}{2}\right) + \frac{1}{4} = x - \frac{1}{4}$.
+</Cau>
+
+<Cau so="3">
+a) Với $y_0 = 3 \Rightarrow 2 + \frac{1}{x_0} = 3 \Rightarrow x_0 = 1$. Ta có $f'(x) = -\frac{1}{x^2} \Rightarrow k = f'(1) = -1$.
+b) Phương trình tiếp tuyến tại $(1; 3)$ là $y = -1(x - 1) + 3 = -x + 4$.
+</Cau>
+
+<Cau so="4">
+Ta có $f'(x) = 3x^2$.
+a) Với $x_0 = -1 \Rightarrow y_0 = -1, f'(-1) = 3$. Phương trình tiếp tuyến là $y = 3(x + 1) - 1 = 3x + 2$.
+b) Với $y_0 = 8 \Rightarrow x_0 = 2, f'(2) = 12$. Phương trình tiếp tuyến là $y = 12(x - 2) + 8 = 12x - 16$.
+</Cau>
+
+<Cau so="5">
+Ta có $f'(x) = -\frac{1}{(x - 1)^2}$.
+a) Với $x_M = 2 \Rightarrow y_M = 2, f'(2) = -1$. Phương trình tiếp tuyến là $y = -(x - 2) + 2 = -x + 4$.
+b) Tiếp tuyến song song với $y = -x$ nên $-\frac{1}{(x_0 - 1)^2} = -1 \Leftrightarrow (x_0 - 1)^2 = 1 \Leftrightarrow x_0 = 2$ hoặc $x_0 = 0$. Tại $x_0 = 2$: $y = -x + 4$; tại $x_0 = 0$: $y_0 = 0$, $y = -x$ (trùng với $d$ nên loại). Vậy tiếp tuyến cần tìm là $y = -x + 4$.
+c) Gọi $x_0 \ne 1$ là hoành độ tiếp điểm. Tiếp tuyến đi qua $N(1; -1)$ khi $-1 - \frac{x_0}{x_0 - 1} = -\frac{1}{(x_0 - 1)^2}(1 - x_0) \Leftrightarrow -(x_0 - 1) - x_0 = 1 \Leftrightarrow -2x_0 + 1 = 1 \Leftrightarrow x_0 = 0$.
+Với $x_0 = 0$, phương trình tiếp tuyến là $y = -x$.
+</Cau>
+
+<Cau so="6">
+Ta có $y' = 3x^2 - 4x$.
+a) Tiếp tuyến song song $y = -x + 2$: $3x_0^2 - 4x_0 = -1 \Leftrightarrow x_0 = 1$ hoặc $x_0 = \frac{1}{3}$.
+Với $x_0 = 1, y_0 = 0$: $y = -x + 1$. Với $x_0 = \frac{1}{3}, y_0 = \frac{22}{27}$: $y = -x + \frac{31}{27}$.
+b) Tiếp tuyến vuông góc $y = -\frac{1}{4}x - 4$ có hệ số góc $k = 4$: $3x_0^2 - 4x_0 = 4 \Leftrightarrow x_0 = 2$ hoặc $x_0 = -\frac{2}{3}$.
+Với $x_0 = 2, y_0 = 1$: $y = 4x - 7$. Với $x_0 = -\frac{2}{3}, y_0 = -\frac{5}{27}$: $y = 4x + \frac{67}{27}$.
+c) Tiếp tuyến đi qua $A(0; 1)$: $1 - (x_0^3 - 2x_0^2 + 1) = (3x_0^2 - 4x_0)(0 - x_0) \Leftrightarrow 2x_0^3 - 2x_0^2 = 0 \Leftrightarrow x_0 = 0$ hoặc $x_0 = 1$.
+Với $x_0 = 0$: $y = 1$. Với $x_0 = 1$: $y = -x + 1$.
+</Cau>
+
+<Cau so="7">
+Ta có $y' = 3x^2 = 3 \Leftrightarrow x = \pm 1$.
+Vậy có hai điểm thỏa mãn là $M_1(1; 2)$ và $M_2(-1; 0)$.
+</Cau>
+
+<Cau so="8">
+a) Với $x_0 = -1$, $y(-1) = 1$, $y'(-1) = \lim_{x \to -1} \frac{(2x + 1)^2 - 1}{x + 1} = \lim_{x \to -1} 4x = -4$.
+b) Phương trình tiếp tuyến tại $A(-1; 1)$ là $y = -4(x + 1) + 1 = -4x - 3$.
+</Cau>
+
+<Cau so="9">
+a) Với $x_0 \ne 0$, $y'(x_0) = \lim_{x \to x_0} \frac{\frac{8}{x} - \frac{8}{x_0}}{x - x_0} = -\frac{8}{x_0^2}$.
+b) Với $x_0 = 2 \Rightarrow y_0 = 4, y'(2) = -2$. Phương trình tiếp tuyến là $y = -2(x - 2) + 4 = -2x + 8$.
+c) Tiếp tuyến song song với $y = -2x + 8$ nên $-\frac{8}{x_0^2} = -2 \Leftrightarrow x_0 = \pm 2$. Loại $x_0 = 2$ (trùng đường thẳng đã cho), với $x_0 = -2$ ($y_0 = -4$) được tiếp tuyến $y = -2(x + 2) - 4 = -2x - 8$.
+</Cau>
+
+### Dạng 3. Ứng dụng
+
+<Cau so="10">
+a) $\frac{\Delta C}{\Delta Q} = \frac{(Q + \Delta Q)^2 + 80(Q + \Delta Q) - Q^2 - 80Q}{\Delta Q} = 2Q + 80 + \Delta Q$.
+b) Hàm chi phí biên là $C'(Q) = 2Q + 80$.
+c) $C'(90) = 2 \cdot 90 + 80 = 260$ (USD). Ý nghĩa: khi đang sản xuất $90$ máy vô tuyến, chi phí để sản xuất thêm $1$ máy nữa (máy thứ $91$) xấp xỉ $260$ USD.
+</Cau>
+
+<Cau so="11">
+Ta có vận tốc tức thời $v(t) = s'(t) = gt = 9{,}8t$.
+a) Tại $t = 3\text{ s}$: $v(3) = 9{,}8 \cdot 3 = 29{,}4\text{ m/s}$.
+b) Khi $v(t) = 39{,}2 \Leftrightarrow 9{,}8t = 39{,}2 \Leftrightarrow t = 4\text{ s}$.
+</Cau>
+
+<Cau so="12">
+Ta có $v(t) = s'(t) = -4t + 16$.
+Tại $t = 3$: $v(3) = -4 \cdot 3 + 16 = 4\text{ m/s}$.
+</Cau>
+
+<Cau so="13">
+Ta có $v(t) = s'(t) = 4t + 5$.
+Tại $t = 4$: $v(4) = 4 \cdot 4 + 5 = 21\text{ m/s}$.
+</Cau>
+
+<Cau so="14">
+Ta có $v(t) = s'(t) = 3t^2 - 8t + 4$.
+Tại $t = 3\text{ s}$: $v(3) = 3 \cdot 9 - 8 \cdot 3 + 4 = 7\text{ m/s}$.
+Tại $t = 5\text{ s}$: $v(5) = 3 \cdot 25 - 8 \cdot 5 + 4 = 39\text{ m/s}$.
+</Cau>
+
+## C. Trắc nghiệm khách quan
+
+<DeBai trang="5" />
+
+<Cau so="1">
+
+**Chọn B.** Đạo hàm của hàm số $y = f(x)$ tại $x = a$ là $\lim_{h \to 0} \frac{f(a+h) - f(a)}{h}$.
+</Cau>
+
+<Cau so="2">
+
+**Chọn C.** Ta có $f'\left(\frac{\pi}{2}\right) = \lim_{x \to \frac{\pi}{2}} \frac{\sin x - \sin\frac{\pi}{2}}{x - \frac{\pi}{2}}$.
+</Cau>
+
+<Cau so="3">
+
+**Chọn A.** Biểu thức $\lim_{h \to 0} \frac{\log(1+h) - \log 1}{h}$ biểu diễn đạo hàm $f'(1)$ với $f(x) = \log x$.
+</Cau>
+
+<Cau so="4">
+
+**Chọn A.** Biểu thức $\lim_{x \to e} \frac{\ln x - \ln e}{x - e}$ biểu diễn đạo hàm $f'(e)$ với $f(x) = \ln x$.
+</Cau>
+
+<Cau so="5">
+
+**Chọn D.** Đạo hàm của $f(x) = x$ tại $x_0$ là $1$.
+</Cau>
+
+<Cau so="6">
+
+**Chọn C.** Đạo hàm của $f(x) = x^2$ tại $x_0$ là $2x_0$.
+</Cau>
+
+<Cau so="7">
+
+**Chọn B.** Hệ số góc của tiếp tuyến tại $(x_0; f(x_0))$ là $f'(x_0)$.
+</Cau>
+
+<Cau so="8">
+
+**Chọn C.** Vận tốc tức thời tại $t = 2\text{ s}$ là $s'(2)$ (m/s).
+</Cau>
+
+<Cau so="9">
+
+**Chọn D.** Ta có $f'(x) = 4x \Rightarrow f'(1) = 4$.
+</Cau>
+
+<Cau so="10">
+
+**Chọn B.** Ta có $f'(x) = 3x^2 \Rightarrow f'(2) = 12$.
+</Cau>
+
+<Cau so="11">
+
+**Chọn B.** Ta có $f'(x) = \frac{1}{\sqrt{2x - 3}} \Rightarrow f'(2) = 1$.
+</Cau>
+
+<Cau so="12">
+
+**Chọn C.** Ta có $y' = \frac{3}{(x + 2)^2} = 3 \Leftrightarrow (x + 2)^2 = 1 \Leftrightarrow x = -1$ hoặc $x = -3$. Với $x = -1, y = -1$: $y = 3(x + 1) - 1 = 3x + 2$ (trùng $d$, loại). Với $x = -3, y = 5$: $y = 3(x + 3) + 5 = 3x + 14 \Leftrightarrow 3x - y + 14 = 0$.
+</Cau>
+
+<Cau so="13">
+
+**Chọn C.** Nếu hàm số có đạo hàm tại $x_0$ thì nó liên tục tại $x_0$.
+</Cau>
+
+<Cau so="14">
+
+**Chọn B.** Ta có $f'(0) = \lim_{x \to 0} \frac{\frac{2025 - \sqrt{1-x}}{2024} - 1}{x} = \lim_{x \to 0} \frac{1 - \sqrt{1-x}}{2024x} = \lim_{x \to 0} \frac{1}{2024(1 + \sqrt{1-x})} = \frac{1}{4048}$.
+</Cau>
+
+<Cau so="15">
+
+**Chọn B.** Ta có $f'(2) = 2 \cdot 2 = 4$.
+</Cau>
+
+<Cau so="16">
+
+**Chọn C.** Ta có $f'(x) = -\frac{1}{x^2} \Rightarrow f'(3) = -\frac{1}{9}$.
+</Cau>
+
+<Cau so="17">
+
+**Chọn D.** Ta có $f'(x) = 2x + 1 \Rightarrow f'(-1) = -1$.
+</Cau>
+
+<Cau so="18">
+
+**Chọn C.** Ta có $f'(x) = \frac{1}{2\sqrt{x}} \Rightarrow f'(4) = \frac{1}{4}$.
+</Cau>
+
+<Cau so="19">
+
+**Chọn B.** Ta có $y' = 3x^2 + 6x \Rightarrow y'(1) = 9$.
+</Cau>
+
+<Cau so="20">
+
+**Chọn D.** Ta có $y' = x^2 + 6x = -9 \Leftrightarrow (x + 3)^2 = 0 \Leftrightarrow x = -3$, suy ra $y(-3) = 16$. Phương trình tiếp tuyến là $y - 16 = -9(x + 3)$.
+</Cau>
+
+<Cau so="21">
+
+**Chọn B.** Ta có $f(2) = -5$, $f'(x) = -4x + 1 \Rightarrow f'(2) = -7$. Phương trình tiếp tuyến là $y = -7(x - 2) - 5 = -7x + 9$.
+</Cau>
+
+<Cau so="22">
+
+**Chọn C.** Với $y_0 = 2 \Rightarrow \frac{3x_0 - 2}{x_0 - 1} = 2 \Leftrightarrow x_0 = 0$. Ta có $f'(x) = -\frac{1}{(x - 1)^2} \Rightarrow f'(0) = -1$. Phương trình tiếp tuyến là $y = -x + 2$.
+</Cau>
+
+<Cau so="23">
+
+**Chọn A.** Ta có $v(t) = s'(t) = 2t + 6 \Rightarrow v(3) = 12\text{ m/s}$.
+</Cau>
+
+<Cau so="24">
+
+**Chọn B.** Ta có $v(t) = t^2 + 3 \Rightarrow v(3) = 12\text{ m/s}$.
+</Cau>
+
+<Cau so="25">
+
+**Chọn A.** Ta có $v(t) = 3t^2 - 6t + m^2 - m + 4 = 3(t - 1)^2 + m^2 - m + 1$. Vận tốc nhỏ nhất tại $t = 1$ là $v_{\min} = m^2 - m + 1 = \left(m - \frac{1}{2}\right)^2 + \frac{3}{4}$, nhỏ nhất khi $m = \frac{1}{2}$.
+</Cau>
+
+<Cau so="26">
+
+**Chọn A.** Ta có $y' = x^2 + 2x - 2 \Rightarrow y'(1) = 1$. Phương trình tiếp tuyến tại $M(1; \frac{1}{3})$ là $y = 1(x - 1) + \frac{1}{3} = x - \frac{2}{3}$.
+</Cau>
+
+<Cau so="27">
+
+**Chọn D.** Ta có $v(t) = t^2 - 4t + 3 \Rightarrow v(4) = 16 - 16 + 3 = 3\text{ m/s}$.
+</Cau>
+
+<Cau so="28">
+
+**Chọn D.** Tiếp tuyến vuông góc với $d: y = -\frac{x}{8} - 2022$ có hệ số góc $k = 8$. Từ $y' = 4x^3 + 4x = 8 \Leftrightarrow x = 1 \Rightarrow y(1) = 2$. Phương trình tiếp tuyến là $y = 8(x - 1) + 2 = 8x - 6$.
+</Cau>
+
+<Cau so="29">
+
+**Chọn A.** Ta có $y' = \frac{1}{(x + 4)^2} \Rightarrow y'(2) = \frac{1}{36}$.
+</Cau>
+
+<Cau so="30">
+
+**Chọn B.** Ta có $v(t) = 4t + 1 \Rightarrow v(2) = 9\text{ m/s}$.
+</Cau>
+
+<Cau so="31">
+
+**Chọn A.** Ta có $f'(x) = \frac{x - 1}{\sqrt{x^2 - 2x + 3}} \Rightarrow f'(2) = \frac{1}{\sqrt{3}} = \frac{\sqrt{3}}{3}$.
+</Cau>
+
+<Cau so="32">
+
+**Chọn A.** Ta có $v(t) = 3t^2 + 9t - 6$, gia tốc $a(t) = v'(t) = 6t + 9 \Rightarrow a(2) = 21\text{ m/s}^2$.
+</Cau>
+
+<Cau so="33">
+
+**Chọn B.** Ta có $f'(x) = -\frac{2}{x^2} \Rightarrow f'(-\sqrt{2}) = -1$.
+</Cau>
+
+<Cau so="34">
+
+**Chọn B.** Ta có $f'(x) = -e^{-x} \Rightarrow f'(0) = -1$.
+</Cau>
+
+<Cau so="35">
+
+**Chọn C.** Từ đồ thị, $\Delta_3$ cắt đồ thị tại 3 điểm và không tiếp xúc tại điểm cực trị hay điểm uốn nào (tại $(0;1)$ đồ thị đi xuống với hệ số góc âm, không phải nằm ngang), nên $\Delta_3$ không phải tiếp tuyến.
+</Cau>
+
+<Cau so="36">
+
+**Chọn B.** Ta có $v(t) = 3t^2 + 6t + 5 \Rightarrow v(3) = 27 + 18 + 5 = 50\text{ m/s}$.
+</Cau>
+
+<Cau so="37">
+
+**Chọn C.** Ta có $f(-1) = 2$, $f'(x) = 4x^3 - 8x \Rightarrow f'(-1) = 4$. Phương trình tiếp tuyến là $y = 4(x + 1) + 2 = 4x + 6$.
+</Cau>
+
+<Cau so="38">
+
+**Chọn D.** Theo định nghĩa đạo hàm, $\lim_{x \to 3} \frac{f(x) - f(3)}{x - 3} = f'(3) = 2$.
+</Cau>
+
+<Cau so="39">
+
+**Chọn C.** Với $x_0 = -1, \Delta x = 1$, ta có $\Delta y = f(0) - f(-1) = 0 - 1 = -1$.
+</Cau>
+
+<Cau so="40">
+
+**Chọn D.** Ta có $\lim_{x \to 0^-} f(x) = 0 \ne 1 = f(0)$ nên hàm số gián đoạn tại $x = 0$, do đó không có đạo hàm tại $x_0 = 0$.
+</Cau>
+
+<Cau so="41">
+
+**Chọn A.** Với $x_0 = -1 \Rightarrow y_0 = -1, y'(-1) = -1$. Phương trình tiếp tuyến là $y = -(x + 1) - 1 = -x - 2$.
+</Cau>
+
+<Cau so="42">
+
+**Chọn D.** Với $y_0 = 8 \Rightarrow x_0 = 2, y'(2) = 12$. Phương trình tiếp tuyến là $y = 12(x - 2) + 8 = 12x - 16$.
+</Cau>
+
+<Cau so="43">
+
+**Chọn B.** Ta có $y' = 3x^2 - 6x = 9 \Leftrightarrow x = 3$ hoặc $x = -1$. Với $x = 3, y = 2$: $y = 9(x - 3) + 2 = 9x - 25$; với $x = -1, y = -2$: $y = 9(x + 1) - 2 = 9x + 7$ (trùng đường thẳng đã cho nên loại). Vậy phương trình tiếp tuyến là $y = 9x - 25$.
+</Cau>
+
+<Cau so="44">
+
+**Chọn A.** Vật chạm đất khi $h = 0 \Leftrightarrow t = 4\text{ s}$. Vận tốc khi chạm đất là $h'(4) = 19{,}6 - 9{,}8 \cdot 4 = -19{,}6\text{ m/s}$.
+</Cau>
+
+<Cau so="45">
+
+**Chọn A.** Ta có $v(t) = 8t \Rightarrow v(4) = 32\text{ m/s}$.
+</Cau>
+
+<Cau so="46">
+
+**Chọn C.** Ta có $v(t) = 6t + 1 \Rightarrow v(3) = 19\text{ m/s}$.
+</Cau>
+
+<Cau so="47">
+
+**Chọn B.** Theo định nghĩa đạo hàm, $\lim_{x \to 6} \frac{f(x) - f(6)}{x - 6} = f'(6) = 2$.
+</Cau>
+
+<Cau so="48">
+
+**Chọn A.** Ta có $y' = -\frac{4}{(x - 1)^2} \Rightarrow y'(-1) = -\frac{4}{4} = -1$.
+</Cau>
+
+<Cau so="49">
+
+**Chọn A.** Ta có $y' = 2x \Rightarrow k = 2x_0$.
+</Cau>
+
+<Cau so="50">
+
+**Chọn C.** Ta có $y' = 3x^2 - 6x - 1 \Rightarrow y'(2) = 12 - 12 - 1 = -1$.
+</Cau>
+
+<Cau so="51">
+
+**Chọn B.** Giao điểm với trục tung là $(0; -1)$. Ta có $y' = \frac{3}{(x + 1)^2} \Rightarrow y'(0) = 3$. Phương trình tiếp tuyến là $y = 3x - 1$.
+</Cau>
+
+<Cau so="52">
+
+**Chọn B.** Với $x_0 = 2 \Rightarrow y_0 = -\frac{1}{3}$, $y' = x^2 - 4x + 2 \Rightarrow y'(2) = -2$. Phương trình tiếp tuyến là $y = -2(x - 2) - \frac{1}{3} = -2x + \frac{11}{3} \Leftrightarrow 6x + 3y - 11 = 0$.
+</Cau>
+
+<Cau so="53">
+
+**Chọn B.** Ta có $v(t) = 4t + 3 \Rightarrow v(2) = 11\text{ m/s}$.
+</Cau>
+
+<Cau so="54">
+
+**Chọn A.** Vận tốc bằng $0$ khi $196 - 9{,}8t = 0 \Leftrightarrow t = 20\text{ s}$. Độ cao khi đó là $s(20) = 196 \cdot 20 - 4{,}9 \cdot 400 = 1960\text{ m}$.
+</Cau>
+
+
+<DapAnNhanh title="Đáp án nhanh – Phần C">
+
+| Câu | Đáp án | Câu | Đáp án | Câu | Đáp án | Câu | Đáp án | Câu | Đáp án |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | **B** | 2 | **C** | 3 | **A** | 4 | **A** | 5 | **D** |
+| 6 | **C** | 7 | **B** | 8 | **C** | 9 | **D** | 10 | **B** |
+| 11 | **B** | 12 | **C** | 13 | **C** | 14 | **B** | 15 | **B** |
+| 16 | **C** | 17 | **D** | 18 | **C** | 19 | **B** | 20 | **D** |
+| 21 | **B** | 22 | **C** | 23 | **A** | 24 | **B** | 25 | **A** |
+| 26 | **A** | 27 | **D** | 28 | **D** | 29 | **A** | 30 | **B** |
+| 31 | **A** | 32 | **A** | 33 | **B** | 34 | **B** | 35 | **C** |
+| 36 | **B** | 37 | **C** | 38 | **D** | 39 | **C** | 40 | **D** |
+| 41 | **A** | 42 | **D** | 43 | **B** | 44 | **A** | 45 | **A** |
+| 46 | **C** | 47 | **B** | 48 | **A** | 49 | **A** | 50 | **C** |
+| 51 | **B** | 52 | **B** | 53 | **B** | 54 | **A** |  |  |
+
+</DapAnNhanh>
+
+## D. Trắc nghiệm đúng sai
+
+<DeBai trang="11" />
+
+<Cau so="1">
+
+a) Đúng vì $f(1) = 2$.<br/>b) Đúng vì $f'(x) = \frac{x}{\sqrt{x^2 + 3}} \Rightarrow f'(1) = \frac{1}{2}$.<br/>c) Sai vì $f'(0) = 0$.<br/>d) Sai vì $f'(-1) = -\frac{1}{2} < 0$.
+</Cau>
+
+<Cau so="2">
+
+a) Đúng vì $f(1) = 2$.<br/>b) Sai vì $y_0 = 2 \Leftrightarrow -x^3 + 3x^2 = 2 \Leftrightarrow x = 1$ hoặc $x = 1 \pm \sqrt{3}$ (không phải $x = 2$).<br/>c) Sai vì $f'(1) = 3$, nên tiếp tuyến là $y = 3(x - 1) + 2 = 3x - 1$.<br/>d) Đúng vì $f'(x) = -3x^2 + 6x = -3(x - 1)^2 + 3 \le 3$, đạt cực đại tại $x = 1$, tiếp tuyến là $y = 3x - 1$.
+</Cau>
+
+<Cau so="3">
+
+a) Đúng vì điều kiện $x - 1 \ge 0 \Leftrightarrow x \ge 1$.<br/>b) Sai vì $f(2) = 2 + 1 = 3 \ne 2$.<br/>c) Đúng vì $f'(x) = 1 + \frac{1}{2\sqrt{x - 1}} \Rightarrow f'(2) = \frac{3}{2}$.<br/>d) Đúng vì tiếp tuyến tại $N(2; 3)$ là $y = \frac{3}{2}(x - 2) + 3 = \frac{3}{2}x$.
+</Cau>
+
+<Cau so="4">
+
+a) Sai vì $s(3) = 10 \cdot 27 - 2 \cdot 9 = 252 \ne 234$.<br/>b) Đúng vì $v(t) = 30t^2 - 4t \Rightarrow v(3) = 270 - 12 = 258\text{ cm/s}$.<br/>c) Đúng vì $a(t) = 60t - 4 \Rightarrow a(3) = 180 - 4 = 176\text{ cm/s}^2$.<br/>d) Sai vì $v(t) = 30\left(t - \frac{1}{15}\right)^2 - \frac{2}{15}$, đạt giá trị nhỏ nhất là $-\frac{2}{15}\text{ cm/s}$ (nếu xét $t \ge 0$).
+</Cau>
+
+<Cau so="5">
+
+a) Sai vì $f'(x_0) = \lim_{x \to x_0} \frac{f(x) - f(x_0)}{x - x_0}$.<br/>b) Đúng theo công thức phương trình tiếp tuyến.<br/>c) Sai vì $\Delta y = 3(1 + \Delta x)^3 - 3 = \Delta x\left[9 + 9\Delta x + 3(\Delta x)^2\right]$.<br/>d) Đúng vì $y_0 = 1 \Rightarrow x_0 = 1 \Rightarrow f'(1) = 9$.
+</Cau>
+
+<Cau so="6">
+
+a) Đúng vì $y' = -3x^2 + 6x + 9 \Rightarrow y'(0) = 9$.<br/>b) Đúng vì $y = 9(x - 0) - 1 = 9x - 1$.<br/>c) Sai vì tiếp tuyến cắt hai trục tại $(0; -1)$ và $\left(\frac{1}{9}; 0\right)$, diện tích tam giác là $\frac{1}{2} \cdot 1 \cdot \frac{1}{9} = \frac{1}{18}$.<br/>d) Đúng vì $y' = -3(x - 1)^2 + 12 \le 12$.
+</Cau>
+
+<Cau so="7">
+
+a) Đúng vì theo đồ thị, tại $t = 30$ thì $V = 50$.<br/>b) Sai vì tại $t = 50$ thì $V = 60$, tại $t = 65$ thì $V > 60$.<br/>c) Sai vì đường thẳng qua $A(30; 50)$ và $B(50; 65)$ có hệ số góc $\frac{65 - 50}{50 - 30} = \frac{3}{4}$, không phải $\frac{4}{3}$.<br/>d) Sai vì tiếp tuyến tại $A(30; 50)$ đi qua $B(50; 65)$ có hệ số góc $\frac{3}{4}$ (không phải $\frac{4}{3}$).
+</Cau>
+
+<Cau so="8">
+
+a) Đúng vì $f(1) = 1^3 = 1$.<br/>b) Đúng vì $\frac{x^3 - 1}{x - 1} = x^2 + x + 1$ ($x \ne 1$).<br/>c) Đúng vì $\lim_{x \to 1} (x^2 + x + 1) = 3$.<br/>d) Sai vì hệ số góc bằng $f'(1) = 3$.
+</Cau>
+
+<Cau so="9">
+
+a) Đúng vì $y' = -\frac{8}{(x + 1)^2} \Rightarrow y'(1) = -\frac{8}{4} = -2$.<br/>b) Sai vì đường thẳng $d$ có hệ số góc $\frac{1}{2}$, nên tiếp tuyến vuông góc với $d$ có hệ số góc $-2$.<br/>c) Sai vì giao điểm với trục hoành là $(-9; 0)$, hệ số góc $y'(-9) = -\frac{8}{64} = -\frac{1}{8}$.<br/>d) Sai vì tiếp tuyến tại $A(1; 5)$ là $y = -2(x - 1) + 5 = -2x + 7$, tại $x = 1$ thì $y = 5 \ne -7$.
+</Cau>
+
+<Cau so="10">
+
+a) Sai vì $y' = -3x^2 + 4x \Rightarrow y'(-1) = -3 - 4 = -7 \ne 7$.<br/>b) Đúng vì tại $x = 1$, $y'(1) = -3 + 4 = 1$.<br/>c) Đúng vì tại $y_0 = 1 \Rightarrow -x^3 + 2x^2 = 0 \Rightarrow x = 2$ (hoành độ dương), $y'(2) = -12 + 8 = -4$, tiếp tuyến là $y = -4(x - 2) + 1 = -4x + 9$.<br/>d) Sai vì $y' = -3x^2 + 4x = 1 \Leftrightarrow 3x^2 - 4x + 1 = 0$ có $2$ nghiệm ($x = 1$ và $x = \frac{1}{3}$), nên có $2$ tiếp tuyến.
+</Cau>
+
+<Cau so="11">
+
+a) Đúng theo định nghĩa đạo hàm.<br/>b) Sai vì $f'(1) = 6 \cdot 1^2 = 6$.<br/>c) Đúng vì $f'(0) = 0$.<br/>d) Đúng vì $f'(2) = 6 \cdot 2^2 = 24$.
+</Cau>
+
+<Cau so="12">
+
+a) Đúng theo ý nghĩa hình học của đạo hàm.<br/>b) Sai vì $f'(-1) = 6(-1)^2 = 6$.<br/>c) Sai vì $d$ có hệ số góc $\frac{1}{2}$, nên tiếp tuyến vuông góc với $d$ có hệ số góc $-2$, nhưng $f'(x) = 6x^2 \ge 0$ nên không tồn tại tiếp tuyến nào của $(C)$ vuông góc với $d$.<br/>d) Đúng vì giao điểm với trục hoành là $(0; 0)$, $f'(0) = 0$.
+</Cau>
+
+<Cau so="13">
+
+a) Đúng vì $y(2) = \frac{2 + 1}{4 - 1} = 1$.<br/>b) Sai vì $y' = -\frac{3}{(2x - 1)^2} \Rightarrow y'(2) = -\frac{1}{3}$.<br/>c) Đúng vì $y = -\frac{1}{3}(x - 2) + 1 = -\frac{1}{3}x + \frac{5}{3}$.<br/>d) Sai vì tiếp tuyến cắt hai trục tại $(0; \frac{5}{3})$ và $(5; 0)$, diện tích $\Delta OAB$ là $\frac{1}{2} \cdot \frac{5}{3} \cdot 5 = \frac{25}{6}$.
+</Cau>
+
+<Cau so="14">
+
+a) Đúng vì $f'(x) = 6$.<br/>b) Sai vì $g'(x) = 2x + 2 \Rightarrow g'(1) = 4$.<br/>c) Đúng vì $h'(x) = \frac{1}{2\sqrt{x - 3}} \Rightarrow h'(4) = \frac{1}{2}$.<br/>d) Đúng vì $k'(x) = \frac{2(x + 1) - (2x - 1)}{(x + 1)^2} = \frac{3}{(x + 1)^2}$.
+</Cau>
+
+<Cau so="15">
+
+a) Đúng vì với $x < 1$ thì $f(x) = 2x \Rightarrow f'(x) = 2$.<br/>b) Sai vì với $x > 1$ thì $f(x) = x^2 + 1 \Rightarrow f'(2) = 4$.<br/>c) Sai vì tại $x = 1$, hàm số liên tục ($f(1) = 2$), $f'(1^+) = 2$ và $f'(1^-) = 2$, nên hàm số có đạo hàm tại $x = 1$.<br/>d) Sai vì $2f'(-2024) - 3f'(5) = 2 \cdot 2 - 3 \cdot 10 = -26$.
+</Cau>
+
+<Cau so="16">
+
+a) Sai vì $f'(x) = -\frac{2}{(x - 1)^2} \Rightarrow f'(-1) = -\frac{2}{4} = -\frac{1}{2}$.<br/>b) Đúng vì tiếp tuyến tại $M(-1; 1)$ là $y = -\frac{1}{2}(x + 1) + 1 = -\frac{1}{2}x + \frac{1}{2}$, song song với $y = -\frac{1}{2}x - \frac{1}{2}$.<br/>c) Sai vì thay $x = 3$ vào $y = -\frac{1}{2}x + \frac{1}{2}$ được $y = -1 \ne -2$.<br/>d) Sai vì tiếp tuyến cắt hai trục tại $(0; \frac{1}{2})$ và $(1; 0)$, diện tích tam giác là $\frac{1}{2} \cdot \frac{1}{2} \cdot 1 = \frac{1}{4}$.
+</Cau>
+
+<Cau so="17">
+
+a) Sai vì đỉnh parabol là $(0; 3)$ nên $b = 0$.<br/>b) Đúng vì parabol đi qua $(10; 0)$ nên $100a + 3 = 0 \Rightarrow a = -\frac{3}{100}$.<br/>c) Sai vì $y'(0) = 0$.<br/>d) Đúng vì $y'(-10) = \frac{6}{10} = 0{,}6 \Rightarrow \arctan(0{,}6) \approx 31^\circ$.
+</Cau>
+
+<Cau so="18">
+
+a) Sai vì $y' = \frac{3}{(x + 1)^2} > 0$, không thể bằng $-3$.<br/>b) Sai vì $y' > 0$ nên hệ số góc luôn dương.<br/>c) Đúng vì $y' = \frac{1}{3} \Leftrightarrow (x + 1)^2 = 9 \Leftrightarrow x = 2$ hoặc $x = -4$, có đúng 2 tiếp tuyến vuông góc với $\Delta$.<br/>d) Sai vì $\frac{3}{k} - 4 = 0 \Leftrightarrow k = \frac{3}{4} \Rightarrow (x_0 + 1)^2 = 4 \Rightarrow x_0 = 1$ (hoành độ dương), $y_0 = \frac{1}{2}$, tiếp tuyến $y = \frac{3}{4}(x - 1) + \frac{1}{2} = \frac{3}{4}x - \frac{1}{4}$ không đi qua điểm đã cho.
+</Cau>
+
+<Cau so="19">
+
+a) Sai vì đỉnh cầu có tọa độ là $(0; h)$.<br/>b) Đúng theo ý nghĩa hình học của đạo hàm.<br/>c) Đúng vì parabol đi qua $(0; h)$ và $(200; 0)$.<br/>d) Đúng vì độ dốc lớn nhất tại $x = -200$ là $y'(-200) = \frac{h}{100} \le \tan 10^\circ \Rightarrow h \le 100\tan 10^\circ \approx 17{,}6\text{ m}$.
+</Cau>
+
+
+<DapAnNhanh title="Đáp án nhanh – Phần D (theo thứ tự a, b, c, d)">
+
+| Câu | Đáp án | Câu | Đáp án | Câu | Đáp án |
+|---|---|---|---|---|---|
+| 1 | **ĐĐSS** | 2 | **ĐSSĐ** | 3 | **ĐSĐĐ** |
+| 4 | **SĐĐS** | 5 | **SĐSĐ** | 6 | **ĐĐSĐ** |
+| 7 | **ĐSSS** | 8 | **ĐĐĐS** | 9 | **ĐSSS** |
+| 10 | **SĐĐS** | 11 | **ĐSĐĐ** | 12 | **ĐSSĐ** |
+| 13 | **ĐSĐS** | 14 | **ĐSĐĐ** | 15 | **ĐSSS** |
+| 16 | **SĐSS** | 17 | **SĐSĐ** | 18 | **SSĐS** |
+| 19 | **SĐĐĐ** |  |  |  |  |
+
+</DapAnNhanh>
+
+## E. Trả lời ngắn
+
+<DeBai trang="16" />
+
+<Cau so="1">
+
+**Đáp số: 2.** Theo định nghĩa đạo hàm tại $x_0 = 3$, $f'(3) = \lim_{x \to 3} \frac{f(x) - f(3)}{x - 3} = 2$.
+</Cau>
+
+<Cau so="2">
+
+**Đáp số: 4.** Ta có $f'(x) = 3x^2 - 6x \Rightarrow f'(1) = -3$.<br/>Tung độ tiếp điểm trên $\Delta$ tại $x = 1$ là $y = -3 \cdot 1 + 5 = 2$.<br/>Từ $f(1) = 2 \Leftrightarrow 1 - 3 + m = 2 \Leftrightarrow m = 4$.
+</Cau>
+
+<Cau so="3">
+
+**Đáp số: 5,66.** Ta có $f'(x) = -\frac{4}{(x - 1)^2}$. Tiếp tuyến vuông góc với $y = x$ có hệ số góc $k = -1$, nên $(x_0 - 1)^2 = 4 \Leftrightarrow x_0 = 3$ hoặc $x_0 = -1$.<br/>Hai tiếp tuyến là $\Delta_1: x + y - 6 = 0$ và $\Delta_2: x + y + 2 = 0$.<br/>Khoảng cách giữa chúng là $\frac{|6 - (-2)|}{\sqrt{2}} = 4\sqrt{2} \approx 5{,}66$.
+</Cau>
+
+<Cau so="4">
+
+**Đáp số: 0,31.** Ta có $I(t) = q'(t) = Q_0 \omega \cos(\omega t)$.<br/>Tại $t = 6\text{ s}$: $I(6) = 10^{-6} \cdot 10^5\pi \cos(6 \cdot 10^5\pi) = \frac{\pi}{10} \approx 0{,}31\text{ A}$.
+</Cau>
+
+<Cau so="5">
+
+**Đáp số: 1960.** Ta có $v(t) = v_0 - gt = 196 - 9{,}8t = 0 \Leftrightarrow t = 20\text{ s}$.<br/>Độ cao khi đó là $h(20) = 196 \cdot 20 - \frac{1}{2} \cdot 9{,}8 \cdot 20^2 = 1960\text{ m}$.
+</Cau>
+
+<Cau so="6">
+
+**Đáp số: -7.** Ta có $\Delta y = -(3 + \Delta x)^2 - (-3^2) = -(\Delta x)^2 - 6\Delta x$.<br/>Suy ra $a = -1, b = -6 \Rightarrow a + b = -7$.
+</Cau>
+
+<Cau so="7">
+
+**Đáp số: 0,33.** Hàm số có đạo hàm tại $x = 1$ nên phải liên tục tại $x = 1$: $a + b = \frac{1}{3} \approx 0{,}33$ (với $a = \frac{2}{3}, b = -\frac{1}{3}$).
+</Cau>
+
+<Cau so="8">
+
+**Đáp số: 28.** Với $x_0 = 2 \Rightarrow y_0 = 8, y'(2) = 12$.<br/>Phương trình tiếp tuyến là $y = 12(x - 2) + 8 = 12x - 16$, nên $a = 12, b = -16 \Rightarrow P = a - b = 28$.
+</Cau>
+
+<Cau so="9">
+
+**Đáp số: 66.** Với $y_0 = \frac{1}{2} \Rightarrow x_0 = 4$. Ta có $y'(4) = -\frac{2}{16} = -\frac{1}{8}$.<br/>Phương trình tiếp tuyến là $y = -\frac{1}{8}(x - 4) + \frac{1}{2} = -\frac{1}{8}x + 1$.<br/>Suy ra $a = 1, b = 8, c = 1 \Rightarrow T = 1^2 + 8^2 + 1^2 = 66$.
+</Cau>
+
+<Cau so="10">
+
+**Đáp số: 5.** Ta có $v(t) = s'(t) = t \Rightarrow v(5) = 5\text{ m/s}$.
+</Cau>
+
+<Cau so="11">
+
+**Đáp số: 95,1.** Thời gian rơi là $t = \sqrt{\frac{461{,}3}{4{,}9}} \approx 9{,}7027\text{ s}$.<br/>Vận tốc chạm đất là $v = s'(t) = 9{,}8t \approx 95{,}1\text{ m/s}$.
+</Cau>
+
+<Cau so="12">
+
+**Đáp số: -6.** Hàm số liên tục tại $x = 0 \Leftrightarrow 1 = -b - 1 \Leftrightarrow b = -2$.<br/>Đạo hàm trái và phải bằng nhau tại $x = 0 \Leftrightarrow b = a \Rightarrow a = -2$.<br/>Vậy $T = a + 2b = -2 + 2(-2) = -6$.
+</Cau>
+
+<Cau so="13">
+
+**Đáp số: 2.** Từ đồ thị: parabol $f(x) = (x - 2)^2 + 2$ có $f(2) = 2, f'(2) = 0$; đường thẳng $g(x) = 2x + 3$ có $g(2) = 7, g'(2) = 2$.<br/>Suy ra $h'(2) = \frac{f'(2)g(2) - f(2)g'(2)}{g(2)^2} = -\frac{4}{49} = -\frac{4}{10 \cdot 4 + 9} \Rightarrow a = 4 \Rightarrow T = \log_2 4 = 2$.
+</Cau>
+
+<Cau so="14">
+
+**Đáp số: 12.** Ta có $y' = -3x^2 + 6x + 9 = -3(x - 1)^2 + 12 \le 12$.<br/>Vậy hệ số góc lớn nhất là $12$.
+</Cau>
+
+<Cau so="15">
+
+**Đáp số: 18.** Ta có $y' = -\frac{9}{x^2} \Rightarrow y'(3) = -1$. Tiếp tuyến tại $M(3; 3)$ là $y = -(x - 3) + 3 = -x + 6$.<br/>Tiếp tuyến cắt hai trục tại $(6; 0)$ và $(0; 6)$, diện tích tam giác là $\frac{1}{2} \cdot 6 \cdot 6 = 18$.
+</Cau>
+
+<Cau so="16">
+
+**Đáp số: 30.** Vật chạm đất khi $h(t) = 0 \Leftrightarrow t = \frac{2v_0}{a}$, lúc đó $v = v_0 - at = -v_0 = -30\text{ m/s}$. Độ lớn vận tốc là $30\text{ m/s}$.
+</Cau>
+
+<Cau so="17">
+
+**Đáp số: 29,4.** Độ cao lớn nhất đạt tại $t = \frac{v_0}{g} = 3$, khi đó $h_{\max} = \frac{1}{2}g \cdot 9 = 44{,}1 \Rightarrow g = 9{,}8\text{ m/s}^2$, $v_0 = 29{,}4\text{ m/s}$.<br/>Độ lớn vận tốc khi chạm đất bằng $v_0 = 29{,}4\text{ m/s}$.
+</Cau>
+
+<Cau so="18">
+
+**Đáp số: 152.** Ta có $y' = 3x^2 - 2x + 2 = 3\left(x - \frac{1}{3}\right)^2 + \frac{5}{3}$, nhỏ nhất khi $x_0 = \frac{1}{3}$, $y_0 = \frac{1}{27} - \frac{1}{9} + \frac{2}{3} + 5 = \frac{151}{27}$.<br/>Vậy $P = 9\left(\frac{1}{9}\right) + 27\left(\frac{151}{27}\right) = 1 + 151 = 152$.
+</Cau>
+
+<Cau so="19">
+
+**Đáp số: -91.** Ta có $y' = -\frac{3}{(x - 1)^2} = -3 \Leftrightarrow x = 2$ hoặc $x = 0$.<br/>Với $x = 2, y = 4$: $y = -3x + 10$ ($b = 10 \in \mathbb{N}$). Với $x = 0, y = -2$: $y = -3x - 2$ (trùng đường thẳng đã cho, loại).<br/>Vậy $a = -3, b = 10 \Rightarrow P = (-3)^2 - 10^2 = -91$.
+</Cau>
+
+<Cau so="20">
+
+**Đáp số: 30,6.** Vận tốc bằng $0$ khi $24{,}5 - 9{,}8t = 0 \Leftrightarrow t = 2{,}5\text{ s}$.<br/>Độ cao lớn nhất là $h(2{,}5) = 24{,}5 \cdot 2{,}5 - 4{,}9 \cdot 6{,}25 = 30{,}625 \approx 30{,}6\text{ m}$.
+</Cau>
+
+<Cau so="21">
+
+**Đáp số: 8.** Với $y_0 = 3 \Rightarrow x_0 = 1$, $f'(1) = -1$. Tiếp tuyến là $y = -x + 4$, cắt hai trục tại $(4; 0)$ và $(0; 4)$.<br/>Diện tích tam giác là $\frac{1}{2} \cdot 4 \cdot 4 = 8$.
+</Cau>
+
+<Cau so="22">
+
+**Đáp số: 44,3.** Thời gian rơi là $t = \sqrt{\frac{200}{9{,}8}} \approx 4{,}5175\text{ s}$.<br/>Vận tốc chạm đất là $v = 9{,}8t \approx 44{,}3\text{ m/s}$.
+</Cau>
+
+<Cau so="23">
+
+**Đáp số: -2.** Với $y_0 = 3 \Rightarrow \frac{x_0 + 1}{x_0 - 1} = 3 \Leftrightarrow x_0 = 2$.<br/>Ta có $y' = -\frac{2}{(x - 1)^2} \Rightarrow y'(2) = -2$.
+</Cau>
+
+<Cau so="24">
+
+**Đáp số: 3.** Gọi $x_0$ là hoành độ tiếp điểm, $y'(x_0) = -2x_0 + 1$. Tiếp tuyến đi qua $A(1; 3)$ khi $3 - (-x_0^2 + x_0 - 1) = (-2x_0 + 1)(1 - x_0) \Leftrightarrow x_0^2 - 2x_0 - 3 = 0 \Leftrightarrow x_0 = -1$ hoặc $x_0 = 3$.<br/>Vì hệ số góc dương nên chọn $x_0 = -1 \Rightarrow y'(-1) = 3$, $y_0 = -3$. Tiếp tuyến là $y = 3(x + 1) - 3 = 3x$, nên $a = 3, b = 0 \Rightarrow a + b = 3$.
+</Cau>
+
+<Cau so="25">
+
+**Đáp số: -81.** Tiếp tuyến vuông góc với $x - 48y + 1 = 0$ có hệ số góc $k = -48$.<br/>Từ $y' = 8x^3 - 8x = -48 \Leftrightarrow x^3 - x + 6 = 0 \Leftrightarrow x = -2 \Rightarrow y(-2) = 15$.<br/>Phương trình tiếp tuyến là $y = -48(x + 2) + 15 = -48x - 81 \Rightarrow b = -81$.
+</Cau>
+
+<Cau so="26">
+
+**Đáp số: 43.** Ta có $v(t) = s'(t) = 2t^2 - 2t + 3 \Rightarrow v(5) = 50 - 10 + 3 = 43$.
+</Cau>
+
+<Cau so="27">
+
+**Đáp số: 9.** Ta có $v(t) = s'(t) = -3t^2 + 6t + 9 \Rightarrow v(2) = -12 + 12 + 9 = 9$.
+</Cau>
+
+<Cau so="28">
+
+**Đáp số: 12,5.** Ta có $y' = -\frac{1}{(x - 1)^2} = -1 \Leftrightarrow x = 2$ hoặc $x = 0$.<br/>Với $x = 2, y = 3$: $y = -x + 5$, diện tích $\Delta OAB$ là $\frac{25}{2} = 12{,}5$. Với $x = 0, y = 1$: $y = -x + 1$ (trùng $x + y - 1 = 0$, loại). Vậy $S_{\Delta OAB} = 12{,}5$.
+</Cau>
+
+<Cau so="29">
+
+**Đáp số: 76.** Đặt trục tọa độ với gốc ở trung điểm $AB$, parabol là $y = a(x^2 - 81^2)$. Đi qua $(-71; 43) \Rightarrow a = -\frac{43}{1520}$.<br/>Độ dốc tại $M(-71; 43)$ là $y'(-71) = \frac{6106}{1520} \Rightarrow \alpha = \arctan\frac{6106}{1520} \approx 76^\circ$.
+</Cau>
+
+<Cau so="30">
+
+**Đáp số: 0.** Ta có $f(1) = 2m + 2{,}5$, $f'(1) = 2m - 1$. Tiếp tuyến qua $B(3{,}5; 0)$ khi $-(2m + 2{,}5) = (2m - 1) \cdot 2{,}5 \Leftrightarrow 7m = 0 \Leftrightarrow m = 0$.
+</Cau>
+
+<Cau so="31">
+
+**Đáp số: 2026.** Ta có $f'(x) = 0{,}3x - 0{,}5\pi - m\pi\cos(\pi x)$. Đầu ngày thứ 2 ($x = 1$), giá cổ phiếu giảm khi $f'(1) = 0{,}3 - 0{,}5\pi + m\pi < 0 \Leftrightarrow m < 0{,}5 - \frac{0{,}3}{\pi} \approx 0{,}404$.<br/>Trên $[-2025; 2025]$ có $2026$ giá trị nguyên $m \in [-2025; 0]$.
+</Cau>
+
+<Cau so="32">
+
+**Đáp số: 1,24.** Tiếp tuyến tại $x_0 > 0$ có hệ số góc $\frac{1}{x_0^2}$ đi qua $(4; 0)$ khi $1 + \frac{1}{x_0} = \frac{4 - x_0}{x_0^2} \Leftrightarrow x_0^2 + 2x_0 - 4 = 0 \Rightarrow x_0 = \sqrt{5} - 1 \approx 1{,}24$.
+</Cau>
+
+<Cau so="33">
+
+**Đáp số: 12.** Parabol đi qua $(0; 8)$, $(1; 6)$ và $(4; 3)$ có phương trình $y = 0{,}25x^2 - 2{,}25x + 8$.<br/>Tại $x = 4$, $y'(4) = -0{,}25$, tiếp tuyến là $y - 3 = -0{,}25(x - 4)$, cắt mặt đất $y = 0$ tại $x = 16$.<br/>Khoảng cách theo phương ngang từ điểm phóng đến mục tiêu là $16 - 4 = 12\text{ km}$.
+</Cau>
+
+<Cau so="34">
+
+**Đáp số: 5.** Vận tốc $v(t) = 3t^2 - 2(m + 2)t + 12 \ge 0$ với mọi $t \ge 0$.<br/>Điều kiện trên tương đương $\Delta' = (m + 2)^2 - 36 \le 0$ (hoặc $m + 2 \le 0$, loại vì $m \ge 0$), suy ra $0 \le m \le 4$.<br/>Có $5$ giá trị nguyên $m \in \{0; 1; 2; 3; 4\}$.
+</Cau>
+
+<Cau so="35">
+
+**Đáp số: 1.** Gốc tọa độ tại $A(0; 0)$ nên $c = 0$, $y'(0) = b = \frac{1}{2}$.<br/>Tại $B(30; y_B)$, $y'(30) = 60a + \frac{1}{2} = -\frac{1}{2} \Rightarrow a = -\frac{1}{60}$.<br/>Vậy $60a + 4b + c = -1 + 2 + 0 = 1$.
+</Cau>
+
+<Cau so="36">
+
+**Đáp số: 1.** Tiếp tuyến tạo với $d: x + 2y - 5 = 0$ góc $\alpha$ có $\cos\alpha = \frac{1}{\sqrt{5}}$ khi hệ số góc $k$ thỏa $\frac{|k - 2|}{\sqrt{k^2 + 1}\sqrt{5}} = \frac{1}{\sqrt{5}} \Leftrightarrow k = \frac{3}{4}$.<br/>Phương trình $y' = \frac{3}{4}$ có $\Delta' = \left(2m - \frac{1}{2}\right)^2 \ge 0$ với mọi $m$, nên giá trị nguyên dương nhỏ nhất là $m = 1$.
+</Cau>
+
+<Cau so="37">
+
+**Đáp số: 1,79.** Khoảng cách ngắn nhất $AB$ bằng khoảng cách từ điểm $A$ trên parabol (có tiếp tuyến song song $\Delta$) đến $\Delta$.<br/>Từ $-2x + 2 = 2 \Rightarrow x = 0 \Rightarrow A(0; 2)$. Vậy $d(A, \Delta) = \frac{|0 - 2 + 6|}{\sqrt{2^2 + 1^2}} = \frac{4}{\sqrt{5}} \approx 1{,}79\text{ km}$.
+</Cau>
+
+
+<DapAnNhanh title="Đáp án nhanh – Phần E">
+
+| Câu | Đáp án | Câu | Đáp án | Câu | Đáp án | Câu | Đáp án | Câu | Đáp án |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | **2** | 2 | **4** | 3 | **5,66** | 4 | **0,31** | 5 | **1960** |
+| 6 | **-7** | 7 | **0,33** | 8 | **28** | 9 | **66** | 10 | **5** |
+| 11 | **95,1** | 12 | **-6** | 13 | **2** | 14 | **12** | 15 | **18** |
+| 16 | **30** | 17 | **29,4** | 18 | **152** | 19 | **-91** | 20 | **30,6** |
+| 21 | **8** | 22 | **44,3** | 23 | **-2** | 24 | **3** | 25 | **-81** |
+| 26 | **43** | 27 | **9** | 28 | **12,5** | 29 | **76** | 30 | **0** |
+| 31 | **2026** | 32 | **1,24** | 33 | **12** | 34 | **5** | 35 | **1** |
+| 36 | **1** | 37 | **1,79** |  |  |  |  |  |  |
+
+</DapAnNhanh>

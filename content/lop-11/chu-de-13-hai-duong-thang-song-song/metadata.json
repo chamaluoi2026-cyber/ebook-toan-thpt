@@ -1,0 +1,36 @@
+{
+  "id": "toan11-chu-de-13",
+  "grade": 11,
+  "topicNumber": 13,
+  "slug": "hai-duong-thang-song-song",
+  "title": "Hai đường thẳng song song",
+  "description": "Kiến thức cần nhớ, bài tập tự luận theo dạng, trắc nghiệm nhiều lựa chọn, trắc nghiệm đúng sai và trả lời ngắn: Hai đường thẳng song song.",
+  "subject": "Toán học",
+  "chapter": "Chương 4. Quan hệ song song trong không gian",
+  "type": "chuyen-de",
+  "level": [
+    "Cơ bản",
+    "Vận dụng",
+    "Nâng cao"
+  ],
+  "sections": [
+    "A. KIẾN THỨC CẦN NHỚ",
+    "B. TỰ LUẬN",
+    "C. BÀI TẬP TRẮC NGHIỆM",
+    "D. TRẮC NGHIỆM ĐÚNG SAI",
+    "E. TRẢ LỜI NGẮN",
+    "F. BÀI TẬP NÂNG CAO"
+  ],
+  "source": {
+    "file": "Toán 11.pdf",
+    "pages": [
+      406,
+      436
+    ]
+  },
+  "cover": "",
+  "order": 13,
+  "status": "published",
+  "featured": false,
+  "updatedAt": "2026-11-30"
+}

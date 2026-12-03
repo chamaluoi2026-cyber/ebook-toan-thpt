@@ -1,0 +1,1501 @@
+<ChuY>
+**Lời giải tham khảo.** Đề bài xem ở tab **Đề bài** (bản gốc). Số thứ tự câu theo đúng từng phần của tài liệu. Quy ước: $\mathbb{N} = \{0; 1; 2; \ldots\}$, $\mathbb{N}^* = \{1; 2; 3; \ldots\}$. Chỗ đề có thể in nhầm hoặc có nhiều cách hiểu được đánh dấu <CanKiemTra>Cần kiểm tra</CanKiemTra>.
+</ChuY>
+
+## B. Bài tập tự luận
+
+<DeBai trang="2" />
+
+<Cau so="1">
+
+Áp dụng công thức xác suất có điều kiện: $P(A \mid B) = \dfrac{P(A \cap B)}{P(B)} = \dfrac{0{,}4}{0{,}8} = 0{,}5$; $P(B \mid A) = \dfrac{P(A \cap B)}{P(A)} = \dfrac{0{,}4}{0{,}5} = 0{,}8$.
+</Cau>
+
+<Cau so="2">
+
+Áp dụng công thức xác suất có điều kiện: $P(A \mid B) = \dfrac{P(AB)}{P(B)} = \dfrac{0{,}3}{0{,}8} = \dfrac{3}{8} = 0{,}375$. Ta có $P(\overline{B}) = 1 - P(B) = 0{,}2$ và $P(A\overline{B}) = P(A) - P(AB) = 0{,}4 - 0{,}3 = 0{,}1$, suy ra $P(A \mid \overline{B}) = \dfrac{P(A\overline{B})}{P(\overline{B})} = \dfrac{0{,}1}{0{,}2} = 0{,}5$.
+</Cau>
+
+<Cau so="3">
+
+Số phần tử của không gian mẫu là $n(\Omega) = 6 \cdot 6 = 36$. Ta có $A = \{(4;6), (5;5), (6;4)\}$ nên $n(A) = 3$, suy ra $P(A) = \dfrac{3}{36} = \dfrac{1}{12}$. Biến cố $B$ xảy ra khi cả hai mặt đều có số chấm lẻ nên $n(B) = 3 \cdot 3 = 9$, suy ra $P(B) = \dfrac{9}{36} = \dfrac{1}{4}$. Giao của hai biến cố là $A \cap B = \{(5;5)\}$ nên $P(A \cap B) = \dfrac{1}{36}$. Do đó $P(A \mid B) = \dfrac{P(A \cap B)}{P(B)} = \dfrac{1/36}{1/4} = \dfrac{1}{9} \approx 0{,}11$ và $P(B \mid A) = \dfrac{P(A \cap B)}{P(A)} = \dfrac{1/36}{1/12} = \dfrac{1}{3} \approx 0{,}33$.
+</Cau>
+
+<Cau so="4">
+
+Áp dụng công thức nhân xác suất: $P(AB) = P(B) \cdot P(A \mid B) = 0{,}3 \cdot 0{,}6 = 0{,}18$. Suy ra $P(B \mid A) = \dfrac{P(AB)}{P(A)} = \dfrac{0{,}18}{0{,}7} = \dfrac{9}{35} \approx 0{,}26$.
+</Cau>
+
+<Cau so="5">
+
+Ta có $P(AB) = P(A) + P(B) - P(A \cup B) = 0{,}4 + 0{,}8 - 0{,}9 = 0{,}3$. Khi đó: $P(A \mid B) = \dfrac{P(AB)}{P(B)} = \dfrac{0{,}3}{0{,}8} = 0{,}375$; $P(A \mid \overline{B}) = \dfrac{P(A) - P(AB)}{1 - P(B)} = \dfrac{0{,}4 - 0{,}3}{0{,}2} = 0{,}5$; $P(\overline{A} \mid B) = 1 - P(A \mid B) = 1 - 0{,}375 = 0{,}625$; $P(\overline{A} \mid \overline{B}) = 1 - P(A \mid \overline{B}) = 1 - 0{,}5 = 0{,}5$.
+</Cau>
+
+<Cau so="6">
+
+Ta có $P(B) = P(AB) + P(\overline{A}B) = 0{,}3 + 0{,}2 = 0{,}5$, suy ra $P(\overline{B}) = 1 - 0{,}5 = 0{,}5$. Từ đó: $P(A \mid B) = \dfrac{P(AB)}{P(B)} = \dfrac{0{,}3}{0{,}5} = 0{,}6$; $P(A \mid \overline{B}) = \dfrac{P(A\overline{B})}{P(\overline{B})} = \dfrac{0{,}4}{0{,}5} = 0{,}8$; $P(\overline{A} \mid B) = \dfrac{P(\overline{A}B)}{P(B)} = \dfrac{0{,}2}{0{,}5} = 0{,}4$; $P(\overline{A} \mid \overline{B}) = 1 - P(A \mid \overline{B}) = 1 - 0{,}8 = 0{,}2$.
+</Cau>
+
+<Cau so="7">
+
+Vì $A$ và $B$ độc lập nên $P(AB) = P(A) \cdot P(B) = 0{,}4 \cdot 0{,}8 = 0{,}32$. Suy ra $P(A \cup B) = P(A) + P(B) - P(AB) = 0{,}4 + 0{,}8 - 0{,}32 = 0{,}88$. Do $A \subset (A \cup B)$ nên $P(A \cap (A \cup B)) = P(A) = 0{,}4$. Vậy $P(A \mid A \cup B) = \dfrac{P(A)}{P(A \cup B)} = \dfrac{0{,}4}{0{,}88} = \dfrac{5}{11} \approx 0{,}45$.
+</Cau>
+
+<Cau so="8">
+
+Ta có $P(A \cup B) \le 1 \Leftrightarrow P(A) + P(B) - P(AB) \le 1 \Leftrightarrow P(AB) \ge P(A) + P(B) - 1 = 0{,}8 + 0{,}8 - 1 = 0{,}6$. Chia cả hai vế cho $P(B) = 0{,}8 > 0$, ta được $P(A \mid B) = \dfrac{P(AB)}{P(B)} \ge \dfrac{0{,}6}{0{,}8} = 0{,}75$ (điều phải chứng minh).
+</Cau>
+
+<Cau so="9">
+
+Ta có $P(AB) = P(A) \cdot P(B \mid A) = 0{,}5 \cdot 0{,}9 = 0{,}45$. Do đó $P(A \mid B) = \dfrac{P(AB)}{P(B)} = \dfrac{0{,}45}{0{,}6} = 0{,}75$.
+</Cau>
+
+<Cau so="10">
+
+Ta có $P(AB) = P(A) + P(B) - P(A \cup B) = \dfrac{2}{5} + \dfrac{1}{3} - \dfrac{1}{2} = \dfrac{7}{30}$. Suy ra $P(A \mid B) = \dfrac{P(AB)}{P(B)} = \dfrac{7/30}{1/3} = \dfrac{7}{10} = 0{,}7$ và $P(B \mid A) = \dfrac{P(AB)}{P(A)} = \dfrac{7/30}{2/5} = \dfrac{7}{12}$.
+</Cau>
+
+<Cau so="11">
+
+Vì $P(A) > 0, P(B) > 0$ và $P(AB) = P(A) \cdot P(B)$ nên $P(A \mid B) = \dfrac{P(AB)}{P(B)} = \dfrac{P(A) \cdot P(B)}{P(B)} = P(A)$ và $P(B \mid A) = \dfrac{P(AB)}{P(A)} = \dfrac{P(A) \cdot P(B)}{P(A)} = P(B)$. Do xác suất xảy ra của biến cố này không phụ thuộc vào việc biến cố kia có xảy ra hay không nên $A$ và $B$ là hai biến cố độc lập.
+</Cau>
+
+<Cau so="12">
+
+Số phần tử của không gian mẫu là $n(\Omega) = 36$. Ta có $A = \{(1;1),(1;2),(1;3),(1;4),(1;5),(1;6)\}$, $B = \{(1;2),(2;2),(3;2),(4;2),(5;2),(6;2)\}$, $C = \{(1;6),(2;5),(3;4),(4;3),(5;2),(6;1)\}$, suy ra $P(A) = P(B) = P(C) = \dfrac{6}{36} = \dfrac{1}{6}$. a) Ta có $AB = \{(1;2)\}$ nên $P(AB) = \dfrac{1}{36} = P(A) \cdot P(B)$, suy ra $A$ và $B$ độc lập. b) Ta có $BC = \{(5;2)\}$ nên $P(BC) = \dfrac{1}{36} = P(B) \cdot P(C)$, suy ra $B$ và $C$ độc lập. c) Ta có $AC = \{(1;6)\}$ nên $P(AC) = \dfrac{1}{36} = P(A) \cdot P(C)$, suy ra $A$ và $C$ độc lập.
+</Cau>
+
+<Cau so="13">
+
+Gọi $A$ là biến cố "Học sinh được chọn đạt giải" và $B$ là biến cố "Học sinh được chọn thuộc lớp 12A". Trong 5 học sinh lớp 12A có 3 học sinh đạt giải nên xác suất chọn được học sinh đạt giải, biết rằng học sinh đó thuộc lớp 12A là $P(A \mid B) = \dfrac{3}{5} = 0{,}6$.
+</Cau>
+
+<Cau so="14">
+
+a) Vì mỗi lần lấy đều bỏ lại bóng vào hộp (có hoàn lại) nên hai lần lấy độc lập nhau. Có 3 quả xanh và 4 quả đỏ trong tổng số 7 quả nên $P(A) = \dfrac{3}{7}$, $P(B) = \dfrac{4}{7}$. Do tính độc lập nên $P(A \mid B) = P(A \mid \overline{B}) = P(A) = \dfrac{3}{7}$ và $P(B \mid A) = P(B \mid \overline{A}) = P(B) = \dfrac{4}{7}$. b) Vì $P(A \mid B) = P(A \mid \overline{B}) = P(A)$ nên $A$ và $B$ là hai biến cố độc lập.
+</Cau>
+
+<Cau so="15">
+
+Tổng số quả bóng bàn là $12 + 10 = 22$. Trong 10 quả được đánh số có 4 quả màu trắng và 6 quả màu vàng; trong 12 quả không đánh số có 8 quả màu trắng và 4 quả màu vàng. Theo sơ đồ hình cây (tầng 1 phân nhánh theo được đánh số với xác suất $\dfrac{10}{22}$ và không đánh số với xác suất $\dfrac{12}{22}$; tầng 2 từ nhánh được đánh số phân ra màu trắng với xác suất $\dfrac{4}{10}$ và màu vàng với xác suất $\dfrac{6}{10}$), xác suất để quả bóng bàn lấy ra có màu trắng, biết rằng quả đó được đánh số là $\dfrac{4}{10} = \dfrac{2}{5} = 0{,}4$.
+</Cau>
+
+<Cau so="16">
+
+Gọi $A$ là biến cố "Chiếc áo qua được lần kiểm tra thứ nhất" và $B$ là biến cố "Chiếc áo qua được lần kiểm tra thứ hai". Theo đề bài, $P(A) = 0{,}98$ và $P(B \mid A) = 0{,}95$. Xác suất để chiếc áo đủ tiêu chuẩn xuất khẩu là $P(AB) = P(A) \cdot P(B \mid A) = 0{,}98 \cdot 0{,}95 = 0{,}931$.
+</Cau>
+
+<Cau so="17">
+
+Gọi $A$ là biến cố "Sản phẩm lấy lần thứ nhất có chất lượng thấp" và $B$ là biến cố "Sản phẩm lấy lần thứ hai có chất lượng thấp". Ta có $P(A) = \dfrac{8}{25}$ và khi $A$ đã xảy ra, còn 24 sản phẩm trong đó có 7 sản phẩm chất lượng thấp nên $P(B \mid A) = \dfrac{7}{24}$. Vậy xác suất cả hai sản phẩm lấy ra đều có chất lượng thấp là $P(AB) = \dfrac{8}{25} \cdot \dfrac{7}{24} = \dfrac{7}{75}$.
+</Cau>
+
+<Cau so="18">
+
+Trong 76 cán bộ nữ có 29 cán bộ đạt loại giỏi. Chọn ngẫu nhiên một cán bộ, xác suất để cán bộ đó đạt loại giỏi, biết rằng cán bộ đó là nữ là $\dfrac{29}{76} \approx 0{,}38$.
+</Cau>
+
+<Cau so="19">
+
+Gọi $A$ là biến cố "Lần thứ nhất lấy được quả bóng màu vàng" và $B$ là biến cố "Lần thứ hai lấy được quả bóng màu trắng". Ta có $P(A) = \dfrac{5}{8}$ và $P(B \mid A) = \dfrac{3}{7}$. Xác suất cần tìm là $P(AB) = \dfrac{5}{8} \cdot \dfrac{3}{7} = \dfrac{15}{56}$.
+</Cau>
+
+<Cau so="20">
+
+Gọi $A$ là biến cố "Chai thứ nhất ghi giải thưởng" và $B$ là biến cố "Chai thứ hai ghi giải thưởng". Ta có $P(A) = \dfrac{2}{24} = \dfrac{1}{12}$ và $P(B \mid A) = \dfrac{1}{23}$. Xác suất để cả hai chai đều ghi giải thưởng là $P(AB) = \dfrac{1}{12} \cdot \dfrac{1}{23} = \dfrac{1}{276}$.
+</Cau>
+
+<Cau so="21">
+
+Gọi $A$ là biến cố "Sản phẩm được chọn đạt loại A" và $B$ là biến cố "Sản phẩm được chọn thuộc chi nhánh I". Theo đề bài, $P(B) = 0{,}54$, $P(A) = 0{,}75$ và trong số $75\%$ sản phẩm đạt loại A có $65\%$ thuộc chi nhánh I nên $P(AB) = 0{,}75 \cdot 0{,}65 = 0{,}4875$. Vậy xác suất sản phẩm được chọn đạt loại A, biết rằng sản phẩm đó của chi nhánh I là $P(A \mid B) = \dfrac{P(AB)}{P(B)} = \dfrac{0{,}4875}{0{,}54} = \dfrac{65}{72} \approx 0{,}9$.
+</Cau>
+
+<Cau so="22">
+
+Tổng số quả bóng ban đầu là $12 + 7 = 19$. Theo sơ đồ hình cây, ở lần lấy thứ nhất có hai nhánh là xanh (xác suất $\dfrac{12}{19}$) và đỏ (xác suất $\dfrac{7}{19}$). Trên nhánh lần thứ nhất lấy được quả bóng màu xanh, trong hộp còn lại 11 quả xanh và 7 quả đỏ (tổng 18 quả), nên ở tầng thứ hai xác suất lấy được quả bóng màu đỏ là $\dfrac{7}{18}$. Vậy xác suất cần tìm là $\dfrac{7}{18}$.
+</Cau>
+
+<Cau so="23">
+
+a) Trong 175 vận động viên nam có $175 - 30 = 145$ vận động viên không đạt huy chương. Xác suất chọn được vận động viên không đạt huy chương biết đó là nam là $\dfrac{145}{175} = \dfrac{29}{35} \approx 0{,}83$. b) Tổng số vận động viên đạt huy chương là $30 + 35 = 65$, trong đó có 35 nữ. Xác suất chọn được vận động viên nữ biết người đó đạt huy chương là $\dfrac{35}{65} = \dfrac{7}{13} \approx 0{,}54$.
+</Cau>
+
+<Cau so="24">
+
+a) Trong hộp có 2 viên bi được ghi số 1 (1 đỏ và 1 xanh), nên xác suất viên bi được chọn có màu xanh biết nó ghi số 1 là $\dfrac{1}{2} = 0{,}5$. b) Có 6 viên bi xanh (ghi số từ 1 đến 6), chỉ có 1 viên ghi số 1 nên xác suất cần tìm là $\dfrac{1}{6} \approx 0{,}17$. c) Các viên bi ghi số chẵn gồm: bi đỏ ghi số 2, 4 (2 viên) và bi xanh ghi số 2, 4, 6 (3 viên), tổng cộng 5 viên. Vậy xác suất viên bi được chọn có màu xanh biết nó ghi số chẵn là $\dfrac{3}{5} = 0{,}6$.
+</Cau>
+
+<Cau so="25">
+
+Mô tả sơ đồ hình cây (gồm 2 giai đoạn: bạn Thọ chọn 2 quả, sau đó bạn Thuý chọn 1 quả): Nhánh 1: Thọ chọn được 2 quả màu đỏ với xác suất $\dfrac{C_5^2}{C_6^2} = \dfrac{10}{15} = \dfrac{2}{3}$, khi đó trong hộp còn 1 xanh và 3 đỏ, Thuý chọn được đỏ với xác suất $\dfrac{3}{4}$ và chọn được xanh với xác suất $\dfrac{1}{4}$. Nhánh 2: Thọ chọn được 1 xanh và 1 đỏ với xác suất $\dfrac{C_1^1 \cdot C_5^1}{C_6^2} = \dfrac{5}{15} = \dfrac{1}{3}$, khi đó trong hộp còn 4 đỏ, Thuý chắc chắn chọn được đỏ (xác suất $1$). a) Các quả bóng được chọn đều có cùng màu khi cả 3 quả đều đỏ, xác suất là $\dfrac{2}{3} \cdot \dfrac{3}{4} = \dfrac{1}{2} = 0{,}5$. b) Theo nhánh 2 của sơ đồ hình cây, khi hai quả bạn Thọ chọn có màu khác nhau thì trong hộp chỉ còn toàn bóng màu đỏ nên xác suất bóng của bạn Thuý chọn có màu đỏ bằng $1$.
+</Cau>
+
+<Cau so="26">
+
+a) Các thẻ ghi số chẵn là $\{2; 4; 6; 8; 10; 12; 14\}$ (7 thẻ), trong đó có 5 thẻ màu đỏ là $\{2; 4; 6; 8; 10\}$. Xác suất thẻ được chọn có màu đỏ biết nó ghi số chẵn là $\dfrac{5}{7} \approx 0{,}71$. b) Các thẻ màu xanh là $\{11; 12; 13; 14; 15\}$ (5 thẻ), trong đó có 2 thẻ ghi số chẵn là $\{12; 14\}$. Xác suất thẻ được chọn ghi số chẵn biết nó có màu xanh là $\dfrac{2}{5} = 0{,}4$.
+</Cau>
+
+<Cau so="27">
+
+Gọi $A$ là biến cố "Học sinh được chọn bị cận thị" và $B$ là biến cố "Học sinh được chọn là nữ". Tỉ lệ học sinh nữ của lớp là $P(B) = 1 - 0{,}4 = 0{,}6$. Tỉ lệ học sinh nữ bị cận thị là $P(AB) = 0{,}2$. Vậy xác suất học sinh được chọn bị cận thị biết đó là nữ là $P(A \mid B) = \dfrac{0{,}2}{0{,}6} = \dfrac{1}{3} \approx 0{,}33$.
+</Cau>
+
+<Cau so="28">
+
+Theo sơ đồ hình cây qua 2 năm: Năm thứ nhất có hai nhánh là gặp sự cố (xác suất $0{,}1$) và không gặp sự cố (xác suất $0{,}9$). Từ nhánh năm 1 gặp sự cố phân ra năm 2 gặp sự cố ($0{,}2$) và không gặp sự cố ($0{,}8$). Từ nhánh năm 1 không gặp sự cố phân ra năm 2 gặp sự cố ($0{,}05$) và không gặp sự cố ($0{,}95$). a) Xác suất tài xế không gặp sự cố nào trong 2 năm đầu là $0{,}9 \cdot 0{,}95 = 0{,}855 \approx 0{,}86$. b) Xác suất tài xế gặp sự cố trong cả 2 năm đầu là $0{,}1 \cdot 0{,}2 = 0{,}02$.
+</Cau>
+
+<Cau so="29">
+
+Gọi $B$ là biến cố "Người dân mắc bệnh béo phì" và $T$ là biến cố "Người dân thường xuyên tập thể dục". Ta có $P(B) = 0{,}15$; $P(T) = 0{,}4$; $P(BT) = 0{,}02$. Khả năng bị béo phì của người thường xuyên tập thể dục là $P(B \mid T) = \dfrac{0{,}02}{0{,}4} = 0{,}05$. Khả năng bị béo phì của người không thường xuyên tập thể dục là $P(B \mid \overline{T}) = \dfrac{P(B) - P(BT)}{1 - P(T)} = \dfrac{0{,}15 - 0{,}02}{1 - 0{,}4} = \dfrac{0{,}13}{0{,}6} = \dfrac{13}{60}$. Tỉ số giữa hai khả năng là $\dfrac{13/60}{0{,}05} = \dfrac{13}{3} \approx 4{,}33$. Vậy việc tập thể dục làm giảm khả năng bị béo phì đi $\dfrac{13}{3}$ lần (khoảng $4{,}33$ lần).
+</Cau>
+
+<Cau so="30">
+
+Trong hộp có 10 sản phẩm gồm 8 sản phẩm tốt và 2 sản phẩm xấu. Hộp được chấp nhận khi cả hai sản phẩm lấy ra đều tốt, xác suất là $\dfrac{8}{10} \cdot \dfrac{7}{9} = \dfrac{28}{45}$. Do đó, xác suất để hộp đó không được chấp nhận là $1 - \dfrac{28}{45} = \dfrac{17}{45} \approx 0{,}38$.
+</Cau>
+
+<Cau so="31">
+
+Gọi $A$ là biến cố "Bình qua được vòng 1" và $B$ là biến cố "Bình qua được vòng 2". Ta có $P(A) = 0{,}9$ và $P(B \mid A) = 0{,}8$. a) Xác suất Bình đỗ kì thi là $P(AB) = 0{,}9 \cdot 0{,}8 = 0{,}72$. b) Xác suất Bình bị loại là $P(\overline{AB}) = 1 - 0{,}72 = 0{,}28$. Xác suất Bình qua vòng 1 nhưng không qua vòng 2 là $P(A\overline{B}) = 0{,}9 \cdot (1 - 0{,}8) = 0{,}18$. Vậy xác suất cần tìm là $P(A\overline{B} \mid \overline{AB}) = \dfrac{0{,}18}{0{,}28} = \dfrac{9}{14}$.
+</Cau>
+
+<Cau so="32">
+
+a) Trong 225 người thích cam có 191 người thích chuối, nên xác suất người đó thích chuối biết người đó thích cam là $\dfrac{191}{225}$. b) Trong 340 người thích chuối có 149 người không thích cam, nên xác suất người đó không thích cam biết người đó thích chuối là $\dfrac{149}{340}$.
+</Cau>
+
+<Cau so="33">
+
+Biến cố đối của "Hai viên bi lấy ra có ít nhất một viên bi đỏ" là "Cả hai viên bi lấy ra đều là bi xanh". Xác suất lấy được hai viên bi xanh là $\dfrac{3}{8} \cdot \dfrac{2}{7} = \dfrac{3}{28}$. Vậy xác suất để hai viên bi lấy ra có ít nhất một viên bi đỏ là $1 - \dfrac{3}{28} = \dfrac{25}{28}$.
+</Cau>
+
+<Cau so="34">
+
+Từ 1 đến 20 có 8 số nguyên tố là $2; 3; 5; 7; 11; 13; 17; 19$. Xác suất Nam rút được thẻ ghi số nguyên tố là $\dfrac{8}{20} = \dfrac{2}{5}$. Sau khi Nam rút 1 thẻ nguyên tố, còn lại 19 thẻ trong đó có 7 thẻ nguyên tố, nên xác suất Hà rút được thẻ nguyên tố là $\dfrac{7}{19}$. Vậy xác suất cả hai thẻ Hà nhận được đều ghi số nguyên tố là $\dfrac{2}{5} \cdot \dfrac{7}{19} = \dfrac{14}{95}$.
+</Cau>
+
+<Cau so="35">
+
+Tổng số bi trong hộp là $17 + 13 = 30$. a) Xác suất để hai viên bi Bình nhận được đều là bi đỏ là $\dfrac{17}{30} \cdot \dfrac{16}{29} = \dfrac{136}{435}$. b) Xác suất để hai viên bi Bình nhận được khác màu là $\dfrac{17}{30} \cdot \dfrac{13}{29} + \dfrac{13}{30} \cdot \dfrac{17}{29} = \dfrac{221}{435}$.
+</Cau>
+
+## C. Trắc nghiệm khách quan
+
+<DeBai trang="6" />
+
+<Cau so="1">
+
+**Chọn B.** Theo công thức nhân xác suất cho hai biến cố bất kì (với $P(A) > 0$), ta có $P(A \cap B) = P(A) \cdot P(B \mid A)$.
+</Cau>
+
+<Cau so="2">
+
+**Chọn C.** Theo định nghĩa xác suất có điều kiện với $P(B) > 0$, ta có $P(A \mid B) = \dfrac{P(A \cap B)}{P(B)}$.
+</Cau>
+
+<Cau so="3">
+
+**Chọn D.** Với $P(A) > 0$ và $P(B) > 0$, ta có $P(A \cap B) = P(A \mid B) \cdot P(B) = P(B \mid A) \cdot P(A)$.
+</Cau>
+
+<Cau so="4">
+
+**Chọn C.** Vì $A$ và $B$ độc lập nên $A$ và $\overline{B}$ cũng độc lập, do đó $P(A) = P(A \mid \overline{B})$.
+</Cau>
+
+<Cau so="5">
+
+**Chọn B.** Ta có $B = \{2; 4; 6\}$ gồm $3$ kết quả, $A = \{2\}$ và $A \cap B = \{2\}$. Suy ra $P(A \mid B) = \dfrac{1}{3}$.
+</Cau>
+
+<Cau so="6">
+
+**Chọn B.** Áp dụng công thức xác suất có điều kiện: $P(A \mid B) = \dfrac{P(A \cap B)}{P(B)} = \dfrac{0{,}2}{0{,}6} = \dfrac{1}{3}$.
+</Cau>
+
+<Cau so="7">
+
+**Chọn A.** Lần thứ nhất lấy được thẻ ghi số $3$, lần thứ hai có $3$ cách chọn một thẻ từ $3$ thẻ còn lại ($1, 2, 4$), nên số kết quả thuận lợi của biến cố $A$ là $3$.
+</Cau>
+
+<Cau so="8">
+
+**Chọn A.** Vì $A$ và $B$ độc lập nên $P(A \mid B) = P(A) = 0{,}8$.
+</Cau>
+
+<Cau so="9">
+
+**Chọn A.** Ta có $P(A \mid B) = \dfrac{P(AB)}{P(B)} = \dfrac{0{,}3}{0{,}7} = \dfrac{3}{7}$.
+</Cau>
+
+<Cau so="10">
+
+**Chọn B.** Ta có $P(AB) = P(B) \cdot P(A \mid B) = 0{,}8 \cdot 0{,}5 = 0{,}4$.
+</Cau>
+
+<Cau so="11">
+
+**Chọn B.** Sau khi bốc được $1$ bi xanh ở lần đầu, trong hộp còn lại $7$ bi xanh và $2$ bi đỏ (tổng $9$ bi). Do đó xác suất lần thứ $2$ bốc được bi đỏ là $\dfrac{2}{9}$.
+</Cau>
+
+<Cau so="12">
+
+**Chọn A.** Trong $17$ bạn nữ chỉ có $1$ bạn tên Hiền, nên xác suất gọi được bạn tên Hiền biết bạn đó là nữ là $\dfrac{1}{17}$.
+</Cau>
+
+<Cau so="13">
+
+**Chọn D.** Ta có $P(AB) = P(B) \cdot P(A \mid B) = 0{,}8 \cdot 0{,}5 = 0{,}4$. Suy ra $P(\overline{A}B) = P(B) - P(AB) = 0{,}8 - 0{,}4 = 0{,}4$.
+</Cau>
+
+<Cau so="14">
+
+**Chọn C.** Ta có $P(\overline{A} \mid B) = 1 - P(A \mid B) = 1 - 0{,}7 = 0{,}3$.
+</Cau>
+
+<Cau so="15">
+
+**Chọn C.** Số học sinh giỏi cả hai môn Toán và Văn là $30 + 15 - 40 = 5$. Trong $15$ học sinh giỏi Văn có $5$ học sinh giỏi Toán, nên xác suất cần tìm là $\dfrac{5}{15} = \dfrac{1}{3}$.
+</Cau>
+
+<Cau so="16">
+
+**Chọn A.** Ta có $P(A \mid B) = \dfrac{P(A \cap B)}{P(B)} = \dfrac{0{,}38}{0{,}8} = 0{,}475$.
+</Cau>
+
+<Cau so="17">
+
+**Chọn B.** Mặt có số chấm chẵn gồm $\{2; 4; 6\}$ ($3$ kết quả), trong đó chỉ có $1$ kết quả là mặt $2$ chấm, nên xác suất cần tìm là $\dfrac{1}{3}$.
+</Cau>
+
+<Cau so="18">
+
+**Chọn A.** Trong các mặt có số chấm chẵn $\{2; 4; 6\}$, các mặt có số chấm lớn hơn $1$ và nhỏ hơn $5$ là $\{2; 4\}$ ($2$ kết quả), nên xác suất cần tìm là $\dfrac{2}{3}$.
+</Cau>
+
+<Cau so="19">
+
+**Chọn D.** Trong $15$ học sinh nữ có $6$ bạn thích chơi thể thao, nên xác suất cần tìm là $\dfrac{6}{15} = \dfrac{2}{5}$.
+</Cau>
+
+<Cau so="20">
+
+**Chọn D.** Có $11$ kết quả xuất hiện ít nhất một mặt $6$ chấm. Trong đó có $5$ kết quả có tổng số chấm không nhỏ hơn $10$ là $(6;4), (6;5), (6;6), (4;6), (5;6)$. Vậy xác suất cần tìm là $\dfrac{5}{11}$.
+</Cau>
+
+<Cau so="21">
+
+**Chọn B.** Ta có $P(B \mid A) = \dfrac{P(A \cap B)}{P(A)} = \dfrac{0{,}3}{0{,}5} = \dfrac{3}{5}$, suy ra $P(\overline{B} \mid A) = 1 - \dfrac{3}{5} = \dfrac{2}{5}$.
+</Cau>
+
+<Cau so="22">
+
+**Chọn B.** Ta có $P(A \cap B) = P(A) \cdot P(B \mid A) = 0{,}3 \cdot 0{,}9 = 0{,}27 = \dfrac{27}{100}$.
+</Cau>
+
+<Cau so="23">
+
+**Chọn C.** Áp dụng công thức xác suất có điều kiện: $P(A \mid B) = \dfrac{P(A \cap B)}{P(B)} = \dfrac{0{,}4}{0{,}7} = \dfrac{4}{7}$.
+</Cau>
+
+<Cau so="24">
+
+**Chọn C.** Sau khi Bình lấy được $1$ viên bi trắng không trả lại, trong hộp còn $9$ bi trắng và $5$ bi đỏ (tổng $14$ bi), nên $P(A \mid B) = \dfrac{9}{14}$.
+</Cau>
+
+<Cau so="25">
+
+**Chọn A.** Vì $A$ và $B$ độc lập nên $P(B \mid A) = P(B) = 0{,}45$.
+</Cau>
+
+<Cau so="26">
+
+**Chọn B.** Xác suất Mai lấy được bút đen là $\dfrac{3}{8}$. Sau đó còn $7$ chiếc bút gồm $5$ xanh và $2$ đen, nên xác suất Quỳnh lấy được bút xanh là $\dfrac{5}{7}$. Vậy xác suất cần tìm là $\dfrac{3}{8} \cdot \dfrac{5}{7} = \dfrac{15}{56}$.
+</Cau>
+
+<Cau so="27">
+
+**Chọn C.** Gọi $A$ là biến cố "Người mua là đàn ông" và $B$ là biến cố "Người mua trên $45$ tuổi". Ta có $P(A) = 0{,}52$ và $P(AB) = 0{,}416$, suy ra $P(B \mid A) = \dfrac{0{,}416}{0{,}52} = 0{,}8$.
+</Cau>
+
+<Cau so="28">
+
+**Chọn A.** Xác suất chọn kệ A hay kệ B đều là $0{,}5$. Xác suất chọn được sách Toán là $0{,}5 \cdot 0{,}3 + 0{,}5 \cdot 0{,}5 = 0{,}4$. Giả sử sách được chọn là sách Toán, xác suất sách đó ở kệ B là $\dfrac{0{,}5 \cdot 0{,}5}{0{,}4} = \dfrac{0{,}25}{0{,}4} = \dfrac{5}{8}$.
+</Cau>
+
+<Cau so="29">
+
+**Chọn C.** Số học sinh giỏi cả hai môn Toán và Lý là $36 + 24 - 48 = 12$. Trong $24$ bạn giỏi Lý có $12$ bạn giỏi Toán, nên xác suất cần tìm là $\dfrac{12}{24} = \dfrac{1}{2}$.
+</Cau>
+
+<Cau so="30">
+
+**Chọn D.** Số học sinh thích ít nhất một trong hai môn là $40 - 15 = 25$. Số học sinh thích cả Tin học và Tiếng Anh là $18 + 30 - 25 = 23$. Trong $30$ học sinh thích Tiếng Anh có $23$ học sinh thích Tin học, nên xác suất cần tìm là $\dfrac{23}{30}$.
+</Cau>
+
+<Cau so="31">
+
+**Chọn A.** Ta có $P(\overline{A} \cap B) = P(B) - P(A \cap B) = 0{,}5 - 0{,}2 = 0{,}3 = \dfrac{3}{10}$.
+</Cau>
+
+<Cau so="32">
+
+**Chọn D.** Không gian mẫu của gia đình có $2$ con gồm $4$ khả năng đồng khả năng: $(T;T), (T;G), (G;T), (G;G)$. Biết ít nhất một người là trai nên còn $3$ khả năng là $(T;T), (T;G), (G;T)$, trong đó chỉ có $1$ khả năng cả hai đều là trai. Vậy xác suất cần tìm là $\dfrac{1}{3}$.
+</Cau>
+
+<Cau so="33">
+
+**Chọn D.** Biết lần thứ nhất xuất hiện mặt sấp, chỉ cần lần thứ hai cũng xuất hiện mặt sấp, xác suất là $\dfrac{1}{2}$.
+</Cau>
+
+<Cau so="34">
+
+**Chọn D.** Ta có $P(A \mid B) = \dfrac{P(A \cap B)}{P(B)} = \dfrac{0{,}2}{0{,}7} = \dfrac{2}{7}$.
+</Cau>
+
+<Cau so="35">
+
+**Chọn A.** Ta có $P(A \cap B) = P(A) \cdot P(B \mid A) = 0{,}4 \cdot 0{,}6 = 0{,}24 = \dfrac{6}{25}$.
+</Cau>
+
+<Cau so="36">
+
+**Chọn A.** Ta có $P(AB) = P(A) \cdot P(B \mid A) = 0{,}4 \cdot 0{,}3 = 0{,}12 = \dfrac{3}{25}$.
+</Cau>
+
+<Cau so="37">
+
+**Chọn C.** Ta có $P(\overline{A}B) = P(B) - P(AB) = 0{,}5 - 0{,}3 = 0{,}2 = \dfrac{1}{5}$.
+</Cau>
+
+<Cau so="38">
+
+**Chọn C.** Kí hiệu trong đề biểu thị xác suất có điều kiện $P(\overline{A} \mid B)$. Ta có $P(A \mid B) = \dfrac{P(A \cap B)}{P(B)} = \dfrac{0{,}2}{0{,}5} = 0{,}4$, suy ra $P(\overline{A} \mid B) = 1 - 0{,}4 = 0{,}6$.
+</Cau>
+
+<Cau so="39">
+
+**Chọn B.** Biết lần thứ nhất xuất hiện mặt $5$ chấm, để tổng số chấm bằng $8$ thì lần thứ hai phải xuất hiện mặt $3$ chấm, xác suất là $\dfrac{1}{6}$.
+</Cau>
+
+<Cau so="40">
+
+**Chọn D.** Vì hai dự án độc lập nên xác suất thắng thầu dự án thứ hai biết thắng dự án thứ nhất bằng xác suất thắng thầu dự án thứ hai, tức là $0{,}6$.
+</Cau>
+
+<Cau so="41">
+
+**Chọn A.** Trong $20$ học sinh nam có $10$ học sinh đạt điểm giỏi môn Toán, nên xác suất cần tìm là $\dfrac{10}{20} = \dfrac{1}{2}$.
+</Cau>
+
+<Cau so="42">
+
+**Chọn C.** Mặt lẻ gồm $\{1; 3; 5\}$ ($3$ kết quả), trong đó chỉ có mặt $5$ chấm có số chấm không nhỏ hơn $4$, nên xác suất cần tìm là $\dfrac{1}{3}$.
+</Cau>
+
+<Cau so="43">
+
+**Chọn D.** Gọi $A$ là biến cố "Khách hàng là phụ nữ" và $B$ là biến cố "Khách hàng cần nhân viên tư vấn". Ta có $P(A) = 0{,}86$ và $P(AB) = 0{,}25$, suy ra $P(B \mid A) = \dfrac{0{,}25}{0{,}86} = \dfrac{25}{86}$.
+</Cau>
+
+<Cau so="44">
+
+**Chọn C.** Ta có $P(A \mid B) = \dfrac{P(AB)}{P(B)} = \dfrac{0{,}1}{0{,}4} = \dfrac{1}{4}$.
+</Cau>
+
+<Cau so="45">
+
+**Chọn A.** Ta có $P(AB) = P(B) \cdot P(A \mid B) = 0{,}7 \cdot 0{,}5 = 0{,}35$. Suy ra $P(\overline{A}B) = P(B) - P(AB) = 0{,}7 - 0{,}35 = 0{,}35$.
+</Cau>
+
+<Cau so="46">
+
+**Chọn D.** Vì $A$ và $B$ độc lập nên $P(A \mid B) = P(A) = 0{,}2024$.
+</Cau>
+
+<Cau so="47">
+
+**Chọn A.** Ta có $P(A \cap B) = P(A) - P(A \cap \overline{B}) = 0{,}8 - 0{,}55 = 0{,}25$.
+</Cau>
+
+<Cau so="48">
+
+**Chọn C.** Biết con xúc xắc thứ nhất xuất hiện mặt $4$ chấm, để tổng số chấm bằng $6$ thì con thứ hai phải xuất hiện mặt $2$ chấm, xác suất là $\dfrac{1}{6}$.
+</Cau>
+
+<Cau so="49">
+
+**Chọn A.** Trong $55$ sinh viên nữ có $11$ sinh viên đạt điểm giỏi, nên xác suất cần tìm là $\dfrac{11}{55} = \dfrac{1}{5}$.
+</Cau>
+
+<Cau so="50">
+
+**Chọn A.** Trong $200$ cây ở khu B có $100$ cây Táo, nên xác suất cây được chọn là cây Táo biết nó ở khu B là $\dfrac{100}{200} = \dfrac{1}{2}$.
+</Cau>
+
+<Cau so="51">
+
+**Chọn A.** Sau khi lần đầu bốc được bi trắng, trong hộp còn $7$ bi trắng và $2$ bi đỏ (tổng $9$ bi), nên xác suất lần thứ $2$ bốc được bi đỏ là $\dfrac{2}{9}$.
+</Cau>
+
+<Cau so="52">
+
+**Chọn A.** Tổng số bạn nữ được khảo sát là $50 + 80 = 130$, trong đó có $80$ bạn thích vị hồng trà. Vậy xác suất cần tìm là $\dfrac{80}{130} = \dfrac{8}{13}$.
+</Cau>
+
+<Cau so="53">
+
+**Chọn A.** Trong $20$ học sinh nữ có $7$ học sinh đạt điểm giỏi môn Toán, nên xác suất cần tìm là $\dfrac{7}{20}$.
+</Cau>
+
+<Cau so="54">
+
+**Chọn B.** Gia đình có $3$ con có $2^3 = 8$ khả năng về giới tính. Biết gia đình có con gái (ít nhất $1$ con gái) nên loại trường hợp $3$ con trai, còn $7$ khả năng. Có $3$ khả năng gia đình có hai trai, một gái là $(T;T;G), (T;G;T), (G;T;T)$. Vậy xác suất cần tìm là $\dfrac{3}{7}$.
+</Cau>
+
+<Cau so="55">
+
+**Chọn A.** Có $11$ kết quả có ít nhất một con xúc xắc xuất hiện mặt $5$ chấm. Trong đó có $2$ kết quả có tổng bằng $7$ là $(5;2)$ và $(2;5)$. Vậy xác suất cần tìm là $\dfrac{2}{11}$.
+</Cau>
+
+<Cau so="56">
+
+**Chọn A.** Số người mắc bệnh $X$ có xét nghiệm âm tính là $54 - 48 = 6$. Số người không mắc bệnh có xét nghiệm âm tính là $5228 - 1307 = 3921$. Tổng số người có xét nghiệm âm tính là $6 + 3921 = 3927$. Vậy xác suất cần tìm là $\dfrac{6}{3927}$.
+</Cau>
+
+<Cau so="57">
+
+**Chọn C.** Xác suất đội tuyển thắng đúng $2$ trận là $0{,}6 \cdot 0{,}7 \cdot (1 - 0{,}8) + 0{,}6 \cdot (1 - 0{,}7) \cdot 0{,}8 + (1 - 0{,}6) \cdot 0{,}7 \cdot 0{,}8 = 0{,}084 + 0{,}144 + 0{,}224 = 0{,}452$. Xác suất $A$ thua và đội thắng $2$ trận là $0{,}4 \cdot 0{,}7 \cdot 0{,}8 = 0{,}224$. Vậy xác suất $A$ thua biết đội thắng $2$ trận là $\dfrac{0{,}224}{0{,}452} = \dfrac{56}{113}$.
+</Cau>
+
+<Cau so="58">
+
+**Chọn D.** Vì $A$ và $B$ độc lập nên $P(A \mid B) = P(A) = 0{,}2024$.
+</Cau>
+
+<Cau so="59">
+
+**Chọn A.** Ta có $P(A \cap B) = P(A) - P(A \cap \overline{B}) = 0{,}8 - 0{,}55 = 0{,}25$.
+</Cau>
+
+<Cau so="60">
+
+**Chọn B.** Ta có $P(B \mid A) = \dfrac{P(A \cap B)}{P(A)} = \dfrac{0{,}3}{0{,}6} = \dfrac{1}{2}$, suy ra $P(\overline{B} \mid A) = 1 - \dfrac{1}{2} = \dfrac{1}{2}$.
+</Cau>
+
+<Cau so="61">
+
+**Chọn C.** Biết con thứ nhất xuất hiện mặt $4$ chấm, để tổng bằng $6$ thì con thứ hai phải xuất hiện mặt $2$ chấm, xác suất là $\dfrac{1}{6}$.
+</Cau>
+
+<Cau so="62">
+
+**Chọn D.** Theo các phương án lựa chọn, xác suất chọn được học sinh giỏi biết bạn đó là nữ là $\dfrac{6}{20} = \dfrac{3}{10}$.
+</Cau>
+
+<Cau so="63">
+
+**Chọn D.** Trong $3$ trường hợp có ít nhất $1$ con gái là $(G;G), (G;T), (T;G)$, chỉ có $1$ trường hợp cả hai đều là con gái, nên xác suất là $\dfrac{1}{3}$.
+</Cau>
+
+<Cau so="64">
+
+**Chọn A.** Ta có $P(A \mid B) = \dfrac{P(AB)}{P(B)} = \dfrac{0{,}2}{0{,}6} = \dfrac{1}{3}$.
+</Cau>
+
+<Cau so="65">
+
+**Chọn A.** Ta có $P(AB) = P(B) \cdot P(A \mid B) = 0{,}3 \cdot 0{,}25 = 0{,}075$. Suy ra $P(B \mid A) = \dfrac{0{,}075}{0{,}4} = 0{,}1875$.
+</Cau>
+
+<Cau so="66">
+
+**Chọn D.** Sau khi lấy $1$ thẻ ACB không hoàn lại, trong hộp còn $5$ thẻ ACB và $4$ thẻ Vietcombank (tổng $9$ thẻ), nên xác suất lần thứ hai lấy được thẻ Vietcombank là $\dfrac{4}{9}$.
+</Cau>
+
+<Cau so="67">
+
+**Chọn B.** Số học sinh biết chơi cả bóng đá và cầu lông là $50 - 23 - 21 = 6$. Số học sinh biết chơi cầu lông là $23 + 6 = 29$. Vậy xác suất học sinh biết chơi bóng đá biết bạn ấy biết chơi cầu lông là $\dfrac{6}{29}$.
+</Cau>
+
+<Cau so="68">
+
+**Chọn D.** Xác suất lần $1$ lấy bi xanh là $\dfrac{3}{5}$, sau đó còn $2$ bi xanh và $2$ bi trắng nên xác suất lần $2$ lấy bi trắng là $\dfrac{2}{4} = \dfrac{1}{2}$. Vậy xác suất cần tìm là $\dfrac{3}{5} \cdot \dfrac{1}{2} = \dfrac{3}{10}$.
+</Cau>
+
+<Cau so="69">
+
+**Chọn C.** Ta có $P(B \mid A) = \dfrac{P(AB)}{P(A)} = \dfrac{0{,}3}{0{,}4} = 0{,}75$.
+</Cau>
+
+
+<DapAnNhanh title="Đáp án nhanh – Phần C">
+
+| Câu | Đáp án | Câu | Đáp án | Câu | Đáp án | Câu | Đáp án | Câu | Đáp án |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | **B** | 2 | **C** | 3 | **D** | 4 | **C** | 5 | **B** |
+| 6 | **B** | 7 | **A** | 8 | **A** | 9 | **A** | 10 | **B** |
+| 11 | **B** | 12 | **A** | 13 | **D** | 14 | **C** | 15 | **C** |
+| 16 | **A** | 17 | **B** | 18 | **A** | 19 | **D** | 20 | **D** |
+| 21 | **B** | 22 | **B** | 23 | **C** | 24 | **C** | 25 | **A** |
+| 26 | **B** | 27 | **C** | 28 | **A** | 29 | **C** | 30 | **D** |
+| 31 | **A** | 32 | **D** | 33 | **D** | 34 | **D** | 35 | **A** |
+| 36 | **A** | 37 | **C** | 38 | **C** | 39 | **B** | 40 | **D** |
+| 41 | **A** | 42 | **C** | 43 | **D** | 44 | **C** | 45 | **A** |
+| 46 | **D** | 47 | **A** | 48 | **C** | 49 | **A** | 50 | **A** |
+| 51 | **A** | 52 | **A** | 53 | **A** | 54 | **B** | 55 | **A** |
+| 56 | **A** | 57 | **C** | 58 | **D** | 59 | **A** | 60 | **B** |
+| 61 | **C** | 62 | **D** | 63 | **D** | 64 | **A** | 65 | **A** |
+| 66 | **D** | 67 | **B** | 68 | **D** | 69 | **C** |  |  |
+
+</DapAnNhanh>
+
+## D. Trắc nghiệm đúng sai
+
+<DeBai trang="14" />
+
+<Cau so="1">
+
+Thống kê số liệu trên $50$ học sinh để tính xác suất thông thường và xác suất có điều kiện.
+
+a) **Đúng.** Xác suất chọn được học sinh giỏi là $\dfrac{20}{50} = 0{,}4$.
+
+b) **Sai.** Xác suất chọn được học sinh nữ là $\dfrac{30}{50} = 0{,}6 \ne 0{,}5$.
+
+c) **Sai.** Xác suất chọn được học sinh vừa giỏi vừa là nữ là $\dfrac{12}{50} = 0{,}24 \ne 0{,}6$.
+
+d) **Đúng.** Biết học sinh được chọn là nữ, xác suất học sinh đó giỏi là $\dfrac{12}{30} = 0{,}4$.
+</Cau>
+
+<Cau so="2">
+
+Sử dụng tính chất của hai biến cố độc lập và biến cố đối.
+
+a) **Sai.** Vì $A$ và $B$ độc lập nên $P(A \mid B) = P(A) = 0{,}6 \ne 0{,}4$.
+
+b) **Đúng.** Vì $B$ và $\overline{A}$ độc lập nên $P(B \mid \overline{A}) = P(B) = 1 - P(\overline{B}) = 1 - 0{,}7 = 0{,}3$.
+
+c) **Đúng.** Vì $\overline{A}$ và $B$ độc lập nên $P(\overline{A} \mid B) = P(\overline{A}) = 1 - P(A) = 1 - 0{,}6 = 0{,}4$.
+
+d) **Sai.** Vì $\overline{B}$ và $\overline{A}$ độc lập nên $P(\overline{B} \mid \overline{A}) = P(\overline{B}) = 0{,}7 \ne 0{,}6$.
+</Cau>
+
+<Cau so="3">
+
+Áp dụng công thức biến cố đối và công thức xác suất có điều kiện.
+
+a) **Đúng.** Ta có $P(A) = 1 - P(\overline{A}) = 1 - 0{,}4 = 0{,}6$ và $P(\overline{B}) = 1 - P(B) = 1 - 0{,}8 = 0{,}2$.
+
+b) **Đúng.** $P(A \mid B) = \dfrac{P(A \cap B)}{P(B)} = \dfrac{0{,}4}{0{,}8} = \dfrac{1}{2}$.
+
+c) **Sai.** $P(\overline{B} \mid A) = 1 - P(B \mid A) = 1 - \dfrac{0{,}4}{0{,}6} = 1 - \dfrac{2}{3} = \dfrac{1}{3} \ne \dfrac{3}{4}$.
+
+d) **Sai.** $P(\overline{A} \cap B) = P(B) - P(A \cap B) = 0{,}8 - 0{,}4 = 0{,}4 = \dfrac{2}{5} \ne \dfrac{4}{5}$.
+</Cau>
+
+<Cau so="4">
+
+Sử dụng tính chất của hai biến cố độc lập và công thức biến cố đối.
+
+a) **Đúng.** $P(\overline{A}) = 1 - P(A) = 1 - 0{,}3 = 0{,}7$.
+
+b) **Đúng.** $P(\overline{B}) = 1 - P(B) = 1 - 0{,}6 = 0{,}4$.
+
+c) **Đúng.** Vì $A$ và $B$ độc lập nên $P(A \mid B) = P(A) = 0{,}3 = \dfrac{3}{10}$.
+
+d) **Sai.** Vì $\overline{B}$ và $A$ độc lập nên $P(\overline{B} \mid A) = P(\overline{B}) = 0{,}4 = \dfrac{2}{5} \ne \dfrac{3}{5}$.
+</Cau>
+
+<Cau so="5">
+
+Tổng số bi là $16 + 10 = 26$, số bi không đánh số là $26 - 10 = 16$ gồm $10$ bi đỏ và $6$ bi xanh.
+
+a) **Đúng.** Xác suất lấy ra bi xanh là $\dfrac{10}{26} = \dfrac{5}{13}$.
+
+b) **Sai.** Xác suất lấy ra bi không đánh số là $\dfrac{16}{26} = \dfrac{8}{13} \ne \dfrac{5}{13}$.
+
+c) **Sai.** Số bi đỏ không đánh số là $16 - 6 = 10$, nên xác suất là $\dfrac{10}{26} = \dfrac{5}{13} \ne \dfrac{5}{8}$.
+
+d) **Sai.** Số bi xanh không đánh số là $10 - 4 = 6$, nên xác suất là $\dfrac{6}{26} = \dfrac{3}{13} \ne \dfrac{8}{13}$.
+</Cau>
+
+<Cau so="6">
+
+Áp dụng tính chất hai biến cố độc lập và biến cố đối.
+
+a) **Sai.** Vì $A$ và $B$ độc lập nên $P(A \mid B) = P(A) = 0{,}5 \ne 0{,}4$.
+
+b) **Sai.** $P(B \mid \overline{A}) = P(B) = 1 - P(\overline{B}) = 1 - 0{,}3 = 0{,}7 \ne 0{,}4$.
+
+c) **Đúng.** $P(\overline{A} \mid B) = P(\overline{A}) = 1 - 0{,}5 = 0{,}5$.
+
+d) **Đúng.** $P(\overline{B} \mid \overline{A}) = P(\overline{B}) = 0{,}3$.
+</Cau>
+
+<Cau so="7">
+
+Sử dụng công thức biến cố đối và xác suất có điều kiện.
+
+a) **Đúng.** $P(A) = 1 - 0{,}2 = 0{,}8$ và $P(\overline{B}) = 1 - 0{,}6 = 0{,}4$.
+
+b) **Đúng.** $P(A \mid B) = \dfrac{P(A \cap B)}{P(B)} = \dfrac{0{,}3}{0{,}6} = \dfrac{1}{2}$.
+
+c) **Sai.** $P(\overline{B} \mid A) = 1 - P(B \mid A) = 1 - \dfrac{0{,}3}{0{,}8} = \dfrac{5}{8} \ne \dfrac{3}{8}$.
+
+d) **Sai.** $P(\overline{A} \cap B) = P(B) - P(A \cap B) = 0{,}6 - 0{,}3 = 0{,}3 = \dfrac{3}{10} \ne \dfrac{7}{10}$.
+</Cau>
+
+<Cau so="8">
+
+Kiểm tra tính độc lập và tính các xác suất liên quan từ $P(A) = 0{,}4$, $P(B) = 0{,}5$, $P(AB) = 0{,}3$.
+
+a) **Sai.** Ta có $P(A) \cdot P(B) = 0{,}4 \cdot 0{,}5 = 0{,}2 \ne 0{,}3 = P(AB)$ nên $A$ và $B$ không độc lập.
+
+b) **Đúng.** $P(B \mid A) = \dfrac{P(AB)}{P(A)} = \dfrac{0{,}3}{0{,}4} = 0{,}75$.
+
+c) **Sai.** $P(B \mid \overline{A}) = \dfrac{P(B) - P(AB)}{1 - P(A)} = \dfrac{0{,}5 - 0{,}3}{1 - 0{,}4} = \dfrac{0{,}2}{0{,}6} = \dfrac{1}{3} \ne \dfrac{2}{3}$.
+
+d) **Đúng.** Xác suất thắng thầu đúng $1$ dự án là $P(A\overline{B}) + P(\overline{A}B) = (0{,}4 - 0{,}3) + (0{,}5 - 0{,}3) = 0{,}1 + 0{,}2 = 0{,}3$.
+</Cau>
+
+<Cau so="9">
+
+Phép thử lấy lần lượt $2$ quả bóng không hoàn lại từ hộp gồm $4$ đỏ và $6$ xanh (kí hiệu $\setminus$ trong đề biểu thị xác suất có điều kiện).
+
+a) **Đúng.** Lần $1$ lấy từ $10$ quả có $4$ quả đỏ nên $P(B) = \dfrac{4}{10} = \dfrac{2}{5}$.
+
+b) **Sai.** Khi $B$ xảy ra, trong hộp còn $3$ đỏ và $6$ xanh (tổng $9$ quả), nên $P(A \mid B) = \dfrac{6}{9} = \dfrac{2}{3} \ne \dfrac{3}{5}$.
+
+c) **Đúng.** Khi $B$ không xảy ra (lần $1$ lấy được bóng xanh), trong hộp còn $4$ đỏ và $5$ xanh, nên $P(A \mid \overline{B}) = \dfrac{5}{9}$.
+
+d) **Đúng.** $P(AB) = P(B) \cdot P(A \mid B) = \dfrac{2}{5} \cdot \dfrac{2}{3} = \dfrac{4}{15}$.
+</Cau>
+
+<Cau so="10">
+
+Nhóm có $12 + 13 = 25$ học sinh; áp dụng công thức nhân xác suất.
+
+a) **Đúng.** Xác suất bạn được chọn là nam là $\dfrac{12}{25} = 0{,}48$.
+
+b) **Sai.** Xác suất bạn được chọn là nữ là $\dfrac{13}{25} = 0{,}52 \ne 0{,}5$.
+
+c) **Sai.** Xác suất chọn được bạn nam và tham gia Đảo hải tặc là $0{,}48 \cdot (1 - 0{,}6) = 0{,}48 \cdot 0{,}4 = 0{,}192 \ne 0{,}195$.
+
+d) **Đúng.** Xác suất chọn được bạn nữ và tham gia Sóng thần là $0{,}52 \cdot 0{,}3 = 0{,}156$.
+</Cau>
+
+<Cau so="11">
+
+Gọi $A$ là biến cố "Hàng hóa chưa thanh toán" ($P(A) = 0{,}1\% = 0{,}001$) và $B$ là biến cố "Thiết bị phát chuông cảnh báo" ($P(B \mid A) = 0{,}99$, $P(B \mid \overline{A}) = 0{,}001$).
+
+a) **Đúng.** $P(\overline{A}) = 1 - 0{,}1\% = 99{,}9\%$.
+
+b) **Sai.** $P(AB) = 0{,}1\% \cdot 99\% = 0{,}099\% \ne 1\%$.
+
+c) **Sai.** $P(\overline{A}B) = 99{,}9\% \cdot 0{,}1\% = 0{,}0999\% \ne 0{,}1\%$.
+
+d) **Đúng.** $P(A\overline{B}) = 0{,}1\% \cdot (1 - 99\%) = 0{,}1\% \cdot 1\% = 0{,}001\%$.
+</Cau>
+
+<Cau so="12">
+
+Áp dụng công thức biến cố đối, công thức cộng và xác suất có điều kiện.
+
+a) **Đúng.** $P(\overline{A}) = 1 - \dfrac{2}{5} = \dfrac{3}{5}$.
+
+b) **Sai.** $P(B \mid A) = \dfrac{P(AB)}{P(A)} = \dfrac{1/5}{2/5} = \dfrac{1}{2} \ne \dfrac{1}{3}$.
+
+c) **Sai.** $P(A \cup B) = \dfrac{2}{5} + \dfrac{3}{5} - \dfrac{1}{5} = \dfrac{4}{5} \ne 1$.
+
+d) **Đúng.** $P(\overline{A} \mid \overline{B}) = \dfrac{P(\overline{A} \cap \overline{B})}{P(\overline{B})} = \dfrac{1 - P(A \cup B)}{1 - P(B)} = \dfrac{1 - 4/5}{1 - 3/5} = \dfrac{1/5}{2/5} = \dfrac{1}{2}$.
+</Cau>
+
+<Cau so="13">
+
+Gọi $A$ là biến cố "Người mua là nam" ($P(A) = 0{,}6$) và $B$ là biến cố "Người mua trên $50$ tuổi". Theo đề, $P(AB) = 0{,}4$ và $P(\overline{A}B) = 0{,}3$.
+
+a) **Đúng.** Xác suất người nữ mua kim cương là $P(\overline{A}) = 1 - 0{,}6 = 0{,}4$.
+
+b) **Sai.** Biết là nam, xác suất trên $50$ tuổi là $P(B \mid A) = \dfrac{0{,}4}{0{,}6} = \dfrac{2}{3} \ne \dfrac{1}{3}$.
+
+c) **Đúng.** Biết là nữ, xác suất trên $50$ tuổi là $P(B \mid \overline{A}) = \dfrac{0{,}3}{0{,}4} = \dfrac{3}{4}$.
+
+d) **Sai.** Tỉ số giữa tỉ lệ nam trên $50$ tuổi và nữ trên $50$ tuổi là $\dfrac{2/3}{3/4} = \dfrac{8}{9} \ne 2$.
+</Cau>
+
+<Cau so="14">
+
+Theo đề, thứ sáu nắng có xác suất $0{,}8$ nên sương mù có xác suất $0{,}2$. Áp dụng công thức nhân xác suất cho hai ngày.
+
+a) **Đúng.** Xác suất thứ sáu có sương mù là $1 - 0{,}8 = 0{,}2$.
+
+b) **Sai.** Xác suất có sương mù cả hai ngày là $0{,}2 \cdot 0{,}4 = 0{,}08 \ne 0{,}32$.
+
+c) **Sai.** Xác suất có nắng cả hai ngày là $0{,}8 \cdot (1 - 0{,}3) = 0{,}8 \cdot 0{,}7 = 0{,}56 \ne 0{,}16$.
+
+d) **Đúng.** Xác suất thứ sáu có sương mù và thứ bảy có nắng là $0{,}2 \cdot (1 - 0{,}4) = 0{,}2 \cdot 0{,}6 = 0{,}12$.
+</Cau>
+
+<Cau so="15">
+
+Tổng số quả cầu là $10 + 8 = 18$, lấy không hoàn lại.
+
+a) **Đúng.** $P(A) = \dfrac{10}{18} = \dfrac{5}{9}$.
+
+b) **Đúng.** Khi $A$ đã xảy ra, còn $9$ quả đỏ trong $17$ quả nên $P(B \mid A) = \dfrac{9}{17}$.
+
+c) **Sai.** $P(AB) = P(A) \cdot P(B \mid A) = \dfrac{5}{9} \cdot \dfrac{9}{17} = \dfrac{5}{17} \ne \dfrac{4}{17}$.
+
+d) **Đúng.** Khi $\overline{A}$ xảy ra (Hùng lấy quả xanh), còn nguyên $10$ quả đỏ trong $17$ quả nên $P(B \mid \overline{A}) = \dfrac{10}{17}$.
+</Cau>
+
+<Cau so="16">
+
+Tổng số học sinh là $45$, có $25$ em tham gia Tiếng Anh, $16$ em tham gia Nhảy và $12$ em tham gia cả hai.
+
+a) **Sai.** $P(A) = \dfrac{25}{45} = \dfrac{5}{9} \ne \dfrac{5}{10}$.
+
+b) **Sai.** $P(B) = \dfrac{16}{45} \ne \dfrac{7}{20}$.
+
+c) **Đúng.** $P(A \mid B) = \dfrac{12}{16} = 0{,}75$.
+
+d) **Đúng.** $P(B \mid A) = \dfrac{12}{25} = 0{,}48$.
+</Cau>
+
+<Cau so="17">
+
+Tổng số bi là $8 + 6 = 14$, lấy lần lượt không hoàn lại $2$ viên.
+
+a) **Sai.** Số phần tử không gian mẫu là $n(\Omega) = 14 \cdot 13 = 182 \ne 196$.
+
+b) **Sai.** Theo công thức xác suất toàn phần: $P(B) = P(A)P(B \mid A) + P(\overline{A})P(B \mid \overline{A}) = \dfrac{6}{14} \cdot \dfrac{8}{13} + \dfrac{8}{14} \cdot \dfrac{7}{13} = \dfrac{104}{182} = \dfrac{4}{7} \ne \dfrac{8}{13}$.
+
+c) **Đúng.** $P(AB) = \dfrac{6}{14} \cdot \dfrac{8}{13} = \dfrac{24}{91}$.
+
+d) **Đúng.** $P(A \mid B) = \dfrac{P(AB)}{P(B)} = \dfrac{24/91}{4/7} = \dfrac{6}{13}$.
+</Cau>
+
+<Cau so="18">
+
+Không gian mẫu có $36$ kết quả. Biến cố $B$ (đúng một con mặt $3$ chấm) gồm $(3;1),(3;2),(3;4),(3;5),(3;6)$ và $(1;3),(2;3),(4;3),(5;3),(6;3)$, tức $10$ kết quả.
+
+a) **Đúng.** Các kết quả thuộc $AB$ gồm $6$ cặp $(3;2),(3;4),(3;6),(2;3),(4;3),(6;3)$, nên $P(AB) = \dfrac{6}{36} = \dfrac{1}{6}$.
+
+b) **Sai.** $P(B) = \dfrac{10}{36} = \dfrac{5}{18} \ne \dfrac{11}{36}$.
+
+c) **Sai.** $P(A \mid B) = \dfrac{6}{10} = \dfrac{3}{5} \ne \dfrac{5}{6}$.
+
+d) **Sai.** $P(\overline{A} \mid B) = 1 - \dfrac{3}{5} = \dfrac{2}{5} \ne \dfrac{4}{11}$.
+</Cau>
+
+<Cau so="19">
+
+Áp dụng công thức biến cố đối và xác suất có điều kiện.
+
+a) **Đúng.** $P(A) = 1 - 0{,}4 = 0{,}6$ và $P(\overline{B}) = 1 - 0{,}7 = 0{,}3$.
+
+b) **Sai.** $P(A \mid B) = \dfrac{0{,}3}{0{,}7} = \dfrac{3}{7} \ne \dfrac{2}{3}$.
+
+c) **Sai.** $P(\overline{B} \mid A) = 1 - P(B \mid A) = 1 - \dfrac{0{,}3}{0{,}6} = \dfrac{1}{2} \ne \dfrac{1}{3}$.
+
+d) **Sai.** $P(\overline{A} \cap B) = P(B) - P(A \cap B) = 0{,}7 - 0{,}3 = 0{,}4 = \dfrac{2}{5} \ne \dfrac{3}{5}$.
+</Cau>
+
+<Cau so="20">
+
+Xác suất chọn mỗi phác đồ là $0{,}5$. Áp dụng công thức xác suất toàn phần và công thức Bayes.
+
+a) **Sai.** Xác suất điều trị bằng phác đồ $A$ và khỏi bệnh là $0{,}5 \cdot 0{,}6 = 0{,}3 \ne 0{,}6$.
+
+b) **Đúng.** Xác suất bị tác dụng phụ nghiêm trọng là $0{,}5 \cdot 0{,}05 + 0{,}5 \cdot 0{,}1 = 0{,}075$.
+
+c) **Đúng.** Xác suất đã dùng phác đồ $B$ biết bị tác dụng phụ là $\dfrac{0{,}5 \cdot 0{,}1}{0{,}075} = \dfrac{2}{3} > 0{,}65$.
+
+d) **Đúng.** Do hai biến cố độc lập trong mỗi phác đồ nên xác suất khỏi bệnh và không bị tác dụng phụ là $0{,}5 \cdot (0{,}6 \cdot 0{,}95) + 0{,}5 \cdot (0{,}7 \cdot 0{,}9) = 0{,}5 \cdot (0{,}57 + 0{,}63) = 0{,}6$.
+</Cau>
+
+<Cau so="21">
+
+Có $3$ hộp loại I và $5$ hộp loại II (tổng $8$ hộp); mỗi hộp có $100$ sản phẩm.
+
+a) **Đúng.** Xác suất chọn được hộp loại I là $\dfrac{3}{8}$.
+
+b) **Đúng.** Nếu hộp là loại I, xác suất lấy $2$ sản phẩm không có phế phẩm là $\dfrac{C_{97}^2}{C_{100}^2} = \dfrac{4656}{4950} = \dfrac{776}{825}$.
+
+c) **Sai.** Nếu hộp là loại II, xác suất không có phế phẩm là $\dfrac{C_{95}^2}{C_{100}^2} = \dfrac{4465}{4950} = \dfrac{893}{990}$. Xác suất toàn phần là $\dfrac{3}{8} \cdot \dfrac{776}{825} + \dfrac{5}{8} \cdot \dfrac{893}{990} = \dfrac{36293}{39600} \ne \dfrac{1833}{2000}$.
+
+d) **Sai.** Xác suất có đúng $1$ phế phẩm ở hộp I là $\dfrac{97 \cdot 3}{4950} = \dfrac{97}{1650}$, ở hộp II là $\dfrac{95 \cdot 5}{4950} = \dfrac{19}{198}$. Xác suất cần tìm là $\dfrac{\frac{3}{8} \cdot \frac{97}{1650}}{\frac{3}{8} \cdot \frac{97}{1650} + \frac{5}{8} \cdot \frac{19}{198}} = \dfrac{873}{3248} \ne \dfrac{203}{2475}$.
+</Cau>
+
+<Cau so="22">
+
+Từ bảng thống kê $10\,000$ người: có $2250$ người hút thuốc ($1124$ ung thư), $7750$ người không hút ($276$ ung thư); tổng số người mắc ung thư là $1400$.
+
+a) **Sai.** Xác suất người đó hút thuốc lá là $\dfrac{2250}{10\,000} = 22{,}5\% \ne 14\%$.
+
+b) **Đúng.** Nếu bị ung thư phổi, xác suất người đó hút thuốc lá là $\dfrac{1124}{1400} \approx 80{,}29\% > 80\%$.
+
+c) **Đúng.** Xác suất người đó bị ung thư phổi là $\dfrac{1400}{10\,000} = 14\%$.
+
+d) **Đúng.** Nguy cơ mắc ung thư phổi ở người hút thuốc là $\dfrac{1124}{2250}$, ở người không hút thuốc là $\dfrac{276}{7750}$. Tỉ số là $\dfrac{1124/2250}{276/7750} \approx 14{,}03 \approx 14$ lần.
+</Cau>
+
+<Cau so="23">
+
+Tỉ lệ nữ là $45\%$ ($30\%$ có bằng đại học), tỉ lệ nam là $55\%$ ($25\%$ có bằng đại học).
+
+a) **Đúng.** Tỉ lệ nhân viên nam là $100\% - 45\% = 55\%$.
+
+b) **Sai.** Tỉ lệ nhân viên nữ không có bằng đại học là $45\% \cdot (1 - 30\%) = 31{,}5\% \ne 13{,}5\%$.
+
+c) **Đúng.** Xác suất chọn $2$ người khác giới là $2 \cdot 0{,}45 \cdot 0{,}55 = 0{,}495 = 49{,}5\% > 24{,}5\%$.
+
+d) **Sai.** Tỉ lệ nhân viên có bằng đại học là $0{,}45 \cdot 0{,}3 + 0{,}55 \cdot 0{,}25 = 0{,}2725$. Xác suất trong $2$ người được chọn có đúng $1$ người có bằng đại học là $2 \cdot 0{,}2725 \cdot (1 - 0{,}2725) \approx 0{,}3965 = 39{,}65\% > 19{,}8\%$.
+</Cau>
+
+<Cau so="24">
+
+Từ bảng thống kê $900$ người: có $500$ nam ($460$ có việc, $40$ thất nghiệp), $400$ nữ ($140$ có việc, $260$ thất nghiệp); tổng số người có việc làm là $600$.
+
+a) **Đúng.** Xác suất chọn được nam là $\dfrac{500}{900} = \dfrac{5}{9}$.
+
+b) **Đúng.** Xác suất chọn được người có việc làm là $\dfrac{600}{900} = \dfrac{2}{3}$.
+
+c) **Sai.** Xác suất thất nghiệp khi là nữ là $\dfrac{260}{400} = 0{,}65$, khi là nam là $\dfrac{40}{500} = 0{,}08$. Tỉ số là $\dfrac{0{,}65}{0{,}08} = 8{,}125 \ne 7$.
+
+d) **Đúng.** Biết người đó có việc làm, xác suất người đó là nữ là $\dfrac{140}{600} = \dfrac{7}{30}$.
+</Cau>
+
+<Cau so="25">
+
+Hộp có $80$ bi: $50$ bi đỏ ($30$ đánh số, $20$ không đánh số) và $30$ bi vàng ($15$ đánh số, $15$ không đánh số); tổng số bi không đánh số là $35$.
+
+a) **Sai.** Xác suất chọn được bi vàng có đánh số là $\dfrac{15}{80} = 18{,}75\% \ne 18{,}57\%$.
+
+b) **Đúng.** Xác suất chọn được bi đỏ là $\dfrac{50}{80} = 62{,}5\%$.
+
+c) **Đúng.** Xác suất chọn được bi không đánh số là $\dfrac{35}{80} = 43{,}75\%$.
+
+d) **Sai.** Trong $35$ bi chưa đánh số có $20$ bi đỏ và $15$ bi vàng, nên xác suất là bi đỏ ($\dfrac{20}{35}$) cao hơn xác suất là bi vàng ($\dfrac{15}{35}$).
+</Cau>
+
+<Cau so="26">
+
+Ta có $P(A) = 0{,}58$, $P(\overline{A}) = 0{,}42$, $P(B \mid A) = 0{,}10$, $P(B \mid \overline{A}) = 0{,}16$.
+
+a) **Đúng.** $P(A) = 58\% = 0{,}58$.
+
+b) **Đúng.** Tỉ lệ học sinh nam tham gia CLB Toán là $P(B \mid \overline{A}) = 0{,}16$.
+
+c) **Đúng.** $P(B) = 0{,}58 \cdot 0{,}10 + 0{,}42 \cdot 0{,}16 = 0{,}058 + 0{,}0672 = 0{,}1252$.
+
+d) **Sai.** $P(A \mid B) = \dfrac{0{,}058}{0{,}1252} \approx 0{,}463 \approx 0{,}46 \ne 0{,}47$.
+</Cau>
+
+<Cau so="27">
+
+Đội tuyển có $90$ học sinh ($50$ nam, $40$ nữ). Trong $85$ học sinh đạt huy chương có $48$ nam và $85 - 48 = 37$ nữ.
+
+a) **Đúng.** Xác suất chọn được học sinh nữ là $\dfrac{40}{90} = \dfrac{4}{9}$.
+
+b) **Sai.** Xác suất chọn được học sinh nam đạt huy chương là $\dfrac{48}{90} = \dfrac{8}{15} \ne \dfrac{7}{15}$.
+
+c) **Đúng.** Biết là nam, xác suất đạt huy chương là $\dfrac{48}{50} = \dfrac{24}{25}$.
+
+d) **Đúng.** Biết đạt huy chương, xác suất là nữ là $\dfrac{37}{85}$.
+</Cau>
+
+<Cau so="28">
+
+Có $200$ sản phẩm gồm $120$ hộp sữa ($110$ đạt chuẩn) và $80$ hộp thực phẩm chức năng ($70$ đạt chuẩn).
+
+a) **Đúng.** Xác suất chọn được sản phẩm là sữa là $\dfrac{120}{200} = \dfrac{3}{5}$.
+
+b) **Sai.** Số sản phẩm sữa đạt chuẩn an toàn là $110 \ne 180$ ($180$ là tổng số sản phẩm đạt chuẩn).
+
+c) **Đúng.** Xác suất chọn được sữa và đạt chuẩn an toàn là $\dfrac{110}{200} = 0{,}55$.
+
+d) **Sai.** Biết sản phẩm là sữa, xác suất đạt chuẩn là $\dfrac{110}{120} = \dfrac{11}{12} \approx 0{,}92 \ne 0{,}7$.
+</Cau>
+
+<Cau so="29">
+
+An và Bình lần lượt quay vòng quay $12$ phần, nên số phần tử không gian mẫu là $12 \cdot 12 = 144$.
+
+a) **Sai.** $n(\Omega) = 12 \cdot 12 = 144 \ne 24$.
+
+b) **Đúng.** An quay số chia hết cho $3$ ($\{3;6;9;12\}$) có $4 \cdot 12 = 48$ kết quả; chia hết cho $5$ ($\{5;10\}$) có $2 \cdot 12 = 24$ kết quả; Bình quay số chẵn có $12 \cdot 6 = 72$ kết quả.
+
+c) **Sai.** Hai lần quay độc lập nên $P(C \mid A) = P(C) = \dfrac{6}{12} = \dfrac{1}{2} \ne \dfrac{1}{6}$.
+
+d) **Đúng.** Hai lần quay độc lập nên $P(B \mid \overline{C}) = P(B) = \dfrac{2}{12} = \dfrac{1}{6}$.
+</Cau>
+
+<Cau so="30">
+
+Cho $P(A) = 0{,}5$, $P(B) = 0{,}6$, $P(AB) = 0{,}4$.
+
+a) **Sai.** $P(B \mid \overline{A}) = \dfrac{P(B) - P(AB)}{1 - P(A)} = \dfrac{0{,}6 - 0{,}4}{1 - 0{,}5} = \dfrac{0{,}2}{0{,}5} = 0{,}4 \ne 0{,}2$.
+
+b) **Sai.** Xác suất thắng đúng một dự án là $(0{,}5 - 0{,}4) + (0{,}6 - 0{,}4) = 0{,}3 \ne 0{,}5$.
+
+c) **Đúng.** $P(B \mid A) = \dfrac{0{,}4}{0{,}5} = 0{,}8$.
+
+d) **Sai.** Vì $P(A) \cdot P(B) = 0{,}5 \cdot 0{,}6 = 0{,}3 \ne 0{,}4 = P(AB)$ nên $A$ và $B$ không độc lập.
+</Cau>
+
+<Cau so="31">
+
+Phân xưởng $A$ sản xuất $55\%$ ($90\%$ tốt), phân xưởng $B$ sản xuất $45\%$ ($95\%$ tốt).
+
+a) **Đúng.** Xác suất sản phẩm do phân xưởng $A$ sản xuất là $0{,}55$.
+
+b) **Sai.** Xác suất sản phẩm tốt là $0{,}55 \cdot 0{,}9 + 0{,}45 \cdot 0{,}95 = 0{,}495 + 0{,}4275 = 0{,}9225$. Khi đó $P(A \mid \text{tot}) = \dfrac{0{,}495}{0{,}9225} = \dfrac{22}{41} \approx 0{,}537 < 0{,}55$.
+
+c) **Sai.** Xác suất phế phẩm là $1 - 0{,}9225 = 0{,}0775$. Khi đó $P(B \mid \text{phe}) = \dfrac{0{,}45 \cdot 0{,}05}{0{,}0775} = \dfrac{9}{31} \approx 0{,}29 > 0{,}25$.
+
+d) **Đúng.** Hiệu số sản phẩm tốt là $16\,800 \cdot (0{,}495 - 0{,}4275) = 16\,800 \cdot 0{,}0675 = 1134$ sản phẩm.
+</Cau>
+
+<Cau so="32">
+
+Gọi $p$ là xác suất trời mưa. Khi trời mưa, xác suất hủy show là $0{,}5$; khi trời không mưa, xác suất hủy show là $(1 - 0{,}9) \cdot 0{,}05 = 0{,}005$. Do đó $0{,}5p + 0{,}005(1 - p) = 0{,}302 \Leftrightarrow 0{,}495p = 0{,}297 \Leftrightarrow p = 0{,}6$.
+
+a) **Đúng.** Khi trời không mưa và vé chưa bán hết, xác suất show vẫn diễn ra là $1 - 0{,}05 = 0{,}95$.
+
+b) **Sai.** Xác suất trời mưa là $0{,}6 \ne 0{,}55$.
+
+c) **Đúng.** Xác suất không bán hết vé là $0{,}6 \cdot 1 + 0{,}4 \cdot 0{,}1 = 0{,}64$.
+
+d) **Đúng.** Xác suất trời mưa biết show đã diễn ra là $\dfrac{0{,}6 \cdot 0{,}5}{1 - 0{,}302} = \dfrac{0{,}3}{0{,}698} = \dfrac{150}{349} \approx 0{,}43$.
+</Cau>
+
+<Cau so="33">
+
+Tổng số bé là $120 + 80 = 200$. Trong $120$ bé mua mô tô có $84$ nam ($70\%$) và $36$ nữ ($30\%$). Trong $80$ bé mua búp bê có $64$ nữ ($80\%$) và $16$ nam ($20\%$).
+
+a) **Đúng.** Xác suất bé mua mô tô là $\dfrac{120}{200} = 0{,}6$.
+
+b) **Sai.** Xác suất bé là nữ biết bé mua mô tô là $\dfrac{36}{120} = 0{,}3 \ne 0{,}18$.
+
+c) **Sai.** Bé nam không mua búp bê chính là bé nam mua mô tô ($84$ bé), nên xác suất là $\dfrac{84}{200} = 0{,}42 \ne 0{,}32$.
+
+d) **Đúng.** Tổng số bé nam mua đồ chơi là $84 + 16 = 100$.
+</Cau>
+
+<Cau so="34">
+
+Lớp có $40$ học sinh: $20$ giỏi Toán, $15$ giỏi Ngữ văn, $10$ không giỏi môn nào. Suy ra số học sinh giỏi ít nhất $1$ trong $2$ môn là $40 - 10 = 30$, và số học sinh giỏi cả $2$ môn là $20 + 15 - 30 = 5$.
+
+a) **Đúng.** $P(K) = \dfrac{10}{40} = \dfrac{1}{4}$.
+
+b) **Sai.** $P(T \cup V) = \dfrac{30}{40} = \dfrac{3}{4} \ne \dfrac{7}{8}$.
+
+c) **Sai.** $P(T \cap V) = \dfrac{5}{40} = \dfrac{1}{8} \ne \dfrac{3}{16}$.
+
+d) **Đúng.** Biết đạt giỏi Ngữ văn, xác suất đạt giỏi Toán là $\dfrac{5}{15} = \dfrac{1}{3}$.
+</Cau>
+
+<Cau so="35">
+
+Ta có $P(B) = 0{,}4$, $P(A) = 0{,}6$ và $P(B \mid A) = 0{,}5$. Suy ra $P(AB) = 0{,}6 \cdot 0{,}5 = 0{,}3$.
+
+a) **Đúng.** $P(B) = 40\% = 0{,}4$.
+
+b) **Sai.** Theo đề bài, $P(B \mid A) = 0{,}5 \ne 0{,}6$.
+
+c) **Đúng.** $P(B \cap \overline{A}) = P(B) - P(AB) = 0{,}4 - 0{,}3 = 0{,}1$.
+
+d) **Đúng.** $P(B \mid \overline{A}) = \dfrac{P(B \cap \overline{A})}{P(\overline{A})} = \dfrac{0{,}1}{1 - 0{,}6} = 0{,}25 = 25\%$.
+</Cau>
+
+<Cau so="36">
+
+Tổng số người được khảo sát là $1211$ ($89$ người hút thuốc lá điện tử). Độ tuổi 15–17 có $298$ người ($10$ người hút), độ tuổi 18–24 có $913$ người ($79$ người hút).
+
+a) **Sai.** Xác suất người được chọn ở độ tuổi 18–24 là $\dfrac{913}{1211} \ne \dfrac{3}{4}$.
+
+b) **Đúng.** Xác suất người được chọn hút thuốc lá điện tử là $\dfrac{89}{1211}$.
+
+c) **Đúng.** Xác suất người được chọn ở độ tuổi 15–17 và hút thuốc lá điện tử là $\dfrac{10}{1211}$.
+
+d) **Sai.** Biết người đó hút thuốc lá điện tử, xác suất ở độ tuổi 15–17 là $\dfrac{10}{89} \ne \dfrac{3}{10}$.
+</Cau>
+
+
+<DapAnNhanh title="Đáp án nhanh – Phần D (theo thứ tự a, b, c, d)">
+
+| Câu | Đáp án | Câu | Đáp án | Câu | Đáp án |
+|---|---|---|---|---|---|
+| 1 | **ĐSSĐ** | 2 | **SĐĐS** | 3 | **ĐĐSS** |
+| 4 | **ĐĐĐS** | 5 | **ĐSSS** | 6 | **SSĐĐ** |
+| 7 | **ĐĐSS** | 8 | **SĐSĐ** | 9 | **ĐSĐĐ** |
+| 10 | **ĐSSĐ** | 11 | **ĐSSĐ** | 12 | **ĐSSĐ** |
+| 13 | **ĐSĐS** | 14 | **ĐSSĐ** | 15 | **ĐĐSĐ** |
+| 16 | **SSĐĐ** | 17 | **SSĐĐ** | 18 | **ĐSSS** |
+| 19 | **ĐSSS** | 20 | **SĐĐĐ** | 21 | **ĐĐSS** |
+| 22 | **SĐĐĐ** | 23 | **ĐSĐS** | 24 | **ĐĐSĐ** |
+| 25 | **SĐĐS** | 26 | **ĐĐĐS** | 27 | **ĐSĐĐ** |
+| 28 | **ĐSĐS** | 29 | **SĐSĐ** | 30 | **SSĐS** |
+| 31 | **ĐSSĐ** | 32 | **ĐSĐĐ** | 33 | **ĐSSĐ** |
+| 34 | **ĐSSĐ** | 35 | **ĐSĐĐ** | 36 | **SĐĐS** |
+
+</DapAnNhanh>
+
+## E. Trả lời ngắn
+
+<DeBai trang="25" />
+
+<Cau so="1">
+
+**Đáp số: 0,25.** Áp dụng công thức xác suất có điều kiện: $P(A \mid B) = \frac{P(A \cap B)}{P(B)} = \frac{0{,}2}{0{,}8} = 0{,}25$.
+</Cau>
+
+<Cau so="2">
+
+**Đáp số: 0,14.** Số học sinh vừa đạt danh hiệu học sinh giỏi vừa là nam là $72$. Xác suất cần tìm là $\frac{72}{500} = 0{,}144 \approx 0{,}14$.
+</Cau>
+
+<Cau so="3">
+
+**Đáp số: 0,67.** Các kết quả có tổng số chấm không vượt quá $3$ là $(1;1), (1;2), (2;1)$ (gồm $3$ kết quả). Trong đó có $2$ kết quả lần đầu gieo được mặt $1$ chấm là $(1;1), (1;2)$. Vậy xác suất cần tìm là $\frac{2}{3} \approx 0{,}67$.
+</Cau>
+
+<Cau so="4">
+
+**Đáp số: 0,33.** Không gian mẫu gồm $4$ khả năng đồng khả năng: $(G;G), (G;T), (T;G), (T;T)$. Biến cố có ít nhất $1$ con gái gồm $3$ khả năng, trong đó có $1$ khả năng cả $2$ đều là con gái. Vậy xác suất cần tìm là $\frac{1}{3} \approx 0{,}33$.
+</Cau>
+
+<Cau so="5">
+
+**Đáp số: 0,52.** Gọi $A$ là biến cố chọn được hộp (I), $B$ là biến cố lấy được bi đỏ. Ta có $P(A) = P(\overline{A}) = \frac{1}{2}$, $P(B \mid A) = \frac{4}{9}$, $P(B \mid \overline{A}) = \frac{6}{10} = \frac{3}{5}$. Theo công thức xác suất toàn phần: $P(B) = \frac{1}{2}\cdot\frac{4}{9} + \frac{1}{2}\cdot\frac{3}{5} = \frac{47}{90} \approx 0{,}52$.
+</Cau>
+
+<Cau so="6">
+
+**Đáp số: 0,6.** Trong $10$ học sinh lớp 12C có $6$ học sinh đạt giải, nên xác suất chọn được học sinh đạt giải biết học sinh đó thuộc lớp 12C là $\frac{6}{10} = 0{,}6$.
+</Cau>
+
+<Cau so="7">
+
+**Đáp số: 0,2.** Xác suất lần đầu lấy được sản phẩm chất lượng thấp là $\frac{7}{15}$; khi đó còn $14$ sản phẩm với $6$ sản phẩm chất lượng thấp nên xác suất lần hai lấy được sản phẩm chất lượng thấp là $\frac{6}{14}$. Vậy xác suất cần tìm là $\frac{7}{15}\cdot\frac{6}{14} = \frac{1}{5} = 0{,}2$.
+</Cau>
+
+<Cau so="8">
+
+**Đáp số: 65%.** Gọi $A$ là biến cố Nam ăn bữa trưa ($P(A) = 0{,}5$), $B$ là biến cố em gái Nam ăn bữa trưa ($P(B) = 0{,}6$). Ta có $P(B \mid A) = 0{,}9 \Rightarrow P(A \cap B) = P(A)P(B \mid A) = 0{,}5\cdot 0{,}9 = 0{,}45$. Suy ra $P(A \cup B) = P(A) + P(B) - P(A \cap B) = 0{,}5 + 0{,}6 - 0{,}45 = 0{,}65 = 65\%$.
+</Cau>
+
+<Cau so="9">
+
+**Đáp số: 39,3%.** Gọi $A$ là biến cố người được chọn mắc ung thư ($P(A) = 0{,}02$, $P(\overline{A}) = 0{,}98$), $B$ là biến cố xét nghiệm dương tính ($P(B \mid A) = 0{,}95$, $P(B \mid \overline{A}) = 0{,}03$). Ta có $P(B) = 0{,}02\cdot 0{,}95 + 0{,}98\cdot 0{,}03 = 0{,}0484$. Theo công thức Bayes: $P(A \mid B) = \frac{0{,}02\cdot 0{,}95}{0{,}0484} = \frac{95}{242} \approx 39{,}256\% \approx 39{,}3\%$.
+</Cau>
+
+<Cau so="10">
+
+**Đáp số: 0,24.** Xác suất lần thứ nhất lấy được bi xanh là $\frac{30}{50}$, lần thứ hai lấy được bi trắng là $\frac{20}{49}$. Vậy xác suất cần tìm là $\frac{30}{50}\cdot\frac{20}{49} = \frac{12}{49} \approx 0{,}24$.
+</Cau>
+
+<Cau so="11">
+
+**Đáp số: 0,27.** Số kết quả có ít nhất một con xúc xắc ra mặt $5$ chấm là $11$ (gồm $(5;k)$ với $k \in \{1;2;3;4;5;6\}$ và $(k;5)$ với $k \in \{1;2;3;4;6\}$). Trong đó có $3$ kết quả có tổng số chấm $\ge 10$ là $(5;5), (5;6), (6;5)$. Vậy xác suất cần tìm là $\frac{3}{11} \approx 0{,}27$.
+</Cau>
+
+<Cau so="12">
+
+**Đáp số: 53.** Xác suất viên bi lấy từ hộp thứ nhất màu xanh là $\frac{4}{10} = \frac{2}{5}$. Sau khi chuyển sang hộp thứ hai, hộp thứ hai có $5$ bi xanh và $4$ bi đỏ, nên xác suất lấy được bi đỏ ở hộp thứ hai là $\frac{4}{9}$. Vậy $P(A) = \frac{2}{5}\cdot\frac{4}{9} = \frac{8}{45}$, suy ra $a = 8, b = 45$ và $a + b = 53$.
+</Cau>
+
+<Cau so="13">
+
+**Đáp số: 98.** Tỉ lệ người nghiện thuốc lá là $0{,}3$ và người không nghiện là $0{,}7$. Ta có $0{,}3\cdot \frac{a}{100} = 0{,}21 \Rightarrow a = 70$. Xác suất người không nghiện thuốc và bị viêm họng là $0{,}7\cdot 0{,}4 = 0{,}28 = 28\% \Rightarrow b = 28$. Vậy $a + b = 70 + 28 = 98$.
+</Cau>
+
+<Cau so="14">
+
+**Đáp số: 0,22.** Gọi $A, B$ lần lượt là biến cố người $A, B$ bắn trúng đích ($P(A) = 0{,}7, P(B) = 0{,}4$). Biến cố có đúng $1$ viên đạn trúng đích là $(A \cap \overline{B}) \cup (\overline{A} \cap B)$, có xác suất $0{,}7\cdot 0{,}6 + 0{,}3\cdot 0{,}4 = 0{,}54$. Xác suất viên đạn trúng đích đó là của $B$ bằng $\frac{0{,}3\cdot 0{,}4}{0{,}54} = \frac{2}{9} \approx 0{,}22$.
+</Cau>
+
+<Cau so="15">
+
+**Đáp số: 0,9.** Gọi $A$ là biến cố làm đúng bài thứ nhất ($P(A) = 0{,}7$), $B$ là biến cố làm đúng bài thứ hai. Ta có $P(B) = 0{,}7\cdot 0{,}8 + 0{,}3\cdot 0{,}2 = 0{,}62$. Theo công thức Bayes: $P(A \mid B) = \frac{0{,}7\cdot 0{,}8}{0{,}62} = \frac{28}{31} \approx 0{,}9$.
+</Cau>
+
+<Cau so="16">
+
+**Đáp số: 32.** Gọi $n$ là số học sinh của lớp ($n \ge 16$). Xác suất chọn $2$ bạn đều là nữ là $\frac{C_{16}^2}{C_n^2} = \frac{16\cdot 15}{n(n-1)} = \frac{15}{62} \Rightarrow n(n-1) = 992 = 32\cdot 31 \Rightarrow n = 32$.
+</Cau>
+
+<Cau so="17">
+
+**Đáp số: 0,55.** Gọi $A$ là biến cố qua vòng 1 ($P(A) = 0{,}8$), $B$ là biến cố qua vòng 2 ($P(B \mid A) = 0{,}7$). Xác suất An đỗ là $P(A \cap B) = 0{,}8\cdot 0{,}7 = 0{,}56$, suy ra xác suất An bị loại là $1 - 0{,}56 = 0{,}44$. Xác suất An qua vòng 1 nhưng trượt vòng 2 là $P(A \cap \overline{B}) = 0{,}8\cdot 0{,}3 = 0{,}24$. Vậy xác suất cần tìm là $\frac{0{,}24}{0{,}44} = \frac{6}{11} \approx 0{,}55$.
+</Cau>
+
+<Cau so="18">
+
+**Đáp số: 175.** Gọi $A$ là biến cố sản phẩm là phế phẩm ($P(A) = 0{,}1$), $B$ là biến cố máy nhận biết là chính phẩm (được đưa ra thị trường). Ta có $P(B \mid A) = 1 - 0{,}9 = 0{,}1$ và $P(B \mid \overline{A}) = 0{,}95$. Suy ra $P(B) = 0{,}1\cdot 0{,}1 + 0{,}9\cdot 0{,}95 = 0{,}865$. Tỉ lệ phế phẩm trên thị trường là $P(A \mid B) = \frac{0{,}01}{0{,}865} = \frac{2}{173}$. Vậy $a = 2, b = 173$ và $a + b = 175$.
+</Cau>
+
+<Cau so="19">
+
+**Đáp số: 0,57.** Theo quy tắc truyền máu: nhóm O chỉ nhận từ O; nhóm A nhận từ O, A; nhóm B nhận từ O, B; nhóm AB nhận từ cả 4 nhóm. Xác suất thực hiện được truyền máu là $0{,}337^2 + 0{,}375(0{,}337 + 0{,}375) + 0{,}209(0{,}337 + 0{,}209) + 0{,}079\cdot 1 = 0{,}573683 \approx 0{,}57$.
+</Cau>
+
+<Cau so="20">
+
+**Đáp số: 0,43.** Xác suất cả $3$ ghi bàn là $0{,}7ab = 0{,}392 \Rightarrow ab = 0{,}56$. Xác suất ít nhất $1$ ghi bàn là $1 - (1-a)(1-b)(1-0{,}7) = 0{,}982 \Rightarrow (1-a)(1-b) = 0{,}06 \Rightarrow a + b = 1 + 0{,}56 - 0{,}06 = 1{,}5$. Giải hệ với $0 < b < a < 1$ được $a = 0{,}8, b = 0{,}7$. Xác suất có đúng $2$ cầu thủ ghi bàn là $0{,}8\cdot 0{,}7\cdot 0{,}3 + 0{,}8\cdot 0{,}3\cdot 0{,}7 + 0{,}2\cdot 0{,}7\cdot 0{,}7 = 0{,}434 \approx 0{,}43$.
+</Cau>
+
+<Cau so="21">
+
+**Đáp số: 13.** Ta có $P(\overline{A} \mid B) = 1 - P(A \mid B) = 1 - \frac{P(AB)}{P(B)} = 1 - \frac{0{,}2}{0{,}6} = \frac{2}{3}$. Suy ra $a = 2, b = 3$ và $M = 2^2 + 3^2 = 13$.
+</Cau>
+
+<Cau so="22">
+
+**Đáp số: 0,33.** Số cách chọn $2$ bạn bất kì có ít nhất $1$ bạn nam là $C_9^2 - C_4^2 = 36 - 6 = 30$. Số cách chọn $2$ bạn cùng giới tính và có ít nhất $1$ bạn nam (tức cả $2$ là nam) là $C_5^2 = 10$. Vậy xác suất cần tìm là $\frac{10}{30} = \frac{1}{3} \approx 0{,}33$.
+</Cau>
+
+<Cau so="23">
+
+**Đáp số: 0,29.** Tổng số câu hỏi khó là $5 + 12 = 17$, trong đó có $5$ câu hỏi lý thuyết. Vậy xác suất cần tìm là $\frac{5}{17} \approx 0{,}29$.
+</Cau>
+
+<Cau so="24">
+
+**Đáp số: 15.** Số học sinh nam của lớp 12A là $30 - 17 = 13$, trong đó có $2$ bạn nam tên Minh. Vậy xác suất cần tìm là $\frac{2}{13}$, suy ra $a = 2, b = 13$ và $T = 2 + 13 = 15$.
+</Cau>
+
+<Cau so="25">
+
+**Đáp số: 0,98.** Xác suất thí sinh trượt cả $3$ lần là $(1 - 0{,}9)(1 - 0{,}7)(1 - 0{,}3) = 0{,}1\cdot 0{,}3\cdot 0{,}7 = 0{,}021$. Vậy xác suất thí sinh thi đậu là $1 - 0{,}021 = 0{,}979 \approx 0{,}98$.
+</Cau>
+
+<Cau so="26">
+
+**Đáp số: 0,25.** Trong $210$ học sinh nữ có $52$ học sinh đạt điểm giỏi. Vậy xác suất cần tìm là $\frac{52}{210} \approx 0{,}2476 \approx 0{,}25$.
+</Cau>
+
+<Cau so="27">
+
+**Đáp số: 0,65.** Gọi $A$ là biến cố khách hàng là nam ($P(A) = 0{,}51$), $B$ là biến cố khách hàng trên $50$ tuổi. Theo đề, $P(A \cap B) = 0{,}33$. Suy ra $P(B \mid A) = \frac{0{,}33}{0{,}51} = \frac{11}{17} \approx 0{,}65$.
+</Cau>
+
+<Cau so="28">
+
+**Đáp số: 0,5.** Ta có $P(\overline{A} \mid B) = 1 - P(A \mid B) = 1 - 0{,}5 = 0{,}5$.
+</Cau>
+
+<Cau so="29">
+
+**Đáp số: 0,08.** Gọi $A$ là biến cố quả bóng lấy từ hộp II có màu đỏ, $B$ là biến cố quả bóng lấy từ hộp II được chuyển từ hộp I sang. Ta có $P(A) = \frac{6}{10}\cdot\frac{8}{11} + \frac{4}{10}\cdot\frac{7}{11} = \frac{76}{110}$ và $P(A \cap B) = \frac{6}{10}\cdot\frac{1}{11} = \frac{6}{110}$. Vậy $P(B \mid A) = \frac{6}{76} = \frac{3}{38} \approx 0{,}08$.
+</Cau>
+
+<Cau so="30">
+
+**Đáp số: 14.** Gọi $A$ là biến cố quả bóng lấy từ hộp II có màu trắng, $B$ là biến cố quả bóng lấy từ hộp II được chuyển từ hộp I sang. Xác suất lấy được quả chuyển từ hộp I sang là $\frac{2}{27}$ và xác suất quả đó màu trắng là $\frac{5}{12}$, nên $P(A \cap B) = \frac{2}{27}\cdot\frac{5}{12} = \frac{5}{162}$. Mặt khác $P(A) = \frac{C_5^2}{C_{12}^2}\cdot\frac{12}{27} + \frac{C_5^1 C_7^1}{C_{12}^2}\cdot\frac{11}{27} + \frac{C_7^2}{C_{12}^2}\cdot\frac{10}{27} = \frac{65}{162}$. Vậy $P(B \mid A) = \frac{5}{65} = \frac{1}{13}$, suy ra $a = 1, b = 13$ và $a + b = 14$.
+</Cau>
+
+<Cau so="31">
+
+**Đáp số: 0,61.** Gọi $A$ là biến cố kinh tế suy thoái ($P(A) = 0{,}4$, $P(\overline{A}) = 0{,}6$), $B$ là biến cố trái phiếu mang lại lợi nhuận cao ($P(B \mid A) = 0{,}7$, $P(B \mid \overline{A}) = 0{,}3$). Theo công thức Bayes: $P(A \mid B) = \frac{0{,}4\cdot 0{,}7}{0{,}6\cdot 0{,}3 + 0{,}4\cdot 0{,}7} = \frac{28}{46} = \frac{14}{23} \approx 0{,}61$.
+</Cau>
+
+<Cau so="32">
+
+**Đáp số: 0,1.** Gọi $B$ là biến cố $3$ viên bi lấy ra từ hộp thứ hai đều màu trắng, $A$ là biến cố $3$ viên bi đó gồm cả $2$ viên từ hộp thứ nhất chuyển sang. Ta có $P(A \cap B) = \frac{C_7^2}{C_{12}^2}\cdot\frac{C_2^2 C_4^1}{C_{12}^3} = \frac{7}{22}\cdot\frac{4}{220} = \frac{7}{1210}$. Xác suất toàn phần $P(B) = \frac{C_7^2}{C_{12}^2}\cdot\frac{C_6^3}{C_{12}^3} + \frac{C_7^1 C_5^1}{C_{12}^2}\cdot\frac{C_5^3}{C_{12}^3} + \frac{C_5^2}{C_{12}^2}\cdot\frac{C_4^3}{C_{12}^3} = \frac{21\cdot 20 + 35\cdot 10 + 10\cdot 4}{66\cdot 220} = \frac{810}{14520} = \frac{27}{484}$. Suy ra $P(A \mid B) = \frac{7/1210}{27/484} = \frac{14}{135} \approx 0{,}1037 \approx 0{,}1$.
+</Cau>
+
+<Cau so="33">
+
+**Đáp số: -3.** Gọi $A$ là biến cố bạn Như lấy được bi đỏ ($P(A) = \frac{5}{10} = \frac{1}{2}$), $B$ là biến cố có ít nhất $1$ viên bi đỏ được lấy ra. Ta có $P(B) = 1 - \frac{4}{10}\cdot\frac{5}{10} = \frac{4}{5}$ và $A \subset B$ nên $P(A \cap B) = P(A) = \frac{1}{2}$. Vậy $P(A \mid B) = \frac{1/2}{4/5} = \frac{5}{8}$, suy ra $a = 5, b = 8$ và $a - b = -3$.
+</Cau>
+
+<Cau so="34">
+
+**Đáp số: 5354.** Gọi $b_n, m_n, t_n$ lần lượt là xác suất anh Lộc đi xe buýt, tàu điện ngầm, taxi ở tháng thứ $n$. Tháng 1: $b_1 = \frac{2}{5}, m_1 = \frac{7}{20}, t_1 = \frac{1}{4}$. Quy tắc chuyển sang tháng $n+1$: $b_{n+1} = 0{,}8 b_n + 0{,}05 m_n + 0{,}025 t_n$, $m_{n+1} = 0{,}1 b_n + 0{,}9 m_n + 0{,}025 t_n$, $t_{n+1} = 0{,}1 b_n + 0{,}05 m_n + 0{,}95 t_n$. Tính cho tháng 2: $b_2 = \frac{275}{800} = \frac{11}{32}$, $m_2 = \frac{289}{800}$, $t_2 = \frac{236}{800} = \frac{59}{200}$. Tháng 3: $t_3 = 0{,}1\cdot\frac{11}{32} + 0{,}05\cdot\frac{289}{800} + 0{,}95\cdot\frac{59}{200} = \frac{5323}{16000}$. Suy ra $a = 5323, b = 16000$ và $b - 2a = 16000 - 10646 = 5354$.
+</Cau>
+
+<Cau so="35">
+
+**Đáp số: 2,25.** Tỉ lệ mắc bệnh trong số người hút thuốc lá là $\frac{15}{15 + 25} = \frac{3}{8} = 0{,}375$. Tỉ lệ mắc bệnh trong số người không hút thuốc lá là $\frac{10}{50 + 10} = \frac{1}{6}$. Tỉ lệ giữa hai nhóm là $\frac{3/8}{1/6} = \frac{9}{4} = 2{,}25$.
+</Cau>
+
+<Cau so="36">
+
+**Đáp số: 0,33.** Biến cố $B = \{1; 3; 5\}$ có $3$ kết quả, biến cố $A \cap B = \{1\}$ có $1$ kết quả. Vậy $P(A \mid B) = \frac{1}{3} \approx 0{,}33$.
+</Cau>
+
+<Cau so="37">
+
+**Đáp số: 547.** Gọi $D_1, D_2$ là biến cố chọn xúc xắc cân đối và không cân đối ($P(D_1) = P(D_2) = \frac{1}{2}$). Với $D_1$, xác suất mỗi mặt là $\frac{1}{6}$; với $D_2$, xác suất mặt $6$ là $\frac{2}{3}$ và mỗi mặt còn lại là $\frac{1}{15}$. Gọi $B$ là biến cố $2$ lần đầu ra mặt $6$, $A$ là biến cố lần thứ $3$ ra mặt $1$. Ta có $P(B) = \frac{1}{2}\cdot\left(\frac{1}{6}\right)^2 + \frac{1}{2}\cdot\left(\frac{2}{3}\right)^2 = \frac{17}{72}$ và $P(A \cap B) = \frac{1}{2}\cdot\left(\frac{1}{6}\right)^3 + \frac{1}{2}\cdot\left(\frac{2}{3}\right)^2\cdot\frac{1}{15} = \frac{37}{2160}$. Vậy $P(A \mid B) = \frac{37/2160}{17/72} = \frac{37}{510}$, suy ra $p = 37, q = 510$ và $p + q = 547$.
+</Cau>
+
+<Cau so="38">
+
+**Đáp số: 0,61.** Gọi $A$ là biến cố sản phẩm do máy thứ nhất sản xuất ($P(A) = 0{,}6$, $P(\overline{A}) = 0{,}4$), $B$ là biến cố sản phẩm đạt chuẩn ($P(B \mid A) = 0{,}9$, $P(B \mid \overline{A}) = 0{,}85$). Theo công thức Bayes: $P(A \mid B) = \frac{0{,}6\cdot 0{,}9}{0{,}6\cdot 0{,}9 + 0{,}4\cdot 0{,}85} = \frac{0{,}54}{0{,}88} = \frac{27}{44} \approx 0{,}61$.
+</Cau>
+
+<Cau so="39">
+
+**Đáp số: 0,24.** Xác suất lần đầu lấy được bi đen là $\frac{30}{50}$, lần hai lấy được bi trắng là $\frac{20}{49}$. Vậy xác suất cần tìm là $\frac{30}{50}\cdot\frac{20}{49} = \frac{12}{49} \approx 0{,}24$.
+</Cau>
+
+<Cau so="40">
+
+**Đáp số: 0,69.** Gọi $A$ là biến cố thỏ chuyển từ chuồng I là thỏ đực ($P(A) = 0{,}6$, $P(\overline{A}) = 0{,}4$), $B$ là biến cố $3$ con lấy từ chuồng II có số thỏ đực nhiều hơn số thỏ cái (tức $3$ đực hoặc $2$ đực $1$ cái). Nếu $A$ xảy ra, chuồng II có $5$ đực, $5$ cái nên $P(B \mid A) = \frac{C_5^3 + C_5^2 C_5^1}{C_{10}^3} = \frac{60}{120} = \frac{1}{2}$. Nếu $\overline{A}$ xảy ra, chuồng II có $4$ đực, $6$ cái nên $P(B \mid \overline{A}) = \frac{C_4^3 + C_4^2 C_6^1}{C_{10}^3} = \frac{40}{120} = \frac{1}{3}$. Suy ra $P(A \mid B) = \frac{0{,}6\cdot (1/2)}{0{,}6\cdot (1/2) + 0{,}4\cdot (1/3)} = \frac{9}{13} \approx 0{,}69$.
+</Cau>
+
+<Cau so="41">
+
+**Đáp số: 19,5.** Xác suất sản phẩm bị lỗi và thuộc dây chuyền I là $P = 0{,}65\cdot 0{,}03 = 0{,}0195$. Do đó $1000P = 19{,}5$.
+</Cau>
+
+<Cau so="42">
+
+**Đáp số: 286.** Xét $3$ trường hợp chuyển $2$ người từ đội $1$ ($8$ nam, $4$ nữ) sang đội $2$ ($7$ nam, $3$ nữ): (1) Chuyển $2$ nam với xác suất $\frac{C_8^2}{C_{12}^2} = \frac{28}{66}$, khi đó ở đội $2$ chọn $2$ người gồm $1$ nam, $1$ nữ có $27$ cách, trong đó có đúng $1$ người từ đội $1$ có $2\cdot 3 = 6$ cách; (2) Chuyển $1$ nam, $1$ nữ với xác suất $\frac{32}{66}$, có $32$ cách chọn $1$ nam, $1$ nữ, trong đó đúng $1$ người từ đội $1$ có $1\cdot 3 + 1\cdot 7 = 10$ cách; (3) Chuyển $2$ nữ với xác suất $\frac{6}{66}$, có $35$ cách chọn $1$ nam, $1$ nữ, trong đó đúng $1$ người từ đội $1$ có $2\cdot 7 = 14$ cách. Suy ra xác suất cần tìm là $\frac{28\cdot 6 + 32\cdot 10 + 6\cdot 14}{28\cdot 27 + 32\cdot 32 + 6\cdot 35} = \frac{572}{1990} = \frac{286}{995}$. Vậy $a = 286$.
+</Cau>
+
+<Cau so="43">
+
+**Đáp số: 0,25.** Xác suất cán bộ được chọn có nguyện vọng về cơ sở, có trình độ đại học và được đánh giá năng lực Tốt trở lên là $0{,}6\cdot 0{,}7\cdot 0{,}6 = 0{,}252 \approx 0{,}25$.
+</Cau>
+
+<Cau so="44">
+
+**Đáp số: 0,47.** Xác suất lấy được $1$ bi xanh ở hộp I là $\frac{3}{9} = \frac{1}{3}$ (khi đó hộp II có $4$ xanh, $7$ đỏ), lấy được $1$ bi đỏ ở hộp I là $\frac{6}{9} = \frac{2}{3}$ (khi đó hộp II có $3$ xanh, $8$ đỏ). Theo công thức xác suất toàn phần, xác suất lấy được $2$ bi đỏ ở hộp II là $\frac{1}{3}\cdot\frac{C_7^2}{C_{11}^2} + \frac{2}{3}\cdot\frac{C_8^2}{C_{11}^2} = \frac{7}{15} \approx 0{,}47$.
+</Cau>
+
+<Cau so="45">
+
+**Đáp số: 0,65.** Gọi $(r; g; y)$ là số bi đỏ, xanh, vàng An lấy từ hộp 1 ($r+g+y=3$). Xác suất An lấy bộ $(r; g; y)$ là $\frac{C_3^r C_4^g C_5^y}{C_{12}^3}$, và khi đó xác suất Bình lấy được đủ $3$ màu từ hộp 2 ($18$ bi) là $\frac{(4+r)(5+g)(6+y)}{C_{18}^3}$. Tính tổng cho cả $10$ bộ $(r;g;y)$ được mẫu số $\frac{7410}{C_{12}^3 C_{18}^3}$ (tương ứng $7410$ sau khi rút gọn hệ số chung), còn tổng trên các bộ có đúng $2$ màu (tức có đúng một thành phần bằng $0$ và không thành phần nào bằng $3$) là $4847$ (sau khi rút gọn cùng hệ số). Vậy xác suất cần tìm là $\frac{4847}{7410} \approx 0{,}6541 \approx 0{,}65$.
+</Cau>
+
+<Cau so="46">
+
+**Đáp số: 80,8.** Tỉ lệ thí sinh đạt giải là $0{,}8\cdot 0{,}6\cdot 0{,}4 = 0{,}192 = 19{,}2\%$. Suy ra xác suất chọn được thí sinh không đạt giải là $100\% - 19{,}2\% = 80{,}8\%$, nên $a = 80{,}8$.
+</Cau>
+
+<Cau so="47">
+
+**Đáp số: 6661.** Gọi $p_n$ là xác suất ngày thứ $n$ ông Hùng đi xe máy ($p_1 = 0{,}6$). Ta có $p_{n+1} = 0{,}95 p_n + 0{,}1(1 - p_n) = 0{,}1 + 0{,}85 p_n$. Đặt $u_n = p_n - \frac{2}{3}$, suy ra $u_{n+1} = 0{,}85 u_n \Rightarrow p_n = \frac{2}{3} + (0{,}85)^{n-1}\left(0{,}6 - \frac{2}{3}\right) = \frac{2}{3} - \frac{1}{15}(0{,}85)^{n-1}$. Tháng 6 có $30$ ngày nên $p = p_{30} = \frac{2}{3} - \frac{1}{15}(0{,}85)^{29} \approx 0{,}666068$. Suy ra $10^4 p \approx 6661$.
+</Cau>
+
+
+<DapAnNhanh title="Đáp án nhanh – Phần E">
+
+| Câu | Đáp án | Câu | Đáp án | Câu | Đáp án | Câu | Đáp án | Câu | Đáp án |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | **0,25** | 2 | **0,14** | 3 | **0,67** | 4 | **0,33** | 5 | **0,52** |
+| 6 | **0,6** | 7 | **0,2** | 8 | **65%** | 9 | **39,3%** | 10 | **0,24** |
+| 11 | **0,27** | 12 | **53** | 13 | **98** | 14 | **0,22** | 15 | **0,9** |
+| 16 | **32** | 17 | **0,55** | 18 | **175** | 19 | **0,57** | 20 | **0,43** |
+| 21 | **13** | 22 | **0,33** | 23 | **0,29** | 24 | **15** | 25 | **0,98** |
+| 26 | **0,25** | 27 | **0,65** | 28 | **0,5** | 29 | **0,08** | 30 | **14** |
+| 31 | **0,61** | 32 | **0,1** | 33 | **-3** | 34 | **5354** | 35 | **2,25** |
+| 36 | **0,33** | 37 | **547** | 38 | **0,61** | 39 | **0,24** | 40 | **0,69** |
+| 41 | **19,5** | 42 | **286** | 43 | **0,25** | 44 | **0,47** | 45 | **0,65** |
+| 46 | **80,8** | 47 | **6661** |  |  |  |  |  |  |
+
+</DapAnNhanh>
+
+## F. Bài tập nâng cao
+
+<DeBai trang="32" />
+
+<Cau so="1">
+
+a) Số bệnh nhân đội mũ bảo hiểm đạt tiêu chuẩn là $3190 + 21012 = 24202$. Xác suất bệnh nhân bị chấn thương vùng đầu biết người đó đội mũ đạt tiêu chuẩn là $\frac{3190}{24202} = \frac{1595}{12101} \approx 0{,}1318$.<br/>b) Số bệnh nhân đội mũ bảo hiểm không đạt tiêu chuẩn là $11101 + 26603 = 37704$. Xác suất bệnh nhân bị chấn thương vùng đầu biết người đó đội mũ không đạt tiêu chuẩn là $\frac{11101}{37704} \approx 0{,}2944$.<br/>c) Vì $0{,}2944 > 0{,}1318$ (gấp hơn $2{,}2$ lần) nên việc đội mũ bảo hiểm đạt tiêu chuẩn giúp giảm đáng kể nguy cơ chấn thương vùng đầu khi xảy ra tai nạn xe máy.
+</Cau>
+
+<Cau so="2">
+
+Gọi $T$ (năm) là tuổi thọ của mạch điện, ta có $P(T > t) = e^{-0{,}2t}$ với $t \ge 0$.<br/>a) Để có không quá $10\%$ sản phẩm phải bảo hành trong thời gian $t$, cần có $P(T \le t) \le 0{,}1 \Leftrightarrow P(T > t) \ge 0{,}9 \Leftrightarrow e^{-0{,}2t} \ge 0{,}9 \Leftrightarrow -0{,}2t \ge \ln(0{,}9) \Leftrightarrow t \le -5\ln(0{,}9) \approx 0{,}5268$ (năm) $\approx 6{,}32$ (tháng). Vậy thời gian bảo hành tối đa là $6$ tháng.<br/>b) Xác suất để mạch điện có tuổi thọ trên $6$ năm biết sau $4$ năm vẫn hoạt động bình thường là $P(T > 6 \mid T > 4) = \frac{P(T > 6)}{P(T > 4)} = \frac{e^{-1{,}2}}{e^{-0{,}8}} = e^{-0{,}4} \approx 0{,}6703$.<br/>c) Hai mạch mắc nối tiếp chỉ hoạt động trên $4$ năm khi cả hai mạch đều có tuổi thọ trên $4$ năm. Do hai mạch hoạt động độc lập, xác suất hệ mạch có tuổi thọ trên $4$ năm là $(e^{-0{,}8})^2 = e^{-1{,}6}$. Vậy xác suất tuổi thọ hệ mạch không vượt quá $4$ năm là $1 - e^{-1{,}6} \approx 0{,}7981$.
+</Cau>
+
+<Cau so="3">
+
+a) Mỗi lần quay xác suất không trúng phiếu mặt hàng 1 là $1 - \frac{1}{3} = \frac{2}{3}$. Trong $5$ lần quay độc lập, xác suất không có phiếu mặt hàng 1 nào là $\left(\frac{2}{3}\right)^5 = \frac{32}{243}$. Do đó xác suất có ít nhất một phiếu giảm giá mặt hàng 1 là $1 - \frac{32}{243} = \frac{211}{243}$.<br/>b) Biết trong $5$ lần quay có đúng $1$ lần quay được mặt hàng 1, khi đó $4$ lần quay còn lại chỉ rơi vào mặt hàng 2 hoặc mặt hàng 3 với xác suất mỗi loại là $\frac{1}{2}$ và độc lập nhau. Xác suất cả $4$ lần còn lại đều ra mặt hàng 3 (không có mặt hàng 2) là $\left(\frac{1}{2}\right)^4 = \frac{1}{16}$. Vậy xác suất có ít nhất một phiếu giảm giá mặt hàng 2 là $1 - \frac{1}{16} = \frac{15}{16}$.
+</Cau>
+
+<Cau so="4">
+
+Gọi $M_1, K_1$ lần lượt là biến cố ngày 20 có mưa và không mưa ($P(K_1) = 0{,}7, P(M_1) = 0{,}3$); $M_2, K_2$ lần lượt là biến cố ngày 21 có mưa và không mưa. Theo đề bài, $P(M_2 \mid M_1) = 0{,}6 \Rightarrow P(K_2 \mid M_1) = 0{,}4$ và $P(K_2 \mid K_1) = 0{,}8 \Rightarrow P(M_2 \mid K_1) = 0{,}2$.<br/>Từ sơ đồ cây phân nhánh ngày 20 ($M_1: 0{,}3$; $K_1: 0{,}7$) sang ngày 21, ta có xác suất cho $4$ trạng thái thời tiết trong hai ngày:<br/>- Cả hai ngày có mưa: $P(M_1 \cap M_2) = 0{,}3\cdot 0{,}6 = 0{,}18$.<br/>- Ngày 20 có mưa, ngày 21 không mưa: $P(M_1 \cap K_2) = 0{,}3\cdot 0{,}4 = 0{,}12$.<br/>- Ngày 20 không mưa, ngày 21 có mưa: $P(K_1 \cap M_2) = 0{,}7\cdot 0{,}2 = 0{,}14$.<br/>- Cả hai ngày không mưa: $P(K_1 \cap K_2) = 0{,}7\cdot 0{,}8 = 0{,}56$.
+</Cau>
+
+<Cau so="5">
+
+Có $10$ chìa khoá, trong đó $4$ chìa mở được và $6$ chìa không mở được. Để mở được cửa ở lần thử thứ 3 thì lần 1 và lần 2 đều chọn phải chìa không mở được, lần 3 chọn được chìa mở được (không hoàn lại). Xác suất cần tìm là $\frac{6}{10}\cdot\frac{5}{9}\cdot\frac{4}{8} = \frac{1}{6}$.
+</Cau>
+
+<Cau so="6">
+
+a) Xác suất bạn Nam lấy được bi vàng là $\frac{6}{11}$. Khi đó trong hộp còn $5$ bi vàng và $5$ bi xanh nên xác suất bạn Lượng lấy được bi vàng là $\frac{5}{10} = \frac{1}{2}$. Vậy xác suất cả hai bạn lấy được bi vàng là $\frac{6}{11}\cdot\frac{1}{2} = \frac{3}{11}$.<br/>b) Tổng khối lượng các viên bi ban đầu là $6\cdot 1 + 5\cdot 2 = 16$ kg. Xác suất Nam lấy được bi vàng là $\frac{6}{16} = \frac{3}{8}$. Khi đó trong hộp còn $5$ bi vàng và $5$ bi xanh với tổng khối lượng $5\cdot 1 + 5\cdot 2 = 15$ kg, nên xác suất Lượng lấy được bi vàng là $\frac{5}{15} = \frac{1}{3}$. Vậy xác suất cả hai bạn đều lấy được bi vàng là $\frac{3}{8}\cdot\frac{1}{3} = \frac{1}{8}$.
+</Cau>
+
+<Cau so="7">
+
+Ta có $P(A \cap B) = P(A) - P(A \cap \overline{B}) = 0{,}45 - 0{,}3 = 0{,}15$.<br/>- $P(A \mid B) = \frac{P(A \cap B)}{P(B)} = \frac{0{,}15}{0{,}75} = \frac{1}{5} = 0{,}2$.<br/>- $P(B \mid A) = \frac{P(A \cap B)}{P(A)} = \frac{0{,}15}{0{,}45} = \frac{1}{3}$.<br/>- $P(\overline{A} \mid B) = 1 - P(A \mid B) = 1 - 0{,}2 = 0{,}8 = \frac{4}{5}$.
+</Cau>
+
+<Cau so="8">
+
+a) Xác suất sản phẩm lỗi biết do phân xưởng I sản xuất là $\frac{25}{315} = \frac{5}{63} \approx 0{,}0794$.<br/>b) Xác suất sản phẩm lỗi biết do phân xưởng II sản xuất là $\frac{90}{685} = \frac{18}{137} \approx 0{,}1314$.<br/>c) Vì $\frac{5}{63} < \frac{18}{137}$ ($0{,}0794 < 0{,}1314$) nên tỉ lệ sản phẩm lỗi của phân xưởng I thấp hơn, chất lượng sản phẩm của phân xưởng I tốt hơn phân xưởng II.
+</Cau>
+
+<Cau so="9">
+
+a) Xác suất hai người được chọn đều là nam là $\frac{C_5^2}{C_9^2} = \frac{10}{36} = \frac{5}{18}$.<br/>b) Số cách chọn $2$ người có ít nhất $1$ nam là $C_9^2 - C_4^2 = 36 - 6 = 30$. Số cách chọn cả $2$ đều là nam là $C_5^2 = 10$. Vậy xác suất cần tìm là $\frac{10}{30} = \frac{1}{3}$.<br/>c) Trong $30$ cách chọn có ít nhất $1$ nam, số cách chọn có mặt Đức là $C_8^1 = 8$ (chọn Đức và $1$ bạn trong $8$ bạn còn lại). Vậy xác suất để Đức được chọn biết có ít nhất một bạn nam được chọn là $\frac{8}{30} = \frac{4}{15}$.
+</Cau>
+
+<Cau so="10">
+
+Gọi $T$ (giờ) là thời gian Hồng hoàn thành bài thi ($0 \le T \le 1$). Ta có $P(T < t) = 0{,}9t^2$ với $0 \le t \le 1$. Suy ra xác suất Hồng dùng hết $60$ phút ($T = 1$) là $P(T = 1) = 1 - P(T < 1) = 1 - 0{,}9 = 0{,}1$. Sau $45$ phút ($t = 0{,}75$ giờ) Hồng chưa xong, tức là biến cố $T \ge 0{,}75$ có xác suất $P(T \ge 0{,}75) = 1 - P(T < 0{,}75) = 1 - 0{,}9\cdot(0{,}75)^2 = 1 - 0{,}50625 = 0{,}49375$. Vậy xác suất Hồng sử dụng hết $60$ phút là $P(T = 1 \mid T \ge 0{,}75) = \frac{0{,}1}{0{,}49375} = \frac{16}{79} \approx 0{,}2025$.
+</Cau>
+
+<Cau so="11">
+
+a) Tỉ lệ người nghiện thuốc lá là $16\% + 22\% = 38\%$. Xác suất người đó bị viêm họng biết người đó nghiện thuốc lá là $\frac{16}{38} = \frac{8}{19} \approx 0{,}4211$.<br/>b) Tỉ lệ người không nghiện thuốc lá là $52\% + 10\% = 62\%$. Xác suất người đó bị viêm họng biết người đó không nghiện thuốc lá là $\frac{10}{62} = \frac{5}{31} \approx 0{,}1613$.<br/>c) Vì $\frac{8}{19} > \frac{5}{31}$ nên người nghiện thuốc lá có nguy cơ bị viêm họng cao hơn nhiều (gấp hơn $2{,}6$ lần) so với người không nghiện thuốc lá.
+</Cau>
+
+<Cau so="12">
+
+Gọi $A$ là biến cố học sinh tham gia môn điền kinh ($P(A) = 0{,}4$), $B$ là biến cố học sinh tham gia môn kéo co ($P(B) = 0{,}3$). Khi đó biến cố tham gia ngày hội thể thao là $A \cup B$ với $P(A \cup B) = 0{,}5$. Suy ra $P(A \cap B) = P(A) + P(B) - P(A \cup B) = 0{,}4 + 0{,}3 - 0{,}5 = 0{,}2$.<br/>a) $P(B \mid A) = \frac{P(A \cap B)}{P(A)} = \frac{0{,}2}{0{,}4} = 0{,}5$.<br/>b) Xác suất học sinh chỉ tham gia đúng $1$ môn là $P(A \cup B) - P(A \cap B) = 0{,}5 - 0{,}2 = 0{,}3$. Vậy xác suất gặp bạn chỉ tham gia một môn biết bạn đó tham gia hội thể thao là $\frac{0{,}3}{0{,}5} = 0{,}6$.
+</Cau>
+
+<Cau so="13">
+
+Gọi $A_1, \overline{A_1}$ là biến cố Thành đạt giải và không đạt giải môn chạy nước rút ($P(A_1) = 0{,}6, P(\overline{A_1}) = 0{,}4$); $A_2, \overline{A_2}$ là biến cố Thành đạt giải và không đạt giải môn chạy cự li dài. Ta có $P(A_2 \mid A_1) = 0{,}4, P(\overline{A_2} \mid A_1) = 0{,}6$ và $P(A_2 \mid \overline{A_1}) = 0{,}3, P(\overline{A_2} \mid \overline{A_1}) = 0{,}7$.<br/>Từ sơ đồ cây $2$ tầng, xác suất cho các kết quả ở hai môn là:<br/>- Đạt giải cả hai môn: $P(A_1 \cap A_2) = 0{,}6\cdot 0{,}4 = 0{,}24$.<br/>- Đạt giải chạy nước rút, không đạt giải chạy cự li dài: $P(A_1 \cap \overline{A_2}) = 0{,}6\cdot 0{,}6 = 0{,}36$.<br/>- Không đạt giải chạy nước rút, đạt giải chạy cự li dài: $P(\overline{A_1} \cap A_2) = 0{,}4\cdot 0{,}3 = 0{,}12$.<br/>- Không đạt giải cả hai môn: $P(\overline{A_1} \cap \overline{A_2}) = 0{,}4\cdot 0{,}7 = 0{,}28$.
+</Cau>
+
+<Cau so="14">
+
+Số cách chia $50$ bóng vào $5$ phân xưởng (mỗi phân xưởng $10$ bóng) là $n(\Omega) = C_{50}^{10} C_{40}^{10} C_{30}^{10} C_{20}^{10} C_{10}^{10} = \frac{50!}{(10!)^5}$.<br/>Để mỗi phân xưởng có đúng $1$ bóng kém chất lượng: chia $5$ bóng kém chất lượng vào $5$ phân xưởng có $5!$ cách; chia $45$ bóng tốt còn lại vào $5$ phân xưởng (mỗi phân xưởng $9$ bóng) có $\frac{45!}{(9!)^5}$ cách. Vậy xác suất cần tìm là $P = \frac{5! \cdot \frac{45!}{(9!)^5}}{\frac{50!}{(10!)^5}} = \frac{5! \cdot 10^5}{50\cdot 49\cdot 48\cdot 47\cdot 46} = \frac{2500}{52969} \approx 0{,}0472$.
+</Cau>
+
+<Cau so="15">
+
+Gọi $x$ ($x \in \mathbb{N}^*$) là số gói quà màu đỏ trong hộp. Xác suất cả ba bạn lấy được gói quà màu xanh là $\frac{5}{5+x}\cdot\frac{4}{4+x}\cdot\frac{3}{3+x} = \frac{2}{33} \Leftrightarrow (x+3)(x+4)(x+5) = 990 = 9\cdot 10\cdot 11 \Rightarrow x = 6$.<br/>Với $x = 6$, hộp có $5$ gói xanh và $6$ gói đỏ. Xác suất Việt lấy gói đỏ, Nam lấy gói xanh và Thịnh lấy gói đỏ là $\frac{6}{11}\cdot\frac{5}{10}\cdot\frac{5}{9} = \frac{5}{33}$.
+</Cau>
+
+<Cau so="16">
+
+Ta có $P(\overline{A}) = 1 - P(A) = 0{,}5$. Suy ra $P(\overline{A} \cap B) = P(\overline{A}) P(B \mid \overline{A}) = 0{,}5\cdot 0{,}24 = 0{,}12$. Vậy $P(\overline{A} \mid B) = \frac{P(\overline{A} \cap B)}{P(B)} = \frac{0{,}12}{0{,}4} = 0{,}3$.
+</Cau>
+
+<Cau so="17">
+
+Ta có $P(A) + P(B) = P(A \cup B) + P(A \cap B) = 0{,}7 + 0{,}2 = 0{,}9$. Mặt khác $P(A \cap \overline{B}) = P(A) - P(A \cap B) = P(A) - 0{,}2$ và $P(A \cap \overline{B}) = P(\overline{B}) P(A \mid \overline{B}) = 0{,}4(1 - P(B))$. Suy ra $P(A) - 0{,}2 = 0{,}4 - 0{,}4P(B) \Leftrightarrow P(A) + 0{,}4P(B) = 0{,}6$. Kết hợp với $P(A) + P(B) = 0{,}9$, ta giải được $P(B) = 0{,}5$ và $P(A) = 0{,}4$. Khi đó $P(B \mid A) = \frac{P(A \cap B)}{P(A)} = \frac{0{,}2}{0{,}4} = 0{,}5$.
+</Cau>
+
+<Cau so="18">
+
+Ta có $P(A) = 0{,}47$, $P(B) = 0{,}66$, $P(A \cap B) = 0{,}17$. Suy ra $P(A \cup B) = 0{,}47 + 0{,}66 - 0{,}17 = 0{,}96$ và $P(\overline{A} \cap \overline{B}) = 1 - P(A \cup B) = 0{,}04$.<br/>- $P(A \mid B) = \frac{0{,}17}{0{,}66} = \frac{17}{66}$.<br/>- $P(B \mid A) = \frac{0{,}17}{0{,}47} = \frac{17}{47}$.<br/>- $P(\overline{A} \mid \overline{B}) = \frac{P(\overline{A} \cap \overline{B})}{P(\overline{B})} = \frac{0{,}04}{1 - 0{,}66} = \frac{4}{34} = \frac{2}{17}$.<br/>- $P(\overline{B} \mid \overline{A}) = \frac{P(\overline{A} \cap \overline{B})}{P(\overline{A})} = \frac{0{,}04}{1 - 0{,}47} = \frac{4}{53}$.
+</Cau>
+
+<Cau so="19">
+
+Vì $A \cap B$ và $\overline{A} \cap B$ là hai biến cố xung khắc có hợp bằng $B$, nên $P(B) = P(A \cap B) + P(\overline{A} \cap B)$. Với $P(B) > 0$, chia cả hai vế cho $P(B)$ ta được $1 = \frac{P(A \cap B)}{P(B)} + \frac{P(\overline{A} \cap B)}{P(B)} = P(A \mid B) + P(\overline{A} \mid B)$. Vậy $P(\overline{A} \mid B) = 1 - P(A \mid B)$.
+</Cau>
+
+<Cau so="20">
+
+Không gian mẫu gồm $36$ kết quả đồng khả năng.<br/>a) Tổng số chấm là số nguyên tố (thuộc $\{2; 3; 5; 7; 11\}$) có $1 + 2 + 4 + 6 + 2 = 15$ kết quả, nên xác suất là $\frac{15}{36} = \frac{5}{12}$.<br/>b) Tổng số chấm là số lẻ có $18$ kết quả, nên xác suất là $\frac{18}{36} = \frac{1}{2}$.<br/>c) Tổng vừa là số lẻ vừa là số nguyên tố (thuộc $\{3; 5; 7; 11\}$) có $2 + 4 + 6 + 2 = 14$ kết quả. Vậy xác suất là $\frac{14}{18} = \frac{7}{9}$.<br/>d) Xác suất tổng là số lẻ biết tổng là số nguyên tố là $\frac{14}{15}$.
+</Cau>
+
+<Cau so="21">
+
+a) Sau khi Ngân Hà lấy $1$ thẻ màu đỏ, trong hộp còn $m$ thẻ xanh và $n-1$ thẻ đỏ. Vậy $P(A) = \frac{m}{m+n-1}$.<br/>b) (Hiểu là biết Ngân Hà lấy được thẻ màu xanh): Trong hộp còn $m-1$ thẻ xanh và $n$ thẻ đỏ, nên xác suất Thái An lấy được thẻ đỏ là $\frac{n}{m+n-1}$.<br/>c) Xác suất Ngân Hà lấy thẻ đỏ và Thái An lấy thẻ xanh là $\frac{n}{m+n}\cdot\frac{m}{m+n-1} = \frac{mn}{(m+n)(m+n-1)}$.<br/>d) Xác suất Ngân Hà lấy thẻ xanh và Thái An lấy thẻ đỏ là $\frac{m}{m+n}\cdot\frac{n}{m+n-1} = \frac{mn}{(m+n)(m+n-1)}$.<br/>e) Xác suất hai bạn lấy được thẻ cùng màu là $\frac{m(m-1) + n(n-1)}{(m+n)(m+n-1)}$.
+</Cau>
+
+<Cau so="22">
+
+Chuẩn hóa độ dài đoạn thẳng ban đầu bằng $1$. Gọi $x, y$ và $1 - x - y$ là độ dài ba đoạn thẳng thu được, miền không gian mẫu $\Omega = \{(x; y) \mid x > 0, y > 0, x + y < 1\}$ là tam giác có diện tích $S(\Omega) = \frac{1}{2}$.<br/>a) Ba đoạn lập thành tam giác ($A$) khi $x < \frac{1}{2}, y < \frac{1}{2}, x + y > \frac{1}{2}$, tạo thành tam giác có diện tích $S(A) = \frac{1}{8}$. Suy ra $P(A) = \frac{1/8}{1/2} = \frac{1}{4}$.<br/>b) Cả ba đoạn đều lớn hơn $\frac{1}{4}$ ($B$) khi $x > \frac{1}{4}, y > \frac{1}{4}, x + y < \frac{3}{4}$, tạo thành tam giác có diện tích $S(B) = \frac{1}{32}$. Suy ra $P(B) = \frac{1/32}{1/2} = \frac{1}{16}$.<br/>c) Vì $B \subset A$ nên $P(B \mid A) = \frac{P(B)}{P(A)} = \frac{1/16}{1/4} = \frac{1}{4}$.<br/>d) Vì $B \subset A$ (mỗi đoạn $> \frac{1}{4}$ thì tổng hai đoạn bất kì $> \frac{1}{2} >$ đoạn còn lại) nên $P(A \mid B) = 1$.
+</Cau>
+
+<Cau so="23">
+
+a) Gọi $A$ là biến cố người được chọn mắc bệnh gout, $B$ là biến cố người đó uống từ $2$ cốc nước cam trở lên mỗi ngày. Ta có $P(A) = \frac{19721 + 8279}{80000} = \frac{28000}{80000} = 0{,}35$. Trong khi đó $P(A \mid B) = \frac{19721}{19721 + 20128} = \frac{19721}{39849} \approx 0{,}4949 \ne P(A)$. Do đó hai biến cố $A$ và $B$ không độc lập, tức việc uống từ $2$ cốc nước cam trở lên mỗi ngày và việc mắc bệnh gout có liên quan với nhau.<br/>b) i. Xác suất mắc bệnh gout khi uống từ $2$ cốc nước cam trở lên mỗi ngày là $\frac{19721}{39849} = \frac{533}{1077} \approx 0{,}4949$.<br/>ii. Xác suất mắc bệnh gout khi không uống hoặc uống dưới $2$ cốc nước cam mỗi ngày là $\frac{8279}{8279 + 31872} = \frac{8279}{40151} \approx 0{,}2062$.<br/>So sánh: $0{,}4949 > 0{,}2062$ (gấp khoảng $2{,}4$ lần), cho thấy phụ nữ từ $22$ tuổi trở lên uống từ $2$ cốc nước cam trở lên mỗi ngày có nguy cơ mắc bệnh gout cao hơn đáng kể.
+</Cau>
+
+<Cau so="24">
+
+Không gian mẫu có $n(\Omega) = 6! = 720$ cách xếp.<br/>a) Coi mỗi cặp bi cùng màu là một khối, có $3! = 6$ cách xếp $3$ khối và $2^3 = 8$ cách hoán vị trong từng khối, nên xác suất là $\frac{6\cdot 8}{720} = \frac{1}{15}$.<br/>b) Gọi $X, D, V$ lần lượt là biến cố hai bi xanh cạnh nhau, hai bi đỏ cạnh nhau, hai bi vàng cạnh nhau. Theo nguyên lý bù trừ: $n(X) = n(D) = n(V) = 5!\cdot 2 = 240$; $n(X \cap D) = n(D \cap V) = n(V \cap X) = 4!\cdot 2^2 = 96$; $n(X \cap D \cap V) = 3!\cdot 2^3 = 48$. Số cách để không có hai bi cùng màu nào cạnh nhau là $720 - 3\cdot 240 + 3\cdot 96 - 48 = 240$. Vậy xác suất cần tìm là $\frac{240}{720} = \frac{1}{3}$.<br/>c) Số cách xếp để hai bi xanh không cạnh nhau là $n(\overline{X}) = 720 - 240 = 480$. Số cách xếp để hai bi vàng cạnh nhau và hai bi xanh không cạnh nhau là $n(V \cap \overline{X}) = n(V) - n(V \cap X) = 240 - 96 = 144$. Vậy $P(V \mid \overline{X}) = \frac{144}{480} = \frac{3}{10}$.
+</Cau>
+
+<Cau so="25">
+
+Với $P(B) > 0$, ta có $(A_1 \cup A_2) \cap B = (A_1 \cap B) \cup (A_2 \cap B)$ và $(A_1 \cap B) \cap (A_2 \cap B) = A_1 \cap A_2 \cap B$. Do đó $P((A_1 \cup A_2) \cap B) = P(A_1 \cap B) + P(A_2 \cap B) - P(A_1 \cap A_2 \cap B)$. Chia cả hai vế cho $P(B)$ ta được $P(A_1 \cup A_2 \mid B) = P(A_1 \mid B) + P(A_2 \mid B) - P(A_1 \cap A_2 \mid B)$ (đpcm).
+</Cau>
+
+<Cau so="26">
+
+Ta có $P(A \cap B) = P(B) P(A \mid B) = \frac{2}{3}\cdot\frac{19}{30} = \frac{19}{45}$.<br/>- $P(\overline{A} \cap B) = P(B) - P(A \cap B) = \frac{2}{3} - \frac{19}{45} = \frac{11}{45}$.<br/>- $P(A \cap \overline{B}) = P(A) - P(A \cap B) = \frac{3}{5} - \frac{19}{45} = \frac{8}{45}$.<br/>- $P(\overline{A} \cap \overline{B}) = 1 - P(A \cup B) = 1 - \left(\frac{3}{5} + \frac{2}{3} - \frac{19}{45}\right) = \frac{7}{45}$.
+</Cau>
+
+<Cau so="27">
+
+Gọi $A$ là biến cố sản phẩm qua được lần kiểm tra thứ nhất ($P(A) = 0{,}985$), $B$ là biến cố sản phẩm qua được lần kiểm tra thứ hai ($P(B \mid A) = 0{,}966$). Xác suất sản phẩm đủ tiêu chuẩn xuất khẩu là $P(A \cap B) = P(A) P(B \mid A) = 0{,}985\cdot 0{,}966 = 0{,}95151$.
+</Cau>
+
+<Cau so="28">
+
+a) Trong $1250$ người nhiễm bệnh Y, số người dương tính là $1250\cdot 78{,}64\% = 983$ và âm tính là $1250 - 983 = 267$. Trong $6250$ người không nhiễm bệnh Y, số người dương tính là $6250\cdot 6{,}496\% = 406$ và âm tính là $6250 - 406 = 5844$. Bảng thống kê $2\times 2$: Nhóm nhiễm bệnh có $983$ dương tính, $267$ âm tính; Nhóm không nhiễm bệnh có $406$ dương tính, $5844$ âm tính.<br/>b) Xác suất người được chọn bị nhiễm bệnh biết kết quả dương tính là $\frac{983}{983 + 406} = \frac{983}{1389} \approx 0{,}7077$.<br/>c) Xác suất người được chọn không bị nhiễm bệnh biết kết quả âm tính là $\frac{5844}{267 + 5844} = \frac{5844}{6111} = \frac{1948}{2037} \approx 0{,}9563$.
+</Cau>
+
+<Cau so="29">
+
+Gọi $A$ là biến cố người được chọn có bệnh nền ($P(A) = 0{,}12$, $P(\overline{A}) = 0{,}88$), $B$ là biến cố người đó có phản ứng phụ sau tiêm ($P(B \mid A) = 0{,}28$, $P(B \mid \overline{A}) = 0{,}17$). Theo công thức Bayes: $P(A \mid B) = \frac{0{,}12\cdot 0{,}28}{0{,}12\cdot 0{,}28 + 0{,}88\cdot 0{,}17} = \frac{42}{229} \approx 0{,}1834$.
+</Cau>
+
+<Cau so="30">
+
+Gọi $A$ là biến cố gặp chấn thương vùng đầu ($P(A) = 0{,}38\%$), $B$ là biến cố đội mũ bảo hiểm đúng cách ($P(B) = 75{,}18\%$). Ta có $P(A \cap B) = 0{,}08\%$, suy ra $P(A \cap \overline{B}) = 0{,}38\% - 0{,}08\% = 0{,}30\%$ và $P(\overline{B}) = 100\% - 75{,}18\% = 24{,}82\%$. Xác suất gặp chấn thương khi đội mũ đúng cách là $P(A \mid B) = \frac{0{,}08}{75{,}18}$, khi không đội mũ đúng cách là $P(A \mid \overline{B}) = \frac{0{,}30}{24{,}82}$. Vậy đội mũ bảo hiểm đúng cách làm giảm khả năng chấn thương vùng đầu số lần là $\frac{P(A \mid \overline{B})}{P(A \mid B)} = \frac{0{,}30\cdot 75{,}18}{0{,}08\cdot 24{,}82} = \frac{56385}{4964} \approx 11{,}36$ lần.
+</Cau>
+
+<Cau so="31">
+
+Gọi $A$ là biến cố lãi suất đầu tư lĩnh vực xây dựng của doanh nghiệp từ $15\%$ trở lên ($P(A) = 0{,}75$), $B$ là biến cố lãi suất đầu tư lĩnh vực nhà xưởng - kiốt từ $10\%$ trở lên ($P(B) = 0{,}66$). Giả sử hiệu quả kinh doanh hai lĩnh vực này độc lập nhau, khi đó xác suất rủi ro (lãi suất cho thuê lại nhà xưởng - kiốt dưới $10\%$ khi lĩnh vực xây dựng đạt từ $15\%$ trở lên) là $P(\overline{B} \mid A) = P(\overline{B}) = 1 - 0{,}66 = 0{,}34$ (tức $34\%$).
+</Cau>
+
+<Cau so="32">
+
+Không gian mẫu là hình lập phương đơn vị $[0;1]^3$ có thể tích $V(\Omega) = 1$. Đặt $S = x + y + z$. Miền $S \le 1$ là tứ diện vuông có thể tích $\frac{1}{6}$; bằng phép đối xứng $x' = 1-x, y' = 1-y, z' = 1-z$, miền $S \ge 2$ cũng có thể tích $\frac{1}{6}$. Suy ra $P(S \ge 1) = P(S \le 2) = 1 - \frac{1}{6} = \frac{5}{6}$ và $P(1 \le S \le 2) = 1 - \frac{1}{6} - \frac{1}{6} = \frac{2}{3}$.<br/>a) $P(S \le 2 \mid S \ge 1) = \frac{P(1 \le S \le 2)}{P(S \ge 1)} = \frac{2/3}{5/6} = \frac{4}{5}$.<br/>b) $P(S \ge 1 \mid S \le 2) = \frac{P(1 \le S \le 2)}{P(S \le 2)} = \frac{2/3}{5/6} = \frac{4}{5}$.
+</Cau>
+
+<Cau so="33">
+
+a) Phát biểu đó không đúng, vì $90\%$ là xác suất chữa khỏi bệnh cho mỗi bệnh nhân (trung bình trong $10$ người sẽ có khoảng $9$ người khỏi), chứ không chắc chắn cứ $10$ người thì có đúng $9$ người khỏi bệnh.<br/>b) Gọi $X$ là số người khỏi bệnh trong $20$ người ($X \sim B(20; 0{,}9)$). Ta có $P(X \ge 15) = \sum_{k=15}^{20} C_{20}^k (0{,}9)^k (0{,}1)^{20-k}$ và $P(X \ge 10) = \sum_{k=10}^{20} C_{20}^k (0{,}9)^k (0{,}1)^{20-k}$. Vậy $P(X \ge 15 \mid X \ge 10) = \frac{P(X \ge 15)}{P(X \ge 10)} \approx 0{,}9887$.<br/>c) Vì biến cố $X \ge 15$ và $X = 10$ xung khắc nhau nên $P(X \ge 15 \mid X = 10) = 0$.
+</Cau>
+
+<Cau so="34">
+
+Gọi $n$ ($n \in \mathbb{N}^*$) là số lần chọn. Xác suất để $n$ sản phẩm chọn ra đều không bị lỗi là $(1 - 0{,}01)^n = 0{,}99^n$. Yêu cầu bài toán tương đương $1 - 0{,}99^n > 0{,}95 \Leftrightarrow 0{,}99^n < 0{,}05 \Leftrightarrow n > \log_{0{,}99}(0{,}05) \approx 298{,}07$. Vậy cần chọn ít nhất $299$ lần.
+</Cau>
+
+<Cau so="35">
+
+Tổng số học sinh là $30$ (tổ I có $8$ nam, $7$ nữ; tổ II có $6$ nam, $9$ nữ; chung cả hai tổ có $14$ nam, $16$ nữ). Số cách chọn $6$ học sinh là $n(\Omega) = C_{30}^6 = 593775$.<br/>Số kết quả thuận lợi của $A$ là $n(A) = C_{14}^6 + C_{16}^6 = 3003 + 8008 = 11011$.<br/>Số kết quả thuận lợi của $B$ là $n(B) = C_{15}^3 \cdot C_{15}^3 = 455\cdot 455 = 207025$.<br/>Biến cố $A \cap B$ xảy ra khi chọn $3$ nam tổ I, $3$ nam tổ II hoặc $3$ nữ tổ I, $3$ nữ tổ II, nên $n(A \cap B) = C_8^3 C_6^3 + C_7^3 C_9^3 = 56\cdot 20 + 35\cdot 84 = 4060$.<br/>Vậy $P(A) = \frac{11011}{593775} = \frac{121}{6525} \approx 0{,}0185$; $P(B) = \frac{207025}{593775} = \frac{91}{261} \approx 0{,}3487$; $P(A \mid B) = \frac{4060}{207025} = \frac{116}{5915} \approx 0{,}0196$; $P(B \mid A) = \frac{4060}{11011} = \frac{580}{1573} \approx 0{,}3687$.
+</Cau>
+
+<Cau so="36">
+
+Số cách bỏ $n$ lá thư vào $n$ phong bì là $n!$. Gọi $A_i$ ($1 \le i \le n$) là biến cố lá thư thứ $i$ bỏ đúng phong bì của nó. Biến cố có ít nhất một lá thư bỏ đúng phong bì là $\bigcup_{i=1}^n A_i$. Với mọi $1 \le k \le n$ và $1 \le i_1 < i_2 < \dots < i_k \le n$, ta có $P(A_{i_1} \cap \dots \cap A_{i_k}) = \frac{(n-k)!}{n!}$. Theo công thức cộng xác suất (nguyên lý bù trừ), xác suất cần tìm là $P\left(\bigcup_{i=1}^n A_i\right) = \sum_{k=1}^n (-1)^{k-1} C_n^k \frac{(n-k)!}{n!} = \sum_{k=1}^n \frac{(-1)^{k-1}}{k!} = 1 - \frac{1}{2!} + \frac{1}{3!} - \dots + \frac{(-1)^{n-1}}{n!}$.
+</Cau>
+
+<Cau so="37">
+
+Đặt hệ trục sao cho $M(0;0)$, $N(8;6)$. Quan sát lưới ô vuông trên hình vẽ, ta xác định được tọa độ $A(2;3)$ và $B(6;4)$.<br/>- Số đường đi từ $M$ qua $A$ đến $N$ là $n(A) = C_{2+3}^2 \cdot C_{(8-2)+(6-3)}^3 = C_5^2 \cdot C_9^3 = 10\cdot 84 = 840$.<br/>- Số đường đi từ $M$ qua $B$ đến $N$ là $n(B) = C_{6+4}^6 \cdot C_{(8-6)+(6-4)}^2 = C_{10}^6 \cdot C_4^2 = 210\cdot 6 = 1260$.<br/>- Số đường đi từ $M$ qua cả $A$ và $B$ đến $N$ là $n(A \cap B) = C_5^2 \cdot C_{(6-2)+(4-3)}^4 \cdot C_4^2 = 10\cdot 5\cdot 6 = 300$.<br/>Vậy $P(A \mid B) = \frac{300}{1260} = \frac{5}{21}$ và $P(B \mid A) = \frac{300}{840} = \frac{5}{14}$.
+</Cau>
+
+<Cau so="38">
+
+Phân chia $15$ học sinh vào $3$ nhóm có đánh số (do tính đối xứng, xác suất không đổi khi nhóm không đánh số), số cách chia là $n(\Omega) = C_{15}^5 C_{10}^5 = 756756$.<br/>- Để mỗi nhóm có ít nhất $1$ nữ ($A$), số học sinh nữ ở $3$ nhóm phải là bộ $(2; 1; 1)$: chọn nhóm có $2$ nữ ($3$ cách), phân $4$ nữ vào $3$ nhóm ($C_4^2 C_2^1 = 12$ cách), phân $11$ nam vào các chỗ trống còn lại ($C_{11}^3 C_8^4 = 11550$ cách), nên $n(A) = 3\cdot 12\cdot 11550 = 415800$.<br/>- Để Yên và Phong ở cùng một nhóm ($B$): chọn nhóm cho hai bạn ($3$ cách), chọn thêm $3$ bạn vào nhóm đó và $5$ bạn vào nhóm tiếp theo ($C_{13}^3 C_{10}^5 = 72072$ cách), nên $n(B) = 3\cdot 72072 = 216216$.<br/>- Biến cố $A \cap B$: chọn nhóm cho Yên và Phong ($3$ cách). Nếu nhóm đó có $2$ nữ (Yên và $1$ nữ khác), $3$ nam (Phong và $2$ nam khác), số cách xếp phần còn lại là $C_3^1 C_2^1 C_{10}^2 C_8^4 = 18900$. Nếu nhóm đó có $1$ nữ (chỉ có Yên), $4$ nam (Phong và $3$ nam khác), một trong hai nhóm còn lại có $2$ nữ, số cách xếp phần còn lại là $2\cdot C_3^2 C_{10}^3 C_7^3 = 25200$. Vậy $n(A \cap B) = 3(18900 + 25200) = 132300$.<br/>Suy ra $P(A \mid B) = \frac{132300}{216216} = \frac{175}{286}$ và $P(B \mid A) = \frac{132300}{415800} = \frac{7}{22}$.
+</Cau>
+
+<Cau so="39">
+
+Gọi $x \in \left[0; \frac{a}{2}\right]$ là khoảng cách từ trung điểm cây kim đến đường thẳng gần nhất và $\varphi \in \left[0; \frac{\pi}{2}\right]$ là góc nhọn (hoặc vuông) tạo bởi cây kim và đường thẳng. Không gian mẫu là hình chữ nhật $\Omega = \left[0; \frac{a}{2}\right] \times \left[0; \frac{\pi}{2}\right]$ có diện tích $S(\Omega) = \frac{\pi a}{4}$. Cây kim cắt một đường thẳng (biến cố $A$) khi và chỉ khi $x \le \frac{b}{2}\sin\varphi$.<br/>a) Diện tích miền $A$ là $S(A) = \int_0^{\pi/2} \frac{b}{2}\sin\varphi\,d\varphi = \frac{b}{2}$. Do đó $P(A) = \frac{b/2}{\pi a / 4} = \frac{2b}{\pi a}$.<br/>b) Gọi $B$ là biến cố $\varphi \le \frac{\pi}{4}$. Diện tích miền $A \cap B$ là $S(A \cap B) = \int_0^{\pi/4} \frac{b}{2}\sin\varphi\,d\varphi = \frac{b}{2}\left(1 - \frac{\sqrt{2}}{2}\right)$. Suy ra $P(B \mid A) = \frac{S(A \cap B)}{S(A)} = 1 - \frac{\sqrt{2}}{2} = \frac{2 - \sqrt{2}}{2}$.<br/>c) Ta có $P(B) = \frac{1}{2}$ và $P(A \cap B) = \frac{S(A \cap B)}{S(\Omega)} = \frac{2b}{\pi a}\left(1 - \frac{\sqrt{2}}{2}\right)$. Do đó $P(A \mid B) = \frac{P(A \cap B)}{P(B)} = \frac{(4 - 2\sqrt{2})b}{\pi a}$.
+</Cau>

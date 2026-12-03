@@ -1,0 +1,36 @@
+{
+  "id": "toan11-chu-de-25",
+  "grade": 11,
+  "topicNumber": 25,
+  "slug": "phuong-trinh-mu-logarit",
+  "title": "Phương trình, bất phương trình mũ và lôgarit",
+  "description": "Kiến thức cần nhớ, bài tập tự luận theo dạng, trắc nghiệm nhiều lựa chọn, trắc nghiệm đúng sai và trả lời ngắn: Phương trình, bất phương trình mũ và lôgarit.",
+  "subject": "Toán học",
+  "chapter": "Chương 6. Hàm số mũ và hàm số lôgarit",
+  "type": "chuyen-de",
+  "level": [
+    "Cơ bản",
+    "Vận dụng",
+    "Nâng cao"
+  ],
+  "sections": [
+    "A. KIẾN THỨC CẦN NHỚ",
+    "B. TỰ LUẬN",
+    "C. TRẮC NGHIỆM KHÁCH QUAN",
+    "D. TRẮC NGHIỆM ĐÚNG SAI",
+    "E. TRẢ LỜI NGẮN",
+    "F. BÀI TẬP NÂNG CAO"
+  ],
+  "source": {
+    "file": "Toán 11.pdf",
+    "pages": [
+      742,
+      772
+    ]
+  },
+  "cover": "",
+  "order": 25,
+  "status": "published",
+  "featured": false,
+  "updatedAt": "2026-11-30"
+}

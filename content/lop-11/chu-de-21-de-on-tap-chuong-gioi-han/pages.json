@@ -1,0 +1,195 @@
+{
+  "outline": [
+    {
+      "level": 1,
+      "title": "Đề số 1",
+      "page": 1
+    },
+    {
+      "level": 2,
+      "title": "Phần 1. Câu trắc nghiệm nhiều phương án chọn.",
+      "page": 1
+    },
+    {
+      "level": 2,
+      "title": "Phần 2. Câu trắc nghiệm đúng sai.",
+      "page": 2
+    },
+    {
+      "level": 2,
+      "title": "Phần 3. Câu trả lời ngắn.",
+      "page": 3
+    },
+    {
+      "level": 1,
+      "title": "Đề số 2",
+      "page": 5
+    },
+    {
+      "level": 2,
+      "title": "Phần I. Câu trắc nghiệm nhiều phương án lựa chọn.",
+      "page": 5
+    },
+    {
+      "level": 2,
+      "title": "Phần II. Câu trắc nghiệm đúng sai.",
+      "page": 6
+    },
+    {
+      "level": 2,
+      "title": "Phần III. Câu trắc nghiệm trả lời ngắn.",
+      "page": 7
+    },
+    {
+      "level": 1,
+      "title": "Lời giải tham khảo (Đề số 2)",
+      "page": 9
+    }
+  ],
+  "pages": [
+    {
+      "n": 1,
+      "bookPage": 639,
+      "image": "pages/001.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "ĐỀ SỐ 1 Phần 1. Câu trắc nghiệm nhiều phương án chọn. Thí sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi thí sinh chỉ chọn một phương án đúng nhất. Câu 1. Tính 1 lim 5 3 n + . A. 0 . B. 1 3 . C. +∞ . D. 1 5 . Câu 2. Tính 2 4 1 2 lim 2 3 n n n + − + − . A. 3 2 . B. 2 . C. 1. D. 1 5 . Câu 3. Tính 3 3 lim 3 x x x → − + . A. −∞ . B. 2 . C. 0 . D. 1 5 . Câu 4. Tính 1 lim 2 5 x x →−∞ − + . A. 0 . B. −∞ . C. +∞ . D. 1 2 − . Câu 5. Giá trị ( ) 3 2 lim 2 3 10 x x x →−∞ − + bằng A. +∞ . B. −∞ . C. 2. D. 10. Câu 6. Giá trị 2 2 2 2 3 14 lim 4 x x x x → + − − bằng A. 11 4 . B. 11 8 . C. 7 2 . D. 2. Câu 7. Cho hàm số y f x = ( ) liên tục trên và ( ) 1 lim 3. x f x → = − Khi đó giá trị f (1) bằng A. f (1 3 ) = . B. f (1 1 ) = − . C. f (1 1 ) = . D. f (1 3 ) = − . Câu 8. Hàm số nào dưới đây liên tục trên tập ? A. f x x ( ) = tan . B. ( ) 2 x 1 f x x + = . C. f x x ( ) = + 2 . D. ( ) 2 f x x x = − + 3 5 1. Câu 9. Dãy số ( ) n u với 1 2 5.7 3.2 2.7 n n n n n u + − = + có giới hạn bằng a b − với (a b, 1 ) = . Giá trị của biểu thức 2 2 P a b = − là A. P =1225. B. P = 1221 . C. P = −37 . D. P = −34. Câu 10. Gọi 2 4 2 1 ... ... 3 9 3 n n S = + + + + + .Giá trị của S bằng A. S = 3. B. S = 5. C. S = 6 . D. S = 4 . Câu 11. ( ) 2 lim 5 x x x x →−∞ + − bằng: 639 639"
+    },
+    {
+      "n": 2,
+      "bookPage": 640,
+      "image": "pages/002.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "A. +∞ . B. 5 . C. −∞. D. 5 2 . Câu 12. Tìm giới hạn của hàm số 3 2 1 lim 3 x x x → − + − A. 4 . B. −4 . C. 1 4 . D. 1 4 − . Phần 2. Câu trắc nghiệm đúng sai. Thí sinh trả lời từ câu 1 đến câu 4. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai Câu 1. Cho các dãy số (un ) với 1 3 n n u = . Các mệnh đề sau đúng hay sai? a) Số hạng đầu tiên của ( )n u bằng 1 3 . b) ( )n u là một cấp số nhân với công bội 1 3 q = . c) Số hạng thứ 4 bằng 1 12 . d) Tổng của các số hạng của dãy số (un )nằm trong khoảng (0;1). Câu 2. Cho hàm số ( ) 2 1 x ax b f x x + + = − và g x x a ( )= + ( a b, là các tham số). a) Giới hạn của hàm số y f x = ( ) khi x → +∞ bằng 0 . b) Giới hạn của hàm số y f x g x = − ( ) ( ) khi x → −∞ bằng 1. c) Nếu ( ) 2 lim 3 x f x → = − và ( ) 2 lim 0 x g x → = khi đó a b = . d) Nếu ( ) 1 lim 5 x f x → = khi đó giá trị của biểu thức a b + =1. Câu 3. Cho các dãy số (a b c n n n ), , ( ) ( ) với a n n n = + + ( 2 2024 ) , 1 2 3 ... n n n n n n b a a a a = + + + + và 1 2 1 1 1 . 2024 2024 2024 n n c a a a = + + + − − − a) 1 1 lim 2024 2 n a = − . b) 1 1 1 1 1 2 2 1 2 n c n n = + − − + + . c) 1 lim 2 n b = . d) 1 lim 3 n n b c = . 640 640"
+    },
+    {
+      "n": 3,
+      "bookPage": 641,
+      "image": "pages/003.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Câu 4. Trong hồ có chứa 6000 lít nước ngọt (có nồng độ muối xem như bằng 0 ). Người ta bơm nước biển có nồng độ muối là 30 gam/lít vào hồ với tốc độ 15lít/phút. Biết rằng, nồng độ muối trong dung dịch được tính bằng công thức m C V = . a) Sau thời gian t(phút), lượng nước được bơm vào hồ là V t t ( )=15 (lít). b) Khối lượng muối được bơm vào hồ sau thời gian t(phút) là m t = 450 (g). c) Nồng độ muối trong hồ sau thời gian t phút là ( ) 15 6000 450 t C t t = + . d) Khi thời gian t phút càng lớn, nồng độ muối trong hồ sẽ càng cao nhưng không vượt quá C t( )=15 (g/lít). Phần 3. Câu trả lời ngắn. Thí sinh trả lời đáp án từ câu 1 đến câu 6. Câu 1. Tính giới hạn sau 1 2 3 8 lim 7 8 n n n n I + + + = + Câu 2. Tìm m để hàm số ( ) 2 3 0 2 100 21 0 6 1 x m khi x f x x x khi x x + < = + + ≥ + có giới hạn tại x = 0 . Câu 3. Cho hàm số ( ) 2 4 2 khi 0 1 2 khi 0 4 x x x f x mx m x + − > = + + ≤ , với m là tham số. Tìm m để ( ) 0 limx f x → tồn tại. Câu 4. Số dân của một thị trấn sau x năm kể từ năm 1980 được tính bởi công thức ( ) 6000 50 12 x f x x = + ( f x( ) được tính bằng nghìn người). Số dân của thị trấn đó không vượt quá bao nhiêu người. Câu 5. Tính tổng các giá trị tìm được của tham số m để hàm số ( ) ( ) 2 2 khi 1 2 khi 1 m x x f x m x x ≤ = − > liên tục trên . Câu 6. Cho hàm số ( ) 3 2 7 3 1 , 1 1 8 , 1 3 x x khi x x f x a ax khi x + − + ≠ − = + − = . Có bao nhiêu giá trị nguyên của a để hàm số liên tục tại 0 x =1. 641 641"
+    },
+    {
+      "n": 4,
+      "bookPage": 642,
+      "image": "pages/004.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "PHIẾU TRẢ LỜI 642 642"
+    },
+    {
+      "n": 5,
+      "bookPage": 643,
+      "image": "pages/005.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "ĐỀ BÀI PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. Thí sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi thí sinh chỉ chọn một phương án. Câu 1. Tìm 3 3 2 2 3 4 lim 4 2 3 n n n n n − + − + . A. +∞ . B. 3. C. 4 . D. 3 4 . Câu 2. Tìm ( ) 2 l m 3 i 5 n n − . A. 3. B. +∞ . C. 5. D. −∞. Câu 3. Cho ( ) 1 lim 2 x f x → = , ( ) 1 lim 3 x g x → = − . Khi đó ( ) ( ) 1 lim 2 x f x g x → − bằng A. −4 . B. 4 . C. 8 . D. −1. Câu 4. 2 2025 2026 1 limx→−∞ x − bằng A. 0 . B. 2025 . C. −∞ . D. 2025 2026 . Câu 5. ( ) 2 lim 1 2 x x x →+∞ + − bằng A. 0. B. +∞. C. 2 1. − D. −∞. Câu 6. ( ) 3 2 1 limx 1 x x → x − − bằng A. 0. B. 1. C. 2. D. −∞. Câu 7. Cho hàm số ( ) 2 1 khi 0 . khi 0 x x f x x x + > = ≤ Mệnh đề nào sau đây là sai? A. f (0 0. )= B. f x( ) liên tục tại 0 x = 0. C. ( ) 0 lim 0. x f x → − = D. ( ) 0 lim 1 x f x → + = . Câu 8. Cho hàm số ( ) 2 2 3 x f x x + = − . Hàm số f x( ) liên tục trên khoảng A. (−2; 4 .) B. (−∞;2) C. (−2;1 .) D. (0; . +∞) Câu 9. Tính tổng 2 1 1 1 ( 1) 1 ... ... 10 10 10 n n S − − = − + − + + + A. 9 10 . B. 10 11 − . C. 10 11 . D. 9 10 − . 643 643"
+    },
+    {
+      "n": 6,
+      "bookPage": 644,
+      "image": "pages/006.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Câu 10. Cho hàm số ( ) 2 f x x x m = − + với m là tham số thực. Tìm giá trị của tham số m để ( ) 7 lim 3 x f x →− = − . A. 53. B. −53. C. 59. D. −59. Câu 11. Hàm số nào sau đây không liên tục trên ? A. ( ) 2 1 1 x f x x + = + . B. ( ) 1 1 x f x x + = − . C. ( ) sin 5 f x x π = − . D. ( ) 3 2 f x x x x = − + − 2 7 . Câu 12. Tìm giá trị thực của tham số m để hàm số 2 2 khi 2 ( ) 2 khi =2 x x x f x x m x − − ≠ = − liên tục tại x=2. A. m = 3. B. m =1. C. m = 2. D. m = 0. PHẦN II. Câu trắc nghiệm đúng sai. Thí sinh trả lời từ câu 1 đến câu 4. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai. Câu 1. Cho các dãy số (un ) với 1 3 n n u = . Các mệnh đề sau đúng hay sai? a) Số hạng đầu tiên của (un ) bằng 1 3 . b) (un ) là một cấp số nhân với công bội 1 3 q = . c) Số hạng thứ 4 bằng 1 12 . d) Tổng của các số hạng của dãy số (un ) nằm trong khoảng (0;1) . Câu 2. Cho hàm số ( ) 1 2 3 3 3 x khi x f x x x m khi x + − > = − + ≤ với m là tham số a) Hàm số xác định trên . b) Giới hạn ( ) 8 1 lim x 5 f x → = . c) Với m = 4 thì hàm số có giới hạn tại điểm x = 3. d) Có 2 giá trị của tham số m để ( ) ( ) 2 0 limx f x f x → x + là một số hữu hạn. Câu 3. Một bãi đỗ xe tính phí 60000 đồng cho giờ đầu tiên (hoặc một phần của giờ đầu tiên) và thêm 40000 đồng cho mỗi giờ (hoặc một phần của mỗi giờ) tiếp theo, tối đa là 200000 đồng. 644 644"
+    },
+    {
+      "n": 7,
+      "bookPage": 645,
+      "image": "pages/007.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "a) Đồ thị hàm số C C t = ( ) biểu thị chi phí theo thời gian đỗ xe. b) Hàm số C C t = ( ) liên tục trên [0; ) +∞ . c) Từ đồ thị ta thấy 3 lim ( ) 180000 t C t → = . d) Một người có thời gian đỗ xe tăng dần đến 3 giờ và một người có thời gian đỗ xe giảm dần đến 3 giờ thì chênh lệch chi phí giữa hai người là 20000 đồng. Câu 4. Một bảng giá cước taxi được cho như sau: Giá mở của (0,5km) Giá cước các km tiếp theo đến 30km Giá cưới từ km thứ 31 10000 đồng 13500 đồng 11000 đồng a) Công thức hàm số mô tả số tiền khách phải trả theo quãng đường di chuyển ( ) ( ) 5000 13500 0,5 ; 0,5 30 ( ) 403250 11000 30 ; 30 x x f x x x + − < ≤ = + − > . b) Công thức hàm số mô tả số tiền khách phải trả theo quãng đường di chuyển ( ) ( ) 10000 ; 0,5 ( ) 5000 13500 0,5 ; 0,5 30 403250 11000 30 ; 30 x x f x x x x x ≤ = + − < ≤ + − > . c) Hàm số ( ) ( ) 10000 ; 0,5 ( ) 5000 13500 0,5 ; 0,5 30 403250 11000 30 ; 30 x x f x x x x x ≤ = + − < ≤ + − > liên tục trên . d) Khách hàng đi quãng đường 40km thì số tiền vị khách đó phải trả là 515000 đồng. PHẦN III. Câu trắc nghiệm trả lời ngắn. Thí sinh trả lời từ câu 1 đến câu 6. Câu 1. Tính ( ) 2 limx x x x →−∞ + + . Câu 2. Tính 0 2 1 4 4 limx x x → x + + + − . 645 645"
+    },
+    {
+      "n": 8,
+      "bookPage": 646,
+      "image": "pages/008.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Câu 3. Tìm giá trị của tham số m để ( ) 2 2 lim 3 1 3 x x mx m → − + − = . Câu 4. Tìm giá trị của tham số m để hàm số ( ) 2 2 2 1 2 1 x x m khi x f x x m khi x + − ≠ = + = liên tục tại 0 x =1. (làm tròn đến kết quả hàng phần trăm). Câu 5. Cho hàm số ( ) 4 2 khi 0 1 khi 0 4 x x x f x mx m x + − > = + + ≤ , m là tham số. Tìm giá trị của m để hàm số có giới hạn tại x = 0 . Câu 6. Tìm tất cả các giá trị nguyên của tham số trong [−2;9] sao cho phương trình ( ) 2 5 2 m m x x − + + + = 5 4 4 0 có nghiệm. PHIẾU TRẢ LỜI m 646 646"
+    },
+    {
+      "n": 9,
+      "bookPage": 647,
+      "image": "pages/009.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "LỜI GIẢI THAM KHẢO Phần I. Câu trắc nghiệm nhiều phương án lựa chọn. Câu 1. Tìm 3 3 2 2 3 4 lim 4 2 3 n n n n n − + − + . A. +∞ . B. 3. C. 4 . D. 3 4 . Lời giải Ta có 2 3 2 2 3 3 1 4 3 3 4 3 lim lim 4 2 3 4 2 3 4 n n n n n n n n n − + − + = − − = + + . Câu 2. Tìm ( ) 2 l m 3 i 5 n n − . A. 3. B. +∞ . C. 5. D. −∞. Lời giải Ta có ( ) ( ) 2 5 lim 5 lim 9 5 lim 9 1 9 3 n n n n n n − = − = − = +∞ . vì lim9 ; lim 0 5 1 1 9 n n − = > = +∞ . Câu 3. Cho ( ) 1 lim 2 x f x → = , ( ) 1 lim 3 x g x → = − . Khi đó ( ) ( ) 1 lim 2 x f x g x → − bằng A. −4 . B. 4 . C. 8 . D. −1. Lời giải Ta có ( ) ( ) ( ) 1 lim 2 2 2 3 8 x f x g x → − = − − = . Câu 4. 2 2025 2026 1 limx→−∞ x − bằng A. 0 . B. 2025 . C. −∞. D. 2025 2026 . Lời giải Ta có 2 2 2 lim li 0 2025 202 m 5 2026 1 1 2026 x x x x x →−∞ →−∞ = − = − . Câu 5. ( ) 2 lim 1 2 x x x →+∞ + − bằng A. 0. B. +∞. C. 2 1. − D. −∞. 647 647"
+    },
+    {
+      "n": 10,
+      "bookPage": 648,
+      "image": "pages/010.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Lời giải Ta có ( ) 2 2 1 lim 1 2 lim 2 1 x x x x x →+∞ →+∞ x + − = + − Vì 2 1 lim ; lim 2 1 2 1 0 x x x →+∞ →+∞ x = +∞ + − = − > nên ( ) 2 lim 1 2 x x x →+∞ + − = +∞. Câu 6. Giá trị ( ) 3 2 1 limx 1 x x → x − − bằng A. 0. B. 1. C. 2. D. −∞. Lời giải Ta có ( ) 3 2 2 2 1 1 1 ( 1) lim lim lim 1 x x x 1 1 x x x x x → → → x x − − = = = − − Câu 7. Cho hàm số ( ) 2 1 khi 0 . khi 0 x x f x x x + > = ≤ Mệnh đề nào sau đây sai? A. f (0 0. )= B. f x( ) liên tục tại 0 x = 0. C. ( ) 0 lim 0. x f x → − = D. ( ) 0 lim 1 x f x → + = . Lời giải Ta có ( ) ( ) ( ) ( ) 0 0 2 2 0 0 0 0 lim lim 0 lim lim 1 0 1 1 x x x x f f x x f x x − − + + → → → → = = = ⇒ = + = + = hàm số gián đoạn tại x = 0. Câu 8. Cho hàm số ( ) 2 2 3 x f x x + = − . Hàm số f x( ) liên tục trên khoảng A. (−2; 4 .) B. (−∞;2) C. (−2;1 .) D. (0; . +∞) Lời giải Hàm số y f x = ( ) có TXĐ là: 3 D \\ 2 = . Hàm số y f x = ( ) là hàm phân thức hữu tỉ nên nó liên tục trên từng khoảng xác định của nó. Vậy nó liên tục trên khoảng (−2;1) và không liên tục trên các khoảng còn lại ở trên. Câu 9. Tính tổng 2 1 1 1 ( 1) 1 ... ... 10 10 10 n n S − − = − + − + + + A. 9 10 . B. 10 11 − . C. 10 11 . D. 9 10 − . Lời giải 648 648"
+    },
+    {
+      "n": 11,
+      "bookPage": 649,
+      "image": "pages/011.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Ta có 2 1 1 1 ( 1) 1; ; ; ...; ;... 10 10 10 − − − − n n lập thành cấp số nhân có công bội 1 10 − q = ⇒ dãy trên là cấp số nhân lùi vô hạn ⇒ 1 1 10 1 11 1 1 10 − − = = = − − − u S q Câu 10. Cho hàm số ( ) 2 f x x x m = − + với m là tham số thực. Tìm giá trị của tham số m để ( ) 7 lim 3 x f x →− = − . A. 53. B. −53 . C. 59. D. −59. Lời giải ( ) ( ) ( ) 2 7 lim 7 7 56 3 x f x m m →− = − − − + = + = − ⇒ m = −59 . Câu 11. Hàm số nào sau đây không liên tục trên ? A. ( ) 2 1 1 x f x x + = + . B. ( ) 1 1 x f x x + = − . C. ( ) sin 5 f x x π = − . D. ( ) 3 2 f x x x x = − + − 2 7 . Lời giải Hàm số ( ) 1 1 x f x x + = − có tập xác định \\ 1{ } nên hàm số không liên tục trên . Câu 12. Tìm giá trị thực của tham số m để hàm số 2 2 khi 2 ( ) 2 khi 2 x x x f x x m x − − ≠ = − = liên tục tại x = 2 . A. m = 3. B. m =1. C. m = 2. D. m = 0. Lời giải Ta có: 2 2 2 2 2 ( 2)( 1) lim lim lim( 1) 3. x x x 2 2 x x x x x → → → x x − − − + = = + = − − Hàm số liên tục tại x=2 2 lim ( ) (2) 3. x f x f m → ⇔ = ⇔ = ( ) ( ) 2 0 limx f f x →−∞ − > = −∞ ⇒ đồ thị hàm số y f x = ( ) cắt trục Ox tại ít nhất một điểm trong khoảng (−∞ −; 2) . Mà hàm số f x( ) là hàm bậc ba nên đồ thị của nó cắt trục Ox tối đa tại 3 điểm. Vậy đồ thị hàm số y f x = ( ) cắt trục Ox tại đúng 3 điểm. Phần II. Câu hỏi phương án lựa chọn Đúng hoặc Sai 649 649"
+    },
+    {
+      "n": 12,
+      "bookPage": 650,
+      "image": "pages/012.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Câu 1. Cho các dãy số (un ) với 1 3 n n u = . Các mệnh đề sau đúng hay sai? a) Số hạng đầu tiên của (un ) bằng 1 3 . b) (un ) là một cấp số nhân với công bội 1 3 q = . c) Số hạng thứ 4 bằng 1 12 . d) Tổng của các số hạng của dãy số (un ) nằm trong khoảng (0;1) . Lời giải a) Đúng. Ta có: 1 1 3 u = . b) Đúng. Ta có: 1 * , 1 3 n n q u n u + = = ∀ ∈∞ . Vậy ( ) n u là một cấp số nhân với công bội 1 3 q = . c) Sai.Ta có: 4 4 1 1 3 81 u = = . d) Đúng. Ta có: (un ) là một cấp số nhân với công bội 1 3 q = có q <1nên ( ) n u là mốt cấp số nhân lùi vô hạn. Khi đó ( ) 1 1 1 3 0;1 1 2 1 1 3 u S q = = = ∈ − − . Câu 2. Cho hàm số ( ) 1 2 3 3 3 x khi x f x x x m khi x + − > = − + ≤ với m là tham số a) Hàm số xác định trên . b) Giới hạn ( ) 8 1 limx 5 f x → = . c) Với m = 4 thì hàm số có giới hạn tại điểm x = 3. d) Có 2 giá trị của tham số m để ( ) ( ) 2 0 limx f x f x → x + là một số hữu hạn. Lời giải a) Đúng. Hàm số có tập xác định D = b) Đúng. 650 650"
+    },
+    {
+      "n": 13,
+      "bookPage": 651,
+      "image": "pages/013.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Ta có ( ) 8 8 1 2 8 1 2 1 lim lim x x 3 8 3 5 x f x → → x + − + − = = = − − c) Sai. ( ) ( )( ) ( ) 3 3 3 3 1 2 1 4 1 1 lim lim lim lim 3 4 3 1 2 1 2 x x x x x x f x x x x x → → → → + + + + + − + − = = = = − − + + + + . ( ) ( ) 3 3 lim lim 3 x x f x x m m → → − − = + = + . hàm số có giới hạn tại điểm x = 3 khi và chỉ khi ( ) ( ) 3 3 1 11 lim lim 3 x x 4 4 f x f x m m → → + − = ⇔ = + ⇔ = − . d) Đúng. ( ) ( ) ( ) ( ) 2 2 2 2 0 0 0 2 1 lim lim lim x x x f x f x x m x m x m x m m → → → x x x + + + + + + + + = = Để ( ) ( ) 2 0 limx f x f x → x + là một số hữu hạn thì ( ) 2 2 0 0 2 1 .0 0 1 m m m m m = + + + + = ⇔ = − . Với m = 0 thì ( ) ( ) ( ) 2 2 0 0 0 lim lim lim 1 1 x x x f x f x x x x → → → x x + + = = + = . Với m = −1 thì ( ) ( ) ( ) 2 2 0 0 0 lim lim lim 1 1 x x x f x f x x x x → → → x x + − = = − = − . Vậy có 2 giá trị của tham số m để ( ) ( ) 2 0 limx f x f x → x + là một số hữu hạn. Câu 3. Một bãi đỗ xe tính phí 60000 đồng cho giờ đầu tiên (hoặc một phần của giờ đầu tiên) và thêm 40000 đồng cho mỗi giờ (hoặc một phần của mỗi giờ) tiếp theo, tối đa là 200000 đồng. a) Đồ thị hàm số C C t = ( ) biểu thị chi phí theo thời gian đỗ xe. b) Hàm số C C t = ( ) liên tục trên [0; ) +∞ . c) Từ đồ thị ta thấy 3 lim ( ) 180000 t C t → = . d) Một người có thời gian đỗ xe tăng dần đến 3 giờ và một người có thời gian đỗ xe giảm dần đến 3 giờ thì chênh lệch chi phí giữa hai người là 20000 đồng. 651 651"
+    },
+    {
+      "n": 14,
+      "bookPage": 652,
+      "image": "pages/014.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Lời giải a) Đúng. Đồ thị hàm số C C t = ( ) (hình vẽ) biểu thị chi phí theo thời gian đỗ xe. b) Sai. Từ đồ thị ta thấy hàm số C t( ) bị gián đoạn tại t =1 (giờ); t = 2 (giờ); t = 3 (giờ)t = 4 (giờ) nên hàm số không liên tục trên [0; +∞ ). c) Sai. ta có: ( ) ( ) 3 3 lim 180000, lim 140000 t t C t C t → → + − = = ( ) ( ) 3 3 Vì lim lim t t C t C t → → + − ≠ nên không tồn tại ( ) 3 lim t C t → d) Sai. Một người có thời gian đỗ xe tăng dần đến 3 giờ và một người có thời gian đỗ xe giảm dần đến 3 giờ thì chênh lệch chi phí giữa hai người luôn là 180000 140000 40000 − = (đồng). Câu 4. Một bảng giá cước taxi được cho như sau: Giá mở của (0,5km) Giá cước các km tiếp theo đến 30km Giá cưới từ km thứ 31 10000 đồng 13500 đồng 11000 đồng a) Công thức hàm số mô tả số tiền khách phải trả theo quãng đường di chuyển ( ) ( ) 5000 13500 0,5 ; 0,5 30 ( ) 403250 11000 30 ; 30 x x f x x x + − < ≤ = + − > . b) Công thức hàm số mô tả số tiền khách phải trả theo quãng đường di chuyển ( ) ( ) 10000 ; 0,5 ( ) 5000 13500 0,5 ; 0,5 30 403250 11000 30 ; 30 x x f x x x x x ≤ = + − < ≤ + − > . c) Hàm số ( ) ( ) 10000 ; 0,5 ( ) 5000 13500 0,5 ; 0,5 30 403250 11000 30 ; 30 x x f x x x x x ≤ = + − < ≤ + − > liên tục trên . d) Khách hàng đi quãng đường 40km thì số tiền vị khách đó phải trả là 515000 đồng. Lời giải a) Sai. +) Đoạn mở cửa (0,5 km): 652 652"
+    },
+    {
+      "n": 15,
+      "bookPage": 653,
+      "image": "pages/015.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Giá mở cửa là 10.000 đồng cho 0,5 km đầu tiên. Khi 0 0,5 < ≤ x , tiền cước là: f x( ) = 10000 +) Đoạn từ 0,5 km đến 30 km: Sau 0,5 km, giá cước là 13.500 đồng cho mỗi km. Ta có: Khi 0,5 30 < ≤ x , tiền cước là: f x x ( ) = + − 10000 13500 0,5 ( ) Vì 10.000 đồng là giá mở cửa, và ta trừ 0,5 km đầu tiên đã tính trong giá mở cửa. +) Đoạn từ km thứ 31 trở đi: Giá cước giảm còn 11.000 đồng mỗi km. Ta tiếp tục từ mức giá của 30 km đầu: Khi x > 30, tiền cước là: f x x ( ) = + − + − 10000 13500 30 0,5 11000 30 ( ) ( ) b) Đúng. +) Đoạn mở cửa (0,5 km): Giá mở cửa là 10.000 đồng cho 0,5 km đầu tiên. Khi 0 0,5 < ≤ x , tiền cước là: f x( ) = 10000 +) Đoạn từ 0,5 km đến 30 km: Sau 0,5 km, giá cước là 13.500 đồng cho mỗi km. Ta có: Khi 0,5 30 < ≤ x , tiền cước là: f x x ( ) = + − 10000 13500 0,5 ( ) Vì 10.000 đồng là giá mở cửa, và ta trừ 0,5 km đầu tiên đã tính trong giá mở cửa. +) Đoạn từ km thứ 31 trở đi: Giá cước giảm còn 11.000 đồng mỗi km. Ta tiếp tục từ mức giá của 30 km đầu: Khi x > 30, tiền cước là: f x x ( ) = + − + − 10000 13500 30 0,5 11000 30 ( ) ( ) Nên ( ) ( ) 10000 ; 0,5 ( ) 5000 13500 0,5 ; 0,5 30 403250 11000 30 ; 30 x x f x x x x x ≤ = + − < ≤ + − > c) Đúng. ) Xét tính liên tục của hàm số Ta cần kiểm tra tính liên tục tại các điểm chuyển tiếp x = 0,5 và x = 30. +) Tại x = 0,5 : ( ) ( ) 0,5 lim 0,5 5000 x f x f → − = = . ( ) ( ) 0,5 lim 5000 13500 0,5 0,5 5000 x f x → + = + − = . Hàm số liên tục tại x = 0,5 . +) Tại x = 30: 653 653"
+    },
+    {
+      "n": 16,
+      "bookPage": 654,
+      "image": "pages/016.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "( ) ( ) ( ) 0,5 lim 30 5000 13500 30 0,5 403205 x f x f → − = = + − = . ( ) ( ) 0,5 lim 5000 13500 30 0,5 403205. x f x → + = + − = Hàm số liên tục tại x = 30. Hàm số liên tục trên . d) Sai. Khách hàng đi quãng đường 40km thì số tiền vị khách đó phải trả là f (40 403250 11000 40 30 513250 ) = + − = ( ) . Phần III. Câu trắc nghiệm trả lời ngắn. Câu 1. Tính ( ) 2 limx x x x →−∞ + + . Lời giải Đáp án: −0,5 Ta có: ( ) 2 limx x x x →−∞ + + 2 2 2 limx x x x x x x →−∞ + − = + − 2 lim 1 1 x x x x x →−∞ = + − lim 1 1 x x x x x →−∞ = + − lim 1 1 1 x x x x →−∞ = − + + 1 1 lim 0,5. 1 2 1 1 x x →−∞ = = − = − − + + . Câu 2. Tính 0 2 1 4 4 limx x x → x + + + − . Lời giải Đáp án:1,25 . Ta có: ( ) ( ) 0 0 2 1 2 4 2 2 1 4 4 lim lim x x x x x x → → x x + − + + − + + + − = ( ) 0 0 2 1 1 4 2 2 1 lim lim 1 1 4 2 x x x x → → x x x x + − + − = + = + + + + + 1 1 1,25 4 = + = . Câu 3. Tìm giá trị của tham số mđể ( ) 2 2 lim 3 1 3 x x mx m → − + − = Lời giải Đáp án: 0 Ta có ( ) 2 2 2 lim 3 1 2 2 3 1 3 x x mx m m m m → − + − = − + − = + . Từ giả thiết suy ra m m + = ⇒ = 3 3 0. 654 654"
+    },
+    {
+      "n": 17,
+      "bookPage": 655,
+      "image": "pages/017.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Câu 4. Tìm giá trị của tham số m để hàm số ( ) 2 2 2 1 2 1 x x m khi x f x x m khi x + − ≠ = + = liên tục tại 0 x =1 (làm tròn đến kết quả hàng phần trăm). Lời giải Đáp án: 0,33 Ta có ( ) ( ) 2 1 1 lim lim 2 2 3 2 x x f x x x m m → → = + − = − , f m (1 2 ) = + . Hàm số liên tục tại 0 ( ) ( ) 1 1 1 lim 1 3 2 2 0,33 x 3 x f x f m m m → = ⇔ = ⇔ − = + ⇔ = ≈ . Câu 5. Cho hàm số ( ) 4 2 khi 0 1 khi 0 4 x x x f x mx m x + − > = + + ≤ , m là tham số. Tìm giá trị của m để hàm số có giới hạn tại x = 0 . Lời giải Đáp án: 0 Ta có: ( ) 0 0 4 2 lim lim x x x f x x → → + + + − = ( ) ( ) 2 0 4 2 lim 4 2 x x x x → + + − = + + ( ) 0 lim 4 2 x x x x → + = + + 0 1 1 lim x x 4 2 4 → + = = + + . ( ) 0 0 1 1 lim lim x x 4 4 f x mx m m → → − − = + + = + . Hàm số đã cho có giới hạn tại x = 0 ⇔ ( ) ( ) 0 0 lim lim x x f x f x → → + − = 1 1 0 4 4 ⇔ = + ⇔ = m m . Câu 6. Tìm tất cả các giá trị nguyên của tham số trong [−2;9] sao cho phương trình ( ) 2 5 2 m m x x − + + + = 5 4 4 0 có nghiệm. Lời giải Đáp án: 10 Ta có phương trình ( ) ( ) 2 5 2 m m x x − + + + = 5 4 4 0 1 . Đặt ( ) ( ) 2 5 2 f x m m x x = − + + + 5 4 4 . + Nếu 2 1 5 4 0 4 m m m m = − + = ⇔ = . Khi đó phương trình (1) trở thành 2 x + = 4 0 . Đây là 1 phương trình vô nghiệm. m 655 655"
+    },
+    {
+      "n": 18,
+      "bookPage": 656,
+      "image": "pages/018.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "+ Nếu 2 1 5 4 0 4 m m m m ≠ − + ≠ ⇔ ≠ Khi ( ) ( ) 2 m m m − + > ⇔ ∈ −∞ ∪ +∞ 5 4 0 ;1 4; . Ta có (( ) ) 2 5 2 lim 5 4 4 0 x m m x x →+∞ − + + + = = +∞ nên tồn tại b f b > > 0 : 0 ( ) và (( ) ) 2 5 2 lim 5 4 4 0 x m m x x →−∞ − + + + = = −∞ nên tồn tại a f a < < 0: 0 ( ) . Suy ra f a f b ( ). 0 ( ) < và f x( ) liên tục trên đoạn [a b; ]. Do đó (1) có ít nhất 1 nghiệm trên khoảng (a b; ). Vậy phương trình (1) có ít nhất 1 nghiệm. Khi ( ) 2 m m m − + < ⇔ ∈ 5 4 0 1;4 . Ta có (( ) ) 2 5 2 lim 5 4 4 0 x m m x x →+∞ − + + + = = −∞ nên tồn tại b f b > < 0 : 0 ( ) và (( ) ) 2 5 2 lim 5 4 4 0 x m m x x →−∞ − + + + = = +∞ nên tồn tại a f a < > 0: 0 ( ) . Suy ra f a f b ( ). 0 ( ) < và f x( ) liên tục trên đoạn [a b; ]. Do đó (1) có ít nhất 1 nghiệm trên khoảng (a b; ). Vậy phương trình (1) có ít nhất 1 nghiệm. Vậy khi m∈ \\ 1;4 { } thì phương trình (1) có ít nhất 1 nghiệm. Mà m∈′ và m∈ −[ 2;9]. Suy ra m∈ − − { 2; 1;0;2;3;5;6;7;8;9} . 656 656"
+    }
+  ]
+}

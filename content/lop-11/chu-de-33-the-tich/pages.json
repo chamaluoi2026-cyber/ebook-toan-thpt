@@ -1,0 +1,514 @@
+{
+  "outline": [
+    {
+      "level": 1,
+      "title": "A. LÝ THUYẾT",
+      "page": 1
+    },
+    {
+      "level": 1,
+      "title": "B. TỰ LUẬN",
+      "page": 3
+    },
+    {
+      "level": 2,
+      "title": "Dạng 1. Tính thể tích",
+      "page": 3
+    },
+    {
+      "level": 2,
+      "title": "Dạng 2. Ứng dụng",
+      "page": 4
+    },
+    {
+      "level": 1,
+      "title": "C. TRẮC NGHIỆM KHÁCH QUAN",
+      "page": 7
+    },
+    {
+      "level": 1,
+      "title": "D. TRẮC NGHIỆM ĐÚNG SAI",
+      "page": 19
+    },
+    {
+      "level": 1,
+      "title": "E. TRẢ LỜI NGẮN",
+      "page": 34
+    },
+    {
+      "level": 1,
+      "title": "F. BÀI TẬP NÂNG CAO",
+      "page": 46
+    },
+    {
+      "level": 2,
+      "title": "Dạng 1. Thể tích khối chóp",
+      "page": 46
+    },
+    {
+      "level": 2,
+      "title": "Dạng 2. Thể tích khối lăng trụ",
+      "page": 50
+    },
+    {
+      "level": 2,
+      "title": "Dạng 3. Thể tích khối đa diện khác",
+      "page": 52
+    },
+    {
+      "level": 2,
+      "title": "Dạng 4. Min – max thể tích khối đa diện",
+      "page": 56
+    }
+  ],
+  "pages": [
+    {
+      "n": 1,
+      "bookPage": 972,
+      "image": "pages/001.webp",
+      "width": 1075,
+      "height": 1521,
+      "text": "A. LÝ THUYẾT Thể tích của một số hình khối Phần không gian được giới hạn bởi một hình lăng trụ (kể cả hình lăng trụ ấy) được gọi là khối lăng trụ. Các khối khác được định nghĩa tương tự. a) Thể tích của khối lăng trụ - Chiều cao của khối lăng trụ bằng khoảng cách giữa hai mặt đáy. - Thể tích của khối lăng trụ được tính theo công thức: V Sh = , trong đó h là chiều cao, S là diện tích đáy của khối lăng trụ. b) Thể tích của khối chóp - Chiều cao của khối chóp bằng khoảng cách từ đỉnh đến mặt đáy. - Thể tích của khối chóp được tính theo công thức: 1 , 3 V Sh = trong đó h là chiều cao, S là diện tích đáy của khối chóp. c) Thể tích của khối chóp cụt đều 972 972"
+    },
+    {
+      "n": 2,
+      "bookPage": 973,
+      "image": "pages/002.webp",
+      "width": 1075,
+      "height": 1521,
+      "text": "- Chiều cao của khối chóp cụt đều bằng khoảng cách giữa hai mặt đáy. - Thể tích của khối chóp cụt đều được tính theo công thức: ( ) 1 3 V h S SS S = + ′ + ′ trong đó h là chiều cao và SS, ′ lần lượt là diện tích hai đáy của khối chóp cụt đều. 973 973"
+    },
+    {
+      "n": 3,
+      "bookPage": 974,
+      "image": "pages/003.webp",
+      "width": 1075,
+      "height": 1521,
+      "text": "B. TỰ LUẬN Dạng 1. Tính thể tích Câu 1. (KNTT11) Cho khối chóp đều S ABCD · có đáy ABCD là hình vuông cạnh bằng a , góc giữa đường thẳng SA và mặt phẳng () ABCD bằng 60° . Tính theo a thể tích khối chóp S ABCD . . Câu 2. (KNTT11) Cho khối lăng trụ tam giác ABC A BC ′ ′ ′ · có đáy là tam giác đều cạnh bằng a , cạnh AA a ′ = và hình chiếu vuông góc H của A ′ trên mặt phẳng () ABC là trung điểm của BC . Tính theo a thể tích khối lăng trụ ABC A BC ′ ′ ′ · . Câu 3. (KNTT11) Cho hình chóp cụt đều ABCD A BC D ′ ′ ′ ′ · có đáy lớn ABCD là hình vuông cạnh bằng a 2 , đáy nhỏ A BC D ′ ′ ′ ′ là hình vuông cạnh bằng 2 2 a , các cạnh bên bằng nhau và bằng a . Tính theo a thể tích khối chóp cụt ABCD A BC D ′ ′ ′ ′ · . Câu 4. (CTST11) Cho hình chóp S ABC . có tam giác ABC vuông cân tại B AC a ,2 = , mặt phẳng () SAC vuông góc với mặt đáy () ABC . Các mặt bên ( ),( ) SAB SBC tạo với mặt đáy các góc bằng nhau và bằng 60° . Tính theo a thể tích V của khối chóp S ABC . . Câu 5. (CTST11) Cho hình chóp S ABCD . có SA vuông góc với mặt phẳng () ABCD và SA a = 3 , đáy ABCD là hình thang vuông tại A và B có AB a AD a BC a = = = , 3 , . Tính thể tích khối chóp S BCD . theo a . Câu 6. (CTST11) Cho hình lăng trụ đều ABC A BC ′ ′ ′ · có cạnh đáy bằng a . Biết ( ( )) 57 , 12 a d A A BC′ = . Tính ABC A B C V ′ ′ ′ · . Câu 7. (CTST11) Một hình hộp chữ nhật ABCD A BC D ′ ′ ′ ′ · có ba kích thước là 2 ,3 cm cm và 6 cm . Tính thể tích của khối tứ diện ACB D′′ . Câu 8. (CTST11) Cho hình chóp cụt tam giác đều ABC A BC ′ ′ ′ · có đường cao HH a2 ′ = . Cho biết AB a A B a 2, ′′ == . Gọi 11 BC, lần lượt là trung điểm của AB AC , . Tính thể tích của: a) Khối chóp cụt đều ABC A BC ′ ′ ′ · ; b) Khối lăng trụ AB C A B C 11 ′ ′ ′ · . Câu 9. (KNTT11) Cho hình chóp S ABC . có SA ABC AB a AC a ⊥ = = ( ); ; 2 và SBA 60° = , BAC 45° = . Tính theo a thể tích khối chóp S ABC . . Câu 10. (KNTT11) Cho khối chóp đều S ABCD . có đáy ABCD là hình vuông cạnh bằng a , góc giữa mặt phẳng () SCD và mặt phẳng () ABCD bằng 60° . Tính theo a thể tích khối chóp S ABCD . . Câu 11. (KNTT11) Cho hình lăng trụ ABC A BC ′ ′ ′ · có A B C ′ ′ ′ và AAC′′ là hai tam giác đều cạnh a . Biết ( ACC A A B C ) ( ) ′ ′ ′ ′ ′ ⊥ . Tính theo a thể tích khối lăng trụ ABC A BC . ′ ′ ′ . Câu 12. (KNTT11) Cho tú diên OABC có OA OB OC a = = = và AOB BOC 90 ; 60 °° == ; COA 120° = . Tính theo a thể tích khối tứ diện OABC. Câu 13. (KNTT11) Cho hình chóp S ABCD . có đáy ABCD là hình thoi tâm O , biết SO ABCD ⊥(), AC a BD a == 2 3, 2 và khoảng cách từ điểm A đến mặt phẳng () SBC bằng 3 2 a . Tính theo a thể tích khối chóp S ABCD . . Câu 14. (KNTT11) Cho hình chóp S ABC . có SA ABC SA ⊥= ( ), a và đáy ABC là tam giác vuông tại A AB a AC a , , 3 == . Kẻ AM vuông góc với SB tại M AN , vuông góc với SC tại N . Tính theo a thể tích khối chóp S AMN . . Câu 15. (KNTT11) Cho hình chóp S . ABC có SA ABC ⊥() và BAC 60° = , biết diện tích các tam giác ABC SAB , và SAC lần lượt là 3 3;9;12 . Tính thể tích khối chóp S ABC . 974 974"
+    },
+    {
+      "n": 4,
+      "bookPage": 975,
+      "image": "pages/004.webp",
+      "width": 1075,
+      "height": 1521,
+      "text": "Câu 16. (CTST11) Cho hình chóp S ABC . có đáy là tam giác đều cạnh a , cạnh bên SB vuông góc với mặt phẳng ( ), 2 ABC SB a = . Tính thể tích khối chóp S ABC . . Câu 17. (CTST11) Cho khối lăng trụ đứng ABC A BC ′ ′ ′ · có BB a ′ = , đáy ABC là tam giác vuông cân tại B và AC a = 2 . Tính thể tích V của khối lăng trụ đã cho. Câu 18. (CTST11) Cho hình lập phương ABCD A BC D ′ ′ ′ ′ · có AC a 3 ′ = . Tính thể tích của khối lập phương ABCD A BC D ′ ′ ′ ′ · . Câu 19. (CTST11) Tính thể tích của khối chóp cụt tam giác đều ABC A BC ′ ′ ′ · có chiều cao bằng 3 , 4 , a AB a A B a ′′ == . Dạng 2. Ứng dụng Câu 20. (KNTT11) Một thùng nước có dạng hình hộp chữ nhật ABCD A B C D AB m , 5 ′ ′ ′ ′ ·= , AA m AD m 3 , 4 ′ == . Đáy bể là hình chữ nhật A BC D ′ ′ ′ ′ được đặt trên một mặt phẳng nằm ngang. a) Giải tích vì sao khi nước trong bể phẳng lặng, thì phần nước đó ứng với một khối hộp chữ nhật. b) Tính mức nước trong bể (khoảng cách từ mặt nước đến đáy bể) khi thể tích phần nước trong bể là 3 40 m . Câu 21. (KNTT11) Người ta cắt bỏ bốn hình vuông cùng kích thước ở bốn góc của một tấm tôn hình vuông có cạnh 1 m để gò lại thành một chiếc thùng có dạng hình hộp chữ nhật không nắp. Hỏi cạnh của các hình vuông cần bỏ đi có độ dài bằng bao nhiêu để thùng hình hộp nhận được có thể tích lớn nhất? Câu 22. (CD11) Người ta xây dựng một chân tháp bằng bê tông có dạng khối chóp cựt tứ giác đều. Cạnh đáy dưới dài 5 m , cạnh đáy trên dài 2 m , cạnh bên dài 3 m . Biết rằng chân tháp được làm bằng bê tông tươi với giá tiền là 1470000 đồng 3 /m . Tính số tiền để mua bê tông tươi làm chân tháp theo đơn vị đồng (làm tròn kết quả đến hàng nghìn). Câu 23. (CD11) Người ta cần đổ bê tông để làm những viên gạch có dạng khối lăng trụ lục giác đều với chiều cao là 4 cm và cạnh lục giác dài 21,5 cm . Tính thể tích bê tông theo đơn vị centimét khối để làm một viên gạch như thế (làm tròn kết quả đến hàng phần mười). 975 975"
+    },
+    {
+      "n": 5,
+      "bookPage": 976,
+      "image": "pages/005.webp",
+      "width": 1075,
+      "height": 1521,
+      "text": "Câu 24. (CTST11) Tính thể tích một cái sọt đựng đồ có dạng hình chóp cụt tứ giác đều, đáy lớn có cạnh bằng 80 cm , đáy nhỏ có cạnh bằng 40 cm và cạnh bên bằng 80 cm. Câu 25. (CTST11) Một thùng đựng rác có dạng hình chóp cụt tứ giác đều. Đáy và miệng thùng có độ dài lần lượt là 60 cm và 120 cm , cạnh bên của thùng dài 100 cm . Tính thể tích của thùng. Câu 26. (KNTT11) Một bể chứa nước hình hộp chữ nhật ABCD A BC D ′ ′ ′ ′ · được đặt trên một mái nhà nghiêng so với mặt đất nằm ngang góc 10 , 1 , 1,5 AB m AD m ° == , AA m1 ′ = . Đáy bể là hình chữ nhật ABCD . Các điểm AB, cùng ở độ cao 5 m (so với mặt đất), các điểm CD, ở độ cao lớn hơn so với độ cao của các điểm AB, . Khi nước trong bể phẳng lặng người ta đo được khoảng cách giữa đường mép nước ở mặt phẳng ( ABB A ) ′′ và mặt đáy của bể là 80 cm . Tính thể tích của phần nước trong bể. 976 976"
+    },
+    {
+      "n": 6,
+      "bookPage": 977,
+      "image": "pages/006.webp",
+      "width": 1075,
+      "height": 1521,
+      "text": "Câu 27. (CD11) Một chì neo câu cá có dạng khối chóp cụt tứ giác đều được làm hoàn toàn bằng chì có khối lượng 137 g . Biết cạnh đáy nhỏ và cạnh đáy lớn của khối chóp cụt đều dài lần lượt 1 cm và 3 cm , khối lượng riêng của chì bằng 3 11,3 / g cm . Tính chiều cao của chì neo câu cá đó theo đơn vị centimét (làm tròn kết quả đến hàng đơn vị). Câu 28. (CD11) Một chiếc khay đựng đầy nước có dạng hình hộp chữ nhật với kích thước: chiều dài 20 cm , chiều rộng 10 cm , chiều cao 8 cm (Hình 50a ). Để san bớt nước cho đỡ đầy, người ta đổ nước từ chiếc khay thứ nhất đó sang chiếc khay thứ hai có dạng hình chóp cụt tứ giác đều với đáy khay là hình vuông nhỏ có đường chéo dài n cm( ) , miệng khay là hình vuông lớn có đường chéo dài 2 ( ) n cm (Hình 50 ) b . Sau khi đổ, mực nước ở khay thứ hai cao bằng 2 3 chiều cao của khay đó và lượng nước trong khay thứ nhất giảm đi 1 4 so với ban đầu. Tính thể tích của chiếc khay thứ hai theo đơn vị centimét khối. 977 977"
+    },
+    {
+      "n": 7,
+      "bookPage": 978,
+      "image": "pages/007.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "C. TRẮC NGHIỆM KHÁCH QUAN Câu 1. Thể tích của khối chóp có diện tích đáy S và chiều cao h là A. 1 3 V Sh = . B. V Sh = . C. V Sh = 3 . D. 1 2 V Sh = . Câu 2. Thể tích khối chóp cụt đều có diện tích đáy lớn là S , diện tích đáy nhỏ là S′ và chiều cao h là A. ( ) 1 . 2 V h S S S S = + +′ ′ . B. V h S S S S 3 . ( ) = + +′ ′ . C. V h S S S S ( . ) = + +′ ′ . D. ( ) 1 . 3 V h S S S S = + +′ ′ . Câu 3. Thể tích của khối lăng trụ có diện tích đáy B và chiều cao h là A. 1 3 V Bh = . B. V Bh = 3 . C. V Bh = . D. 2 3 V Bh = . Câu 4. Cho khối tứ diện OABC có các cạnh OA OB OC , , đôi một vuông góc với nhau và OA a = , OB b OC c = = , . Thể tích của khối tứ diện OABC bằng A. = 1 2 V abc . B. = 1 6 V abc . C. V abc = 3 . D. V abc = . Câu 5. Cho khối chóp có diện tích đáy B = 2 và chiều cao h =1. Thể tích của khối chóp đã cho bằng A. 3. B. 2. C. 6. D. 2 3 . Câu 6. Cho khối chữ nhật ABCD A B C D . ′ ′ ′ ′ có AB a = , AD a = 3 , AA a ′ = 3 . Thể tích của khối hộp đã cho bằng A. 3 3a . B. 3 9a . C. 3 7a . D. 3 27a . Câu 7. Cho khối chóp S ABC . có chiều cao bằng 3, đáy ABC có diện tích bằng 10. Thể tích khối chóp S ABC . bằng A. 2 . B. 15. C. 10 . D. 30. Câu 8. Cho khối lăng trụ có diện tích đáy là 2 3a và chiều cao 2 . a Thể tích khối lăng trụ đã cho bằng A. 3 a . B. 3 6a . C. 3 3a . D. 3 2a . Câu 9. Cho khối hộp chữ nhật có 3 kích thước 3;4;5. Thể tích của khối hộp đã cho bằng A. 10. B. 20 . C. 60 . D. 12. Câu 10. Thể tích khối chóp có chiều cao bằng 3h và diện tích đáy bằng S là A. V Sh = . B. 1 3 V Sh = . C. 1 2 V Sh = . D. V Sh = 3 . Câu 11. Cho khối chóp S ABCD . có đáy hình vuông cạnh a 2 , SA vuông góc với đáy, SA a = . Tính thể tích khối chóp S ABCD . A. 1 3 3 a . B. 2 3 3 a . C. 2 3 3 a . D. 3 2a . 978 978"
+    },
+    {
+      "n": 8,
+      "bookPage": 979,
+      "image": "pages/008.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Câu 12. Cho khối lăng trụ có diện tích đáy bằng 2 a 3 , khoảng cách giữa hai đáy của lăng trụ bằng a 6 . Tính thể tích V của khối lăng trụ. A. 3 V a = 3 2 . B. 3 V a = 2 . C. 3 2 3 a V = . D. 3 3 2 4 a V = . Câu 13. Cho khối chóp S ABC . có SA vuông góc với mặt phẳng ( ABC); SA a = và đáy ABC là tam giác có diện tích là 2 a . Khối chóp S ABC . có thể tích bằng A. 3 a . B. 2 3 3 a . C. 1 3 3 a . D. 3 3a . Câu 14. Cho khối chóp S ABCD . có đáy là hình chữ nhật, biết SA vuông góc với mặt phẳng ( ABCD) ; AB a = 3 , AD a = 2 và SB a = 5 . Tính thể tích V của khối chóp S ABCD . theo a. A. 3 8a . B. 3 4a . C. 4 3 3 a . D. 3 2a . Câu 15. Cho khối chóp S ABC . , có độ dài đường cao bằng 6 , đáy là tam giác ABC có diện tích bằng 8 . Thể tích khối chóp S ABC . bằng A. 48 . B. 24 . C. 16. D. 14. Câu 16. Cho khối chóp S ABCD . có đáy ABCD là hình chữ nhật có diện tích bằng 2 2a , cạnh bên SA vuông góc với mặt đáy. Biết thể tích khối chóp S ABCD . bằng 3 2a . Tính độ dài cạnh SA A. 2a . B. 3a . C. 4a . D. a . Câu 17. Cho khối lập phương ABCD A B C D . ′ ′ ′ ′ có cạnh bằng a . Thể tích V của khối lập phương ABCD A B C D . ′ ′ ′ ′ bằng A. 2 a . B. 3 a . C. 2 2 a . D. 3 3 a . Câu 18. Cho hình lăng trụ ABC A B C . ' ' ' có thể tích bằng 3 4a và diện tích đáy bằng 2 8a . Tính khoảng cách giữa hai đáy của lăng trụ. A. 2 a . B. 3 2 a . C. 2a . D. 6a . Câu 19. Cho khối chóp có diện tích đáy S =12 và chiều cao h = 5. Thể tích của khối chóp đã cho bằng A. 60. B. 20. C. 30. D. 80. Câu 20. Cho khối chóp có diện tích đáy bằng 2 3a và chiều cao bằng 2a . Thể tích của khối chóp đó bằng A B D C S 3a 2a 5a 979 979"
+    },
+    {
+      "n": 9,
+      "bookPage": 980,
+      "image": "pages/009.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "A. 3 6a . B. 3 3a . C. 3 2a . D. 3 3 a . Câu 21. Cho khối lăng trụ tứ giác đều có độ dài cạnh đáy và cạnh bên lần lượt là a và b . Thể tích của khối lăng trụ đó bằng A. 2 ab . B. 2 a b . C. 2 3 a b . D. 2 3 ab . Câu 22. Một đồ chơi có dạng khối chóp cụt tứ giác đều (hình vẽ bên dưới) với độ dài hai cạnh đáy lần lượt là 3 cm và 5 cm, chiều cao là 9 cm. Thể tích của khối chóp cụt tứ giác đều đó bằng A. 3 151 cm . B. 3 441 cm . C. 3 195 cm . D. 3 147 cm . Câu 23. Cho khối chóp S ABCD . có đáy ABCD là hình vuông cạnh a , SA ABCD ⊥ ( ), góc giữa cạnh bên SB và mặt phẳng đáy ABCD bằng 60°. Thể tích khối chóp S ABCD . bằng A. 3 3 3a . B. 1 3 3 3 a . C. 3 3 3 a . D. 3 a . Câu 24. Cho hình chóp S ABCD . có đáy ABCD là hình vuông cạnh a . Biết SA ABCD ⊥ ( ) và SA a = 3 . Thể tích của khối chóp S.ABCD là A. 3 3 12 a . B. 3 a 3 . C. 3 3 3 a . D. 3 4 a . Câu 25. Cho hình lăng trụ đứng ABC A B C . ′ ′ ′ có đáy ABC là tam giác vuông tại A , biết AB a = , AC a = 2 và A B a ′ = 3 . Tính thể tích của khối lăng trụ ABC A B C . ′ ′ ′. A. 3 2 2 3 a . B. 3 5 3 a . C. 3 5a . D. 3 2 2a . Câu 26. Cho hình chóp S ABCD . có đáy ABCD là hình vuông cạnh a , SAvuông góc với đáy, góc giữa đường thẳng SC và mặt phẳng ( ABCD) bằng 60°. Thể tích của khối chóp S ABCD . bằng A. 3 6 3 a . B. 3 3 3 a . C. 3 3 6 a . D. 3 6a . Câu 27. Cho khối chóp S ABC . có chiều cao bằng 6 , đáy ABC có diện tích bằng 8 . Thể tích khối chóp S ABC . bằng A. 32 . B. 8 . C. 16. D. 48 . Câu 28. Cho khối chóp tam giác đều S ABC . có cạnh đáy bằng 3a , các cạnh bên bằng 2a. Tính thể tích của khối chóp S ABC . . A. 3 3 3 4 a . B. 3 9 3 4 a . C. 3 9 3 2 a . D. 3 2 2 3 a . 980 980"
+    },
+    {
+      "n": 10,
+      "bookPage": 981,
+      "image": "pages/010.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Câu 29. Cho hình chóp tứ giác S ABCD . có đáy ABCD là hình chữ nhật, AB a = , AD a = 2 , cạnh bên SAvuông góc với mặt phẳng đáy và SA a = 3 . Tính thể tích của khối chóp S ABCD . . A. 3 2 6 a V = B. 3 V a = 6 C. 3 V a = 2 D. 3 V a = 2 Câu 30. Cho một hình chóp tam giác đều S.ABC có cạnh đáy bằng a , góc giữa cạnh bên và mặt phẳng đáy bằng 0 45 . Thể tích khối chóp đó là A. 3 3 . 12 a B. 3 . 12 a C. 3 . 36 a D. 3 3 . 36 a Câu 31. Thể tích của khối chóp tứ giác đều có tất cả các cạnh bằng a là A. 3 2 6 a . B. 3 2 3 a . C. 3 a . D. 3 2 2 a . Câu 32. Cho khối chóp đều S ABCD . có cạnh đáy là a , các mặt bên tạo với đáy một góc 60°. Tính thể tích khối chóp đó. A. 3 3 2 a B. 3 3 12 a C. 3 3 6 a D. 3 3 3 a Câu 33. Cho hình chóp S ABC . có SA vuông góc mặt đáy, M là trung điểm SA. Gọi V là thể tích khối chóp S ABC . , và V ' là thể tích khối chóp M ABC . . Giá trị của biểu thức ' V T V = là A. 1 2 T = . B. T = 3. C. T = 2 . D. 1 3 T = . Câu 34. Cho khối lăng trụ có diện tích đáy bằng 15 và chiều cao bằng 10. Tính thể tích V của khối lăng trụ đã cho. A. V = 50 . B. V = 75 . C. 25 3 V = . D. V = 150 . Câu 35. Cho hình lăng trụ có đáy là tam giác đều cạnh bằng 9 và chiều cao bằng 3 . Tính thể tích V của khối lăng trụ đã cho. A. 81 3 4 V = . B. 243 3 8 V = . C. 81 3 2 V = . D. 243 3 4 V = . Câu 36. Cho khối hộp ABCD A B C D . ′ ′ ′ ′ có đáy ABCD là hình thoi cạnh 2a , ABC =120 . AA' = a 2 , góc giữa AA' và mặt phẳng (ABCD) bằng 45 .Tính thể tích khối hộp. A. 3 a . B. 3 3a . C. 3 4 3a . D. 3 2 3a . Câu 37. Cho khối chóp cụt đều ABC.A' B'C'có đường cao h = 3cm , hai mặt đáy ABC, A'B'C' có cạnh tương ứng 4cm , 2cm .Tính thể tích khối chóp cụt. A. 3 4cm . B. 3 4 3cm . C. 3 7 3cm . D. 3 6 3cm Câu 38. Cho hình lăng trụ đứng ABC A B C . ′ ′ ′ có đáy là tam giác vuông cân tại A có AB AC a = = . Góc giữa mặt phẳng (ABC) và mặt phẳng (A'BC) bằng 45 .Tính thể tích khối lăng trụ. A. 3 a . B. 3 2a . C. 3 12 2 a . D. 3 4 2 a . 981 981"
+    },
+    {
+      "n": 11,
+      "bookPage": 982,
+      "image": "pages/011.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Câu 39. Cho hình chóp S ABC . có đáy ABC là tam giác vuông tại B , AB a = , AC a = 2 , SA ABC ⊥ ( ) và SA a = . Thể tích của khối chóp S ABC . bằng A. 3 3 3 a . B. 3 3 6 a . C. 3 3 a . D. 3 2 3 a . Câu 40. Cho khối hộp chữ nhật ABCD A B C D . ′ ′ ′ ′ , biết AB a = , BC a = 2 , AC a ′ = 21. Tính thể tích V của khối hộp đó. A. 3 4a . B. 3 16a . C. 3 8a . D. 3 8 3 a . Câu 41. Cho hình lập phương ABCD A B C D . ′ ′ ′ ′ có thể tích bằng 64. Khoảng cách từ điểm B đến mặt phẳng ( ADD A′ ′) bằng A. 4. B. 4 2 . C. 8. D. 8 2 . Câu 42. Cho hình lăng trụ tam giác đều ABC A B C . ′ ′ ′ có góc giữa hai mặt phẳng ( A BC ′ ) và ( ABC) bằng 60 , cạnh AB a = . Tính thể tích V của khối lăng trụ ABC A B C . ′ ′ ′. A. 3 3 3 8 V a = . B. 3 3 4 V a = . C. 3 3 4 V a = . D. 3 V a = 3 . Câu 43. Cho khối hộp chữ nhật ABCD A B C D . ′ ′ ′ ′ có đáy là hình vuông BD a = 4 , góc giữa hai mặt phẳng ( A BD′ ) và ( ABCD) bằng 60 . Thể tích của khối hộp chữ nhật đã cho bằng A. 3 V a = 48 3 . B. 16 3 3 9 V a = . C. 16 3 3 3 V a = . D. 3 V a =16 3 . Câu 44. Cho khối lăng trụ đứng ABC A B C . ′ ′ ′ có B C a ′ = 3 , đáy ABC là tam giác vuông cân tại B và AC a = 2 . Tính thể tích V của khối lăng trụ đứng ABC A B C . ′ ′ ′ . A. 3 V a = 2 . B. 3 V a = 2 . C. 3 2 3 a V = . D. 3 6 2 a V = . Câu 45. Cho hình chóp S ABCD . có ABCD là hình vuông cạnh 2a , SA vuông góc với mặt phẳng đáy. Góc giữa SC và ( ABCD) là 60°. Tính thể tích khối chóp S ABCD . . A. 3 a 6 . B. 8 3 6 3 a . C. 4 3 6 3 a . D. 1 3 6 2 a . S A B C D 60° 982 982"
+    },
+    {
+      "n": 12,
+      "bookPage": 983,
+      "image": "pages/012.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Câu 46. Cho hình chóp S ABC . có đáy ABC là tam giác đều cạnh a . Cạnh bên SA vuông góc với mặt đáy ( ABC). Khoảng cách từ A đến mặt phẳng (SBC) bằng 15 5 a . Tính thể tích khối chóp S ABC . . A. 3 2 a . B. 3 4 a . C. 3 a . D. 3 3 4 a . Câu 47. Cho hình chóp S ABC . có đáy là tam giác vuông tại A, AB AC = = 6, 8. Biết tam giác SAB là tam giác cân tại S và nằm trong mặt phẳng vuông góc với mặt đáy, SA = 5. Thể tích khối chóp S ABC . bằng A. 20 3 . B. 24 . C. 32. D. 40 . Câu 48. Cho hình chóp S ABCD . có đáy là hình chữ nhật với AB AD = = 3, 3 2 . Mặt bên (SAB) và (SBC) đều vuông góc với đáy và SA = 7 . Tính thể tích khối chóp S ABCD . . A. 12 5 . B. 21 2 . C. 63 2 . D. 36 5 . Câu 49. Cho hình chóp S ABCD . có đáy ABCD là hình thoi cạnh bằng a , góc BAD bằng 0 120 . Hai mặt phẳng (SAC) và (SBD) cùng vuông góc với mặt đáy. Góc giữa cạnh SB và mặt phẳng đáy là 0 30 . Tính thể tích V của chóp S ABCD . . A. 3 3 8 a V = . B. 3 3 4 a V = . C. 3 3 24 a V = . D. 3 3 12 a V = . Câu 50. Cho hình chóp S ABCD . có đáy ABCD là hình thang vuông tại A và B , AD BC a = = 2 . Tam giác SAB đều và nằm trong mặt phẳng vuông góc với đáy; khoảng cách từ điểm B đến mặt phẳng (SAD) bằng 3 6 a . Tính thể tích V của khối chóp S ABCD . theo a . A. 3 3 24 a V = . B. 3 3 72 a V = . C. 3 24 a V = . D. 3 3 8 a V = . Câu 51. Tính thể tích khối tứ diện đều có tất cả các cạnh bằng a . A. 3 a . B. 2 3 12 a . C. 1 3 12 a . D. 3 6a . Câu 52. Cho một hình chóp tam giác đều có cạnh đáy bằng a , góc giữa cạnh bên và mặt phẳng đáy bằng 0 60 . Thể tích khối chóp đó là: A. 3 3 12 a . B. 3 12 a . C. 3 36 a . D. 3 3 36 a . Câu 53. Kim tự tháp Kê - ốp ở Ai Cập được xây dựng vào khoảng 2500 năm trước Công nguyên. Kim tự tháp này là một khối chóp tứ giác đều có chiều cao là 150 m , cạnh đáy là 230 m .Thể tích của nó là: A. 3 2645000 m . B. 3 2650000 m . C. 3 2465000 m . D. 3 2564000 m . Câu 54. Cho hình chóp tứ giác đều S ABCD . độ dài cạnh đáy là 5. Biết rằng mặt phẳng (P) qua A và vuông góc với SC , cắt cạnh SB tại B′ với 2 3 SB SB ′ = . Tính thể tích của khối chóp S ABCD . . 983 983"
+    },
+    {
+      "n": 13,
+      "bookPage": 984,
+      "image": "pages/013.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "A. 125 6 6 . B. 125 6 4 . C. 125 6 2 . D. 125 6 3 . Câu 55. Cho hình chóp cụt ABC DEF . có chiều cao h cm = 3( ) . Hai đáy của hình chóp cụt là hai tam giác lần lượt có diện tích là 2 16( ) cm và 2 25( ) cm . Thể tích khối chóp cụt này là ? A. ( ) 3 61 cm . B. ( ) 3 41 cm . C. ( ) 3 20 cm . D. ( ) 3 183 cm . Câu 56. Cho hình chóp tam giác đều S ABC . có thể tích là 3 4,5a . Trên SA SB SC , , lần lượt lấy 3 điểm M N P , , sao cho 1 3 SM SN SP SA SB SC = = = . Thể tích khối chóp cụt ABC MNP . là bao nhiêu ? A. 3 3a . B. 3 15 4 a . C. 3 13 3 a . D. 3 4a . Câu 57. Cho hình lăng trụ đều ABC DEF . có AB = 3 . Gọi S là trọng tâm tam giác ABC . M N G , , lần lượt là trung điểm của SD SE SF , , . Giá trị của VMNG DEF . là bao nhiêu khi AD = 8 ? A. 21 3 4 . B. 21 3 2 . C. 14 3 3 . D. 14 3 5 . Câu 58. Cho hình chóp tứ giác S ABCD . có đáy là hình vuông cạnh a SA ABCD , ⊥( ). Gọi M là trung điểm SC . F H G K , , , lần lượt là trung điểm của MA MB MC MD , , , . Biết 22 ( , ) 11 a d MD SB = . Giá trị của VABCD FHGK . là ? A. 7 2 3 48 a . B. 7 2 3 32 a . C. 11 2 3 48 a . D. 11 3 3 32 a . Câu 59. Cho khối chóp tứ giác đều S ABCD . có tất cả các cạnh đều bằng a , có O tâm của đáy. Thể tích khối chóp S ABCD . bằng. A. 3 3 6 a . B. 3 2 6 a . C. 3 2 2 a . D. 3 3 2 a . Câu 60. Kim tự tháp Cheops là kim tự tháp lớn nhất trong các kim tự tháp ở Ai Cập, được xây dựng vào thế kỷ 26 trước Công nguyên, và là một trong bảy kỳ quan của thế giới cổ đại. Kim tự tháp có dạng hình chóp đáy là hình vuông có cạnh dài khoảng 230m , các cạnh bên bằng nhau và dài khoảng 219m ( kích thước hiện nay). ( Theo britannica.com). Thể tích kim tự tháp đó bằng (độ chính xác đến hàng đơn vị). A. 3 3.286.430m . B. 3 2.586m . C. 3 2.586.215m . D. 3 2.586.216m . 984 984"
+    },
+    {
+      "n": 14,
+      "bookPage": 985,
+      "image": "pages/014.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Câu 61. Cho khối chóp S ABC . có thể tích là V . Gọi B C ′ ′ , lần lượt là trung điểm của AB AC , . Tính theo V thể tích khối chóp S AB C . ′ ′ . s A. 1 3 V . B. 1 2 V . C. 1 12 V . D. 1 4 V . Câu 62. Cho hình chóp S.ABC. Gọi M, N, P lần lượt là trung điểm AB, BC, CA. Gọi V là thể tích khối chóp S.ABC và V′ là thể tích khối chóp S.NMP. Tính tỉ số V V ′ . A. 1 2 . B. 1 6 . C. 1 4 . D. 1 3 . Câu 63. Cho khối chóp tứ giác S ABCD . có đáy ABCD là hình bình hành tâm I. Gọi 1 2 V V, lần lượt là thể tích khối chóp S ABI S ABCD . , . . Tính 1 2 V V . A. 1 2 1 6 V V = . B. 1 2 1 3 V V = . C. 1 2 1 2 V V = . D. 1 2 1 4 V V = . Câu 64. Cho hình chóp S ABCD . có đáy là hình bình hành, M N, lần lượt là trung điểm của BC và CD . Biết thể tích của khối chóp S ABCD . là V . C' B' C B A S 985 985"
+    },
+    {
+      "n": 15,
+      "bookPage": 986,
+      "image": "pages/015.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Khi đó thể tích của khối tứ diện S CMN . là A. 6 V . B. 8 V . C. 3 8 V . D. 4 V . Câu 65. Cho hình lăng trụ tam giác đều ABC A B C . ′ ′ ′ có AB a = 2 , AA a ′ = 3 . Tính thể tích khối lăng trụ ABC A B C . ′ ′ ′. A. 3 3 4 a . B. 3 4 a . C. 3 3a . D. 3 a . Câu 66. Tính thể tích V của khối chữ nhật ABCD A B C D . ′ ′ ′ ′ biết rằng AB a = , AD a = 2 , AC a ′ = 14 . A. 3 14 3 a V = . B. 3 V a = 2 . C. 3 V a = 6 . D. 3 V a = 5 . Câu 67. Một hình trụ có thiết diện qua trục là hình vuông, diện tích xung quanh bằng 2 36πa . Tính thể tích V của lăng trụ lục giác đều nội tiếp hình trụ. A. 3 V a = 27 3 . B. 3 V a = 81 3 . C. 3 V a = 24 3 . D. 3 V a = 36 3 . Câu 68. Cho khối chóp tam giác đều S ABC . có cạnh đáy bằng a và cạnh bên bằng 2a . Tính thể tích V của khối chóp S ABC . . A. 3 11 6 a V = . B. 3 11 4 a V = . C. 3 13 12 a V = . D. 3 11 12 a V = . Câu 69. Cho khối chóp tứ giác đều S ABCD . có cạnh đáy bằng a , góc giữa mặt bên và mặt đáy bằng 60 . Thể tích V của khối chóp S ABCD . bằng? A. 3 3 2 a V = . B. 3 2 2 a V = . C. 3 3 6 a V = . D. 3 2 6 a V = . Câu 70. Thể V của khối bát diện đều cạnh bằng a 3 là? A. 3 V = 6a . B. 3 V = 6a . C. 4 3 3 a . D. 3 V = a . Câu 71. Cho hình lăng trụ ABC A B C . ' ' ' có đáy là tam giác ABC vuông cân tại B cạnh là a và (A ABB ABC ' ')⊥( ) có AA a A AB ' 2 , ' 60 = = ° . Khi đó thể tích hình lăng trụ ABC A B C . ' ' ' bằng A. 3 5 3 a . B. 3 3 2 a . C. 3 5 2 a . D. 3 3 3 a . 986 986"
+    },
+    {
+      "n": 16,
+      "bookPage": 987,
+      "image": "pages/016.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Câu 72. Cho hình lăng trụ ABC A B C . ' ' ' có đáy là tam giác đều cạnh bằng a , AA a '= và đỉnh A' cách đều A B C , , . Tính thể tích khối lăng trụ ABC A B C . ' ' '. A. 3 2 2 a . B. 3 2 3 a . C. 3 2 4 a . D. 3 3 4 a . Câu 73. Cho lăng trụ ABCD A B C D . ' ' ' ' có đáy ABCD là hình vuông tâmO cạnh a . Biết O là hình chiếu của A' lên mặt phẳng (ABCD), mặt phẳng(AA B B ' ' ) hợp với đáy một góc 30°. Thể tích khối lăng trụ ABCD A B C D . ' ' ' ' bằng A. 3 2 2 a . B. 3 3 2 a . C. 3 2 3 a . D. 3 3 6 a . Câu 74. Cho khối lăng trụ tam giác ABC A B C . ' ' ' có đáy là tam giác đều cạnh bằng a , cạnh AA a '= và hình chiếu vuông góc H của A' trên mặt phẳng (ABC) là trung điểm của BC . Thể tích khối lăng trụ ABC A B C . ' ' ' bằng A. 3 3 4 a . B. 3 3 8 a . C. 3 2 8 a . D. 3 2 4 a . Câu 75. Cho khối lăng trụ ABCD A B C D . ′ ′ ′ ′ có thể tích bằng 12 , đáy ABCD là hình vuông tâm O. Thể tích của khối chóp A BCO ′. bằng A. 1. B. 4 . C. 3. D. 2 . Câu 76. Cho khối lăng trụ tam giác ABC A B C . ′ ′ ′. Gọi M , N lần lượt là trung điểm của BB′ và CC′ . Mặt phẳng ( A MN ′ ) chia khối lăng trụ thành hai khối đa diện. Gọi V1 là thể tích của khối đa diện chứa đỉnh B và V2 là thể tích khối đa diện còn lại. Tính tỉ số 1 2 V V . A. 1 2 7 2 V V = . B. 1 2 2 V V = . C. 1 2 3 V V = . D. 1 2 5 2 V V = . Câu 77. Cho lăng trụ tam giác ABC A B C . ′ ′ ′ có đáy là tam giác đều cạnh a . Độ dài cạnh bên bằng 4a . Mặt phẳng (BCC B′ ′) vuông góc với đáy và B BC ′ = ° 30 . Thể tích khối chóp ACC B . ′ ′ là: A. 3 3 6 a . B. 3 3 12 a . C. 3 3 18 a . D. 3 3 2 a . Câu 78. Cho khối lăng trụ tam giác ABC A B C . ' ' ' có thể tích bằng 30 (đơn vị thể tích). Thể tích của khối tứ diện AA B C ′ ′ ′ là: A. 5 (đơn vị thể tích). B. 10 (đơn vị thể tích). C. 12,5 (đơn vị thể tích). D. 7,5 (đơn vị thể tích). O D A B C A' B' C' D' M 987 987"
+    },
+    {
+      "n": 17,
+      "bookPage": 988,
+      "image": "pages/017.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Câu 79. Cho khối chóp S ABC . có SA a = , SB a = 2 , SC a = 3 . Thể tích lớn nhất của khối chóp là A. 3 a 6 . B. 3 6 2 a . C. 3 6 3 a . D. 3 6 6 a . Câu 80. Mặt phẳng ( ) P cố định chứa điểm S . Trên tia Sx vuông góc với mặt phẳng ( ) P , lấy điểm A sao cho SA =1. Trên mặt phẳng ( ) P , hai điểm B và C thay đổi thỏa mãn SB SC + = 4 và 90o BSC = . Tính giá trị lớn nhất của thể tích tứ diện SABC khi B C, thay đổi trên ( ) P A. 1 3 . B. 4 9 . C. 2 3 . D. 1 2 . Câu 81. Cho hình chóp S ABC . đáy là tam giác đều cạnh a , có thể tích bằng V . Hình chiếu của S lên mặt đáy trùng với tâm O của đường tròn ngoại tiếp đáy, SO a 2 = . Một lăng trụ tam giác đều có đáy dưới nằm trên đáy hình chóp, ba đỉnh của đáy nằm trên ba cạnh bên hình chóp. V1 là thể tích lớn nhất của lăng trụ khi a không đổi. Tính V1 V . A. 2 3 . B. 4 9 . C. 3 4 . D. 1 2 . Câu 82. Khối chóp tam giác S ABC . có đáy ABC là tam giác vuông cân tại C và SA ABC SC ⊥ = ( ), a . Thể tích khối chóp lớn nhất khi góc giữa đường thẳng SC và ( ABC) bằng α. Tính cosα . A. 3 3 . B. 3 2 . C. 1 2 . D. 6 3 . Câu 83. Cho khối chóp S ABCD . có ABCD là hình vuông cạnh 3a . Tam giác SAB cân tại S và nằm trong mặt phẳng vuông góc với đáy. Tính góc giữa SC và ( ABCD) , biết thể tích của khối chóp S ABCD . là 3 9 15 2 a . A. 30°. B. 45°. C. 60°. D. 90°. Câu 84. Cho hình chóp tứ giác đều có chu vi đáy bằng 8a và thể tích của khối chóp 3 4 2 3 a . Tính góc giữa cạnh bên của khối chóp với mặt phẳng đáy. A. 30°. B. 45°. C. 60°. D. 90°. Câu 85. Cho hình lăng trụ đứng tam giác ABC A B C . ' ' ' có chiều cao bằng a . Tam giác A BC ' có diện tích 2 3 2 a và thể tích hình lăng trụ bằng 3 3 4 a .Tính góc nhị diện [A BC A ′, , ]. A. 30°. B. 45°. C. 60°. D. 90°. Câu 86. Cho lăng trụ đứng ABC A B C . ' ' ' có đáy ABC là tam giác đều cạnh 2a . Thể tích khối lăng trụ ABC A B C . ' ' ' bằng 3 6a . Tính góc giữa đường thẳng A B' và mặt đáy ( ABC). A. 30°. B. 45°. C. 60°. D. 90°. Câu 87. Cho hình chóp S ABC . có thể tích bằng 3 4a và diện tích tam giác SAC bằng 2 2a . Tính khoảng cách từ B đến mặt phẳng (SAC). A. 2a . B. 6a . C. 4a . D. 8a . 988 988"
+    },
+    {
+      "n": 18,
+      "bookPage": 989,
+      "image": "pages/018.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Câu 88. Cho hình chóp S ABCD . có SA ABCD ⊥( ), SA a = 3 . Biết đáy ABCD là hình chữ nhật có AB a AD a = = , 2 . Tính khoảng cách giữa hai đường thẳng SB và AD . A. 6 4 a . B. a 3 . C. 6 2 a . D. 3 2 a . Câu 89. Cho hình chóp tứ giác đều S ABCD . có độ dài các cạnh bằng a . Gọi M là trung điểm SB . Tính khoảng cách từ D đến mặt phẳng (MAC). A. 2 a . B. a . C. 2a . D. 4 a . Câu 90. Khối chóp S ABCD . có đáy là hình vuông cạnh bằng a. Mặt bên SAB là tam giác đều nằm trong mặt phẳng vuông góc với đáy. Khi đó thể tích khối chóp S ABCD . là: A. 3 3 . 6 a . B. 3 3 . 2 a C. 3 3 . 4 a D. 3 a 3. Câu 91. Tính thể tích V của khối lăng trụ ABC A B C . ' ' ' có đáy ABC là tam giác vuông cân tại B , BA BC a = = và B A B B B C a ' ' ' 2 = = = . A. 7 3 4 a . B. 3 14 4 a . C. 3 7a . D. 3 2 7a . Câu 92. Cho khối chóp cụt đều ABCD A B C D . ′ ′ ′ ′ , đáy ABCD và A B C D ′ ′ ′ ′ có độ dài cạnh lần lượt là 6 a và 3a , độ dài cạnh bên bằng 4a. Tính thể tích của khối chóp cụt đều ABCD A B C D . ′ ′ ′ ′ . A. 3 3 41 2 a . B. 3 46 2 a . C. 3 21 46 2 a . D. 3 41 2 a . 989 989"
+    },
+    {
+      "n": 19,
+      "bookPage": 990,
+      "image": "pages/019.webp",
+      "width": 1075,
+      "height": 1521,
+      "text": "D. TRẮC NGHIỆM ĐÚNG SAI Câu 1. Cho hình lăng trụ ABC A B C . ′ ′ ′ có đáy là tam giác đều cạnh bằng a. Điểm A′ cách đều A B C ,, và AA a ′ = 3. a) A O ABC ′ ⊥( ) với O là tâm đường tròn ngoại tiếp tam giác ABC. b) (( ) ( )) 3 ;. 2 d ABC A B C a ′ ′ ′ = c) 3 . 2 . 6 ABC A B C a V ′ ′ ′ = d) Gọi M là trung điểm BC′′ , khi đó 3 . 3 . 6 M ABC a V = Câu 2. Cho hình lập phương ABCD A B C D . ′ ′ ′ ′ có cạnh bằng a, đáy ABCD tâm O. a) d A BD a ( ; 2. ) = b) ( ) 2 ,. 2 a d DD AC ′ = c) ( ) 3 ;. 2 a d BB A C ′′ = d) 3 12 A MND a V ′ = với MN, lần lượt là trung điểm của CC′ và DD′ . Câu 3. Cho hình chóp SABCD có đáy ABCD là hình vuông tâm O cạnh a . SA ABCD ⊥ ( ) và SA a = 2 . Gọi MN, lần lượt là trung điểm của các cạnh BC CD , . Xét tính đúng – sai của các khẳng định sau. a) d C SAB a ( ;( )) = . b) ( ( )) 5 ; 2 d A SBD a = . c) 3 2 8 SAMN a V = . d) ( ) 130 ; 6 d DM SN a = . Câu 4. Cho lăng trụ tam giác ABC A B C . ′ ′ ′ có đáy ΔABC đều cạnh a , tâm O . A A A B A C a ′ ′ ′ = = = 2 . Xét tính đúng – sai của các khẳng định sau. 990 990"
+    },
+    {
+      "n": 20,
+      "bookPage": 991,
+      "image": "pages/020.webp",
+      "width": 1075,
+      "height": 1521,
+      "text": "a) ( ( )) 39 ; 3 d A ABC a ′ = . b) ( ) 15 ; 2 d A AB a ′ = . c) ( ) 11 ; 4 d AB A C a ′ = . d) 3 11 12 AB C C a V ′′ = . Câu 5. Cho hình chóp S ABC . có đáy là tam giác ABC vuông tại B có AB ACB 1, 30° == . Biết SA vuông góc với mặt đáy và SA = 2 . Gọi H là hình chiếu của A trên SB . Khi đó: a) d A SB AH ( , ) = b) 3 ( ,( )) 3 d B SAC = c) BC = 3 d) Thể tích khối chóp S ABC . bằng: 3 6 Câu 6. Cho hình lăng trụ tam giác đều ABC A B C ′ ′ ′ · có cạnh đáy bằng 2a , khoảng cách từ điểm A ′ đến mặt phẳng ( AB C ) ′′ bằng 3 2 a . Khi đó: a) Trong mặt phẳng ( A B C ) ′ ′ ′ , kẻ A H B C ′ ′ ′ ⊥ tại H . Khi đó: B C AA H ' ' ( ' ) ⊥ b) d ABC A B C a (( ), . ( )) ′ ′ ′ = c) Diện tích đáy của lăng trụ là: 2 a 5 d) Thể tích khối lăng trụ là: 3 a 3 Câu 7. Xét khối tứ diện ABCD có cạnh AB x = , các cạnh còn lại đều bằng 23 . Các mệnh đề sau đúng hay sai? a) Diện tích tam giác BCD bằng SBCD = 33 . b) 3 2 36 3 V x x ABCD =− . c) Khi x = 3 thì 9 4 V = . 991 991"
+    },
+    {
+      "n": 21,
+      "bookPage": 992,
+      "image": "pages/021.webp",
+      "width": 1075,
+      "height": 1521,
+      "text": "d) Khi x = 32 thì thể tích khối tứ diện ABCD đạt giá trị lớn nhất. Câu 8. Một người thiết kế một bể kính hình lăng trụ lục giác đều, có cạnh đáy bằng 20cm , chiều cao bằng 50cm . Người đó dùng một vòi bơm nước vào bể với tốc độ 3 200 / cm s (biết 1 lít nước bằng 3 1000cm , giả sử độ dày kính và đường nối các mép kính là không đáng kể). a) Bể kính là lăng trụ đứng, có đáy là lục giác đều. b) Diện tích đáy của bể kính là 2 40 3 cm . c) Bể chứa được tối đa 52 lít nước (kết quả làm tròn đến hàng đơn vị). d) Sau khi bơm 2 phút, mực nước trong bể cao 24cm (kết quả làm tròn đến hàng đơn vị). Câu 9. Cho hình chóp S ABCD . có đáy là hình chữ nhật; AB a AD a == ;2 . Tam giác SAB cân tại S và nằm trong mặt phẳng vuông góc với đáy. Góc giữa đường thẳng SC và mp ( ABCD) bằng 45° . Gọi M là trung điểm của SD , H là trung điểm AB . Xét tính đúng sai của các mệnh đề sau: a) Góc giữa đường thẳng SC và mp ( ABCD) là SCH . b) Thể tích S ABCD . là 3 17 3 a c) Thể tích S ACM . là 3 17 6 a d) Khoảng cách từ M đến (SAC) là 1513 89 a d = . Câu 10. Cho hình chóp tứ giác đều S ABCD . có O là giao điểm của AC và BD, cạnh đáy bằng 22 a . Gọi α là góc tạo bởi hai mặt phẳng (SCD) và ( ABCD) là 60° . Xét tính đúng sai của các mệnh đề sau: a) Góc tạo bởi hai mặt phẳng (SCD) và ( ABCD) là α= SDO . b) tanα= SO OM với M là trung điểm CD . c) Chiều cao của khối chóp là SO a = 26 . d) Thể tích của khối chóp là 86 3 3 Va = . 992 992"
+    },
+    {
+      "n": 22,
+      "bookPage": 993,
+      "image": "pages/022.webp",
+      "width": 1075,
+      "height": 1521,
+      "text": "Câu 11. Cho khối chóp cụt tứ giác đều ABCD A B C D . ′ ′ ′ ′ có cạnh đáy dưới bằng 5 m, cạnh đáy trên bằng 2 m, cạnh bên bằng 3 m. Xét tính đúng sai của các mệnh đề sau: a) Diện tích đáy dưới bằng 2 4m . b) Diện tích đáy trên bằng 2 25 m . c) Chiều cao của khối chót cụt bằng 32 m 2 . d) Thể tích của khối chóp cụt bằng 3 30 m Câu 12. Trong không gian cho lăng trụ ABC A B C . ′ ′ ′ có đáy là tam giác vuông tại A với BC a ABC = = ° 2 , 60 mặt bên ( ABB A′′) vuông góc với đáy, tam giác AA B′ cân tại A′ , cạnh AA b b a ′ => ,2( ) . Xét tính đúng sai của các mệnh đề sau: a) Kẻ A H AB H AB ′ ⊥∈ , khi đó A H ABC ′ ⊥ ( ) và H là trung điểm của AB . b) Độ dài 22 A H b a ′ =− . c) Diện tích của tam giác ABC bằng 2 a 3 . d) Thể tích khối lăng trụ ABC A B C . ′ ′ ′ bằng 3 2 2 2 4 4 a b a − . Câu 13. Cho hình lăng trụ tam giác đều ABC A B C . ′ ′ ′ cạnh đáy bằng a và cạnh bên bằng a . a) Hình lăng trụ ABC A B C . ′ ′ ′ là hình lăng trụ đứng. b) Chiều cao của hình lăng trụ bằng 2a . c) Diện tích đáy hình lăng trụ 2 Sa ΔABC = 3 . d) Thể tích hình lăng trụ tam giác đều ABC A B C . ′ ′ ′ bằng 3 3 12 a . 993 993"
+    },
+    {
+      "n": 23,
+      "bookPage": 994,
+      "image": "pages/023.webp",
+      "width": 1075,
+      "height": 1521,
+      "text": "Câu 14. Cho hình chóp S ABCD . có ABCD là hình vuông cạnh a , SA ABCD ⊥ ( ) , góc giữa đường thẳng SC và mặt phẳng ( ABCD) bằng 60 . Gọi H là hình chiếu của A trên SB . a) Diện tích hình vuông ABCD bằng 2 a . b) Góc giữa SC và mặt phẳng ( ABCD) là SCA = 60 . c) SA a = 6 . d) Thể tích của hình chóp 3 6 3 SABC a V = . Câu 15. Cho hình chóp S ABC . có đáy ABC là tam giác đều, mặt bên SAB nằm trong mặt phẳng vuông góc với mặt đáy và tam giác SAB vuông tại S , SA a = 3 , SB a = . a) SA ABC ⊥( ). b) Chiều cao khối chóp S ABC . bằng 2a . c) Diện tích tam giác ABC là 2 a 3 . d) Thể tích của khối chóp S ABC . là 3 2 a . Câu 16. Cho hình chóp đều S ABCD . có cạnh đáy bằng a và cạnh bên tạo với đáy một góc 60° . a) SA ABCD ⊥ ( ). b) Diện tích đáy bằng 2 a . c) Chiều cao khối chóp bằng 2a. d) Thể tích của khối chóp S ABCD . là 3 6 6 a . Câu 17. Cho khối chóp cụt tứ giác đều ABCD A B C D . ′ ′ ′ ′ đáy lớn ABCD , đáy nhỏ A B C D ′ ′ ′ ′ có cạnh bên bằng 8a ; cạnh đáy lớn bằng 8a ; cạnh đáy bé bằng 4a . Xét tính đúng, sai của các khẳng định sau: a) Diện tích đáy lớn ABCD là 2 43a . b) Khoảng cách từ C′ đến mặt phẳng ( ABCD) bằng 2 14a . c) Thể tích của hình chóp D ABCD ′ . bằng 3 32 14a . 994 994"
+    },
+    {
+      "n": 24,
+      "bookPage": 995,
+      "image": "pages/024.webp",
+      "width": 1075,
+      "height": 1521,
+      "text": "d) Thể tích khối chóp cụt tứ giác đều là 3 224 14 3 a . Câu 18. Người ta xây dựng một chân tháp bằng bê tông có dạng khối chóp cụt tứ giác đều ABCD MNPQ . như hình vẽ cạnh đáy dưới dài 5 m , cạnh đáy trên dài 2 m , cạnh bên dài 3 m . Xét tính đúng, sai của các khẳng định sau: a) Hiệu diện tích hai mặt đáy lớn và mặt đáy nhỏ 2 20m . b) Chiều cao hình chóp cụt đều là 32 2 . c) Gọi T H K ,, lần lượt là hình chiếu của M Q N ,, trên mặt phẳng ABCD thể tích hình lăng trụ THK MQN . là ( ) 2 33 m . d) Tháp được làm bằng bê tông tươi với giá tiền là 1.000.000 đồng 3 /m . Số tiền để mua bê tông tươi làm chân tháp theo đơn vị triệu đồng (làm tròn kết quả đến hàng đơn vị) là 28 (triệu đồng). Câu 19. Cho hình chóp S ABC . có ABC là tam giác đều cạnh 1 và cạnh bên SA vuông góc với đáy, với 1 2 SA = . Xét tính đúng, sai của các khẳng định sau: a) Diện tích đáy của hình chóp S ABC . là 3 4 . b) Thể tích của khối chóp S ABC . bằng 3 8 . c) Góc tạo bởi mặt phẳng (SBC) và mặt phẳng ( ABC) bằng 60° . d) Gọi PQ, lần lượt là trung điểm SB SC , . Thể tích khối chóp A BCQP . bằng 3 12 . Câu 20. Cho khối chóp S ABC . có đáy ABC là tam giác đều cạnh 22 , SA vuông góc với mặt phẳng đáy. Xét tính đúng, sai của các khẳng định sau: a) Nếu SA = 23 thì thể tích khối chóp S ABC . bằng 2 . b) Thể tích khối chóp S ABC . bằng 8 thì chiều cao khối chóp đã cho bằng 43 . c) Nếu SC = 23 thì thể tích khối chóp S ABC . bằng 43 3 . d) Nếu góc giữa (SBC) và ( ABC) bằng 30° thì thể tích khối chóp S ABC . bằng 3 . 3 Câu 21. Cho hình chóp S ABCD . , đáy ABCD là hình vuông cạnh a , cạnh bên SA a = và vuông góc với mặt phẳng đáy. Gọi M và N lần lượt là trung điểm của các cạnh SB và SD . 995 995"
+    },
+    {
+      "n": 25,
+      "bookPage": 996,
+      "image": "pages/025.webp",
+      "width": 1075,
+      "height": 1521,
+      "text": "a) . . 1 2 S ABC S ABCD V V = . b) . . 1 2 M ABC S ABC V V = . c) . . 1 3 S AMC S ABC V V = . d) . . 1 8 S AMN S ABCD V V = . Câu 22. Cho hình chóp S ABCD . , đáy ABCD là hình vuông tâm O cạnh a , SO a = và SO ABCD ⊥( ) . Gọi M là trung điểm của SA và N là một điểm thuộc cạnh SD . a) 3 . 3 S ABCD a V = . b) . . 1 2 S ABD S ABCD V V = . c) . . 1 4 M ABD S ABD V V = . d) . . 2 S MBN S ABD V SN V SD = . Câu 23. Cho hình lập phương ABCD A B C D . ′ ′ ′ ′ cạnh bằng 2a . Gọi M và N lần lượt là trung điểm của các cạnh AB và AD. M′ và N′ lần lượt là hình chiếu vuông góc của M và N trên các cạnh AB′′ , AD′′ . a) Thể tích khối lập phương ABCD A B C D . ′ ′ ′ ′ bằng 3 6a . b) .. 1 8 VV AMN A M N ABCD A B C D ′ ′ ′ ′ ′ ′ ′ = . c) Thể tích khối lăng trụ BCDNM B C D N M . ′ ′ ′ ′ ′ bằng 3 7a . d) Gọi I là một điểm thuộc đoạn thẳng MM′ . Mặt phẳng qua I và song song với ( ABCD) cắt các đường thẳng BB′ , CC′, DD′, NN′ lần lượt tại E , F , G và H sao cho thể tích khối lăng trụ EFGHI B C D N M . ′ ′ ′ ′ ′ bằng 3 a . Khi đó IM IM = 6 ′ . Câu 24. Cho lăng trụ đứng ABC A B C . ′ ′ ′ . Tam giác ABC vuông cân tại A, AB a = . Cạnh bên AA a ′ = 2 . Gọi M và N lần lượt là trung điểm của các cạnh AB và AC . M′ và N′ lần lượt là hình chiếu vuông góc của M và N trên các cạnh AB′′ , AC′′ . 996 996"
+    },
+    {
+      "n": 26,
+      "bookPage": 997,
+      "image": "pages/026.webp",
+      "width": 1075,
+      "height": 1521,
+      "text": "a) 3 Va ABC A B C . ′ ′ ′ = . b) 3 . 4 AMN A M N a V ′ ′ ′ = . c) .. 1 2 VV BCNM B C N M ABC A B C ′ ′ ′ ′ ′ ′ ′ = . d) Gọi P là điểm thỏa mãn PB kPC = ( k < 0 ) và P′ là hình chiếu vuông góc của P trên BC′′ . Khi đó thể tích khối lăng trụ MNP M N P . ′ ′ ′ không phụ thuộc vào vị trí điểm P . Câu 25. Cho tứ diện đều S ABC . có cạnh là a . Gọi G là trọng tâm tam giác ABC . a) Đường thẳng SG vuông góc mặt phẳng ( ABC). b) Gọi M là giao điểm của AG và BC . Độ dài 6 3 a SG = . c) Thể tích của khối chóp S ABC . là 3 . 2 4 S ABC a V = . d) Thể tích của khối chóp G SCM . là 3 . 2 12 G SCM a V = . Câu 26. Cho hình chóp tứ giác đều S ABCD . có cạnh bên bằng 2a , góc giữa mặt bên và mặt đáy bằng 60° . O là tâm của hình vuông ABCD. a) SO ABCD ⊥( ) b) Cạnh đáy của hình chóp bằng 4 5 a AB = . c) Chiều cao của hình chóp bằng 23 5 a SO = d) Thể tích khối chóp S ABCD . là 3 . 32 3 15 S ABCD a V = Câu 27. Cho hình lăng trụ ABC A B C . ′ ′ ′ có đáy là tam giác đều cạnh a . Hình chiếu vuông góc của điểm A′ lên mặt phẳng ( ABC) trùng với trọng tâm O của tam giác ABC . Biết độ dài 2 3 a AA′ = . a) Đường thẳng BC vuông góc với đường thẳng AA′ . 997 997"
+    },
+    {
+      "n": 27,
+      "bookPage": 998,
+      "image": "pages/027.webp",
+      "width": 1075,
+      "height": 1521,
+      "text": "b) Gọi K là giao điểm của AO và BC . Độ dài 6 a AO′ = . c) Thể tích của khối lăng trụ ABC A B C . ′ ′ ′ là 3 . 3 36 ABC A B C a V ′ ′ ′ = . d) Thể tích của khối chóp K A AB . ′ là 3 . 3 24 K A AB a V ′ = . Câu 28. Cho hình lăng trụ ABC A B C . ′ ′ ′ có AA a ′ = , đáy ABC là tam giác đều, hình chiếu vuông góc của điểm A′ trên mặt phẳng ( ABC) trùng với trọng tâm G của tam giác ABC . Mặt phẳng (BB C C ′′ ) tạo với mặt phẳng ( ABC) góc 60° . Gọi M , M′ lần lượt là trung điểm của BC , BC′′. a) BC AA M M ⊥( ′′ ). b) A AM′ =° 60 . c) 3 2 a AB = . d) Tính thể tích V của khối lăng trụ ABC A B C . ′ ′ ′ là 3 . 32 ABC A B C a V ′ ′ ′ = . Câu 29. Cho hình lập phương ABCD A B C D . ′ ′ ′ ′ cạnh bằng a . Gọi M là điểm thuộc cạnh DD′ sao cho 1 ' 3 MD DD ′ = . Gọi E AM A D =∩ ′′ , mặt phẳng () AMB′ cắt cạnh CD′′ tại K , K B E C D =∩ ′ ′ ′ như hình vẽ sau: . a) Thể tích khối lập phương ABCD A B C D . ′ ′ ′ ′ là 3 Va = b) Thể tích khối đa diện D KM A B A ′ ′ ′ . là 1 3 27 a c) Tỉ số thể tích khối đa diện D KM A B A ′ ′ ′ . và ABCD A B C D . ′ ′ ′ ′ là 13 54 VAA B MD K V ′ ′ ′ = d) Thể tích khối đa diện lồi ABCDMKC B′′ bằng 26 3 27 a . Câu 30. Cho khối lăng trụ ABC A B C . ′ ′ ′ . Đường thẳng đi qua trọng tâm G của tam giác ABC và song song với BC cắt các cạnh AB, AC lần lượt tại M, N. Mặt phẳng ( A MN ′ ) chia khối lăng trụ thành hai phần. Tỉ số thể tích (phần bé chia phần lớn) của hai phần này là k . 998 998"
+    },
+    {
+      "n": 28,
+      "bookPage": 999,
+      "image": "pages/028.webp",
+      "width": 1075,
+      "height": 1521,
+      "text": "a) Thiết diện tạo bởi ( A MN ′ ) với khối lăng trụ là một tứ giác. b) 2 3 AM AB = c) 2 3 AMN ABC SS ΔΔ = d) 4 23 k = Câu 31. Cho hình chóp tứ giác đều S ABCD . , khoảng cách giữa hai đường thẳng AB và SC bằng 4. Gọi O là tâm hình vuông ABCD. a) SO ABCD ⊥( ) b) Khoảng cách từ O đến mặt phẳng (SDC) bằng 4. c) Đặt AB x = 2 , khi đó 2 2 4 x SO x = − d) Thể tích lớn nhất của khối chóp S ABCD . là 16 3 . Câu 32. Một tấm kẽm chữ nhật ABCD có AB cm = 30 , AD cm = 40 . Người ta gập tấm kẽm theo hai cạnh EF và GH cho đến khi AD và BC trùng nhau như hình vẽ bên dưới để được một hình lăng trụ khuyết hai đáy. a) Thể tích lăng trụ lớn nhất khi diện tích đáy lớn nhất. b) AEG SΔ ( ) ( ) 2 = − − 15 2 15 xx c) Giá trị của x để thể tích khối lăng trụ lớn nhất là x cm =10 . 999 999"
+    },
+    {
+      "n": 29,
+      "bookPage": 1000,
+      "image": "pages/029.webp",
+      "width": 1075,
+      "height": 1521,
+      "text": "d) Thể tích khối lăng trụ lớn nhất bằng 3 V cm = 2500 Câu 33. Cho hình lăng trụ đứng ABC A B C . ′ ′ ′ có đáy là tam giác vuông tại A với AB AC == 1, 2 . Biết rằng, thể tích của khối lăng trụ đã cho bằng 23 . Khi đó: a) AC AB ⊥ ′ . b) Góc giữa AC′ và mặt phẳng ABC bằng 30° . c) Góc phẳng nhị diện [A CC B ,, ′′] gần bằng 26,57°. d) Góc phẳng nhị diện [C AB C ,, ′] bằng 60° . Câu 34. Cho hình chóp S ABCD . có đáy là hình chữ nhật có cạnh AB a = 2 , tam giác SAB đều và nằm trong mặt phẳng vuông góc với đáy. Gọi HK, lần lượt là trung điểm AB và CD . Biết rằng, thể tích của khối chóp đã cho bằng 3 23 3 a . Khi đó: a) SH ABCD ⊥(). b) AD a = 2 . c) Góc phẳng nhị diện [ , , ] S AB C bằng 90° . d) Góc phẳng nhị diện [ , , ] S CD A bằng 30° . Câu 35. Cho hình chóp S ABCD . có đáy ABCD là hình chữ nhật với AB a = 2 , AC a = 3 . Cạnh bên SA vuông góc với mặt đáy () ABCD . Biết thể tính khối chóp S ABCD . bằng 3 22 3 a . Khi đó: a) BC SAB ⊥(). b) SA a = 2 . c) Khoảng cách từ A đến () SBC bằng: 3 3 a . d) Khoảng cách giữa hai đường thẳng SD AB , bằng: 25 5 a . Câu 36. Cho hình lăng trụ tam giác đều ABC A B C . ′ ′ ′ có cạnh đáy bằng 2a , Thể tích khối lăng trụ 3 a 3 . Khi đó: a) Diện tích đáy của lăng trụ là: 2 a 5 . b) d ABC A B C a (( ), . ( ′ ′ ′)) = c) Trong mặt phẳng ( ABC ′ ′ ′) , kẻ A H B C ′ ′ ′ ⊥ tại H . Khi đó: B C AA H ′ ′ ′ ⊥()."
+    },
+    {
+      "n": 30,
+      "bookPage": 1001,
+      "image": "pages/030.webp",
+      "width": 1075,
+      "height": 1521,
+      "text": "d) Khoảng cách từ điểm A′ đến mặt phẳng ( AB C′′) bằng 3 2 a . Câu 37. (THPT Lương Tài 2 - Bắc Ninh 2025) Cho hình cho S ABCD . có đáy là hình chữ nhật với AB a AD a == 2 , 6 . Cạnh bên SA vuông góc với mặt phẳng đáy, cạnh bên SB a = 4 a) SA a = 23 . b) Góc giữa đường thẳng SD và mặt phẳng ( ABCD) bằng 30o . c) Khoảng cách từ điểm C tới mặt phẳng (SAD) bằng 6a d) Thể tích của khối chóp S ABCD . bằng 3 83a . Câu 38. (THPT Yên Lạc - Vĩnh Phúc 2025) Cho hình hộp chữ nhật ABCD A B C D . ′ ′ ′ ′ có AB AD AA = = = 2, 4, 1 ′ . a) Nếu gọi φ là góc giữa đường thẳng AC′ vằ mặt phẳng ( A B C D ′ ′ ′ ′) thì 1 sin 21 φ = . b) Khoảng cách giữa hai đường thẳng AC và BD′′ bằng 1. c) AC′ = 21 d) AA′ vuông góc với mặt phẳng ( ABCD) . Câu 39. (THPT Chuyên Vĩnh Phúc 2025) Cho hình chóp S ABC . có mặt bên (SAB) vuông góc với mặt phẳng đáy và tam giác SAB đều cạnh 2a . Biết tam giác ABC vuông tại C và cạnh AC a = 3 . Gọi H là trung điểm AB . Các mệnh đề sau đúng hay sai? a) Mặt phẳng (SHC) và ( ABC) vuông góc với nhau. b) Thể tích của khối chóp S ABC . bằng 3 6 a c) ( ( )) 3 , 3 a d C SAB = d) SH ABC ⊥ ( ) Câu 40. (THPT Lý Thường Kiệt - Hà Nội 2025) Cho hình chóp S ABCD . có đáy ABCD là hình vuông cạnh a . Biết cạnh SA vuông góc với mặt phẳng đáy và SA a = 3 . Vẽ đường cao AH của tam giác SAB . Vẽ đường cao AK của tam giác SAD . Khi đó:"
+    },
+    {
+      "n": 31,
+      "bookPage": 1002,
+      "image": "pages/031.webp",
+      "width": 1075,
+      "height": 1521,
+      "text": "a) BC AH ⊥ . b) ( ( )) 6 tan , 2 SC ABCD = . c) Khoảng cách từ C đến mặt phẳng ( AHK) bẳng: 5 5 a d) 3 . 3 3 Va S ABCD = . Câu 41. (Chuyên Phan Bội Châu - Nghệ An 2025) Cho hình chóp SABCD có đáy ABCD là hình vuông và SA vuông góc với đáy, SA a = 2 , AB a = a) Thể tích khối chóp SABCD bằng 3 2 3 a . b) Khoảng cách giữa hai đường thẳng SA và BC bằng 2 5 a . c) SA SC SB S + = + D. d) Số đo góc nhị diện [B SC D ,, ] bằng 0 103,5 (làm tròn đến hàng phần chục). Câu 42. (HSG Hải Phòng 2025) Cho hình chóp S ABCD . có đáy ABCD là hình thoi tâm O , AB a = 4 và BAD =° 120 . Gọi H là trung điểm của AO . Biết SH vuông góc với mặt phẳng ( ABCD) và SH a = 3 . a) Gọi là số đo góc phẳng nhị diện [S CD A ,, ] , khi đó 2 tan 3 = . b) Góc tạo bởi đường thẳng SB và mặt phẳng (SAC) bằng góc BSH . c) Thể tích khối chóp S ABCD . bằng 3 8a . d) Gọi M , N , P lần lượt là trung điểm của ba cạnh CD BC , và SA. Khoảng cách giữa hai đường thẳng PN và SM bằng 2 39 13 a ."
+    },
+    {
+      "n": 32,
+      "bookPage": 1003,
+      "image": "pages/032.webp",
+      "width": 1075,
+      "height": 1521,
+      "text": "Câu 43. (THPT Cụm trường Hải Dương 2025) Cho hình chóp tứ giác đều S ABCD . có cạnh đáy bằng a , O AC BD =∩ biết 3 2 a SO = . Gọi M , N lần lượt là trung điểm của các cạnh AD và BC . a) (SMN ABCD ) ⊥( ) . b) 3 . 3 12 S ABC a V = . c) ( ( )) 3 , 3 a d A SBC = . d) 1 cos = 4 α − với α là số đo góc nhị diện [B SC D ;; ]. Câu 44. (THPT Lê Xoay - Vĩnh Phúc 2025) Cho hình chóp S ABCD . có đáy ABCD là hình chữ nhật AB a = , AD a = 3 . Cạnh bên SA vuông góc với đáy và SA a = 2 . a) SA là đường cao của hình chóp. b) Khoảng cách từ điểm A đến mặt phẳng (SCD) bằng a 3 . c) Thể tích khối chóp S ABCD . là 3 3 3 a . d) Góc giữa hai đường thẳng SB và AC lớn hơn 75° . Câu 45. (Sở Hà Tĩnh 2025) Cho lăng trụ đứng ABC A B C · ′ ′ ′ có AC a = , BC a = 2 , ACB =° 120 có thể tích V . Gọi M là trung điểm của BB′ . Khi đó: a) Góc phẳng nhị diện [ , , ] 60 A CC B′ = ° . b) Biết khoảng cách giữa hai mặt đáy lăng trụ bằng 2a . Khi đó 3 Va = 3 . c) . 1 6 VV M ABC = . d) 21 ( ,( )) 7 a d C ABB A ′ ′ ′ = . Câu 46. (THPT Sào Nam - Quảng Nam 2025) Cho hình hộp ABCD A B C D . ′ ′ ′ ′ có thể tích V và tất cả các cạnh đều bằng a . Các mệnh đề sau đúng hay sai? a) Thể tích khối ABCB' bằng 1 6 V ."
+    },
+    {
+      "n": 33,
+      "bookPage": 1004,
+      "image": "pages/033.webp",
+      "width": 1075,
+      "height": 1521,
+      "text": "b) Thể tích khối hộp ABCD A B C D . ′ ′ ′ ′ bằng 3 a . c) Thể tích khối A ABCD ′ . bằng 2 3 V . d) Thể tích khối ACB D'' bằng 1 3 V . Câu 47. (Chuyên Lê Quý Đôn - Đà Nẵng 2025) Cho hình chóp S ABC . có đáy là tam giác vuông cân tại B , AB a = . Cạnh bên SA vuông góc với mặt phẳng đáy, SA a = 3 , kẻ AH SB ⊥ và AK SC ⊥ a) Góc giữa hai mặt phẳng (SBC) và ( ABC) bằng o 60 . b) Thể tích khối chóp S ABC . bằng 3 a . c) (SBC SAB ) ⊥( ) . d) SB AHK ⊥( ). Câu 48. Một mô hình kim tự tháp ở một khu du lịch có dạng hình chóp tứ giác đều với độ dài cạnh đáy là 16m và trung đoạn là 10m . Bên trong mô hình, treo một bóng đèn ở vị trí cách đều 4 đỉnh đa giác đáy và cách mặt đáy 4m để chiếu sáng. Người ta muốn sơn phủ bên ngoài cả bốn mặt xung quanh của mô hình đó và không sơn phủ phần cửa có diện tích 2 10m . Biết rằng cứ mỗi mét vuông sơn cần trả 40000 đồng. a) Thể tích của mô hình là 3 512m . b) Góc giữa cạnh bên và mặt đáy của mô hình là 28° (Kết quả làm tròn đến chữ số hàng phần chục). c) Khoảng cách từ bóng đèn đến một mặt bên của mô hình là 1,6m. d) Chi phí để hoàn thành việc sơn phủ là 12 400 000 đồng. A B S C H K"
+    },
+    {
+      "n": 34,
+      "bookPage": 1005,
+      "image": "pages/034.webp",
+      "width": 1075,
+      "height": 1521,
+      "text": "E. TRẢ LỜI NGẮN Câu 1. Cho khối chóp S ABC . có SA vuông góc với đáy, SA = 4 , AB = 6, BC =10 và CA = 8 . Tính thể tích V của khối chóp S ABC . . Câu 2. Cuộc tranh đuổi giữa chú chuột Jerry và mèo Tom để lấy miếng pho mát. Biết rằng miếng pho mát có dạng khối lăng trụ đứng chiều cao và độ dài các cạnh đáy lần lượt là . Tính thể tích của khối pho mát trên. (kết quả làm tròn đến hàng phần mười của centimét khối) Câu 3. Người ta xây dựng một chân tháp bằng bê tông có dạng khối chóp cụt tứ giác đều (Hình vẽ bên dưới). Cạnh đáy dưới có độ dài là 8 m, chiều cao khối chóp cụt là 36 m, góc giữa cạnh bên và mặt phẳng đáy dưới khoảng 0 60 . Biết rằng chân tháp được làm bằng bê tông tươi với giá tiền là 1470000 đồng/m³. Hỏi số tiền để mua bê tông tươi làm chân tháp bằng bao nhiêu triệu đồng (làm tròn kết quả đến hàng đơn vị) Câu 4. Một khối bê tông gồm 2 phần, phần trên là khối chóp tứ giác đều, phần dưới là khối hộp chữ nhật với các kích thước như hình. Tính thể tích của khối bê tông đó theo đơn vị decimét khối (làm tròn kết quả đến hàng đơn vị). Câu 5. Một viên gạch có dạng khối lăng trụ lục giác đều có chiều cao 8 cm, cạnh đáy 6 cm. Tính thể tích của viên gạch đó theo đơn vị centimét khối (làm tròn kết quả đến hàng đơn vị). Câu 6. Một khối bê tông có dạng lăng trụ đứng với chiều cao bằng 6 dm và hai đáy là hình thang cân, mỗi hình thang cân có một cạnh đáy bằng 4 dm, các cạnh còn lại bằng 2 dm. Tính thể tích của khối bê tông đó theo đơn vị decimét khối (làm tròn kết quả đến hàng phần mười). 5cm 7 ; 7 ; 4 cm cm cm"
+    },
+    {
+      "n": 35,
+      "bookPage": 1006,
+      "image": "pages/035.webp",
+      "width": 1075,
+      "height": 1521,
+      "text": "Câu 7. Người ta cần đổ bê tông để làm những viên gạch có dạng khối lăng trụ lục giác đều với chiều cao là 4 cm và cạnh lục giác dài 21,5 cm. Tính thể tích bê tông theo đơn vị centimét khối để làm một viên gạch như thế (làm tròn kết quả đến hàng đơn vị). Câu 8. Cho chóp tam giác S ABC . có đáy là tam giác đều cạnh bằng 2 . ΔSAC là tam giác vuông tại C và nằm trong mặt phẳng vuông góc với đáy. Tính thể tích của chóp S ABC . biết [ , , 60 ] o S AB C = . (làm tròn kết quả đến hàng phần trăm) Câu 9. Bạn An được bố dựng một cái lều cắm trại nhỏ nhân ngày sinh nhật ở phòng ngủ, chiếc lều có dạng hình chóp tứ giác đều có tất cả các cạnh bằng nhau và bằng 2m trên mặt đất bằng phẳng (tham khảo hình ảnh). Hỏi thế tích của chiếc lều bằng bao nhiêu m3 . (làm tròn kết quả đến hàng phần mười) Câu 10. Tính thể tích của khối chóp cụt đều có diện tích đáy lớn S = 64 , diện tích đáy bé S′ = 36 và chiều cao h = 3. Câu 11. Phần thân của một ngôi đền kim tự tháp, không bao gồm ngôi đền nằm phía trên, có dạng một khối chóp cụt tứ giác đều (không tính cầu thang và coi các mặt bên là phẳng) với độ dài cạnh đáy dưới là 50 2 m, chiều cao là 20 m, góc giữa cạnh bên và mặt phẳng đáy là 45°. Hỏi thể tích phần thân ngôi đền có dạng khối chóp cụt tứ giác đều đó bằng bao nhiêu nghìn mét khối (làm tròn kết quả đến hàng phần chục). Câu 12. Cho khối chóp tam giác S ABC . có thể tích bằng 25 . Hai điểm MN, nằm trên hai cạnh SA SB , thỏa mãn 31 ; 43 == SM SN MA SB . Tính thể tích cuả khối chóp S MNC . (làm tròn kết quả đến hàng phần trăm) Câu 13. Một khối lăng trụ tam giác có đáy là tam giác đều cạnh bằng 3, cạnh bên bằng 23 và tạo với mặt phẳng đáy một góc 0 30 . Tính thể tích lăng trụ đã cho ? Câu 14. Cho khối lăng trụ ABC A B C . ′ ′ ′. Lấy điểm M và điểm N sao cho BB BM CN NC ′ = = ′ 2 ; 3 . Mặt phẳng () AMN chia khối lăng trụ thành hai phần có thể tích V1 chứa A′ và V2 là phần còn lại ( hình vẽ). Tính tỉ số 1 2 V V . h"
+    },
+    {
+      "n": 36,
+      "bookPage": 1007,
+      "image": "pages/036.webp",
+      "width": 1075,
+      "height": 1521,
+      "text": "Câu 15. Cho lăng trụ tam giác đều ABC A B C . ′ ′ ′ . Trên AB′′ kéo dài lấy điểm M sao cho 1 2 B M A B ′ ′ ′ = . Gọi NP, lần lượt là trung điểm của A C B B ′ ′ ′ , . Mặt phẳng (MNP) chia khối lăng trụ ABC A B C . ′ ′ ′ thành hai khối đa diện, trong đó khối đa diện chứa đỉnh A′ có thể tích V1 , khối đa diện chứa đỉnh C′ có thể tích V2 . Tính tỉ số 1 2 V V . (làm tròn kết quả đến hàng phần mười) Câu 16. Cho hình chóp S ABCD . có đáy ABCD là hình chữ nhật, AD = 4. Các cạnh bên bằng nhau và bằng 6. Tìm thể tích lớn nhất của khối chóp đã cho. (làm tròn kết quả đến hàng phần mười) Câu 17. Cho hình hộp chữ nhật ABCD A B C D . ' ' ' ' có AB x = , AD = 3 . Biết rằng góc giữa đường thẳng và mặt phẳng bằng 0 60 . Tìm giá trị lớn nhất Vmax của thể tích khối hộp ABCD A B C D . ' ' ' ' . Câu 18. Kim tự tháp Kheops là kim tự tháp lớn nhất trong các kim tự tháp ở Ai Cập, được xây dựng vào thế kỷ thứ 26 trước Công Nguyên và là một trong 7 kì quan của thế giới cổ đại. Kim tự tháp có dạng hình chóp tứ giác đều với đáy là hình vuông có cạnh dài 230m , biết thể tích 3 2592100m . Tính góc giữa mặt bên và mặt đáy của kim tự tháp này. (kết quả lấy đơn vị độ và làm tròn đến hàng đơn vị). Câu 19. Một mô hình đồ chơi có hình dạng là một khối chóp cụt tứ giác đều có cạnh đáy nhỏ bằng 14cm và đáy lớn bằng 24cm (Hình vẽ minh họa bên dưới). Biết góc phẳng nhị diện giữa một mặt bên và mặt đáy nhỏ bằng 135° . Hỏi thể tích của mô hình đồ chơi nói trên bằng bao nhiêu 3 cm (Kết quả làm tròn đến hàng đơn vị)? Câu 20. Người ta xây dựng một chân tháp bằng bê tông có dạng khối chóp cụt tứ giác đều ( tham khảo hình vẽ dưới). Cạnh đáy dưới dài 5 m , cạnh đáy trên dài 2 m , cạnh bên dài 3 m . Biết rằng chân tháp được làm bằng bê tông tươi với giá tiền là 1,6 triệu đồng 3 /m . Tính số tiền để mua bê tông tươi làm chân tháp theo đơn vị triệu đồng ( làm tròn kết quả đến phần chục). Câu 21. Hình bên là hình chụp đền Kukulcan, là một kim tự tháp Trung Mỹ nằm ở khu di tích Chichen Itza, Mexico, được người Maya xây vào khoảng tử thế kỉ IX đến thế kỉ XII. Phần thân của đền, không bao gồm đền nằm phía trên, có dạng một khối chóp cụt tứ giác đều (không tính cầu thang và coi các mặt bên là phẳng) với độ dài đáy dưới là 55,3(m) , chiều cao là 24(m) , góc phẳng nhị diện tạo bởi mặt bên và mặt đáy là α . Tính thể tích của phần thân ngôi đền có dạng khối chóp cụt tứ giác đều đó theo đơn vị nghìn mét khối (làm tròn kết quả đến hàng phần trăm) biết rằng 320 tan 211 α = . AC′ ( ABB A′′)"
+    },
+    {
+      "n": 37,
+      "bookPage": 1008,
+      "image": "pages/037.webp",
+      "width": 1075,
+      "height": 1521,
+      "text": "Câu 22. Một cái lều có dạng hình lăng trụ ABC A B C . ′ ′ ′ có cạnh bên AA′ vuông góc với đáy (tham khảo hình vẽ). Cho biết AB BC m AA m = = = 2 , 3 ′ . Tính số đo theo độ của góc nhị diện [A BB C ,, ′′] để không gian sử dụng bên trong lều lớn nhất. Câu 23. Một chiếc lồng đèn kéo quân có hình lăng trụ lục giác đều với cạnh đáy 8 cm. Biết tổng diện tích các mặt bên của chiếc lồng đèn này bằng 2 1536 cm . Tính thể tích của chiếc lồng đèn đó, kết quả làm tròn đến hàng đơn vị ( đơn vị 3 cm ) Câu 24. Một khối gỗ hình lập phương có độ dài cạnh bằng x cm(). Ở chính giữa một mặt của hình lập phương người ta đục một lỗ hình vuông thông sang mặt đối diện, tâm của lỗ hình vuông là tâm của mặt hình lập phương, các cạnh lỗ hình vuông song song với các cạnh của hình lập phương và có độ dài y cm() như hình vẽ bên. Biết rằng x cm =80 , y cm = 20 và thể tích V của khối gỗ sau khi đục có dạng 33 a cm .10 ( ) . Tìm giá trị của a . Câu 25. Cho hình chóp S ABC . có đáy là tam giác ABC đều cạnh 2 , tam giác SBA vuông tại B , tam giác SAC vuông tại C . Biết góc giữa hai mặt phẳng (SAB) và ( ABC) bằng 60° . Thể tích khối chóp S ABC . là bao nhiêu? (kết quả làm tròn đến hàng phần trăm)."
+    },
+    {
+      "n": 38,
+      "bookPage": 1009,
+      "image": "pages/038.webp",
+      "width": 1075,
+      "height": 1521,
+      "text": "Câu 26. Cho hình chóp S ABCD . có đáy ABCD là hình bình hành và AB AC BC = = = 2 4, 2 3 . Tam giác SAD vuông cân tại S, hai mặt phẳng (SAD) và ( ABCD) vuông góc nhau. Thể tích khối chóp S ABCD . là bao nhiêu? Câu 27. Cho khối hộp ABCD A B C D . ′ ′ ′ ′ . Biết rằng thể tích khối lăng trụ ABD A B D . ′ ′ ′ bằng 23 . Tính thể tích khối hộp ABCD A B C D . ′ ′ ′ ′ (làm tròn đến hàng phần trăm). Câu 28. Tính thể tích của khối chóp tứ giác đều S ABCD . có chiều cao bằng 3 và độ dài cạnh bên 3 (làm tròn đến hàng phần trăm). Câu 29. Cho hình chóp S ABCD . có đáy là hình thoi cạnh bằng 2 ; 0 ABC = 60 ; cạnh SA vuông góc với đáy, góc giữa mặt phẳng (SCD) và mặt đáy bằng 0 60 . Tính thể tích khối chóp S ABCD . ( kết quả làm tròn đến hàng phần trăm). Câu 30. Cho hình chóp S ABCD . có đáy là hình vuông, cạnh SA vuông góc với đáy, góc giữa đường thẳng SB và mặt đáy bằng 0 60 . Gọi M N P ,, lần lượt là hình chiếu vuông góc của A lên các đường thẳng SB SC SD ,, , khoảng cách giữa hai đường thẳng MN và BD bằng 32 . Tính thể tích khối chóp S ABCD . (kết quả làm tròn đến hàng đơn vị). Câu 31. Một sọt đựng đồ có dạng hình chóp cụt đều (tham khảo Hình). Đáy và miệng sọt là các hình vuông tương ứng có diện tích lần lượt là ( ) 2 400 cm và ( ) 2 900 cm , cạnh bên của sọt dài 15 cm. Tính thể tích của sọt làm tròn đến hàng đơn vị. (đơn vị 3 cm ) Câu 32. Người ta định đào một cái hầm có dạng hình chóp cụt tứ giác đều (tham khảo hình) có hai cạnh đáy là 14m và 10m . Mặt bên tạo với đáy nhỏ thành một góc nhị diện có số đo bằng 135° . Tính số mét khối đất cần phải di chuyển ra khỏi hầm ( kết quả làm tròn đến hàng đơn vị). Câu 33. Cho khối lăng trụ ABC A B C . ′ ′ ′ có đáy ABC là tam giác vuông tại A, AB a BC a == ,2 . Hình chiếu vuông góc của đỉnh A′ lên mặt phẳng ( ABC) là trung điểm H của cạnh AC . Góc giữa hai mặt phẳng (BCB C′′) và ( ABC) bằng 0 60 . Thể tích khối lăng trụ đã cho bằng kk 3 a m , trong đó km, là các số tự nhiên nguyên tố cùng nhau. Tính giá trị biểu thức mk − . Câu 34. Một giá đỡ ba chân như hình vẽ đang được mở sao cho ba gốc chân cách đều nhau một khoảng cách bằng 90 cm được minh hoạ như hình vẽ."
+    },
+    {
+      "n": 39,
+      "bookPage": 1010,
+      "image": "pages/039.webp",
+      "width": 1075,
+      "height": 1521,
+      "text": "Giả sử 3 gốc chân của giá đỡ là B , C , D . Biết thể tích hình chóp ABCD (làm tròn đến hàng đơn vị, tính theo 3 cm ) có dạng a b a b b , , , 283 ∈< Câu 35. Ông A định đúc một hố ga bằng bê tông dạng hình hộp chữ nhật có đáy là hình vuông (không có nắp) và có thể tích bằng 3 4m . Hỏi diện tích đáy hố ga bằng bao nhiêu mét vuông để khi đúc ông A tiết kiệm nguyên liệu nhất? Câu 36. Mặt bể bơi của một dự án chung cư cao cấp có dạng một hình chữ nhật với chiều dài 25m và chiều rộng 8m . Bể bơi sâu 1m ở bên đầu nông và sâu 2m bên đầu sâu. Biết hai đầu nông, sâu thuộc hai bên theo chiều dài của bề bơi (tham khảo hình vẽ minh họa). Ban đầu bể không có nước, nước bắt đầu được bơm vào bể lúc 7 giờ sáng với tốc độ 3 1m mỗi phút. Vào lúc 8 giờ 4 phút sáng thì mực nước dâng lên với tốc độ 1 a m / phút. Giá trị của a bằng bao nhiêu? Câu 37. Một bể bơi ban đầu có dạng hình hộp chữ nhật ABCD A B C D . ′ ′ ′ ′ . Sau đó người ta làm lại mặt đáy như hình vẽ. Biết rằng A B MN ′′ và MNEF là các hình chữ nhật, (MNFE A B C D )//( ′ ′ ′ ′), AB =10m, AD = 30m, AA′ = 20m, MF DE ==17m. Tính tỉ số thể tích của bể sau khi làm lại mặt đáy với thể tích của bể lúc ban đầu (Kết quả làm tròn đến hàng phần trăm) Câu 38. Cho một tấm tôn hình một ngũ giác đều có cạnh bằng 6dm. Người ta thực hiện các bước sau: Bước 1: Cắt ở mỗi đỉnh của ngũ giác đều đó hai tam giác vuông bằng nhau. Bước 2: Cắt theo nét đứt đoạn để thu được hình hợp bởi một ngũ giác đều và năm hình chữ nhật. 110cm 90cm O M B D C A"
+    },
+    {
+      "n": 40,
+      "bookPage": 1011,
+      "image": "pages/040.webp",
+      "width": 1075,
+      "height": 1521,
+      "text": "Bước 3: Gấp các hình chữ nhật để tạo thành khối lăng trụ ngũ giác đều (tham khảo hình vẽ). Thể tích của khối lăng trụ lớn nhất bằng bao nhiêu đề-xi-mét khối? (làm tròn kết quả đến hàng phần chục). Câu 39. Một sọt đựng đồ có dạng hình chóp cụt đều như hình vẽ dưới. Đáy và miệng sọt là các hình vuông có cạnh tương ứng bằng 80 cm và 60 cm. Cạnh bên của sọt dài 50 cm. Tính thể tích của sọt theo đơn vị mét khối, lấy kết quả đến hàng phần trăm. Câu 40. Một ống khói có cấu trúc gồm một khối chóp cụt tứ giác đều có thể tích V1 và một khối hộp chữ nhất có thể tích V2 ghép lại với nhau như hình vẽ bên dưới. Cho biết bản vẽ hình chiếu của ống khói với phương chiếu trùng với phương của một cạnh đáy khối chóp cụt, hãy tính tỉ số thể tích 1 2 V V , kết quả làm tròn đến hàng phần trăm. Câu 41. Một chiếc khay đựng đầy nước có dạng hình hộp chữ nhật với kích thước: chiều dài 20cm , chiều rộng 10cm , chiều cao 8cm (hình a). Để san bớt nước cho đỡ đầy, người ta đổ nước từ chiếc khay thứ nhất đó sang chiếc khay thứ hai có dạng hình chóp cụt tứ giác đều với đáy khay là hình vuông nhỏ có đường chéo dài n cm , miệng khay là hình vuông lớn có đường chéo dài 2n cm (hình b). Sau khi đổ, mực nước ở khay thứ hai cao bằng 2 5 chiều cao của khay đó và lượng nước trong khay thứ nhất giảm đi 1 4 so với ban đầu. Thể tích của chiếc khay thứ hai theo đơn vị centimét khối có kết quả chính xác đến hàng đơn vị là 3 a cm . Tổng các chữ số của a bằng bao nhiêu? x 2x 2x 60o"
+    },
+    {
+      "n": 41,
+      "bookPage": 1012,
+      "image": "pages/041.webp",
+      "width": 1075,
+      "height": 1521,
+      "text": "Câu 42. Một hồ bơi được chế tạo từ một khối hộp chữ nhật có chiều dài 12 mét, rộng 6 mét, sâu 1 mét ở đầu nông và sâu 3 mét ở đầu sâu (như hình vẽ). Nước được bơm vào hồ bơi với tốc độ 0,25 mét khối mỗi phút. Biết rằng trong bể có 1 mét nước ở đầu sâu. Để lượng nước đạt 75% dung tích bể bơi thì cần bơm trong thời gian bao lâu? (đơn vị tính bằng phút). Câu 43. Kim tự tháp kính Louvre là một kim tự tháp được xây bằng kính và kim loại nằm ở giữa sân Napoléon của bảo tàng Louvre, Paris, Pháp. Kim tự tháp kính Louvre có dạng hình chóp tứ giác đều cao 20,6 m , góc giữa cạnh bên và mặt đáy xấp xỉ 39 46 22 ° ′ ′′ . Thể tích của kim tự tháp đó bằng bao nhiêu mét khối? ( làm tròn kết quả cuối cùng đến hàng đơn vị). Câu 44. Một hộp quà có dạng khối hộp chữ nhật ABCD A B C D . ′ ′ ′ ′ có đáy là hình vuông, BD = 2dm , số đo của góc nhị diện [A BD A ′ ,, ] bằng 30° . Nếu các mặt của vỏ hộp quà đó có độ dày bằng nhau và bằng 0,6cm thì phần viền bên trong của hộp quà đó có thể tích bằng bao nhiêu 3 cm (kết quả làm tròn đến hàng đơn vị) ? Câu 45. Một bể bơi với mặt nước khi đầy có dạng hình chữ nhật với chiều rộng 14m và chiều dài 30m . Các thành bể xung quanh thẳng đứng và đáy là một mặt phẳng nghiêng. Chiều sâu tại một đầu bể là 1,2m và tăng dần đều đến 2,0m ở đầu kia của bể (xem hình vẽ). Ban đầu bể không chứa nước. Người ta sử dụng một máy bơm công suất lớn để bơm nước vào bể với tốc độ không đổi là 3 42 / m giờ. Hỏi sau bao nhiêu giờ thì máy bơm bơm đầy bể nước?"
+    },
+    {
+      "n": 42,
+      "bookPage": 1013,
+      "image": "pages/042.webp",
+      "width": 1075,
+      "height": 1521,
+      "text": "Câu 46. Trên công trường xây dựng, một công nhân muốn tạo ra một dụng cụ để đựng vật liệu lỏng từ một tấm thép hình chữ nhật ABCD tâm O có AB m AD m == 3,2 , 2,4 . Do tấm thép bị hỏng một phần (tham khảo hình vẽ) nên người đó cắt bỏ tam giác OBC và hàn mép OB OC , với nhau để thu được một hình tứ diện OABD (không có mặt ABD ). Dụng cụ này sẽ được vùi đất xung quanh sao cho đỉnh O quay xuống và mặt ABD hướng lên trên, khi đựng đầy vật liệu lỏng thì phần không gian trong lòng dụng cụ hoàn toàn bị lấp đầy. Tính thể tích của vật liệu lỏng được đựng đầy trong dụng cụ. (Kết quả làm tròn đến hàng phần chục của đơn vị 3 m và xem độ dày của tấm thép không đáng kể) Câu 47. Cho hình chóp tứ giác đều S ABCD . với O là tâm của đáy, AB cm =16 , góc nhị diện [S CD O ;; ] =α với 5 tan 4 α = . Thể tích khối chóp là ( ) 3 k cm , hãy tính 3k . Câu 48. Cho hình hộp chữ nhật ABCD.A'B'C 'D . Biết khoảng cách từ đỉnh A tới (A'BD) bằng 10. Tính thể tích nhỏ nhất của khối hộp ABCD.A'B'C 'D (làm tròn đến hàng đơn vị). Câu 49. Cho hình chóp tứ giác đều S.ABCD có cạnh đáy bằng 4 , góc giữa cạnh bên và mặt phẳng đáy bằng 0 60 . Tính thể tích khối chóp S.ABCD (làm tròn đến hàng phần chục) Câu 50. Cho lăng trụ đứng ABC.A' B' C' có đáy là tam giác đều cạnh 56cm . Tam giác AB' C có diện tích bằng 2 75cm . Tính thể tích khối lăng trụ ABC.A' B' C' . Câu 51. Cho hình chóp tam giác S ABC . có đáy ABC là tam giác vuông tại B , cạnh bên SA vuông góc với mặt phẳng đáy. Biết AB =1 , góc [S BC A , , 45 ] =° , khoảng cách từ C đến mặt phẳng (SAB) bằng 2. Tính thể tích của khối chóp S ABC . (làm tròn đến hàng phần trăm). Câu 52. Một khối trang trí trong suốt có dạng khối chóp tứ giác đều có tất cả các cạnh đều bằng 20 cm. Khối chóp đó có phần rỗng bên trong chứa dung dịch màu. Biết rằng phần rỗng đó được tạo thành từ đỉnh, tâm của đáy và trọng tâm bốn mặt bên của khối chóp tứ giác đều ban đầu (như hình vẽ)"
+    },
+    {
+      "n": 43,
+      "bookPage": 1014,
+      "image": "pages/043.webp",
+      "width": 1075,
+      "height": 1521,
+      "text": "Tính thể tích phần rỗng đó (kết quả được tính theo cm 3 và làm tròn đến hàng đơn vị). Câu 53. Cho lăng trụ đứng ABC.A' B' C' có đáy là tam giác vuông cân tại B,AB ,A' B 3 3 3 . Thể tích khối lăng trụ ABC.A' B' C' bằng bao nhiêu? (kết quả làm tròn đến hàng phần mười). Câu 54. Cho hình lăng trụ ABC A B C . ′ ′ ′ có đáy ABC là tam giác cân tại B ABC , 120 , =° AB = 2. Mặt bên () ACC A′′ tạo với đáy góc 60 , ° hình chiếu của A′ lên mặt đáy là điểm H sao cho HAB HCB = = ° 90 . Tính thể tích khối lăng tru ABC A B C .. ′ ′ ′ Câu 55. Cho hình chóp S ABCD có đáy ABCD là hình chữ nhật và AB BC == 3, 6 . Biết rằng, tam giác SAB đều nằm trong mặt phẳng vuông góc với mặt đáy ( ABCD). Hỏi thể tích khối chóp S ABCD . bằng bao nhiêu? (làm tròn kết quả đến hàng phần chục). Câu 56. Cho hình chóp S ABCD . có đáy ABCD là hình vuông cạnh bằng 2. Gọi MN, lần lượt là trung điểm của AB và AD . Biết hai mặt phẳng (SDM ) và (SCN ) cùng vuông góc với mặt phẳng ( ABCD) , đồng thời khoảng cách giữa DM và SC bằng 12 7 . Thể tích khối chóp S ABCD . bằng bao nhiêu? Câu 57. Cho hình chóp tứ giác đều S ABCD . có cạnh đáy bằng 26 , góc giữa SA và mặt phẳng đáy bằng 30° . Thể tích của khối chóp S ABCD . bằng bao nhiêu? Câu 58. Đổ vào chiếc phễu dạng hình tứ diện đều cạnh bằng 15cm một lượng nước sao cho các mép phễu song song với mặt nước ( như hình vẽ). Tính khoảng cách từ mặt nước đến miệng phễu (mặt phẳng chứa các mép phễu) để lượng nước đổ vào bằng một nữa dung tích của phễu (Làm tròn kết quả đến hàng phần trăm). Câu 59. Một loại đèn đá muối có dạng hình chóp tứ giác đều,cạnh đáy dài 12cm,góc tạo bởi hai cạnh bên kề nhau của hình chóp bằng 30° .Tính thể tích khối đèn đá muối này.(Kết quả làm tròn đến hàng đơn vị,đơn vị 3 cm )"
+    },
+    {
+      "n": 44,
+      "bookPage": 1015,
+      "image": "pages/044.webp",
+      "width": 1075,
+      "height": 1521,
+      "text": "Câu 60. Ông A dự định sử dụng hết 2 6,7m kính để làm một bể cá bằng kính có dạng hình hộp chữ nhật không nắp,chiều dài gấp đôi chiều rộng (các mối ghép có kích thước không đáng kể).Bể cá có dung tích lớn nhất bằng bao nhiêu (kết quả làm tròn đến hàng phần trăm)? Câu 61. Một bể chứa nước hình hộp chữ nhật ABCD A B C D · ′ ′ ′ ′ được đặt trên một mái nhà nghiêng so với mặt đất nằm ngang góc 10 , 1 m, 1,5 m AB AD == , AA′ =1 m . Đáy bể là hình chữ nhật ABCD . Các điểm AB, cùng ở độ cao 4m (so với mặt đất), các điểm CD, ở độ cao lớn hơn so với độ cao của các điểm AB, . Khi nước trong bể phẳng lặng người ta đo được khoảng cách giữa đường mép nước ở mặt phẳng ( ABB A′′) và mặt đáy của bể là 85 cm . Tính thể tích của phần nước trong bể. ( kết quả làm tròn đến hàng phần trăm) Câu 62. Cho một miếng tôn mỏng hình chữ nhật ABCD với AB dm AD dm == 4 , 9 . Trên cạnh AD lấy điểm E sao cho AE dm = 3 , trên cạnh BC lấy điểm F là trung điểm của BC ( tham khảo hình 1). Cuộn miếng tôn lại một vòng sao cho cạnh AB và DC trùng khít nhau. Khi đó miếng tôn tạo thành mặt xung quanh của một hình trụ ( tham khảo hình 2). Thể tích V của tứ diện ABEF trong hình 2 bằng bao nhiêu dm3 (làm tròn kết quả đến hàng phần trăm)"
+    },
+    {
+      "n": 45,
+      "bookPage": 1016,
+      "image": "pages/045.webp",
+      "width": 1075,
+      "height": 1521,
+      "text": "Câu 63. Cho một tấm nhôm hình chữ nhật ABCD có BC cm = 90 . Ta gập tấm nhôm theo hai cạnh MN PQ , vào phía trong đến khi AB và CD trùng nhau như hình vẽ sau đây để được một lăng trụ đứng khuyết hai đáy. Giá trị của x để thể tích khối lăng trụ lớn nhất là: Câu 64. Khi xây dựng nhà, chủ nhà cần làm một bể nước (không nắp) bằng gạch có dạng hình hộp có đáy là hình chữ nhật chiều dài d (m) và chiều rộng r (m) với dr = 2 . Chiều cao bể nước là h (m) và thể tích bể là 2 (m3 ). Hỏi chiều cao bể nước bằng bao nhiêu thì chi phí xây dựng là thấp nhất (làm tròn kết quả đến hàng phần trăm) Câu 65. Cho hình chóp S ABCD . có đáy là hình bình hành. Một mặt phẳng thay đổi luôn luôn song song với đáy, cắt các cạnh SA SB SC SD , , , lần lượt tại M N P Q , , , . Gọi M N P Q ′ ′ ′ ′ , , , lần lượt là hình chiếu vuông góc của M N P Q , , , lên mặt đáy. Khối đa diện MNPQM N P Q ' ' ' ' có thể tích lớn nhất khi tỉ số SM SA bằng k , tính 3k Câu 66. Cho hình chóp ngũ giác đều có tổng diện tích tất cả các mặt là S = 4 . Giá trị lớn nhất của thể tích khối chóp ngũ giác đều đã cho có dạng 10 max tan 36 a V b = ° , trong đó ab, ∈ , a b là phân số tối giản. Hãy tính T a b =+ : Câu 67. Cho khối lăng trụ tam giác đều ABC A B C .. ′ ′ ′ Các mặt phẳng ( ABC′) và ( ABC ′′ ) chia khối lăng trụ đã cho thành 4 khối đa diện. Kí hiệu 12 HH, lần lượt là khối có thể tích lớn nhất và nhỏ nhất trong bốn khối trên. Giá trị của ( ) ( ) 1 2 H H V V bằng"
+    },
+    {
+      "n": 46,
+      "bookPage": 1017,
+      "image": "pages/046.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Trang 1 BÀI TẬP NÂNG CAO PHẦN 1 Dạng 1. Thể tích khối chóp Câu 1. Cho hình chóp đều S ABC . có góc giữa mặt bên và mặt đáy ( ABC) bằng 0 60 . Biết khoảng cách giữa hai đường thẳng SA và BC bằng 3 7 , 14 a tính theo a thể tích V của khối chóp S ABC . . Câu 2. Cho hình chóp tứ giác đều S ABCD . . Mặt phẳng (P) chứa đường thẳng AC và vuông góc với mặt phẳng (SCD), cắt đường thẳng SD tại E . Gọi V và V1 lần lượt là thể tích khối chóp S ABCD . và D ACE . , biết 1 V V = 5 . Tính côsin của góc tạo bởi mặt bên và mặt đáy của hình chóp S ABCD . Câu 3. Cho hình chóp S ABC . có đáy ABC là tam giác vuông tại A ; AB a = ; AC a = 3 . Tam giác SAB , SAC lần lượt vuông tại B và C . Khối cầu ngoại tiếp hình chóp S ABC . có thể tích bằng 5 5 3 6 πa . Tính thể tích khối chóp S ABC . . Câu 4. Cho tứ diện ABCD có DAB CBD = = ° 90 ; AB a AC a ABC = = = ° ; 5; 135 . Biết góc giữa hai mặt phẳng ( ABD), (BCD) bằng 30°. Thể tích của tứ diện ABCD là Câu 5. Cho hình chóp S ABCD . có đáy ABCD là hình thoi tâm O , cạnh a , góc ABC = ° 120 . Hình chiếu vuông góc của S trên ( ABCD) trùng với trung điểm H của OD , góc giữa (SBC) và đáy bằng 60°. Gọi M là trung điểm SB , N là điểm thuộc cạnh SD sao cho SN ND = 2 . Tính thể tích V của khối tứ diện ACMN . Câu 6. Cho hình chóp S ABCD . có đáy ABCD là hình vuông cạnh a, mặt bên SAB là tam giác đều, mặt bên SCD là tam giác vuông cân tại S . Gọi M là điểm thuộc đường thẳng CD sao cho BM vuông góc với SA. Thể tích của khối chóp S BDM . bằng: Câu 7. Cho hình chóp S ABCD . có đáy ABCD là hình bình hành, M là trung điểm AD . Gọi S′ là giao của SC với mặt phẳng chứa BM và song song với SA. Tính tỉ số thể tích của hai khối S BCDM ′. và S ABCD . Câu 8. Cho hình lăng trụ ABC A B C . ' ' ' có đáy ABC là tam giác đều cạnh a , M là trung điểm của BC. Biết tam giác AA M' đều và nằm trong mặt phẳng vuông góc với mp ABC ( ). Thể tích khối chóp A BCC B '. ' ' bằng: Câu 9. Cho hình chóp S ABC . có đáy ABC là tam giác đều cạnh bằng 1. Biết khoảng cách từ A đến mặt phẳng (SBC) là 6 4 , từ B đến mặt phẳng (SAC) là 15 10 , từ C đến mặt phẳng ( SAB) là 30 20 .và hình chiếu vuông góc của S xuống đáy nằm trong tam giác ABC . Thể tích khối chóp S ABC . bằng Câu 10. Cho hình chóp S ABC . có đáy ABC là tam giác cân tại A, biết SA ABC ⊥ ( ), BC a = 2 , BAC = ° 120 , góc giữa mặt phẳng (SBC) và ( ABC) bằng 45°. Tính thể tích khối chóp S ABC . ."
+    },
+    {
+      "n": 47,
+      "bookPage": 1018,
+      "image": "pages/047.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Trang 2 Câu 11. Cho hình chóp đều S ABC . , có đáy là tam giác đều cạnh bằng a . Gọi M N, lần lượt là trung điểm của các cạnh SB SC , . Biết mặt phẳng ( AMN) vuông góc với mặt phẳng (SBC). Tính thể tích V của khối chóp A BCNM . . Câu 12. Cho hình chóp S ABC . có đáy ABC là tam giác vuông tại B có AC BC = 2 , đường trung tuyến BM , phân giác trong CN và MN a = . Các mặt phẳng (SBM ) và (SCN) cùng vuông góc với mặt phẳng ( ABC). Thể tích khối chóp S ABC . bằng 3 3 3 8 a . Gọi I là trung điểm của SC . Khoảng cách giữa hai đường thẳng MN và IB bằng Câu 13. Cho tứ diện ABCD , 0 BAC = 60 , CAD DAB AB a AC a AD a = = = = = 90 , 120 , , 2 , 3 . 0 0 Tính thể tích khối tứ diện ABCD bằng Câu 14. Cho hình chóp tứ giác SABCD có đáy ABCD là hình vuông, tam giác SAB đều và nằm trong mặt phẳng vuông góc với đáy. Gọi M là trung điểm của cạnh CD . Biết khoảng cách từ A đến (SBM ) là 3 2 19 a . Thể tích khối chóp SABCD bằng Câu 15. Cho hình chóp tứ giác đều S ABCD . có tất cả các cạnh đều bằng a , tâm của đáy là O . Gọi M N, tương ứng là trung điểm các cạnh SA SC , . Gọi E là giao điểm của SD và mặt phẳng (BMN) . Tính thể tích V của khối chóp O BMEN . . A C B S"
+    },
+    {
+      "n": 48,
+      "bookPage": 1019,
+      "image": "pages/048.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Trang 3 Câu 16. Cho hình chóp S ABCD . có đáy ABCD là hình thoi cạnh a BAD , 60 = ° và SA SB SD = = . Mặt cầu ngoại tiếp hình chóp hình chóp S ABD . có bán kính bằng 15 5 a và SA a > . Tính thể tích khối chóp S ABCD . Câu 17. Cho hình chóp S ABCD . , đáy là hình vuông. Tam giác SAB đều nằm trong mặt phẳng vuông góc với đáy. Điểm M là trung điểm của cạnh CD . Biết khoảng cách từ điểm A đến mặt phẳng (SBM) là 3 2 19 a . Thể tích khối chóp S ABCD . bằng: Câu 18. Cho hình chóp S ABCD . có đáy ABCD là hình thang với đáy AB // CD , biết AB a = 2 , AD CD CB a = = = , SAD SBD = = ° 90 và góc giữa hai mặt phẳng (SAD), (SBD) bằng α , sao cho 1 cos 5 α = . Thể tích V của khối chóp S ABC . là Câu 19. Cho hình chóp S ABC . có đáy là tam giác đều cạnh bằng 1, biết khoảng cách từ A đến (SBC) là 6 4 , từ B đến (SAC) là 15 10 , từ C đến (SAB) là 30 20 và hình chiếu vuông góc của S trên ( ABC) nằm trong tam giác ABC . Tính thể tích của khối chóp S ABC . ? Câu 20. Cho hình chóp S ABC . có đáy ABC là tam giác vuông tại B , BC a BA a = = 2 , 3 . Biết tam giác SAB vuông tại A, tam giác SBC cân tại S , ( ) SAB tạo với mặt phẳng ( ) SBC một góc φ thỏa mãn 20 sin . 21 φ = Thể tích của khối chóp S ABC . bằng Câu 21. Hình chóp S ABCD . có đáy là hình chữ nhật với AB BC SC = = = 3, 4, 5. Tam giác SAC nhọn và nằm trong mặt phẳng vuông góc với ( ) ABCD . Các mặt ( ) SAB và ( ) SAC tạo với nhau một góc α và 3 cos 29 α = . Tính thể tích khối chóp S ABCD . Câu 22. Cho hình chóp S ABC . có BAC = ° 90 , AB a = 3 , AC a = 4 , hình chiếu của đỉnh S là một điểm H nằm trong ΔABC . Biết khoảng cách giữa các cặp đường thẳng chéo nhau của hình chóp là ( ) 6 34 , 17 a d SA BC = , ( ) 12 , 5 a d SB CA = , ( ) 12 13 , 13 a d SC AB = . Tính thể tích khối chóp S ABC . . Câu 23. Cho hình chóp S ABC . , đáy là tam giác ABC có AB a AC a = = ; 2 và CAB = ° 135 , tam giác SAB vuông tại B và tam giác SAC vuông tại A . Biết góc giữa hai mặt phẳng (SAC) và (SAB) bằng 30°. Tính thể tích khối chóp S ABC . . M B A D C S"
+    },
+    {
+      "n": 49,
+      "bookPage": 1020,
+      "image": "pages/049.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Trang 4 Câu 24. Cho khối chóp S ABC . có đường cao SA a = , tam giác ABC vuông ở C có AB a = 2 , góc 0 CAB = 30 . Gọi H là hình chiếu của A trên SC. Gọi B′ là điểm đối xứng của B qua mặt phẳng (SAC). Tính thể tích khối chóp H AB B . . ′ Câu 25. Cho hình chóp S ABC . có đáy ABC là tam giác vuông cân tại B và BA BC a = = 5 , SA AB ⊥ và SC CB ⊥ . Biết góc giữa hai mặt phẳng (SAB) và (SBC) là α thỏa 9 cos 16 α = . Thể tích của khối chóp S ABC . là Câu 26. Cho tứ diện ABCD có 0 DAB CBD AB a AC a = = = = 90 , 2 , 2 5 và ABC = ° 135 . Góc giữa hai mặt phẳng ( ABD) và (BCD) bằng 30°. Thể tích của khối tứ diện ABCD bằng Câu 27. Cho hình chóp S ABC . có đáy ABC là tam giác vuông tại B, mặt bên SAC là tam giác cân tại S và nằm trong mặt phẳng vuông góc với mặt phẳng đáy. Hai mặt phẳng (SAB) và (SBC) lần lượt tạo với đáy các góc 0 60 và 0 45 , khoảng cách giữa hai đường thẳng SA và BC bằng a . Tính thể tích khối chóp S ABC . theo a . Câu 28. Cho hình chóp S ABC . có đáy ABC là tam giác vuông cân tại B với BA BC a = = 3 ; SAB SCB = = ° 90 . Biết góc giữa hai mặt phẳng (SBC) và (SBA) bằng α với 1 cos 3 α = . Thể tích của khối chóp S ABC . bằng: Câu 29. Cho hình chóp S ABCD . có đáy ABCD là hình chữ nhật. E là điểm trên cạnh AD sao cho BE vuông góc với AC tại H và AB AE > , cạnh SH vuông góc với mặt phẳng đáy, góc BSH = ° 45 . Biết 2 5 a AH = , BE a = 5 . Thể tích khối chóp S ABCD . bằng"
+    },
+    {
+      "n": 50,
+      "bookPage": 1021,
+      "image": "pages/050.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Trang 1 Dạng 2. Thể tích khối lăng trụ Câu 1. Cho khối lăng trụ ABC A'B'C' . , khoảng cách từ C đến BB' là 5 , khoảng cách từ A đến BB' và CC ' lần lượt là 1; 2 . Hình chiếu vuông góc của A lên mặt phẳng A B C ' ' ' là trung điểm M của B C' ' , 15 ' 3 A M = . Thể tích của khối lăng trụ đã cho bằng Câu 2. Cho hình hộp chữ nhật ABCDA B C D ′ ′ ′ ′ . Khoảng cách giữa AB và B C′ là 2 5 5 a , giữa BC và AB′ là 2 5 5 a , giữa AC và BD′ là 3 3 a . Thể tích của khối hộp đó là Câu 3. Cho khối lăng trụ tam giác ABC A B C . ′ ′ ′. Gọi G là trọng tâm tam giác ABC , M N P , , lần lượt là trung điểm của CC A C A B ′ ′ ′ ′ ′ , , . Biết thể tích khối tứ diện GMNP bằng 5 , tính thể tích khối lăng trụ ABC A B C . ′ ′ ′ ? Câu 4. Cho hình lăng trụ tam giác ABC A B C . ′ ′ ′ có đáy là tam giác vuông tại A , AB = 2 , AC = 3 . Góc CAA ′ = ° 90 , BAA ′ = ° 120 . Gọi M là trung điểm cạnh BB′ (tham khảo hình vẽ). Biết CM vuông góc với A B′ , tính thể tích khối lăng trụ đã cho. Câu 5. Cho hình lăng trụ ABC A B C . ′ ′ ′ có đáy ABC là tam giác vuông tại A , cạnh BC a = 2 và 0 ABC = 60 . Biết tứ giác BCC B′ ′ là hình thoi có B BC ′ nhọn. Mặt phẳng ( ) BCC B′ ′ vuông góc với ( ) ABC và mặt phẳng ( ) ABB A′ ′ tạo với ( ) ABC góc 0 45 . Thể tích khối lăng trụ ABC A B C . ′ ′ ′ bằng Câu 6. Cho khối lăng trụ ABC A B C . ' ' 'có đáy ABC là tam giác vuông tại A, AB a BC a = = , 2 . Hình chiếu vuông góc của đỉnh A’ lên mặt phẳng ( ) ABC là trung điểm H của cạnh AC . Góc giữa hai mặt phẳng ( ) BCB C' ' và ( ) ABC bằng 0 60 . Thể tích khối lăng trụ đã cho bằng: Câu 7. Cho lăng trụ ABCD A B C D . ′ ′ ′ ′ có đáy ABCD là hình chữ nhật với AB = 6 , AD = 3 , A C′ = 3 và mặt phẳng ( ) AA C C ′ ′ vuông góc với mặt đáy. Biết hai mặt phẳng ( ) AA C C ′ ′ , ( ) AA B B ′ ′ tạo với nhau góc α có 3 tan 4 α = . Thể tích của khối lăng trụ ABCD A B C D . ′ ′ ′ ′ là Câu 8. Cho hình lăng trụ ABC A B C . ' ' ' có đáy là tam giác vuông cân tại A . Hình chiếu vuông góc của điểm A' lên mặt phẳng ( ) ABC trùng với trọng tâm tam giác ( ) ABC . Biết khoảng cách giữa hai đường thẳng AA' và BC bằng 17 6 a , cạnh bên AA' bằng 2a . Tính theo a thể tích V của khối lăng trụ ABC A B C . ' ' ' biết AB a < 3 ."
+    },
+    {
+      "n": 51,
+      "bookPage": 1022,
+      "image": "pages/051.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Trang 2 Câu 9. Cho hình lăng trụ ABC A B C . ′ ′ ′ có AA a ′ = 2 13 , tam giác ABC vuông tại C và o ABC = 30 , góc giữa cạnh bên CC′ và mặt đáy ( ABC) bằng o 60 . Hình chiếu vuông góc của B′ lên ( ABC)trùng với trọng tâm của tam giác ABC . Thể tích của khối tứ diện A ABC ′. theo a bằng Câu 10. Cho hình lăng trụ đều ABC A B C . ′ ′ ′ . Biết cosin của góc giữa hai mặt phẳng ( ABC′) và (BCC B′ ′) bằng 1 2 3 và khoảng cách từ điểm C đến mặt phẳng ( ABC′) bằng a . Thể tích của khối lăng trụ ABC A B C . ′ ′ ′ bằng Câu 11. Cho lăng trụ đứng ABC A B C . ′ ′ ′có đáy ABC là tam giác vuông tại A và AB a = , AC a = 3 , mặt phẳng ( A BC ′ ) tạo với đáy một góc 30°. Thể tích của khối lăng trụ ABC A B C . ′ ′ ′ bằng Câu 12. Cho hình lăng trụ tứ giác đều ABCD A B C D . ′ ′ ′ ′ có đáy là hình vuông; khoảng cách và góc giữa hai đường thẳng AC và DC′ lần lượt bằng 3 7 7 a và φ với 2 cos 4 φ = . Thể tích khối lăng trụ đã cho bằng Câu 13. Cho hình lăng trụ ABC A B C . ′ ′ ′ có đáy là tam giác đều. Hình chiếu vuông góc của A′ trên ( ABC) là trung điểm của BC . Mặt phẳng (P) vuông góc với các cạnh bên và cắt các cạnh bên của hình lăng trụ lần lượt tại D , E , F . Biết mặt phẳng ( ABBA′) vuông góc với mặt phẳng ( ACC A′ ′) và chu vi của tam giác DEF bằng 4, thể tích khối lăng trụ ABC A B C . ′ ′ ′ bằng Câu 14. Cho khối lăng trụ đứng ABC A B C . ′ ′ ′ có BAC = ° 60 , AB a = 3 và AC a = 4 . Gọi M là trung điểm của B C′ ′, biết khoảng các từ M đến mặt phẳng (B AC ′ ) bằng 3 15 10 a . Thể tích khối lăng trụ bằng Câu 15. Cho khối hộp ABCD A B C D . ′ ′ ′ ′ có A B′ vuông góc với mặt phẳng đáy ( ABCD) ; góc giữa AA′ với ( ABCD) bằng 45°. Khoảng cách từ A đến các đường thẳng BB DD ′ ′ , cùng bằng 1. Góc giữa hai mặt phẳng (BB C C ′ ′ ) và (C CDD ′ ′) bằng 60°. Tính thể tích khối hộp ABCD A B C D . ′ ′ ′ ′"
+    },
+    {
+      "n": 52,
+      "bookPage": 1023,
+      "image": "pages/052.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Trang 1 Dạng 3. Thể tích khối đa diện khác Câu 1. Cho tứ diện đều ABCD có cạnh bằng a . Gọi M N, lần lượt là trung điểm của các cạnh AB BC , và E là điểm đối xứng với B qua D. Mặt phẳng ( ) MNE chia khối tứ diện ABCD thành hai khối đa diện, trong đó khối chứa điểm A có thể tích V . Tính V . Câu 2. Cho hình chóp S ABCD . có đáy ABCD là hình bình hành. Gọi M , N lần lượt là trung điểm của các cạnh AB , BC . Điểm I thuộc đoạn SA. Biết mặt phẳng (MNI ) chia khối chọp S ABCD . thành hai phần, phần chứa đỉnh S có thể tích bằng 7 13 lần phần còn lại. Tính tỉ số = IA k IS ? Câu 3. Cho hình chóp đều S ABC . có đáy cạnh bằng a , góc giữa đường thẳng SA và mặt phẳng ( ABC) bằng 60°. Gọi A′ , B′ , C′ tương ứng là các điểm đối xứng của A , B , C qua S . Thể tích V của khối bát diện có các mặt ABC, A B C ′ ′ ′, A BC ′ , B CA ′ , C AB′ , AB C′ ′ , BA C′ ′, CA B′ ′ là Câu 4. Cho khối chóp S ABCD . có thể tích bằng 1, đáy ABCD là hình thang với cạnh đáy lớn là AD và AD BC = 3 . Gọi M là trung điểm cạnh SA N, là điểm thuộc cạnh CD sao cho ND NC = 3 . Mặt phẳng (BMN ) cắt cạnh SD tại P . Thể tích khối chóp A MBNP . bằng Câu 5. Cho khối lăng trụ ABC A B C . ′ ′ ′ có thể tích là V . Trên các cạnh AA′ , BB′ , CC′ lần lượt lấy các điểm M , N , P sao cho 1 2 AM AA = ′, 2 3 BN BB = ′ , 1 6 CP CC = ′. Thể tích khối đa diện ABCMNP bằng Câu 6. Cho khối hộp ABCD A B C D . ' ' ' ' , điểm M thuộc cạnh CC ' sao cho CC CM ' 3 = . Mặt phẳng ( ' ) AB M chia khối hộp thành hai khối đa diện. V1 là thể tích khối đa diện chứa đỉnh A' , V2 là thể tích khối đa diện chứa đỉnh B . Tính tỉ số thể tích V1 và V2 . Câu 7. Cho hình chóp tứ giác S ABCD . có đáy ABCD là hình thoi cạnh a , 0 BAD = 60 và SA vuông góc với mặt phẳng ( ABCD) . Góc giữa hai mặt phẳng (SBD) và ( ABCD) bằng 0 45 . Gọi M là điểm đối xứng của C qua B và N là trung điểm của SC . Mặt phẳng (MND) chia khối chóp S ABCD . thành hai khối đa diện, trong đó khối đa diện chứa đỉnh S có thể tích V1 , khối đa diện còn lại có thể tích V2 . Tính tỉ số 1 2 V V . Câu 8. Cho hình chóp tam giác đều S ABC . . Gọi G là trọng tâm tam giác ABC , biết góc tạo bởi SG và mặt phẳng SBC bằng 0 30 . Mặt phẳng chứa BC và vuông góc với SA chia khối chóp đã cho thành hai phần có thể tích V1 , V2 trong đó V1 chứa điểm S . Tỉ số 1 2 V V bằng Câu 9. Cho hình lăng trụ ABC A B C . ′ ′ ′ và M , N là hai điểm lần lượt trên cạnh CA, CB sao cho MN song song AB và CM k CA = . Mặt phẳng (MNB A′ ′) chia khối lăng trụ ABC A B C . ′ ′ ′ thành hai phần có thể tích V1 (phần chứa điểm C) và V2 sao cho 1 2 2 V V = . Khi đó giá trị của k là Câu 10. Cho hình lăng trụ đều ABC A B C . ′ ′ ′ có tất cả các cạnh bằng 1. Gọi E , F lần lượt là trung điểm AA′ và BB′ , đường thẳng CE cắt đường thẳng C A′ ′ tại E′ , đường thẳng CF cắt đường thẳng C B′ ′ tại F′. Thể tích khối đa diện EFB A E F ′ ′ ′ ′ bằng Câu 11. Cho hình lập phương ABCD A B C D . ' ' ' ' có cạnh bằng a . Gọi M N P Q R S , , , , , là tâm các mặt của hình lập phương. Thể tích khối bát diện đều tạo bởi sáu đỉnh M N P Q R S , , , , , bằng Câu 12. Cho khối chóp S ABCD . có chiều cao bằng 9 và đáy là hình bình hành có diện tích bằng 10. Gọi M N P , , và Q lần lượt là trọng tâm của các mặt bên SAB SBC SCD , , và SDA. Thể tích của khối đa diện lồi có đỉnh là các điểm M N P Q B , , , , và D là Câu 13. Cho lăng trụ đều ABC A B C . ' ' ' có tất cả các cạnh bằnga. Gọi S là điểm đối xứng của A qua BC' . Thể tích khối đa diện ABCSB C' ' là"
+    },
+    {
+      "n": 53,
+      "bookPage": 1024,
+      "image": "pages/053.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Trang 2 Câu 14. Cho hình hộp ABCD A B C D . ′ ′ ′ ′ có đáy ABCD là hình thoi tâm O, cạnh bằng a và BAC = 60 . Gọi I, J lần lượt là tâm của các mặt bên ABB A CDD C ′ ′ ′ ′ , . Biết 7 2 a AI = , AA a ′ = 2 và góc giữa hai mặt phẳng ( ABB A A B C D ′ ′ ′ ′ ′ ′ ),( ) bằng 60 . Tính theo a thể tích khối tứ diện AOIJ. Câu 15. Cho hình lập phương ABCD A B C D . ′ ′ ′ ′ có thể tích V . Gọi M là điểm thuộc cạnh BB′ sao cho BM MB = 2 ′ . Mặt phẳng ( ) α đi qua M và vuông góc với AC′ cắt các cạnh DD DC BC ′, , lần lượt tại N P Q , , . Gọi V1 là thể tích khối đa diện CPQMNC′ . Tính tỷ số V1 V Câu 16. Cho hình chóp tam giác đều S ABC . có cạnh bên tạo với đường cao một góc 30o , O là trọng tâm tam giác ABC . Một hình chóp đều thứ haiO A B C . ' ' ' có S là tâm của tam giác A B C ' ' ' và cạnh bên của hình chópO A B C . ' ' ' tạo với đường cao một góc 60o sao cho mỗi cạnh bên SA SB SC , , lần lượt cắt các cạnh bênOA OB OC ', ', '.GọiV1 là phần thể tích phần chung của hai khối chóp S ABC . vàO A B C . ' ' ', V2 là thể tích khối chóp S ABC . . Tỉ số 1 2 V V bằng: Câu 17. Cho hình hộp ABCD A B C D . ′ ′ ′ ′ có chiều cao 8 và diện tích đáy bằng 11. Gọi M là trung điểm của AA N′, là điểm trên cạnh BB′ sao cho BN B N = 3 ′ và P là điểm trên cạnh CC′ sao cho 6 5 CP C P = ′ . Mặt phẳng (MNP) cắt cạnh DD′ tại Q . Thể tích của khối đa diện lồi có các đỉnh là các điểm A B C D M N P , , , , , , và Q bằng Câu 18. Cho hình chóp S ABCD . có đáy là hình vuông, mặt bên ( SAB) là một tam giác đều nằm trong mặt phẳng vuông góc với mặt đáy ( ABCD) và có diện tích bằng 27 3 4 (đvdt). Một mặt phẳng đi qua trọng tâm tam giác SAB và song song với mặt đáy ( ABCD) chia khối chóp S ABCD . thành hai phần, tính thể tích V của phần chứa điểm S . Câu 19. Cho hai hình chóp tam giác đều có cùng chiều cao. Biết đỉnh của hình chóp này trùng với tâm của đáy hình chóp kia, mỗi cạnh bên của hình chóp này đều cắt một cạnh bên của hình chóp kia. Cạnh bên có độ dài bằng a của hình chóp thứ nhất tạo với đường cao một góc 0 30 , cạnh bên của hình chóp thứ hai tạo với đường cao một góc 0 45 . Tính thể tích phần chung của hai hình chóp đã cho? Câu 20. Cho lăng trụ ABC A B C . ′ ′ ′ có thể tích bằng 6. Gọi M N, và P là các điểm nằm trên cạnh A B B C ′ ′ ′ ′ , và BC sao cho M là trung điểm của A B′ ′ , 3 4 B N B C ′ ′ ′ = và 1 . 4 BP BC = Đường thẳng NP cắt đường thẳng BB′ tại E và đường thẳng EM cắt đường thẳng AB tại Q. Thể tích của khối đa diện lồi AQPCA MNC ′ ' bằng Câu 21. Cho khối lăng trụ đứng ABC A B C . ′ ′ ′ có đáy ABC là tam giác vuông cân tại C , AB a = 2 và góc tạo bởi hai mặt phẳng ( ABC) và ( ABC′) bằng 60o . Gọi M N, lần lượt là trung điểm của A C′ ′ và BC . Mặt phẳng ( AMN) chia khối lăng trụ thành hai phần. Thể tích của phần nhỏ bằng Câu 22. Cho lăng trụ đứng ABCD A B C D . ′ ′ ′ ′ , có đáy là hình thoi cạnh 4a , AA a BAD ′ = = ° 8 , 120 . Gọi M N K , , lần lượt là trung điểm của các cạnh AB B C BD ′ ′ ′ , , . Thể tích khối đa diện lồi có các đỉnh là các điểm A B C M N K , , , , , bằng K N M D' C' B' A' D C A B"
+    },
+    {
+      "n": 54,
+      "bookPage": 1025,
+      "image": "pages/054.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Trang 3 Câu 23. Cho hình lăng trụ ABC A B C . ′ ′ ′ có thể tích V . Gọi M N P , , là trung điểm các cạnh AA AB B C ′ ′ ′ , , . Mặt phẳng (MNP) chia khối lăng trụ thành hai phần. Tính thể tích phần chứa đỉnh B theo V . Câu 24. Cho hình chóp S ABCD . có đáy là hình bình hành và có thể tích là V . Gọi M là trung điểm của SB . Gọi P là điểm thuộc cạnh SD sao cho SP DP = 2 . Mặt phẳng ( AMP) cắt cạnh SC tại N . Tính thể tích của khối đa diện ABCDMNP theo V . Câu 25. Cho hình chóp S ABCD . có đáy là hình bình hành. Trên các đoạn SA SB SC SD , , , lấy lần lượt các điểm E F G H , , , thỏa mãn 1 3 SE SG SA SC = = , 2 3 SF SH SB SD = = . Tỉ số thể tích khối EFGH với khối S ABCD . bằng: Câu 26. Cho hình chóp S ABC . có SA SB SC = = = 3, tam giác ABC vuông cân tại B và AC = 2 2 . Gọi M N, lần lượt là trung điểm của AC và BC . Trên cạnh SA SB , lấy các điểm P Q, tương ứng sao cho SP SQ = = 1; 2 . Tính thể tích V của tứ diện MNPQ . Câu 27. Cho hình lăng trụ tam giác đều ABC A B C . ′ ′ ′ có tất cả các cạnh bằng 3a . Gọi M thuộc cạnh B C′ ′ sao cho MC MB ′ ′ = 2 , N thuộc cạnh AC sao cho AC NC = 4 . Mặt phẳng ( A MN ′ ) cắt cạnh BC tại Q . Tính thể tích V của khối đa diện CQN C MA . ′ ′. Câu 28. Cho hình chóp S ABC . có 0 AB AC BC SA SAB SAC = = = = ∠ = ∠ = 4, 2; 4 3; 30 . Gọi 1 2 3 G G G , , lần lượt là trọng tâm của các tam giác Δ Δ Δ SBC SCA SAB ; ; và T đối xứng S qua mặt phẳng ( ABC). Thể tích của khối chóp 1 2 3 T G G G . bằng a b với a b, ∈∞ và a b tối giản. Tính giá trị P a b = − 2 . Câu 29. Cho khối tứ diện ABCD đều có độ dài các cạnh bằng 1. Gọi M N P , , lần lượt là trọng tâm của các tam giác ABC ABD ACD , , . Gọi O là tâm của mặt cầu ngoại tiếp hình tứ diện ABCD. Tính thể tích của khối tứ diện OMNP . Câu 30. Cho hình tứ diện đều ABCD có độ dài các cạnh bằng 1. Gọi A′, B′, C′ , D′ lần lượt là điểm đối xứng của A, B , C , D qua các mặt phẳng (BCD) , ( ACD), ( ABD), ( ABC). Tính thể tích của khối tứ diện A B C D ′ ′ ′ ′ . Câu 31. Trong mặt phẳng (P) cho tam giác ABC vuông tại A, BC a AB a = = 6 , 3 . Xét hai tia Bx Cy , cùng hướng và cùng vuông góc với ( ABC). Trên Bx lấy điểm B1 sao cho mặt cầu đường kính BB1 tiếp xúc với Cy . Trên Cy lấy điểm C1 sao cho mặt cầu đường kính AC1 tiếp xúc với Bx . Thể tích khối đa diện ABCC B1 1 bằng Câu 32. Cho hình chóp S ABCD . có đáy là hình chữ nhật tâm O , AB a = , AD a = 3 , tam giác SAD đều và nằm trong mặt phẳng vuông góc với mặt phẳng đáy. Gọi M là trung điểm SA , G là trọng tâm tam giác SCD , thể tích khối tứ diện DOGM bằng Câu 33. Cho hình chóp S ABCD . có đáy ABCD là hình bình hành. Gọi M N, lần lượt thuộc các cạnh SA SD , sao cho 3 2 SM SA = , 3 2 SN SD = . Mặt phẳng (α ) chứa MN cắt cạnh SB SC , lần lượt tại Q P, . Đặt = SQ x SB , V1 là thể tích của khối chóp S MNPQ . , V là thể tích khối chóp S ABCD . . Tìm x để 1 1 2 V V = . Câu 34. Cho hình lăng trụ ABCD A B C D . ′ ′ ′ ′ đáy là hình bình hành. AC BC a = = , CD a = 2 , AC a ′ = 3 , CA B A D C ′ ′ ′ ′ = = ° 90 . Thể tích khối tứ diện BCDA′ là"
+    },
+    {
+      "n": 55,
+      "bookPage": 1026,
+      "image": "pages/055.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Trang 4 Câu 35. Cho lăng trụ tam giác ABC A B C . ′ ′ ′. M N, lần lượt là trung điểm AB AC P , ; thuộc đoạn CC′ sao cho = . ′ CP x CC Tìm x để mặt phẳng (MNP) chia khối lăng trụ thành hai khối đa diện có tỉ lệ thể tích là 1 2 . Câu 36. Cho khối hộp ABCD A B C D . ′ ′ ′ ′ có thể tích bằng 2019 . Gọi M là trung điểm của cạnh AB . Mặt phẳng ( ) MB D′ ′ chia khối hộp thành hai khối đa diện. Tính thể tích phần khối đa diện chứa đỉnh A . Câu 37. Cho khối chóp tứ giác S ABCD . , mặt phẳng (α ) đi qua trọng tâm các tam giác SAB , SAC , SAD chia khối chóp này thành hai phần có thể tích là V1 và V2 ( ) V V 1 2 < . Tính tỉ lệ 1 2 V V Câu 38. Cho hình chóp tứ giác đều S ABCD . có đáy là hình vuông cạnh a , góc giữa mặt bên và mặt phẳng đáy là α thỏa mãn 1 cos 3 α = . Mặt phẳng (P) qua AC và vuông góc với mặt phẳng (SAD) chia khối chóp S ABCD . thành hai khối đa diện. Tỉ lệ thể tích hai khối đa diện là gần nhất với giá trị nào trong các giá trị sau? Câu 39. Cho hình chóp S ABCD . có đáy là hình vuông cạnh a , SA vuông góc với đáy, côsin góc hợp bởi SD và mặt phẳng đáy ( ABCD) bằng 1 3 . Gọi E ; F lần lượt là hình chiếu của A lên SB ; SD . Mặt phẳng ( AEF) chia khối chóp thành hai phần. Tính thể tích phần khối chóp không chứa đỉnh S : Câu 40. Cho hình hộp ABCD A B C D . ′ ′ ′ ′ . Gọi G là trọng tâm của tam giác ABD . Mặt phẳng (P) đi qua hai điểm C′ , G và song song với đường thẳng BD , chia khối hộp thành hai phần có thể tích là V1 , V2 (V V 1 2 < ) . Tỉ số 1 2 V V bằng Câu 41. Cho hình vuông ABCD và ABEF có cạnh bằng 2 , lần lượt nằm trên hai mặt phẳng vuông góc với nhau. Gọi T là điểm đối xứng với B qua đường thẳng DE . Thể tích của khối đa diện ABCDTEF bằng: Câu 42. Cho hình chóp S ABC . có SA SB SC a = = = 3 , tam giác ABC vuông tại B , AB a = và góc o CAB = 60 . Gọi E F, lần lượt trung điểm của AC và BC . Trên hai cạnh SA SB , lấy các điểm P , Q tương ứng sao PA PS = 2 , SQ QB = 3 . Tính thể tích V của khối tứ diện EFQP? Câu 43. Cho hình lăng trụ đứng ABC A B C . ′ ′ ′ có các cạnh AB AA a = =′ 2 , đáy ABC là tam giác vuông cân tại A. Trên cạnh AA′ lấy điểm I sao cho 1 4 AI AA = ′ . Gọi M N, lần lượt là các điểm đối xứng với B và C qua I . Thể tích khối đa diện AMNA B C ′ ′ ′ bằng Câu 44. Cho hình hộp ABCD A B C D . ′ ′ ′ ′ có đáy là hình thoi cạnh a , 0 ADC =120 . Mặt bên DCC D′ ′ là hình chữ nhật và tạo với mặt đáy một góc 0 60 . Gọi M N P K , , , lần lượt là trung điểm của các cạnh AB A D CC BB , , , ′ ′ ′ ′. Tính thể tích khối đa diện MNPKA′ theo a biết AA a ′ = 2 . B' C' D' D A B C A'"
+    },
+    {
+      "n": 56,
+      "bookPage": 1027,
+      "image": "pages/056.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Trang 1 Dạng 4. Min – max thể tích khối đa diện Câu 1. Cho hình chóp S ABCD . có SA SB SC AB BC CD DA = = = = = = =1. Gọi G1 , G2 , G3 , G4 lần lươt là trọng tâm các tam giác SAB , SBC , SCD , SDA . AC cắt BD tại O. Khi thể tích khối S ABCD . lớn nhất thì thể tích khối chóp 1 2 3 4 O G G G G . bằng Câu 2. Cho x , y là các số thực dương. Xét khối chóp S ABC . có SA x = , BC y = , các cạnh còn lại đều bẳng 1. Khi x , y thay đổi, thể tích khối chóp S ABC . có giá trị lớn nhất bằng? Câu 3. Cho hình chóp S ABCD . có đáy ABCD là hình vuông cạnh a , cạnh bên SA a = và vuông góc với mặt đáy ( ABCD) . Trên SB , SD lần lượt lấy hai điểm M , N sao cho 0 SM m SB = > , 0 SN n SD = > . Tính thể tích lớn nhất Vmax của khối chóp S AMN . biết 2 2 2 3 1 m n + = . Câu 4. Cho hình chóp S ABC . có AB a = , BC a = 3 , 0 ABC = 60 . Hình chiếu vuông góc của S lên mặt phẳng ( ABC) là một điểm thuộc cạnh BC . Góc giữa đường thẳng SA và mặt phẳng ( ABC) bằng 0 45 . Thể tích khối chóp S ABC . đạt giá trị nhỏ nhất bằng Câu 5. Cho hình chóp S ABCD . có đáy ABCD là hình vuông cạnh a , SA vuông góc với mặt đáy ( ABCD) và góc giữa SC với mặt phẳng (SAB) bằng 0 30 . Gọi M là điểm di động trên cạnh CD và H là hình chiếu vuông góc của S lên đường thẳng BM . Khi M di động trên CD thì thể tích khối chóp S ABH . lớn nhất là Câu 6. Cho khối chóp S ABCD . có đáy là hình bình hành, có thể tích bằng 24 cm3 . Gọi E là trung điểm SC . Một mặt phẳng chứa AE cắt các cạnh SB và SD lần lượt tại M và N . Tìm giá trị nhỏ nhất của thể tích khối chóp S AMEN . . Câu 7. Cho hình chóp S ABC . có SA AB AC = = = 4, 2, 1 và SA ABC ⊥ ( ) . Gọi O là tâm đường tròn ngoại tiếp tam giác ABC . Mặt cầu tâm O , đi qua A và cắt các tia SB SC , lần lượt tại D và E . Khi độ dài đoạn thẳng BC thay đổi, giá trị lớn nhất của thể tích khối chóp S ADE . là Câu 8. Cho hình chóp S ABC . , O là trung điểm của AB . Điểm M di động trên cạnh SB . Đặt SM x SB = . Mặt phẳng qua A , M song song với OC , cắt SC tại N . Thể tích khối chóp ABMN lớn nhất khi"
+    }
+  ]
+}

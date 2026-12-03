@@ -1,0 +1,2278 @@
+<ChuY>
+**Lời giải tham khảo.** Đề bài xem ở tab **Đề bài** (bản gốc). Số thứ tự câu theo đúng từng phần của tài liệu. Quy ước: $\mathbb{N} = \{0; 1; 2; \ldots\}$, $\mathbb{N}^* = \{1; 2; 3; \ldots\}$. Chỗ đề có thể in nhầm hoặc có nhiều cách hiểu được đánh dấu <CanKiemTra>Cần kiểm tra</CanKiemTra>.
+</ChuY>
+
+## B. Tự luận
+
+<DeBai trang="2" />
+
+<Cau so="1">
+
+Mỗi lần rút ghi lại số và bỏ lại thẻ vào hộp nên có $2$ kết quả cho lần rút thứ nhất và $2$ kết quả cho lần rút thứ hai.
+
+Không gian mẫu là $\Omega = \{(1; 1), (1; 2), (2; 1), (2; 2)\}$.
+
+Số phần tử của không gian mẫu là $n(\Omega) = 2 \cdot 2 = 4$.
+</Cau>
+
+<Cau so="2">
+
+Lấy ngẫu nhiên đồng thời $2$ viên bi từ $4 + 5 = 9$ viên bi là một tổ hợp chập $2$ của $9$ phần tử.
+
+Số phần tử của không gian mẫu là $n(\Omega) = C_9^2 = 36$.
+</Cau>
+
+<Cau so="3">
+
+Không gian mẫu gồm $3 \cdot 3 = 9$ kết quả có thể xảy ra (các cặp màu lấy lần lượt từ tập \{Xanh, Đỏ, Vàng\}, ký hiệu là $X, D, V$).
+
+Biến cố $A$: "Lấy liên tiếp $2$ quả bóng cùng màu" gồm các kết quả: $A = \{(X; X), (D; D), (V; V)\}$.
+
+Biến cố đối của biến cố $A$ là $\overline{A}$: "Lấy liên tiếp $2$ quả bóng khác màu nhau".
+</Cau>
+
+<Cau so="4">
+
+Không gian mẫu của phép thử là $\Omega = \{1; 2; 3; 4; 5; 6\}$.
+
+• $A = \{1; 2; 3; 4; 5; 6\} = \Omega$ và $C = \{1; 2; 3; 4; 5; 6\} = \Omega$, nên $A$ và $C$ là các biến cố chắc chắn.
+
+• $B = \varnothing$ và $D = \varnothing$, nên $B$ và $D$ là các biến cố không.
+</Cau>
+
+<Cau so="5">
+
+• Biến cố đối của $A$ là $\overline{A}$: "Có nhiều nhất $2$ số lẻ trong $10$ số được chọn" (hay "Có ít hơn $3$ số lẻ trong $10$ số được chọn").
+
+• Biến cố đối của $B$ là $\overline{B}$: "Có ít nhất $1$ số lẻ trong $10$ số được chọn".
+
+• Biến cố đối của $C$ là $\overline{C}$: "Có ít nhất $6$ số chẵn trong $10$ số được chọn" (hay "Có nhiều hơn $5$ số chẵn trong $10$ số được chọn").
+</Cau>
+
+<Cau so="6">
+
+Hai chữ số cuối khác nhau nên số phần tử của không gian mẫu là $n(\Omega) = A_{10}^2 = 10 \cdot 9 = 90$.
+
+Chỉ có $1$ cặp hai chữ số đúng số điện thoại cần gọi nên $n(A) = 1$.
+
+Xác suất của biến cố là $P(A) = \dfrac{1}{90}$.
+</Cau>
+
+<Cau so="7">
+
+Số cách xếp ngẫu nhiên $4$ bạn vào $4$ ghế là $n(\Omega) = 4! = 24$.
+
+**a)** Cố định bạn Thảo ở ghế đầu tiên, xếp $3$ bạn còn lại vào $3$ ghế còn lại có $3! = 6$ cách. Xác suất là $P(A) = \dfrac{6}{24} = \dfrac{1}{4}$.
+
+**b)** Cố định bạn Thảo ở ghế đầu tiên và bạn Huy ở ghế cuối cùng, xếp $2$ bạn còn lại vào $2$ ghế giữa có $2! = 2$ cách. Xác suất là $P(B) = \dfrac{2}{24} = \dfrac{1}{12}$.
+</Cau>
+
+<Cau so="8">
+
+Tổng số bông hoa là $3 + 4 + 5 = 12$. Số cách chọn $4$ bông hoa là $n(\Omega) = C_{12}^4 = 495$.
+
+Để $4$ bông hoa chọn ra có cả ba màu, các trường hợp số bông (Trắng, Vàng, Đỏ) có thể là $(2, 1, 1)$, $(1, 2, 1)$ hoặc $(1, 1, 2)$. Số kết quả thuận lợi là $n(A) = C_3^2 C_4^1 C_5^1 + C_3^1 C_4^2 C_5^1 + C_3^1 C_4^1 C_5^2 = 60 + 90 + 120 = 270$.
+
+Xác suất cần tìm là $P(A) = \dfrac{270}{495} = \dfrac{6}{11}$.
+</Cau>
+
+<Cau so="9">
+
+Tổng số quả cầu là $3 + 4 + 5 = 12$. Số phần tử của không gian mẫu là $n(\Omega) = C_{12}^3 = 220$.
+
+Để $3$ quả cầu lấy ra có màu đôi một khác nhau, ta chọn mỗi màu $1$ quả: $n(A) = C_3^1 \cdot C_4^1 \cdot C_5^1 = 60$.
+
+Xác suất cần tìm là $P(A) = \dfrac{60}{220} = \dfrac{3}{11}$.
+</Cau>
+
+<Cau so="10">
+
+Tổng số tấm thẻ là $20 + 30 = 50$. Số phần tử của không gian mẫu là $n(\Omega) = C_{50}^{18}$.
+
+Biến cố đối $\overline{A}$: "Trong $18$ tấm thẻ được chọn ra không có tấm thẻ màu xanh nào" (tức là cả $18$ thẻ đều màu đỏ), có $n(\overline{A}) = C_{30}^{18}$.
+
+Xác suất của biến cố $A$ là $P(A) = 1 - P(\overline{A}) = 1 - \dfrac{C_{30}^{18}}{C_{50}^{18}} = \dfrac{236069858}{236070989} \approx 0{,}999995$.
+</Cau>
+
+<Cau so="11">
+
+Tổng số học sinh của lớp là $16 + 24 = 40$. Số phần tử của không gian mẫu là $n(\Omega) = C_{40}^5 = 658008$.
+
+Số kết quả thuận lợi cho biến cố $A$ (chọn $2$ nam và $3$ nữ) là $n(A) = C_{16}^2 \cdot C_{24}^3 = 120 \cdot 2024 = 242880$.
+
+Xác suất của biến cố $A$ là $P(A) = \dfrac{242880}{658008} = \dfrac{10120}{27417}$.
+</Cau>
+
+<Cau so="12">
+
+Số cách xếp ngẫu nhiên $6$ bạn vào một hàng dọc là $n(\Omega) = 6! = 720$.
+
+**a)** Coi cặp (Bình, Dũng) theo đúng thứ tự đó là một khối, cùng với $4$ bạn còn lại tạo thành $5$ phần tử. Số cách xếp là $n(A) = 5! = 120$. Xác suất $P(A) = \dfrac{120}{720} = \dfrac{1}{6}$.
+
+**b)** Coi hai bạn Bình và Cường là một khối (có $2!$ cách hoán đổi vị trí giữa hai bạn), cùng với $4$ bạn còn lại có $5! \cdot 2! = 240$ cách xếp. Xác suất $P(B) = \dfrac{240}{720} = \dfrac{1}{3}$.
+</Cau>
+
+<Cau so="13">
+
+Số cách rút ngẫu nhiên đồng thời $4$ quân bài từ $52$ quân bài là $n(\Omega) = C_{52}^4 = 270725$.
+
+**a)** Có $13$ giá trị khác nhau; với mỗi giá trị chỉ có $1$ cách lấy cả $4$ quân. Vậy $n(A) = 13$, suy ra $P(A) = \dfrac{13}{270725} = \dfrac{1}{20825}$.
+
+**b)** Có $4$ chất khác nhau, mỗi chất có $13$ quân. Số cách lấy $4$ quân cùng chất là $n(B) = 4 \cdot C_{13}^4 = 2860$. Suy ra $P(B) = \dfrac{2860}{270725} = \dfrac{44}{4165}$.
+
+**c)** Lấy $2$ quân Át từ $4$ quân Át và $2$ quân khác Át từ $48$ quân còn lại: $n(C) = C_4^2 \cdot C_{48}^2 = 6 \cdot 1128 = 6768$. Suy ra $P(C) = \dfrac{6768}{270725}$.
+</Cau>
+
+<Cau so="14">
+
+Xem việc bốc thăm như xếp $4$ đội của nước $V$ vào $4$ trong $16$ vị trí của $4$ bảng đấu, mỗi bảng có $4$ vị trí. Số cách chọn $4$ vị trí cho $4$ đội nước $V$ là $n(\Omega) = C_{16}^4 = 1820$.
+
+Để $4$ đội của nước $V$ ở $4$ bảng đấu khác nhau, mỗi bảng chọn đúng $1$ vị trí trong $4$ vị trí của bảng đó, nên có $n(A) = 4^4 = 256$ cách.
+
+Xác suất cần tìm là $P(A) = \dfrac{256}{1820} = \dfrac{64}{455}$.
+</Cau>
+
+<Cau so="15">
+
+Mỗi lần gieo có $4$ kết quả nên $n(\Omega) = 4 \cdot 4 = 16$.
+
+**a)** $A = \{(1;1), (2;2), (3;3), (4;4)\}$ có $n(A) = 4$, nên $P(A) = \dfrac{4}{16} = \dfrac{1}{4}$.
+
+**b)** Tổng nhỏ nhất là $1 + 1 = 2 > 1$ nên $B$ là biến cố chắc chắn, $P(B) = 1$.
+
+**c)** Các ước của $10$ không vượt quá $4$ chỉ có $1$ và $2$ với tích lớn nhất $2 \cdot 2 = 4 < 10$, nên $C = \varnothing$ và $P(C) = 0$.
+
+**d)** $D = \{(2;1), (2;3), (2;4), (1;2), (3;2), (4;2)\}$ có $n(D) = 6$, nên $P(D) = \dfrac{6}{16} = \dfrac{3}{8}$.
+</Cau>
+
+<Cau so="16">
+
+**a)** Mô tả sơ đồ hình cây qua $3$ tầng (hộp $A$ có nhánh Xanh, Đỏ; từ mỗi nhánh rẽ sang hộp $B$ với nhánh Đỏ, Tím; từ mỗi nhánh tiếp tục rẽ sang hộp $C$ với nhánh Đỏ, Tím), thu được $2 \cdot 2 \cdot 2 = 8$ kết quả: (X, Đ, Đ), (X, Đ, T), (X, T, Đ), (X, T, T), (Đ, Đ, Đ), (Đ, Đ, T), (Đ, T, Đ), (Đ, T, T).
+
+**b)** Các kết quả có đúng $1$ bút đỏ là (Đ, T, T), (X, Đ, T), (X, T, Đ), gồm $3$ kết quả. Vậy $P(A) = \dfrac{3}{8}$.
+</Cau>
+
+<Cau so="17">
+
+Số phần tử của không gian mẫu là $n(\Omega) = C_{10}^3 = 120$. Trong $10$ thẻ từ $2021$ đến $2030$, có $2$ thẻ ghi số chia hết cho $5$ là $2025$ và $2030$, và $8$ thẻ ghi số không chia hết cho $5$.
+
+**a)** Biến cố đối của $A$ là $\overline{A}$: "Tích các số ghi trên $3$ thẻ không chia hết cho $5$" (tức là cả $3$ thẻ đều được chọn từ $8$ thẻ không chia hết cho $5$).
+
+**b)** Ta có $n(\overline{A}) = C_8^3 = 56$, suy ra $P(A) = 1 - \dfrac{56}{120} = \dfrac{8}{15}$.
+</Cau>
+
+<Cau so="18">
+
+Số phần tử của không gian mẫu là $n(\Omega) = 4^3 = 64$.
+
+**a)** Tổng nhỏ nhất trong $3$ lần gieo là $1 + 1 + 1 = 3 > 2$, nên biến cố này là biến cố chắc chắn và có xác suất bằng $1$.
+
+**b)** Để có đúng một lần xuất hiện số $2$: chọn $1$ trong $3$ lần để ra số $2$ ($C_3^1 = 3$ cách), $2$ lần còn lại mỗi lần ra một số thuộc $\{1; 3; 4\}$ ($3 \cdot 3 = 9$ cách). Số kết quả thuận lợi là $3 \cdot 9 = 27$, suy ra xác suất là $\dfrac{27}{64}$.
+</Cau>
+
+<Cau so="19">
+
+Số phần tử của không gian mẫu là $n(\Omega) = 2^4 = 16$.
+
+**a)** Cả bốn lần xuất hiện mặt giống nhau gồm $2$ kết quả là (S, S, S, S) và (N, N, N, N), nên xác suất là $\dfrac{2}{16} = \dfrac{1}{8}$.
+
+**b)** Có đúng một lần xuất hiện mặt sấp, ba lần xuất hiện mặt ngửa có $C_4^1 = 4$ kết quả, nên xác suất là $\dfrac{4}{16} = \dfrac{1}{4}$.
+</Cau>
+
+<Cau so="20">
+
+**a)** Mô tả sơ đồ hình cây qua $3$ tầng: Ô (Xanh, Trắng) $\rightarrow$ Mũ (Xanh, Trắng, Đen) $\rightarrow$ Giày (Đen, Trắng), tạo thành $n(\Omega) = 2 \cdot 3 \cdot 2 = 12$ bộ đồ.
+
+**b)** Chỉ có $1$ trong $3$ thứ màu trắng gồm $3$ trường hợp: chỉ ô trắng ($1 \cdot 2 \cdot 1 = 2$ cách), chỉ mũ trắng ($1 \cdot 1 \cdot 1 = 1$ cách), chỉ giày trắng ($1 \cdot 2 \cdot 1 = 2$ cách). Tổng cộng có $5$ kết quả thuận lợi, nên xác suất là $\dfrac{5}{12}$.
+</Cau>
+
+<Cau so="21">
+
+Mỗi lần quay có $12$ kết quả đồng khả năng nên $n(\Omega) = 12^3 = 1728$. Trong các số từ $1$ đến $12$ có $6$ số lẻ $\{1; 3; 5; 7; 9; 11\}$ và $6$ số chẵn; các số nguyên tố là $\{2; 3; 5; 7; 11\}$ (gồm $5$ số).
+
+• $n(A) = 6^3 = 216 \Rightarrow P(A) = \dfrac{216}{1728} = \dfrac{1}{8}$.
+
+• $n(B) = C_3^2 \cdot 6^2 \cdot 6 = 648 \Rightarrow P(B) = \dfrac{648}{1728} = \dfrac{3}{8}$.
+
+• Tích $3$ số là số nguyên tố khi và chỉ khi có hai số bằng $1$ và một số là số nguyên tố. Chọn vị trí cho số nguyên tố có $3$ cách, chọn số nguyên tố có $5$ cách, hai vị trí còn lại là số $1$. Vậy $n(C) = 3 \cdot 5 = 15 \Rightarrow P(C) = \dfrac{15}{1728} = \dfrac{5}{576}$.
+</Cau>
+
+<Cau so="22">
+
+Tổng số nhân viên là $15 + 20 = 35$. Số phần tử không gian mẫu là $n(\Omega) = C_{35}^5 = 324632$.
+
+**a)** • $n(A) = C_{15}^2 \cdot C_{20}^3 = 119700 \Rightarrow P(A) = \dfrac{119700}{324632} = \dfrac{4275}{11594}$.
+
+• Có nhiều nữ hơn nam gồm các trường hợp $3$ nữ và $2$ nam, $4$ nữ và $1$ nam, $5$ nữ và $0$ nam: $n(B) = C_{20}^3 C_{15}^2 + C_{20}^4 C_{15}^1 + C_{20}^5 = 119700 + 72675 + 15504 = 207879 \Rightarrow P(B) = \dfrac{207879}{324632} = \dfrac{29697}{46376}$.
+
+• $P(C) = 1 - P(\overline{C}) = 1 - \dfrac{C_{15}^5}{C_{35}^5} = 1 - \dfrac{3003}{324632} = \dfrac{4177}{4216}$.
+
+**b)** Xác suất chị Lan được chọn là $\dfrac{C_{34}^4}{C_{35}^5} = \dfrac{5}{35} = \dfrac{1}{7}$.
+</Cau>
+
+<Cau so="23">
+
+**a)** Vì hội đồng chỉ có đúng $1$ người nữ nên khi chọn ngẫu nhiên $2$ người chỉ có thể xảy ra hai biến cố đối nhau: "cả $2$ người đều là nam" hoặc "có $1$ người nữ và $1$ người nam". Vậy xác suất để có $1$ người nữ là $1 - 0{,}8 = 0{,}2$.
+
+**b)** Gọi số người của hội đồng là $n$ ($n \ge 2$). Số nam là $n - 1$. Ta có $\dfrac{C_{n-1}^2}{C_n^2} = 0{,}8 \Leftrightarrow \dfrac{n-2}{n} = \dfrac{4}{5} \Leftrightarrow 5n - 10 = 4n \Leftrightarrow n = 10$. Vậy hội đồng có $10$ người.
+</Cau>
+
+<Cau so="24">
+
+Số cách xếp $5$ bạn thành một hàng ngang là $n(\Omega) = 5! = 120$.
+
+**a)** Xếp An và Bình ở hai đầu hàng ($2!$ cách) và $3$ bạn còn lại vào $3$ vị trí giữa ($3!$ cách): $n(A) = 2! \cdot 3! = 12 \Rightarrow P(A) = \dfrac{12}{120} = \dfrac{1}{10}$.
+
+**b)** Coi Bình và Cường là một khối ($2!$ cách hoán vị), xếp cùng $3$ bạn kia có $4!$ cách: $n(B) = 4! \cdot 2! = 48 \Rightarrow P(B) = \dfrac{48}{120} = \dfrac{2}{5}$.
+
+**c)** Coi An, Bình, Cường là một khối ($3!$ cách hoán vị), xếp cùng $2$ bạn kia có $3!$ cách: $n(C) = 3! \cdot 3! = 36 \Rightarrow P(C) = \dfrac{36}{120} = \dfrac{3}{10}$.
+</Cau>
+
+<Cau so="25">
+
+Giả sử Dũng lấy ra $k$ quả bóng ($1 \le k \le 6$). Số cách lấy $k$ quả từ $6$ quả là $C_6^k$. Số cách lấy $k$ quả trong đó có quả bóng xanh là $C_5^{k-1}$.
+
+Xác suất lấy được quả bóng xanh là $P = \dfrac{C_5^{k-1}}{C_6^k} = \dfrac{k}{6}$.
+
+Yêu cầu $P > 0{,}5 \Leftrightarrow \dfrac{k}{6} > \dfrac{1}{2} \Leftrightarrow k > 3$. Vậy Dũng cần lấy ít nhất $4$ quả bóng.
+</Cau>
+
+<Cau so="26">
+
+Số phần tử của không gian mẫu là $n(\Omega) = C_{30}^{10}$. Từ $1$ đến $30$ có $10$ số chia hết cho $3$ và $20$ số không chia hết cho $3$.
+
+Số kết quả thuận lợi là $n(A) = C_{10}^5 \cdot C_{20}^5$.
+
+Xác suất cần tìm là $P(A) = \dfrac{C_{10}^5 \cdot C_{20}^5}{C_{30}^{10}} = \dfrac{62016}{476905} \approx 0{,}13$.
+</Cau>
+
+<Cau so="27">
+
+**a)** Sơ đồ hình cây gồm $3$ tầng (mỗi tầng rẽ $2$ nhánh S và N) cho không gian mẫu gồm $8$ phần tử: $\Omega = \{\text{SSS}, \text{SSN}, \text{SNS}, \text{SNN}, \text{NSS}, \text{NSN}, \text{NNS}, \text{NNN}\}$.
+
+**b)** • $A = \{\text{SSN}, \text{SNS}, \text{NSS}\}$ có $3$ phần tử, nên $P(A) = \dfrac{3}{8}$.
+
+• $\overline{B} = \{\text{NNN}\}$ có $1$ phần tử, nên $P(B) = 1 - \dfrac{1}{8} = \dfrac{7}{8}$.
+</Cau>
+
+<Cau so="28">
+
+Số phần tử của không gian mẫu là $n(\Omega) = 6^3 = 216$.
+
+Biến cố đối $\overline{A}$: "Không có con xúc xắc nào xuất hiện mặt $6$ chấm", có $n(\overline{A}) = 5^3 = 125$.
+
+Xác suất cần tìm là $P(A) = 1 - \dfrac{125}{216} = \dfrac{91}{216}$.
+</Cau>
+
+<Cau so="29">
+
+Theo đề bài, lúc đầu có $2x + y = 50$ ($x, y \in \mathbb{N}^*$).
+
+Sau một tiếng, số đàn ông còn lại là $2x - (y - 6) = 2x - y + 6$, số phụ nữ là $y + (2x - 5) = 2x + y - 5 = 50 - 5 = 45$.
+
+Tổng số khách lúc sau là $(2x - y + 6) + 45 = 2x - y + 51$.
+
+Theo giả thiết: $\dfrac{45}{2x - y + 51} = \dfrac{9}{13} \Leftrightarrow 2x - y + 51 = 65 \Leftrightarrow 2x - y = 14$.
+
+Giải hệ $\begin{cases} 2x + y = 50 \\ 2x - y = 14 \end{cases}$ ta được $x = 16$, $y = 18$ (thỏa mãn các điều kiện $y - 6 = 12 \ge 0$, $2x - 5 = 27 \ge 0$ và số đàn ông còn lại $20 \ge 0$).
+</Cau>
+
+<Cau so="30">
+
+Số phần tử của không gian mẫu là $n(\Omega) = C_{40}^2 = 780$.
+
+Số học sinh nữ là $40 - 16 = 24$, trong đó số nữ không thuận tay trái là $24 - 2 = 22$. Số nam thuận tay trái là $3$.
+
+Số kết quả thuận lợi là $n(A) = 22 \cdot 3 = 66$. Xác suất cần tìm là $P(A) = \dfrac{66}{780} = \dfrac{11}{130}$.
+</Cau>
+
+<Cau so="31">
+
+**a)** Sơ đồ hình cây gồm $3$ tầng: Hộp I (Đỏ, Xanh, Vàng) $\rightarrow$ Hộp II (Xanh, Vàng) $\rightarrow$ Hộp III (Đỏ, Xanh), cho $n(\Omega) = 3 \cdot 2 \cdot 2 = 12$ kết quả.
+
+**b)** Gọi $A$ là biến cố "Trong $3$ viên bi rút ra có ít nhất một viên bi đỏ". Khi đó $\overline{A}$ là biến cố "Cả $3$ viên bi rút ra đều không có màu đỏ".
+
+Số kết quả thuận lợi cho $\overline{A}$ là $n(\overline{A}) = 2 \cdot 2 \cdot 1 = 4$.
+
+Vậy $P(A) = 1 - P(\overline{A}) = 1 - \dfrac{4}{12} = \dfrac{2}{3}$.
+</Cau>
+
+<Cau so="32">
+
+Số phần tử của không gian mẫu là $n(\Omega) = 3 \cdot 4 \cdot 6 = 72$.
+
+Nhận xét: mọi thẻ ở hộp II đều ghi số chẵn và mọi thẻ ở hộp III đều ghi số lẻ, nên tổng của hai thẻ lấy từ hộp II và hộp III luôn là số lẻ.
+
+Do đó, tổng ba số trên ba thẻ là số lẻ khi và chỉ khi thẻ lấy từ hộp I ghi số chẵn, tức là số $2$.
+
+Số kết quả thuận lợi là $n(A) = 1 \cdot 4 \cdot 6 = 24$. Xác suất cần tìm là $P(A) = \dfrac{24}{72} = \dfrac{1}{3}$.
+</Cau>
+
+<Cau so="33">
+
+**a)** Sơ đồ hình cây gồm $2$ tầng: Văn chọn quán ($A, B, C$) $\rightarrow$ Hải chọn quán ($A, B, C$), cho không gian mẫu gồm $n(\Omega) = 3 \cdot 3 = 9$ kết quả.
+
+**b)** • $E = \{(A; A), (B; B), (C; C)\}$ có $3$ kết quả, nên $P(E) = \dfrac{3}{9} = \dfrac{1}{3}$.
+
+• $F = \{(A; A), (A; B), (B; A), (B; B)\}$ có $4$ kết quả, nên $P(F) = \dfrac{4}{9}$.
+</Cau>
+
+<Cau so="34">
+
+**a)** Sơ đồ hình cây gồm $4$ tầng ứng với $4$ bạn Sơn, Hải, Văn, Đạo (mỗi tầng rẽ $2$ nhánh $A$ và $B$), cho không gian mẫu gồm $n(\Omega) = 2^4 = 16$ kết quả.
+
+**b)** • Tất cả đều vào một quán: có $2$ kết quả ($AAAA, BBBB$), xác suất là $\dfrac{2}{16} = \dfrac{1}{8}$.
+
+• Mỗi quán có đúng $2$ bạn vào: có $C_4^2 = 6$ kết quả, xác suất là $\dfrac{6}{16} = \dfrac{3}{8}$.
+
+• Quán $A$ có $3$ bạn vào, quán $B$ có $1$ bạn vào: có $C_4^3 = 4$ kết quả, xác suất là $\dfrac{4}{16} = \dfrac{1}{4}$.
+
+• Một quán có $3$ bạn vào, quán kia có $1$ bạn vào: gồm hai trường hợp ($3A, 1B$ hoặc $1A, 3B$), có $2 \cdot 4 = 8$ kết quả, xác suất là $\dfrac{8}{16} = \dfrac{1}{2}$.
+</Cau>
+
+<Cau so="35">
+
+Số phần tử của không gian mẫu là $n(\Omega) = 6^3 = 216$.
+
+Để tổng số chấm trên ba con xúc xắc bằng $7$, ta có phương trình $x_1 + x_2 + x_3 = 7$ với $1 \le x_i \le 6$. Các bộ nghiệm nguyên dương là hoán vị của $(1; 1; 5)$ (có $3$ bộ), $(1; 2; 4)$ (có $6$ bộ), $(1; 3; 3)$ (có $3$ bộ) và $(2; 2; 3)$ (có $3$ bộ).
+
+Tổng số kết quả thuận lợi là $3 + 6 + 3 + 3 = 15$ (tương ứng $C_6^2 = 15$). Vậy xác suất cần tìm là $P(A) = \dfrac{15}{216} = \dfrac{5}{72}$.
+</Cau>
+
+<Cau so="36">
+
+Mỗi cốc kem có $3$ cách chọn loại một cách ngẫu nhiên, nên số phần tử của không gian mẫu là $n(\Omega) = 3^3 = 27$.
+
+Để $3$ cốc kem chọn được thuộc đúng $2$ loại: chọn $2$ loại trong $3$ loại có $C_3^2 = 3$ cách; với $2$ loại đã chọn, có $2^3 - 2 = 6$ cách chọn $3$ cốc sao cho không bị trùng cả $3$ cốc cùng một loại. Vậy $n(A) = 3 \cdot 6 = 18$.
+
+Xác suất cần tìm là $P(A) = \dfrac{18}{27} = \dfrac{2}{3}$.
+</Cau>
+
+<Cau so="37">
+
+Số cách xếp $6$ đại biểu trên chiếc ghế dài là $n(\Omega) = 6! = 720$.
+
+Coi hai thầy trò là một khối (có $2!$ cách hoán vị), xếp cùng $4$ đại biểu còn lại có $5!$ cách. Vậy $n(A) = 5! \cdot 2! = 240$.
+
+Xác suất cần tìm là $P(A) = \dfrac{240}{720} = \dfrac{1}{3}$.
+</Cau>
+
+<Cau so="38">
+
+**a)** Có $6$ người xếp quanh một chiếc bàn tròn (các cách xếp trùng nhau khi xoay tròn được coi là giống nhau), nên số phần tử của không gian mẫu là $n(\Omega) = (6 - 1)! = 5! = 120$.
+
+**b)** Coi hai vợ chồng ông bà An là một khối (có $2!$ cách đổi chỗ giữa hai người), cùng $4$ người còn lại xếp quanh bàn tròn có $(5 - 1)! = 4!$ cách. Vậy $n(A) = 4! \cdot 2! = 48$.
+
+Xác suất cần tìm là $P(A) = \dfrac{48}{120} = \dfrac{2}{5}$.
+</Cau>
+
+<Cau so="39">
+
+Tổng số quả cầu trong hộp là $6 + 4 + 2 = 12$. Số phần tử của không gian mẫu là $n(\Omega) = C_{12}^6 = 924$.
+
+Số kết quả thuận lợi để chọn được $3$ quả trắng, $2$ quả đỏ và $1$ quả đen là $n(A) = C_6^3 \cdot C_4^2 \cdot C_2^1 = 20 \cdot 6 \cdot 2 = 240$.
+
+Xác suất cần tìm là $P(A) = \dfrac{240}{924} = \dfrac{20}{77}$.
+</Cau>
+
+## C. Trắc nghiệm khách quan
+
+<DeBai trang="6" />
+
+<Cau so="1">
+
+**Chọn A.** Tập hợp tất cả các kết quả có thể xảy ra khi thực hiện một phép thử được gọi là không gian mẫu của phép thử.
+</Cau>
+
+<Cau so="2">
+
+**Chọn D.** Tung một đồng xu hai lần liên tiếp, mỗi lần có $2$ khả năng là $S$ hoặc $N$, nên không gian mẫu là $\Omega = \{SN, NS, NN, SS\}$.
+</Cau>
+
+<Cau so="3">
+
+**Chọn C.** Gieo một đồng xu liên tiếp $3$ lần thì số phần tử của không gian mẫu là $n(\Omega) = 2^3 = 8$.
+</Cau>
+
+<Cau so="4">
+
+**Chọn B.** Mặt sấp xuất hiện đúng một lần trong $3$ lần gieo gồm các kết quả có $1$ chữ $S$ và $2$ chữ $N$: $A = \{SNN, NSN, NNS\}$.
+</Cau>
+
+<Cau so="5">
+
+**Chọn D.** Biến cố đối của $A$: "Số chấm xuất hiện trong $2$ lần khác nhau" là $\overline{A}$: "Số chấm xuất hiện trong $2$ lần giống nhau", tức là $\overline{A} = \{(1;1), (2;2), (3;3), (4;4), (5;5), (6;6)\}$.
+</Cau>
+
+<Cau so="6">
+
+**Chọn A.** Chọn ngẫu nhiên $3$ học sinh nam từ $5$ học sinh nam là một tổ hợp chập $3$ của $5$ phần tử, nên số phần tử của biến cố là $C_5^3$.
+</Cau>
+
+<Cau so="7">
+
+**Chọn A.** Trong $6$ chữ số $\{1; 2; 4; 6; 8; 9\}$ có $2$ số lẻ là $1$ và $9$. Xác suất lấy được số lẻ là $\dfrac{2}{6} = \dfrac{1}{3}$.
+</Cau>
+
+<Cau so="8">
+
+**Chọn B.** Số phần tử không gian mẫu $n(\Omega) = C_{10}^2 = 45$. Biến cố đối "Cả hai người được chọn đều là nam" có $C_6^2 = 15$ cách. Xác suất cần tìm là $1 - \dfrac{15}{45} = \dfrac{2}{3}$.
+</Cau>
+
+<Cau so="9">
+
+**Chọn A.** Trong $9$ thẻ từ $1$ đến $9$ có $5$ số lẻ và $4$ số chẵn. Tích hai số là chẵn khi không phải cả hai thẻ đều lẻ. Xác suất là $1 - \dfrac{C_5^2}{C_9^2} = 1 - \dfrac{10}{36} = \dfrac{13}{18}$.
+</Cau>
+
+<Cau so="10">
+
+**Chọn D.** Số phần tử không gian mẫu $n(\Omega) = C_9^2 = 36$. Số cách chọn $2$ bi cùng màu là $C_5^2 + C_4^2 = 10 + 6 = 16$. Xác suất là $\dfrac{16}{36} = \dfrac{4}{9}$.
+</Cau>
+
+<Cau so="11">
+
+**Chọn D.** Từ $1$ đến $20$ có $10$ số lẻ và $10$ số chẵn. Tổng hai số là lẻ khi chọn $1$ thẻ lẻ và $1$ thẻ chẵn: $n(A) = 10 \cdot 10 = 100$. Xác suất là $\dfrac{100}{C_{20}^2} = \dfrac{100}{190} = \dfrac{10}{19}$.
+</Cau>
+
+<Cau so="12">
+
+**Chọn B.** Số phần tử không gian mẫu $n(\Omega) = C_{10}^4 = 210$. Số cách chọn $4$ học sinh toàn nam là $C_6^4 = 15$. Xác suất luôn có học sinh nữ là $1 - \dfrac{15}{210} = \dfrac{195}{210} = \dfrac{13}{14}$.
+</Cau>
+
+<Cau so="13">
+
+**Chọn C.** Gieo $3$ đồng tiền có không gian mẫu gồm $2^3 = 8$ phần tử: $\{NNN, SSS, NNS, SSN, NSN, SNS, NSS, SNN\}$.
+</Cau>
+
+<Cau so="14">
+
+**Chọn B.** Đồng tiền có $2$ mặt, con súc sắc có $6$ mặt, nên số phần tử của không gian mẫu là $2 \cdot 6 = 12$.
+</Cau>
+
+<Cau so="15">
+
+**Chọn A.** Gieo ngẫu nhiên $2$ đồng tiền thì số phần tử của không gian mẫu là $2^2 = 4$.
+</Cau>
+
+<Cau so="16">
+
+**Chọn B.** Bộ bài $52$ lá có $13$ lá bích. Xác suất rút được lá bích là $\dfrac{13}{52} = \dfrac{1}{4}$.
+</Cau>
+
+<Cau so="17">
+
+**Chọn A.** Số phần tử không gian mẫu $n(\Omega) = 6^2 = 36$. Tổng số chấm bằng $11$ gồm $2$ kết quả $(5; 6)$ và $(6; 5)$, nên xác suất là $\dfrac{2}{36} = \dfrac{1}{18}$.
+</Cau>
+
+<Cau so="18">
+
+**Chọn B.** Số phần tử không gian mẫu $n(\Omega) = 36$. Kết quả hai lần gieo như nhau có $6$ cặp $(i; i)$ với $i \in \{1; 2; 3; 4; 5; 6\}$, nên xác suất là $\dfrac{6}{36} = \dfrac{1}{6}$.
+</Cau>
+
+<Cau so="19">
+
+**Chọn B.** Xác suất của biến cố $A$ được kí hiệu là $P(A)$.
+</Cau>
+
+<Cau so="20">
+
+**Chọn A.** Theo định nghĩa cổ điển của xác suất, $P(A) = \dfrac{n(A)}{n(\Omega)}$.
+</Cau>
+
+<Cau so="21">
+
+**Chọn C.** Hai biến cố đối nhau thỏa mãn $P(A) + P(\overline{A}) = 1 \Leftrightarrow P(A) = 1 - P(\overline{A})$.
+</Cau>
+
+<Cau so="22">
+
+**Chọn C.** Không gian mẫu có $n(\Omega) = 2^3 = 8$. Biến cố đối "Cả $3$ lần đều ngửa" có $1$ kết quả, nên $P(A) = 1 - \dfrac{1}{8} = \dfrac{7}{8}$.
+</Cau>
+
+<Cau so="23">
+
+**Chọn A.** Không gian mẫu có $n(\Omega) = 36$. Tổng số chấm bằng $10$ gồm $3$ kết quả: $(4; 6), (5; 5), (6; 4)$. Xác suất là $\dfrac{3}{36} = \dfrac{1}{12}$.
+</Cau>
+
+<Cau so="24">
+
+**Chọn B.** Số phần tử không gian mẫu $n(\Omega) = C_{10}^2 = 45$. Chọn $1$ nam và $1$ nữ có $7 \cdot 3 = 21$ cách. Xác suất là $\dfrac{21}{45} = \dfrac{7}{15}$.
+</Cau>
+
+<Cau so="25">
+
+**Chọn C.** Số phần tử không gian mẫu $n(\Omega) = 2^4 = 16$. Cả $4$ lần xuất hiện mặt sấp có $1$ kết quả, nên xác suất là $\dfrac{1}{16}$.
+</Cau>
+
+<Cau so="26">
+
+**Chọn B.** Số phần tử không gian mẫu $n(\Omega) = 2^3 = 8$. Có ít nhất $2$ lần xuất hiện mặt ngửa gồm $4$ kết quả $\{SNN, NSN, NNS, NNN\}$, nên xác suất là $\dfrac{4}{8} = \dfrac{1}{2}$.
+</Cau>
+
+<Cau so="27">
+
+**Chọn D.** Mặt chấm chẵn gồm $\{2; 4; 6\}$ ($3$ mặt trên $6$ mặt), nên xác suất là $\dfrac{3}{6} = 0{,}5$.
+</Cau>
+
+<Cau so="28">
+
+**Chọn A.** Không gian mẫu có $n(\Omega) = 36$. Tổng số chấm nhỏ hơn $5$ gồm $6$ kết quả: $(1;1), (1;2), (1;3), (2;1), (2;2), (3;1)$. Xác suất là $\dfrac{6}{36} = \dfrac{1}{6}$.
+</Cau>
+
+<Cau so="29">
+
+**Chọn A.** Số phần tử không gian mẫu $n(\Omega) = C_9^3 = 84$. Số cách lấy $3$ bút bi là $C_4^3 = 4$. Xác suất là $\dfrac{4}{84} = \dfrac{1}{21}$.
+</Cau>
+
+<Cau so="30">
+
+**Chọn C.** Số phần tử không gian mẫu $n(\Omega) = C_7^2 = 21$. Có $5$ bóng tốt và $2$ bóng hỏng; lấy đúng $1$ bóng tốt có $C_5^1 \cdot C_2^1 = 10$ cách. Xác suất là $\dfrac{10}{21}$.
+</Cau>
+
+<Cau so="31">
+
+**Chọn D.** Số phần tử không gian mẫu $n(\Omega) = C_{11}^2 = 55$. Chọn $1$ nữ và $1$ nam có $7 \cdot 4 = 28$ cách. Xác suất là $\dfrac{28}{55}$.
+</Cau>
+
+<Cau so="32">
+
+**Chọn C.** Số cách xếp $6$ bạn là $n(\Omega) = 6! = 720$. Nam nữ ngồi xen kẽ có $2$ kiểu (Nam-Nữ-... hoặc Nữ-Nam-...), mỗi kiểu có $3! \cdot 3!$ cách, nên $n(A) = 2 \cdot 3! \cdot 3! = 72$. Xác suất là $\dfrac{72}{720} = \dfrac{1}{10}$.
+</Cau>
+
+<Cau so="33">
+
+**Chọn B.** Từ $1$ đến $9$ có $5$ số lẻ và $4$ số chẵn. Tích hai số là lẻ khi cả hai thẻ đều lẻ: $n(A) = C_5^2 = 10$. Xác suất là $\dfrac{10}{C_9^2} = \dfrac{10}{36} = \dfrac{5}{18}$.
+</Cau>
+
+<Cau so="34">
+
+**Chọn C.** Không gian mẫu có $n(\Omega) = 2 \cdot 2 \cdot 2 = 8$. Đúng $1$ quả bóng đỏ xảy ra khi chọn đỏ ở đúng $1$ hộp và không chọn đỏ ở $2$ hộp còn lại ($3$ kết quả). Xác suất là $\dfrac{3}{8}$.
+</Cau>
+
+<Cau so="35">
+
+**Chọn D.** Biến cố đối của biến cố "có ít nhất $1$ quả màu đỏ" là biến cố "không có quả màu đỏ nào".
+</Cau>
+
+<Cau so="36">
+
+**Chọn C.** Từ $1$ đến $100$ có $50$ số chẵn và $50$ số lẻ. Xác suất để trong $3$ số có ít nhất $1$ số chẵn là $1 - \dfrac{C_{50}^3}{C_{100}^3} = 1 - \dfrac{4}{33} = \dfrac{29}{33}$.
+</Cau>
+
+<Cau so="37">
+
+**Chọn C.** Tung đồng xu $2$ lần liên tiếp cho không gian mẫu $\Omega = \{SN, NS, SS, NN\}$.
+</Cau>
+
+<Cau so="38">
+
+**Chọn B.** Trong $4$ kết quả $\{SN, NS, SS, NN\}$, có $3$ kết quả xuất hiện ít nhất $1$ mặt sấp, nên xác suất là $\dfrac{3}{4}$.
+</Cau>
+
+<Cau so="39">
+
+**Chọn B.** Gieo $1$ con xúc xắc $2$ lần liên tiếp có $6 \cdot 6 = 36$ kết quả có thể xảy ra.
+</Cau>
+
+<Cau so="40">
+
+**Chọn C.** Không gian mẫu có $n(\Omega) = 36$. Tổng số chấm không bé hơn $10$ (tức $\ge 10$) gồm $6$ kết quả: $(4;6), (5;5), (6;4), (5;6), (6;5), (6;6)$. Xác suất là $\dfrac{6}{36} = \dfrac{1}{6}$.
+</Cau>
+
+<Cau so="41">
+
+**Chọn A.** Từ $1$ đến $10$ có $5$ số chẵn, nên xác suất là $\dfrac{5}{10} = \dfrac{1}{2}$.
+</Cau>
+
+<Cau so="42">
+
+**Chọn B.** Số phần tử không gian mẫu $n(\Omega) = C_{30}^2 = 435$. Chọn $1$ nam và $1$ nữ có $18 \cdot 12 = 216$ cách. Xác suất là $\dfrac{216}{435} = \dfrac{72}{145}$.
+</Cau>
+
+<Cau so="43">
+
+**Chọn B.** Số cách xếp $10$ học sinh là $10!$. Số cách xếp bạn Hoa đứng đầu hàng là $9!$. Xác suất là $\dfrac{9!}{10!} = \dfrac{1}{10}$.
+</Cau>
+
+<Cau so="44">
+
+**Chọn A.** Số phần tử không gian mẫu $n(\Omega) = 10!$. Nam nữ đứng xen kẽ có $2 \cdot 5! \cdot 5!$ cách. Xác suất là $\dfrac{2 \cdot 5! \cdot 5!}{10!} = \dfrac{2}{252} = \dfrac{1}{126}$.
+</Cau>
+
+<Cau so="45">
+
+**Chọn C.** Mặt ngửa xuất hiện đúng $1$ lần trong $3$ lần gieo gồm $3$ kết quả có $1$ chữ $N$ và $2$ chữ $S$: $\{SSN, SNS, NSS\}$.
+</Cau>
+
+<Cau so="46">
+
+**Chọn A.** Gieo một con súc sắc hai lần có số phần tử không gian mẫu là $6^2 = 36$.
+</Cau>
+
+<Cau so="47">
+
+**Chọn A.** Áo cỡ $39$ có $5$ cách chọn, áo cỡ $40$ có $4$ cách chọn. Theo quy tắc cộng, có $5 + 4 = 9$ cách chọn.
+</Cau>
+
+<Cau so="48">
+
+**Chọn C.** Chọn $1$ học sinh xuất sắc lớp $11A$ có $31$ cách, hoặc lớp $12B$ có $22$ cách. Tổng số cách là $31 + 22 = 53$.
+</Cau>
+
+<Cau so="49">
+
+**Chọn C.** Số phần tử không gian mẫu $n(\Omega) = 36$. Số chấm bằng nhau có $6$ kết quả, nên xác suất là $\dfrac{6}{36} = \dfrac{1}{6}$.
+</Cau>
+
+<Cau so="50">
+
+**Chọn D.** Tổng số quả cầu là $11 + 4 = 15$. Xác suất lấy được $3$ quả màu xanh là $\dfrac{C_4^3}{C_{15}^3} = \dfrac{4}{455}$.
+</Cau>
+
+<Cau so="51">
+
+**Chọn D.** Trong tập $\{1; 2; 4; 6; 8; 9\}$ chỉ có duy nhất $1$ số nguyên tố là $2$. Xác suất là $\dfrac{1}{6}$.
+</Cau>
+
+<Cau so="52">
+
+**Chọn C.** Số phần tử không gian mẫu $n(\Omega) = C_{40}^2 = 780$. Chọn $2$ học sinh tên Anh có $C_4^2 = 6$ cách. Xác suất là $\dfrac{6}{780} = \dfrac{1}{130}$.
+</Cau>
+
+<Cau so="53">
+
+**Chọn C.** Số phần tử không gian mẫu $n(\Omega) = C_{35}^3$. Chọn $3$ đoàn viên có cả nam và nữ gồm $2$ trường hợp ($2$ nam $1$ nữ hoặc $1$ nam $2$ nữ), nên xác suất là $\dfrac{C_{15}^2 C_{20}^1 + C_{15}^1 C_{20}^2}{C_{35}^3}$.
+</Cau>
+
+<Cau so="54">
+
+**Chọn B.** Số phần tử không gian mẫu $n(\Omega) = (4 + 5 + 6)(7 + 6 + 5) = 15 \cdot 18 = 270$. Số cách lấy $2$ bi cùng màu là $4 \cdot 7 + 5 \cdot 6 + 6 \cdot 5 = 28 + 30 + 30 = 88$. Xác suất là $\dfrac{88}{270} = \dfrac{44}{135}$.
+</Cau>
+
+<Cau so="55">
+
+**Chọn B.** Số phần tử không gian mẫu $n(\Omega) = C_{12}^3 = 220$. Trong $12$ bóng có $4$ bóng hỏng và $8$ bóng tốt; chọn $1$ bóng hỏng và $2$ bóng tốt có $C_4^1 \cdot C_8^2 = 112$ cách. Xác suất là $\dfrac{112}{220} = \dfrac{28}{55}$.
+</Cau>
+
+<Cau so="56">
+
+**Chọn A.** Biến cố $A$ gồm $6$ kết quả $(1;1), (2;2), (3;3), (4;4), (5;5), (6;6)$, nên $n(A) = 6$.
+</Cau>
+
+<Cau so="57">
+
+**Chọn D.** Tập $S = \{10; 11; \dots; 99\}$ có $90$ phần tử, nên $n(\Omega) = C_{90}^2 = 4005$. Với mỗi chữ số hàng đơn vị từ $0$ đến $9$, có đúng $9$ số trong $S$ tận cùng bằng chữ số đó. Số cách chọn $2$ số cùng chữ số hàng đơn vị là $10 \cdot C_9^2 = 360$. Xác suất là $\dfrac{360}{4005} = \dfrac{8}{89}$.
+</Cau>
+
+<Cau so="58">
+
+**Chọn D.** Số phần tử không gian mẫu $n(\Omega) = C_9^2 = 36$. Số cách chọn $2$ quả cùng màu là $C_4^2 + C_3^2 + C_2^2 = 6 + 3 + 1 = 10$. Xác suất chọn $2$ quả khác màu là $1 - \dfrac{10}{36} = \dfrac{13}{18}$.
+</Cau>
+
+<Cau so="59">
+
+**Chọn A.** Tích hai số là chẵn khi không phải cả hai số đều lẻ. Trong $9$ thẻ có $5$ số lẻ và $4$ số chẵn, nên xác suất là $1 - \dfrac{C_5^2}{C_9^2} = 1 - \dfrac{10}{36} = \dfrac{13}{18}$.
+</Cau>
+
+<Cau so="60">
+
+**Chọn A.** Số cách xếp $8$ học sinh vào $8$ ghế là $8!$. Có $4$ cặp ghế đối diện; để mỗi nam ngồi đối diện một nữ thì mỗi cặp ghế phải gồm $1$ nam và $1$ nữ. Chọn vị trí cho nam ở mỗi cặp có $2^4 = 16$ cách, xếp $4$ nam vào $4$ ghế đó có $4!$ cách, xếp $4$ nữ vào $4$ ghế còn lại có $4!$ cách. Xác suất là $\dfrac{16 \cdot 4! \cdot 4!}{8!} = \dfrac{16}{70} = \dfrac{8}{35}$.
+</Cau>
+
+<Cau so="61">
+
+**Chọn C.** Chọn $2$ học sinh làm $2$ chức vụ khác nhau từ $35$ học sinh có $n(\Omega) = A_{35}^2$. Chọn $2$ nam làm $2$ chức vụ có $n(A) = A_{18}^2$. Xác suất là $\dfrac{A_{18}^2}{A_{35}^2} = \dfrac{18 \cdot 17}{35 \cdot 34} = \dfrac{9}{35}$.
+</Cau>
+
+<Cau so="62">
+
+**Chọn B.** Không gian mẫu có $n(\Omega) = 36$. Số chấm lần thứ nhất gấp đôi lần thứ hai gồm $3$ kết quả $(2;1), (4;2), (6;3)$. Xác suất là $\dfrac{3}{36} = \dfrac{1}{12}$.
+</Cau>
+
+<Cau so="63">
+
+**Chọn D.** Các số nguyên dương nhỏ hơn $35$ là $\{1; 2; \dots; 34\}$ (có $34$ số), trong đó có $6$ số chia hết cho $5$ là $\{5; 10; 15; 20; 25; 30\}$. Xác suất là $\dfrac{6}{34} = \dfrac{3}{17}$.
+</Cau>
+
+<Cau so="64">
+
+**Chọn A.** Nam chọn $1$ trong $5$ quả, An chọn $1$ trong $4$ quả còn lại nên $n(\Omega) = 5 \cdot 4 = 20$. Có $1$ kết quả để Nam chọn bi $1$ và An chọn bi $2$, nên xác suất là $\dfrac{1}{20}$.
+</Cau>
+
+<Cau so="65">
+
+**Chọn A.** Tổng số bi là $6 + 3 + 4 = 13$, nên $n(\Omega) = C_{13}^4 = 715$. Chọn đúng $2$ bi đỏ và $2$ bi khác màu đỏ có $C_6^2 \cdot C_7^2 = 15 \cdot 21 = 315$ cách. Xác suất là $\dfrac{315}{715} = \dfrac{63}{143}$.
+</Cau>
+
+<Cau so="66">
+
+**Chọn B.** Không gian mẫu có $n(\Omega) = 36$. Tổng số chấm bằng $7$ gồm $6$ kết quả $(1;6), (2;5), (3;4), (4;3), (5;2), (6;1)$, nên xác suất là $\dfrac{6}{36} = \dfrac{1}{6}$.
+</Cau>
+
+<Cau so="67">
+
+**Chọn D.** Tương tự câu $9$, có $5$ số lẻ và $4$ số chẵn; xác suất để tích hai số là chẵn bằng $1 - \dfrac{C_5^2}{C_9^2} = \dfrac{13}{18}$.
+</Cau>
+
+<Cau so="68">
+
+**Chọn D.** Số phần tử không gian mẫu $n(\Omega) = 20 \cdot 10 = 200$. Chỉ có $1$ cách chọn đúng Bình và Hương, nên xác suất là $\dfrac{1}{200}$.
+</Cau>
+
+<Cau so="69">
+
+**Chọn A.** Số các số tự nhiên có $6$ chữ số khác nhau lập từ $\{0;1;2;3;4;5\}$ là $n(\Omega) = 5 \cdot 5! = 600$. Xếp $6$ chữ số sao cho $0$ và $1$ đứng cạnh nhau có $5! \cdot 2! = 240$ cách; trong đó số cách mà chữ số $0$ đứng đầu (khi đó $1$ đứng thứ hai) là $4! = 24$. Vậy có $240 - 24 = 216$ số thỏa mãn. Xác suất là $\dfrac{216}{600} = \dfrac{9}{25}$.
+</Cau>
+
+<Cau so="70">
+
+**Chọn C.** Xét thứ tự tương đối của $2$ học sinh lớp $10$ và $4$ học sinh lớp $12$ (gồm $6$ học sinh). Biến cố "giữa hai học sinh lớp $10$ không có học sinh lớp $12$ nào" xảy ra khi hai học sinh lớp $10$ đứng cạnh nhau trong hàng $6$ học sinh đó, có xác suất $\dfrac{5! \cdot 2!}{6!} = \dfrac{1}{3}$. Do đó xác suất để giữa hai học sinh lớp $10$ luôn có học sinh lớp $12$ là $1 - \dfrac{1}{3} = \dfrac{2}{3}$.
+</Cau>
+
+<Cau so="71">
+
+**Chọn C.** Số phần tử không gian mẫu $n(\Omega) = C_{15}^6 = 5005$. Số cách chọn $6$ học sinh không đủ cả $3$ khối là $C_{11}^6 + C_{10}^6 + C_9^6 - C_6^6 = 462 + 210 + 84 - 1 = 755$. Xác suất để chọn được đủ cả ba khối là $1 - \dfrac{755}{5005} = \dfrac{4250}{5005} = \dfrac{850}{1001}$.
+</Cau>
+
+<Cau so="72">
+
+**Chọn D.** Số phần tử của $S$ là $n(\Omega) = 9 \cdot A_9^7 = 1632960$. Tổng các chữ số từ $0$ đến $9$ bằng $45$ chia hết cho $9$, nên một số có $8$ chữ số khác nhau chia hết cho $9$ khi và chỉ khi tổng $2$ chữ số bị bỏ đi chia hết cho $9$, tức là một trong $5$ cặp $\{0;9\}, \{1;8\}, \{2;7\}, \{3;6\}, \{4;5\}$. Bỏ cặp $\{0;9\}$ có $8!$ số; bỏ mỗi cặp còn lại có $7 \cdot 7!$ số. Tổng số số chia hết cho $9$ là $8! + 4 \cdot 7 \cdot 7! = 181440$. Xác suất số được chọn không chia hết cho $9$ là $1 - \dfrac{181440}{1632960} = 1 - \dfrac{1}{9} = \dfrac{8}{9}$.
+</Cau>
+
+<Cau so="73">
+
+**Chọn A.** Không gian mẫu $\Omega = \{SS, SN, NS, NN\}$ có $4$ phần tử. Hai lần xuất hiện mặt khác nhau gồm $\{SN, NS\}$ có $2$ phần tử, nên xác suất là $\dfrac{2}{4} = \dfrac{1}{2}$.
+</Cau>
+
+<Cau so="74">
+
+**Chọn B.** Tập $E = \{1;2;3;4;5;6\}$ có $3$ số chẵn và $3$ số lẻ. Số các số có $4$ chữ số khác nhau là $A_6^4 = 360$; số các số chẵn là $3 \cdot A_5^3 = 180$. Xác suất là $\dfrac{180}{360} = \dfrac{1}{2}$ (lưu ý hai phương án B và D trong đề in giống nhau đều là $\dfrac{1}{2}$).
+</Cau>
+
+<Cau so="75">
+
+**Chọn B.** Số phần tử không gian mẫu $n(\Omega) = C_8^5 = 56$. Để có cả nam và nữ đồng thời nam nhiều hơn nữ, số học sinh (nam, nữ) có thể là $(4, 1)$ hoặc $(3, 2)$. Số cách chọn là $C_5^4 C_3^1 + C_5^3 C_3^2 = 15 + 30 = 45$. Vậy $P = \dfrac{45}{56}$.
+</Cau>
+
+<Cau so="76">
+
+**Chọn B.** Tổng số học sinh là $25 + 30 = 55$, trong đó có $30$ nữ. Xác suất là $\dfrac{30}{55} = \dfrac{6}{11}$.
+</Cau>
+
+<Cau so="77">
+
+**Chọn B.** Tổng số sách là $4 + 3 + 2 = 9$. Xác suất lấy $3$ quyển đều là sách Toán là $\dfrac{C_4^3}{C_9^3} = \dfrac{4}{84} = \dfrac{1}{21}$.
+</Cau>
+
+<Cau so="78">
+
+**Chọn B.** Tổng số sách là $6 + 7 + 8 = 21$, nên $n(\Omega) = C_{21}^3 = 1330$. Chọn mỗi loại $1$ quyển có $6 \cdot 7 \cdot 8 = 336$ cách. Xác suất là $\dfrac{336}{1330} = \dfrac{24}{95}$.
+</Cau>
+
+<Cau so="79">
+
+**Chọn C.** Không gian mẫu có $n(\Omega) = 36$. Hiệu số chấm bằng $2$ gồm $8$ kết quả: $(1;3), (2;4), (3;5), (4;6), (3;1), (4;2), (5;3), (6;4)$. Xác suất là $\dfrac{8}{36} = \dfrac{2}{9}$.
+</Cau>
+
+<Cau so="80">
+
+**Chọn A.** Số phần tử của $S$ là $n(\Omega) = 8 \cdot A_8^3 = 2688$. Các số thuộc $S$ không vượt quá $2020$ gồm: các số có chữ số hàng nghìn là $1$ (có $A_8^3 = 336$ số) và các số dạng $\overline{201d}$ với $d \in \{3; 4; 5; 6; 7; 8\}$ (có $6$ số). Tổng cộng có $342$ số. Xác suất là $\dfrac{342}{2688} = \dfrac{57}{448}$.
+</Cau>
+
+<Cau so="81">
+
+**Chọn A.** Tổng số bi là $4 + 5 + 3 = 12$, nên $n(\Omega) = C_{12}^5 = 792$. Biến cố đối "có nhiều hơn $3$ viên bi đỏ" (tức $4$ hoặc $5$ bi đỏ) có $C_5^4 C_7^1 + C_5^5 = 35 + 1 = 36$ kết quả. Xác suất cần tìm là $1 - \dfrac{36}{792} = 1 - \dfrac{1}{22} = \dfrac{21}{22}$.
+</Cau>
+
+<Cau so="82">
+
+**Chọn B.** Tổng số sách là $4 + 3 + 7 = 14$, trong đó có $10$ quyển không phải Toán. Xác suất có ít nhất $1$ quyển Toán là $1 - \dfrac{C_{10}^3}{C_{14}^3} = 1 - \dfrac{120}{364} = \dfrac{61}{91}$.
+</Cau>
+
+<Cau so="83">
+
+**Chọn D.** Số cách xếp $8$ bạn vào $8$ ghế là $n(\Omega) = 8!$. Để các bạn nữ ngồi đối diện nhau, $4$ bạn nữ phải chiếm trọn $2$ cặp ghế đối diện trong $4$ cặp ghế (có $C_4^2 = 6$ cách chọn $2$ cặp ghế), xếp $4$ nữ vào $4$ ghế đó có $4!$ cách, xếp $4$ nam vào $4$ ghế còn lại có $4!$ cách. Xác suất là $\dfrac{6 \cdot 4! \cdot 4!}{8!} = \dfrac{6}{70} = \dfrac{3}{35}$.
+</Cau>
+
+
+<DapAnNhanh title="Đáp án nhanh – Phần C">
+
+| Câu | Đáp án | Câu | Đáp án | Câu | Đáp án | Câu | Đáp án | Câu | Đáp án |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | **A** | 2 | **D** | 3 | **C** | 4 | **B** | 5 | **D** |
+| 6 | **A** | 7 | **A** | 8 | **B** | 9 | **A** | 10 | **D** |
+| 11 | **D** | 12 | **B** | 13 | **C** | 14 | **B** | 15 | **A** |
+| 16 | **B** | 17 | **A** | 18 | **B** | 19 | **B** | 20 | **A** |
+| 21 | **C** | 22 | **C** | 23 | **A** | 24 | **B** | 25 | **C** |
+| 26 | **B** | 27 | **D** | 28 | **A** | 29 | **A** | 30 | **C** |
+| 31 | **D** | 32 | **C** | 33 | **B** | 34 | **C** | 35 | **D** |
+| 36 | **C** | 37 | **C** | 38 | **B** | 39 | **B** | 40 | **C** |
+| 41 | **A** | 42 | **B** | 43 | **B** | 44 | **A** | 45 | **C** |
+| 46 | **A** | 47 | **A** | 48 | **C** | 49 | **C** | 50 | **D** |
+| 51 | **D** | 52 | **C** | 53 | **C** | 54 | **B** | 55 | **B** |
+| 56 | **A** | 57 | **D** | 58 | **D** | 59 | **A** | 60 | **A** |
+| 61 | **C** | 62 | **B** | 63 | **D** | 64 | **A** | 65 | **A** |
+| 66 | **B** | 67 | **D** | 68 | **D** | 69 | **A** | 70 | **C** |
+| 71 | **C** | 72 | **D** | 73 | **A** | 74 | **B** | 75 | **B** |
+| 76 | **B** | 77 | **B** | 78 | **B** | 79 | **C** | 80 | **A** |
+| 81 | **A** | 82 | **B** | 83 | **D** |  |  |  |  |
+
+</DapAnNhanh>
+
+## D. Trắc nghiệm đúng sai
+
+<DeBai trang="15" />
+
+<Cau so="1">
+
+Tập $M = \{10; 11; \dots; 99\}$ gồm $90$ số tự nhiên có $2$ chữ số.
+
+a) **Đúng.** Lấy ra $1$ số từ $90$ số nên $n(\Omega) = 90$.
+
+b) **Đúng.** Trong $M$ có $45$ số chẵn nên $P(A) = \dfrac{45}{90} = 0{,}5$.
+
+c) **Sai.** Trong $M$ có $\dfrac{99 - 12}{3} + 1 = 30$ số chia hết cho $3$, nên $P(B) = \dfrac{30}{90} = \dfrac{1}{3} \ne \dfrac{4}{9}$.
+
+d) **Đúng.** Trong $M$ có $9$ số có hai chữ số giống nhau ($11; 22; \dots; 99$), nên có $90 - 9 = 81$ số có hai chữ số khác nhau. Vậy $P(C) = \dfrac{81}{90} = \dfrac{9}{10}$.
+</Cau>
+
+<Cau so="2">
+
+Nhóm có $12 + 13 = 25$ học sinh; gọi $S$ là biến cố chọn Sóng thần và $H$ là biến cố chọn Đảo hải tặc, ta có với nam $P(S) = 0{,}6,\ P(H) = 0{,}4$ và với nữ $P(S) = 0{,}3,\ P(H) = 0{,}7$.
+
+a) **Đúng.** Xác suất chọn được bạn nam là $\dfrac{12}{25} = 0{,}48$.
+
+b) **Sai.** Xác suất bạn được chọn là nam và chơi Đảo hải tặc là $0{,}48 \cdot 0{,}4 = 0{,}192 \ne 0{,}195$.
+
+c) **Sai.** Xác suất bạn được chọn chơi Đảo hải tặc là $0{,}48 \cdot 0{,}4 + 0{,}52 \cdot 0{,}7 = 0{,}192 + 0{,}364 = 0{,}556 \ne 0{,}9$.
+
+d) **Sai.** Xác suất bạn được chọn chơi Sóng thần là $0{,}48 \cdot 0{,}6 + 0{,}52 \cdot 0{,}3 = 0{,}288 + 0{,}156 = 0{,}444$. Xác suất bạn được chọn là nữ biết bạn đó chơi Sóng thần là $\dfrac{0{,}156}{0{,}444} = \dfrac{13}{37} \ne 0{,}156$.
+</Cau>
+
+<Cau so="3">
+
+Hộp có $9$ viên bi ($2$ trắng, $3$ đỏ, $4$ xanh), chọn ngẫu nhiên đồng thời $4$ viên bi.
+
+a) **Sai.** Số phần tử không gian mẫu là $n(\Omega) = C_9^4 = 126 \ne 3024$.
+
+b) **Đúng.** Chỉ có thể chọn $4$ bi cùng màu xanh ($C_4^4 = 1$ cách), nên xác suất là $\dfrac{1}{126}$.
+
+c) **Đúng.** Chọn $2$ bi xanh và $2$ bi khác màu xanh có $C_4^2 \cdot C_5^2 = 60$ cách, nên xác suất là $\dfrac{60}{126} = \dfrac{10}{21}$.
+
+d) **Sai.** Số cách chọn $4$ bi chỉ có đúng $2$ màu gồm: trắng-đỏ ($C_5^4 = 5$), trắng-xanh ($C_6^4 - C_4^4 = 14$) và đỏ-xanh ($C_7^4 - C_4^4 = 34$). Tổng là $5 + 14 + 34 = 53$ cách, nên xác suất là $\dfrac{53}{126} \ne \dfrac{55}{126}$.
+</Cau>
+
+<Cau so="4">
+
+Tập $X$ gồm các số tự nhiên có $5$ chữ số đôi một khác nhau lập từ $\{0;1;2;3;4;5;6;7;8;9\}$.
+
+a) **Đúng.** Số phần tử của $X$ là $n(\Omega) = 9 \cdot A_9^4 = 27216$.
+
+b) **Sai.** Chữ số tận cùng lẻ có $5$ cách chọn, chữ số đầu khác $0$ và khác chữ số cuối có $8$ cách, $3$ chữ số giữa có $A_8^3 = 336$ cách, nên có $5 \cdot 8 \cdot 336 = 13440$ số lẻ. Xác suất là $\dfrac{13440}{27216} = \dfrac{40}{81} \ne \dfrac{40}{71}$.
+
+c) **Đúng.** Số chia hết cho $10$ có tận cùng là $0$, nên có $A_9^4 = 3024$ số. Xác suất là $\dfrac{3024}{27216} = \dfrac{1}{9}$.
+
+d) **Sai.** Số lớn hơn $59000$ gồm: chữ số đầu thuộc $\{6;7;8;9\}$ ($4 \cdot A_9^4 = 12096$ số) và hai chữ số đầu là $59$ ($A_8^3 = 336$ số). Tổng là $12432$ số, nên xác suất là $\dfrac{12432}{27216} = \dfrac{37}{81} \ne \dfrac{47}{81}$.
+</Cau>
+
+<Cau so="5">
+
+Tổ $1$ có $7$ nam (gồm $1$ tổ trưởng) và $8$ nữ (gồm $1$ tổ phó), tổng cộng $15$ học sinh; chọn $6$ người.
+
+a) **Đúng.** Số cách chọn đội văn nghệ là $C_{15}^6$.
+
+b) **Đúng.** Số cách chọn $3$ nam và $3$ nữ là $C_7^3 \cdot C_8^3 = 35 \cdot 56 = 1960$.
+
+c) **Đúng.** Lấy tổng số cách chọn trừ đi số cách chọn toàn nam ($C_7^6$) và toàn nữ ($C_8^6$) ta được $C_{15}^6 - C_7^6 - C_8^6$.
+
+d) **Sai.** Chọn cả tổ trưởng và tổ phó, còn lại chọn $4$ người từ $13$ người, nên có $C_{13}^4$ cách. Xác suất là $\dfrac{C_{13}^4}{C_{15}^6} = \dfrac{715}{5005} = \dfrac{1}{7} \ne \dfrac{1}{6}$.
+</Cau>
+
+<Cau so="6">
+
+Tập $X$ có $6$ số lẻ và $4$ số chẵn (tổng $10$ số), chọn ngẫu nhiên $3$ số.
+
+a) **Đúng.** Số phần tử không gian mẫu là $n(\Omega) = C_{10}^3 = 120$.
+
+b) **Đúng.** Xác suất chọn được $3$ số lẻ là $\dfrac{C_6^3}{120} = \dfrac{20}{120} = \dfrac{1}{6}$.
+
+c) **Sai.** Xác suất chọn được $2$ số lẻ và $1$ số chẵn là $\dfrac{C_6^2 \cdot C_4^1}{120} = \dfrac{60}{120} = \dfrac{1}{2} \ne \dfrac{7}{10}$.
+
+d) **Đúng.** Tích $3$ số là chẵn khi không phải cả $3$ số đều lẻ, nên xác suất là $1 - \dfrac{1}{6} = \dfrac{5}{6}$.
+</Cau>
+
+<Cau so="7">
+
+Hộp có $9$ viên bi ($3$ xanh, $2$ đỏ, $4$ vàng), lấy ngẫu nhiên đồng thời $3$ bi.
+
+a) **Đúng.** Số phần tử không gian mẫu là $n(\Omega) = C_9^3 = 84$.
+
+b) **Đúng.** Xác suất chọn được $3$ bi xanh là $\dfrac{C_3^3}{84} = \dfrac{1}{84}$.
+
+c) **Sai.** Chọn $3$ bi đủ $3$ màu (mỗi màu $1$ bi) có $3 \cdot 2 \cdot 4 = 24$ cách, nên xác suất là $\dfrac{24}{84} = \dfrac{2}{7} \ne \dfrac{5}{42}$.
+
+d) **Sai.** Chọn đúng $1$ bi vàng và $2$ bi khác màu vàng có $C_4^1 \cdot C_5^2 = 40$ cách, nên xác suất là $\dfrac{40}{84} = \dfrac{10}{21} \ne \dfrac{9}{28}$.
+</Cau>
+
+<Cau so="8">
+
+Đa giác đều $32$ đỉnh có $16$ đường kính đi qua tâm đường tròn ngoại tiếp.
+
+a) **Đúng.** Mỗi véctơ khác véctơ-không tạo từ $2$ đỉnh phân biệt là một chỉnh hợp chập $2$ của $32$, nên có $A_{32}^2$ véctơ.
+
+b) **Sai.** Số tam giác tạo từ $32$ đỉnh là $C_{32}^3 = 4960 \ne 29760$.
+
+c) **Sai.** Mỗi hình chữ nhật tạo bởi $2$ đường kính trong $16$ đường kính, nên có $C_{16}^2 = 120$ hình chữ nhật. Không gian mẫu chọn $4$ đỉnh có $C_{32}^4 = 35960$. Xác suất là $\dfrac{120}{35960} = \dfrac{3}{899} \ne \dfrac{3}{89}$.
+
+d) **Sai.** Số tam giác vuông có $3$ đỉnh là đỉnh đa giác là $16 \cdot 30 = 480$, trong đó có $32$ tam giác vuông cân (tạo bởi $8$ cặp đường kính vuông góc, mỗi cặp cho $4$ tam giác). Số tam giác vuông không cân là $480 - 32 = 448$, nên xác suất là $\dfrac{448}{4960} = \dfrac{14}{155} \ne \dfrac{3}{31}$.
+</Cau>
+
+<Cau so="9">
+
+Gieo một con xúc xắc cân đối đồng chất $2$ lần liên tiếp.
+
+a) **Đúng.** Số phần tử của không gian mẫu là $n(\Omega) = 6^2 = 36$.
+
+b) **Sai.** Biến cố số chấm hai lần giống nhau gồm $6$ phần tử $(1;1), \dots, (6;6)$, không phải $12$.
+
+c) **Sai.** Xác suất để số chấm khác nhau là $1 - \dfrac{6}{36} = \dfrac{5}{6} \ne \dfrac{1}{6}$.
+
+d) **Đúng.** Tích hai số là lẻ khi cả hai lần đều ra số lẻ $\{1; 3; 5\}$, nên có $3 \cdot 3 = 9$ kết quả, xác suất là $\dfrac{9}{36} = \dfrac{1}{4}$.
+</Cau>
+
+<Cau so="10">
+
+Xếp ngẫu nhiên $5$ học sinh nam và $4$ học sinh nữ thành một hàng dọc.
+
+a) **Sai.** Số phần tử không gian mẫu là $n(\Omega) = 9! \ne 5! \cdot 4!$.
+
+b) **Đúng.** Xếp $4$ nữ đứng trước ($4!$ cách) và $5$ nam đứng sau ($5!$ cách), xác suất là $\dfrac{4! \cdot 5!}{9!} = \dfrac{1}{126}$.
+
+c) **Sai.** Vì có $5$ nam và $4$ nữ nên xếp xen kẽ bắt buộc theo thứ tự Nam-Nữ-Nam-...-Nam, có $5! \cdot 4!$ cách, xác suất là $\dfrac{5! \cdot 4!}{9!} = \dfrac{1}{126} \ne \dfrac{1}{63}$.
+
+d) **Sai.** Coi $4$ nữ là một khối ($4!$ cách hoán vị), xếp cùng $5$ nam có $6!$ cách, nên xác suất là $\dfrac{6! \cdot 4!}{9!} = \dfrac{1}{21} \ne \dfrac{5}{126}$.
+</Cau>
+
+<Cau so="11">
+
+Từ $1$ đến $15$ có $8$ số lẻ và $7$ số chẵn; rút ngẫu nhiên $2$ thẻ nên $n(\Omega) = C_{15}^2 = 105$.
+
+a) **Sai.** Xác suất cả $2$ thẻ mang số lẻ là $\dfrac{C_8^2}{105} = \dfrac{28}{105} = \dfrac{4}{15} \ne \dfrac{1}{15}$.
+
+b) **Đúng.** Xác suất cả $2$ thẻ mang số chẵn là $\dfrac{C_7^2}{105} = \dfrac{21}{105} = \dfrac{1}{5}$.
+
+c) **Đúng.** Xác suất có $1$ thẻ lẻ và $1$ thẻ chẵn là $\dfrac{8 \cdot 7}{105} = \dfrac{56}{105} = \dfrac{8}{15}$.
+
+d) **Sai.** Tích hai số là chẵn khi không phải cả hai đều lẻ, nên xác suất là $1 - \dfrac{4}{15} = \dfrac{11}{15} \ne \dfrac{4}{5}$.
+</Cau>
+
+<Cau so="12">
+
+Giá sách có $5$ Toán, $4$ Văn, $3$ Tiếng Anh (tổng $12$ quyển).
+
+a) **Đúng.** Phủ định của "có ít nhất một quyển Toán" là "không có quyển Toán nào".
+
+b) **Sai.** Lấy $3$ quyển: $P(A) = 1 - \dfrac{C_7^3}{C_{12}^3} = 1 - \dfrac{35}{220} = \dfrac{37}{44} \ne \dfrac{35}{44}$.
+
+c) **Sai.** Lấy $4$ quyển: xác suất có ít nhất $1$ quyển Văn là $1 - \dfrac{C_8^4}{C_{12}^4} = 1 - \dfrac{70}{495} = \dfrac{85}{99} \ne \dfrac{14}{55}$.
+
+d) **Sai.** Lấy $6$ quyển: số cách không đủ $3$ loại là $C_7^6 + C_8^6 + C_9^6 = 7 + 28 + 84 = 119$. Xác suất đủ $3$ loại là $1 - \dfrac{119}{C_{12}^6} = 1 - \dfrac{119}{924} = \dfrac{115}{132} \ne \dfrac{113}{132}$.
+</Cau>
+
+<Cau so="13">
+
+Lớp $10A$ có $20 + 25 = 45$ học sinh; chọn ngẫu nhiên $3$ bạn nên $n(\Omega) = C_{45}^3 = 14190$.
+
+a) **Đúng.** Chọn $3$ bạn bất kỳ từ $45$ bạn không phân biệt thứ tự là một tổ hợp chập $3$ của $45$ phần tử.
+
+b) **Đúng.** Chọn $3$ bạn nam từ $20$ bạn nam có $n(A) = C_{20}^3$ cách.
+
+c) **Đúng.** Xác suất $3$ bạn đều là nam là $\dfrac{C_{20}^3}{C_{45}^3} = \dfrac{1140}{14190} = \dfrac{38}{473}$.
+
+d) **Sai.** Xác suất $3$ bạn đều là nữ là $\dfrac{C_{25}^3}{C_{45}^3} = \dfrac{2300}{14190} = \dfrac{230}{1419} \ne \dfrac{435}{473}$.
+</Cau>
+
+<Cau so="14">
+
+Tập $X = \{1; 2; \dots; 2025\}$ có $1013$ số lẻ và $1012$ số chẵn; chọn ngẫu nhiên $2$ số.
+
+a) **Đúng.** Số phần tử không gian mẫu là $n(\Omega) = C_{2025}^2$.
+
+b) **Sai.** Số kết quả thuận lợi cho $B$ là $1012 \cdot 1013 \ne 2024 \cdot 2025$.
+
+c) **Sai.** Ta có $P(C) = \dfrac{C_{1013}^2}{C_{2025}^2} = \dfrac{1013 \cdot 1012 / 2}{2025 \cdot 2024 / 2} = \dfrac{1013}{4050} \ne \dfrac{1012}{4050}$.
+
+d) **Đúng.** Xác suất biến cố $D$ là $P(D) = 1 - \dfrac{C_{1012}^2}{C_{2025}^2} = 1 - \dfrac{1012 \cdot 1011}{2025 \cdot 2024} = 1 - \dfrac{337}{1350} = \dfrac{1013}{1350}$.
+</Cau>
+
+<Cau so="15">
+
+Lấy ngẫu nhiên $3$ quân bài từ $52$ quân bài nên $n(\Omega) = C_{52}^3 = 22100$.
+
+a) **Sai.** Biến cố đối của $A$ ("$3$ quân khác chất") là $\overline{A}$: "trong $3$ quân lấy được có ít nhất $2$ quân cùng chất", không phải "$3$ quân cùng chất".
+
+b) **Đúng.** Theo tính chất biến cố đối, luôn có $P(A) = 1 - P(\overline{A})$.
+
+c) **Sai.** Chọn $3$ chất trong $4$ chất và mỗi chất lấy $1$ quân có $C_4^3 \cdot 13^3 = 8788$ cách, nên $P(A) = \dfrac{8788}{22100} = \dfrac{169}{425} \ne \dfrac{839}{850}$.
+
+d) **Đúng.** Trong $52$ quân có $4$ quân át và $48$ quân không phải át, nên $P(B) = 1 - \dfrac{C_{48}^3}{C_{52}^3} = 1 - \dfrac{17296}{22100} = \dfrac{1201}{5525}$.
+</Cau>
+
+<Cau so="16">
+
+Tổ có $4$ nam và $5$ nữ (tổng $9$ học sinh); chọn ngẫu nhiên $3$ học sinh.
+
+a) **Sai.** Số phần tử không gian mẫu là $n(\Omega) = C_9^3 = 84 \ne C_4^3 \cdot C_5^3$.
+
+b) **Đúng.** Xác suất chọn được $3$ học sinh nữ là $\dfrac{C_5^3}{84} = \dfrac{10}{84} = \dfrac{5}{42}$.
+
+c) **Đúng.** Xác suất chọn được đúng $1$ học sinh nam là $\dfrac{C_4^1 \cdot C_5^2}{84} = \dfrac{40}{84} = \dfrac{10}{21}$.
+
+d) **Đúng.** Luôn có Bình và không có An tức là chọn thêm $2$ học sinh từ $7$ học sinh còn lại, có $C_7^2 = 21$ cách. Xác suất là $\dfrac{21}{84} = \dfrac{1}{4}$.
+</Cau>
+
+<Cau so="17">
+
+Gieo con xúc xắc cân đối đồng chất $1$ lần có $n(\Omega) = 6$.
+
+a) **Đúng.** Các mặt lẻ là $\{1; 3; 5\}$, xác suất bằng $\dfrac{3}{6} = \dfrac{1}{2}$.
+
+b) **Đúng.** Các mặt chia hết cho $3$ là $\{3; 6\}$, xác suất bằng $\dfrac{2}{6} = \dfrac{1}{3}$.
+
+c) **Sai.** Các mặt không lớn hơn $4$ là $\{1; 2; 3; 4\}$, xác suất bằng $\dfrac{4}{6} = \dfrac{2}{3} \ne \dfrac{5}{6}$.
+
+d) **Đúng.** Các mặt là số nguyên tố là $\{2; 3; 5\}$, xác suất bằng $\dfrac{3}{6} = \dfrac{1}{2}$.
+</Cau>
+
+<Cau so="18">
+
+Lấy $3$ chữ số từ $A = \{1;2;3;4;5;6\}$ và xếp theo thứ tự được $n(\Omega) = A_6^3 = 120$ số.
+
+a) **Đúng.** Số chẵn có chữ số cuối thuộc $\{2; 4; 6\}$ ($3$ cách), $2$ chữ số đầu có $A_5^2 = 20$ cách, nên có $60$ số chẵn. Xác suất là $\dfrac{60}{120} = \dfrac{1}{2}$.
+
+b) **Sai.** Tương tự, có $60$ số lẻ nên xác suất là $\dfrac{1}{2} \ne \dfrac{3}{4}$.
+
+c) **Đúng.** Số chia hết cho $5$ tận cùng là $5$, nên có $A_5^2 = 20$ số. Xác suất là $\dfrac{20}{120} = \dfrac{1}{6}$.
+
+d) **Đúng.** Các tập con $3$ phần tử có tổng chia hết cho $3$ gồm $8$ tập (trong $C_6^3 = 20$ tập), nên xác suất là $\dfrac{8}{20} = \dfrac{2}{5}$.
+</Cau>
+
+<Cau so="19">
+
+Hộp có $12$ quả cầu đánh số từ $1$ đến $12$; chọn $4$ quả nên $n(\Omega) = C_{12}^4 = 495$.
+
+a) **Sai.** Từ $1$ đến $12$ có $5$ số nguyên tố $\{2; 3; 5; 7; 11\}$, nên xác suất chọn $4$ quả đều là số nguyên tố là $\dfrac{C_5^4}{495} = \dfrac{5}{495} = \dfrac{1}{99} \ne \dfrac{3}{4}$.
+
+b) **Đúng.** Tích các số là chẵn khi có ít nhất $1$ số chẵn; xác suất là $1 - \dfrac{C_6^4}{495} = 1 - \dfrac{15}{495} = \dfrac{32}{33}$.
+
+c) **Sai.** Tổng $4$ số là chẵn khi chọn $4$ số chẵn, hoặc $4$ số lẻ, hoặc $2$ chẵn $2$ lẻ: có $C_6^4 + C_6^4 + C_6^2 \cdot C_6^2 = 15 + 15 + 225 = 255$ cách. Xác suất là $\dfrac{255}{495} = \dfrac{17}{33} \ne \dfrac{5}{11}$.
+
+d) **Đúng.** Vì $n^2$ cùng tính chẵn lẻ với $n$ nên tổng bình phương $4$ số là chẵn khi và chỉ khi tổng $4$ số là chẵn, có xác suất $\dfrac{17}{33}$.
+</Cau>
+
+<Cau so="20">
+
+Từ $1$ đến $100$ có $50$ số chẵn, $50$ số lẻ; $33$ số chia hết cho $3$ và $67$ số không chia hết cho $3$.
+
+a) **Đúng.** Lấy ngẫu nhiên $5$ thẻ từ $100$ thẻ nên $n(\Omega) = C_{100}^5$.
+
+b) **Sai.** Xác suất $5$ thẻ đều chẵn là $\dfrac{C_{50}^5}{C_{100}^5} \approx 0{,}0281 \ne \dfrac{1}{2}$.
+
+c) **Đúng.** Xác suất có $2$ thẻ chẵn và $3$ thẻ lẻ là $\dfrac{C_{50}^2 \cdot C_{50}^3}{C_{100}^5} \approx 0{,}3189 \approx 0{,}32$.
+
+d) **Sai.** Xác suất có ít nhất $1$ số chia hết cho $3$ là $1 - \dfrac{C_{67}^5}{C_{100}^5} \approx 0{,}8717 \ne 0{,}78$.
+</Cau>
+
+<Cau so="21">
+
+Tung đồng xu cân đối đồng chất $4$ lần liên tiếp.
+
+a) **Đúng.** Số phần tử không gian mẫu là $n(\Omega) = 2^4 = 16$.
+
+b) **Sai.** Cả $4$ lần cùng một mặt gồm $\{SSSS, NNNN\}$ ($2$ kết quả), xác suất là $\dfrac{2}{16} = \dfrac{1}{8} \ne \dfrac{1}{16}$.
+
+c) **Đúng.** Mặt ngửa xuất hiện ít nhất $1$ lần có xác suất $1 - \dfrac{1}{16} = \dfrac{15}{16}$.
+
+d) **Sai.** Số lần sấp nhiều hơn ngửa gồm $4$ sấp ($1$ cách) hoặc $3$ sấp $1$ ngửa ($C_4^1 = 4$ cách), tổng $5$ kết quả, nên xác suất là $\dfrac{5}{16} \ne \dfrac{1}{4}$.
+</Cau>
+
+<Cau so="22">
+
+Tổ có $7$ nam và $3$ nữ (tổng $10$ học sinh); chọn $5$ học sinh.
+
+a) **Sai.** Số phần tử không gian mẫu là $n(\Omega) = C_{10}^5 = 252 \ne 560$.
+
+b) **Đúng.** Xác suất $5$ học sinh đều là nam là $\dfrac{C_7^5}{252} = \dfrac{21}{252} = \dfrac{1}{12}$.
+
+c) **Sai.** Xác suất có $3$ nam và $2$ nữ là $\dfrac{C_7^3 \cdot C_3^2}{252} = \dfrac{35 \cdot 3}{252} = \dfrac{105}{252} = \dfrac{5}{12} \ne \dfrac{41}{462}$.
+
+d) **Đúng.** Có ít nhất $2$ nữ gồm $3$ nam $2$ nữ hoặc $2$ nam $3$ nữ: $n(D) = C_7^3 C_3^2 + C_7^2 C_3^3 = 105 + 21 = 126$, nên $P(D) = \dfrac{126}{252} = \dfrac{1}{2}$.
+</Cau>
+
+<Cau so="23">
+
+Xếp $5$ học sinh nam và $4$ học sinh nữ thành một hàng dọc.
+
+a) **Đúng.** Số phần tử không gian mẫu là $n(\Omega) = 9!$.
+
+b) **Sai.** Nam và nữ xếp xen kẽ bắt buộc theo dạng Nam-Nữ-...-Nam, có $5! \cdot 4!$ cách, nên xác suất là $\dfrac{5! \cdot 4!}{9!} = \dfrac{1}{126} \ne \dfrac{1}{63}$.
+
+c) **Sai.** Nam xếp cạnh nhau và nữ xếp cạnh nhau có $2 \cdot 5! \cdot 4!$ cách, nên xác suất là $\dfrac{2 \cdot 5! \cdot 4!}{9!} = \dfrac{1}{63} \ne \dfrac{1}{126}$.
+
+d) **Đúng.** Xếp $5$ nam có $5!$ cách tạo $6$ khoảng trống; xếp $4$ nữ vào $4$ trong $6$ khoảng trống có $A_6^4$ cách. Xác suất là $\dfrac{5! \cdot A_6^4}{9!} = \dfrac{360}{3024} = \dfrac{5}{42}$.
+</Cau>
+
+<Cau so="24">
+
+Gieo con xúc xắc cân đối đồng chất $3$ lần liên tiếp.
+
+a) **Sai.** Số phần tử không gian mẫu là $n(\Omega) = 6^3 = 216 \ne 18$.
+
+b) **Đúng.** Tích $3$ lần là lẻ khi cả $3$ lần đều ra số lẻ $\{1; 3; 5\}$, nên $n(B) = 3^3 = 27$.
+
+c) **Đúng.** Xác suất tích là chẵn bằng $1 - \dfrac{27}{216} = \dfrac{7}{8} = 87{,}5\%$.
+
+d) **Sai.** Xác suất mặt $6$ chấm xuất hiện ít nhất $1$ lần là $1 - \left(\dfrac{5}{6}\right)^3 = \dfrac{91}{216} \approx 42{,}13\% > 40\%$.
+</Cau>
+
+<Cau so="25">
+
+Có $5 + 6 + 7 = 18$ quyển sách khác nhau, phát cho $10$ học sinh mỗi em $1$ quyển.
+
+a) **Đúng.** Mỗi cách phát là một chỉnh hợp chập $10$ của $18$, nên có $A_{18}^{10}$ khả năng.
+
+b) **Đúng.** Vì thứ tự phát cho $10$ em triệt tiêu, xác suất $5$ sách Toán được phát hết bằng $\dfrac{C_{13}^5}{C_{18}^{10}} = \dfrac{1287}{43758} = \dfrac{1}{34}$.
+
+c) **Đúng.** Xác suất sách Lý còn ít nhất $1$ quyển là $1 - \dfrac{C_{12}^4}{C_{18}^{10}} = 1 - \dfrac{495}{43758} \approx 98{,}87\% > 98\%$.
+
+d) **Sai.** Không thể có hai loại sách cùng hết vì $5 + 6 = 11 > 10$. Xác suất mỗi loại đều còn ít nhất $1$ quyển là $1 - \dfrac{C_{13}^5 + C_{12}^4 + C_{11}^3}{C_{18}^{10}} = 1 - \dfrac{1287 + 495 + 165}{43758} \approx 95{,}55\% < 96\%$.
+</Cau>
+
+<Cau so="26">
+
+Từ $1$ đến $5$ có $3$ số lẻ $\{1; 3; 5\}$ và $2$ số chẵn $\{2; 4\}$; lấy ngẫu nhiên $2$ thẻ.
+
+a) **Đúng.** Số phần tử không gian mẫu là $n(\Omega) = C_5^2 = 10$.
+
+b) **Đúng.** Số cách lấy $2$ thẻ đều lẻ là $C_3^2 = 3$.
+
+c) **Sai.** Xác suất lấy $2$ thẻ đều lẻ là $\dfrac{3}{10} \ne \dfrac{7}{10}$.
+
+d) **Sai.** Xác suất có ít nhất $1$ thẻ chẵn là $1 - \dfrac{3}{10} = \dfrac{7}{10} \ne \dfrac{3}{10}$.
+</Cau>
+
+<Cau so="27">
+
+Gieo đồng xu cân đối đồng chất $3$ lần.
+
+a) **Đúng.** Xác suất mặt sấp xuất hiện ít nhất $1$ lần là $1 - \dfrac{1}{8} = \dfrac{7}{8}$.
+
+b) **Đúng.** Không gian mẫu gồm đủ $8$ bộ kết quả có thể có của $3$ lần gieo.
+
+c) **Đúng.** Mặt sấp xuất hiện đúng $2$ lần gồm $3$ kết quả $\{SSN; SNS; NSS\}$.
+
+d) **Sai.** Lần đầu xuất hiện mặt sấp có xác suất $\dfrac{1}{2} = \dfrac{4}{8} \ne \dfrac{5}{8}$.
+</Cau>
+
+<Cau so="28">
+
+Hộp có $15$ bi trắng và $5$ bi đỏ (tổng $20$ bi); lấy ngẫu nhiên $3$ bi.
+
+a) **Đúng.** Số phần tử không gian mẫu là $n(\Omega) = C_{20}^3 = 1140$.
+
+b) **Sai.** Xác suất $3$ bi cùng màu là $\dfrac{C_{15}^3 + C_5^3}{1140} = \dfrac{455 + 10}{1140} = \dfrac{31}{76} \ne \dfrac{35}{76}$.
+
+c) **Sai.** Xác suất có đúng $2$ bi trắng là $\dfrac{C_{15}^2 \cdot C_5^1}{1140} = \dfrac{525}{1140} = \dfrac{35}{76} \ne \dfrac{7}{76}$.
+
+d) **Đúng.** Xác suất có ít nhất $1$ bi đỏ là $1 - \dfrac{C_{15}^3}{1140} = 1 - \dfrac{455}{1140} = \dfrac{137}{228}$.
+</Cau>
+
+<Cau so="29">
+
+Tổ có $6$ nam và $5$ nữ (tổng $11$ học sinh); chọn $5$ học sinh.
+
+a) **Đúng.** Số phần tử biến cố $A$ (chọn $3$ nam, $2$ nữ) là $C_6^3 \cdot C_5^2 = 20 \cdot 10 = 200$.
+
+b) **Sai.** Số phần tử không gian mẫu là $n(\Omega) = C_{11}^5 = 462 \ne 460$.
+
+c) **Đúng.** Ta có $P(A) = \dfrac{200}{462} = \dfrac{100}{231}$, nên $P(\overline{A}) = 1 - \dfrac{100}{231} = \dfrac{131}{231}$.
+
+d) **Sai.** Xác suất biến cố $A$ là $\dfrac{100}{231} \ne \dfrac{10}{23}$.
+</Cau>
+
+<Cau so="30">
+
+Gieo con xúc xắc $6$ mặt $2$ lần liên tiếp nên $n(\Omega) = 36$.
+
+a) **Đúng.** Số chấm hai lần bằng nhau gồm $6$ kết quả $(1;1), \dots, (6;6)$.
+
+b) **Đúng.** Có đúng một mặt $6$ chấm gồm $(6; k)$ và $(k; 6)$ với $k \in \{1;2;3;4;5\}$, tức $10$ kết quả.
+
+c) **Sai.** Tổng số chấm $\le 4$ gồm $6$ kết quả, nên tổng lớn hơn $4$ có xác suất $1 - \dfrac{6}{36} = \dfrac{5}{6} \ne \dfrac{3}{16}$.
+
+d) **Sai.** Phương trình $x^2 + bx + c = 0$ vô nghiệm khi $b^2 - 4c < 0$. Lần lượt với $b = 1;2;3;4;5;6$, số giá trị $c \in \{1; \dots; 6\}$ thỏa mãn $c > \dfrac{b^2}{4}$ là $6 + 5 + 4 + 2 + 0 + 0 = 17$, nên xác suất là $\dfrac{17}{36} \ne \dfrac{19}{36}$.
+</Cau>
+
+<Cau so="31">
+
+Gieo đồng thời hai con xúc xắc cân đối đồng chất.
+
+a) **Đúng.** Số phần tử không gian mẫu là $n(\Omega) = 6 \cdot 6 = 36$.
+
+b) **Sai.** Tổng số chấm bằng $6$ gồm $5$ kết quả $(1;5), (2;4), (3;3), (4;2), (5;1)$, xác suất là $\dfrac{5}{36} \ne \dfrac{5}{26}$.
+
+c) **Đúng.** Hiệu số chấm bằng $2$ gồm $8$ kết quả, xác suất là $\dfrac{8}{36} = \dfrac{2}{9}$.
+
+d) **Đúng.** Tích hai số chấm là số chính phương khi hai số bằng nhau ($6$ kết quả) hoặc là $(1;4), (4;1)$, tổng $8$ kết quả, nên xác suất là $\dfrac{8}{36} = \dfrac{2}{9}$.
+</Cau>
+
+<Cau so="32">
+
+Hộp có $6$ đỏ, $5$ xanh, $4$ vàng (tổng $15$ quả); lấy ngẫu nhiên $5$ quả.
+
+a) **Đúng.** Số phần tử không gian mẫu là $n(\Omega) = C_{15}^5 = 3003$.
+
+b) **Đúng.** Xác suất $5$ quả đều đỏ là $\dfrac{C_6^5}{3003} = \dfrac{6}{3003} = \dfrac{2}{1001}$.
+
+c) **Sai.** Xác suất có đúng $2$ quả vàng là $\dfrac{C_4^2 \cdot C_{11}^3}{3003} = \dfrac{6 \cdot 165}{3003} = \dfrac{30}{91} \ne \dfrac{25}{91}$.
+
+d) **Sai.** Số cách lấy $5$ quả thiếu ít nhất $1$ màu là $C_9^5 + C_{10}^5 + C_{11}^5 - C_6^5 - C_5^5 = 126 + 252 + 462 - 6 - 1 = 833$. Xác suất đủ $3$ màu là $1 - \dfrac{833}{3003} = \dfrac{2170}{3003} = \dfrac{310}{429} \ne \dfrac{40}{143}$.
+</Cau>
+
+<Cau so="33">
+
+Nhóm có $6$ nam và $7$ nữ (tổng $13$ học sinh); chọn $5$ học sinh nên $n(\Omega) = C_{13}^5 = 1287$.
+
+a) **Đúng.** Xác suất có cả nam và nữ là $1 - \dfrac{C_6^5 + C_7^5}{1287} = 1 - \dfrac{6 + 21}{1287} = \dfrac{140}{143}$.
+
+b) **Sai.** Xác suất $5$ bạn đều là nam là $\dfrac{C_6^5}{C_{13}^5}$, không phải $\dfrac{C_7^6}{C_{13}^5}$.
+
+c) **Đúng.** Số phần tử không gian mẫu là $C_{13}^5$.
+
+d) **Sai.** Số cách chọn không quá $3$ nữ là $C_6^5 + C_7^1 C_6^4 + C_7^2 C_6^3 + C_7^3 C_6^2 = 6 + 105 + 420 + 525 = 1056$. Xác suất là $\dfrac{1056}{1287} = \dfrac{32}{39} \ne \dfrac{7}{39}$.
+</Cau>
+
+<Cau so="34">
+
+Tập $S$ gồm các số có $4$ chữ số đôi một khác nhau lập từ $A = \{1;2;3;4;5\}$.
+
+a) **Sai.** Số chẵn có tận cùng thuộc $\{2; 4\}$ ($2$ cách), $3$ chữ số đầu có $A_4^3 = 24$ cách, nên có $48$ số chẵn (không phải $46$).
+
+b) **Sai.** Lấy ngẫu nhiên $2$ số từ $120$ số của $S$ có $n(\Omega) = C_{120}^2 = 7140 \ne 120$.
+
+c) **Đúng.** Số phần tử của $S$ là $A_5^4 = 120$.
+
+d) **Đúng.** Xác suất hai số lấy được đều chẵn là $\dfrac{C_{48}^2}{C_{120}^2} = \dfrac{1128}{7140} = \dfrac{94}{595}$.
+</Cau>
+
+<Cau so="35">
+
+Hộp có $6$ trắng và $4$ đỏ (tổng $10$ quả); lấy đồng thời $4$ quả.
+
+a) **Đúng.** Số phần tử không gian mẫu là $n(\Omega) = C_{10}^4 = 210$.
+
+b) **Đúng.** Số cách lấy $4$ quả đều trắng là $C_6^4 = 15$.
+
+c) **Sai.** Xác suất $4$ quả đều đỏ là $\dfrac{C_4^4}{210} = \dfrac{1}{210} \ne \dfrac{2}{105}$.
+
+d) **Đúng.** Xác suất có ít nhất $1$ quả trắng là $1 - \dfrac{1}{210} = \dfrac{209}{210}$.
+</Cau>
+
+<Cau so="36">
+
+Gieo con xúc xắc $2$ lần liên tiếp thu được cặp $(b; c)$ với $b, c \in \{1;2;3;4;5;6\}$.
+
+a) **Sai.** Giá trị $b$ có thể bằng $1$ hoặc $6$, nên phải là $1 \le b \le 6$ (không phải $1 < b < 6$).
+
+b) **Đúng.** Tích $bc$ là chẵn khi không phải cả $b$ và $c$ đều lẻ, xác suất là $1 - \dfrac{3 \cdot 3}{36} = \dfrac{3}{4} = 0{,}75$.
+
+c) **Đúng.** Tất cả các kết quả có thể xảy ra là $6 \cdot 6 = 36$.
+
+d) **Đúng.** Phương trình $x^2 + bx + c = 0$ vô nghiệm khi $b^2 - 4c < 0$, có $17$ cặp $(b; c)$ thỏa mãn (như câu 30), nên xác suất là $\dfrac{17}{36}$.
+</Cau>
+
+<Cau so="37">
+
+Hộp có $6$ xanh, $5$ đỏ, $4$ vàng (tổng $15$ bi); chọn ngẫu nhiên $5$ bi.
+
+a) **Sai.** Xác suất chọn được cả $5$ bi đỏ là $\dfrac{C_5^5}{C_{15}^5} = \dfrac{1}{3003} \ne \dfrac{5}{15}$.
+
+b) **Đúng.** Số cách chọn $5$ viên bất kì là $C_{15}^5 = 3003$.
+
+c) **Đúng.** Số cách chọn $2$ xanh, $2$ đỏ, $1$ vàng là $C_6^2 \cdot C_5^2 \cdot C_4^1 = 15 \cdot 10 \cdot 4 = 600$.
+
+d) **Đúng.** Để số bi xanh $>$ số bi đỏ $>$ số bi vàng với tổng $5$ bi thì số bi vàng bắt buộc bằng $0$ (vì nếu vàng $\ge 1$ thì đỏ $\ge 2$, xanh $\ge 3$, tổng $\ge 6 > 5$). Hai trường hợp (xanh, đỏ, vàng) là $(4, 1, 0)$ và $(3, 2, 0)$ cho $C_6^4 C_5^1 + C_6^3 C_5^2 = 75 + 200 = 275$ cách.
+</Cau>
+
+<Cau so="38">
+
+Hộp $1$ có $3$ thẻ (X, Đ, V), hộp $2$ có $2$ thẻ (X, Đ), hộp $3$ có $2$ thẻ (Đ, V). Lấy mỗi hộp $1$ thẻ.
+
+a) **Đúng.** Số kết quả có thể xảy ra là $n(\Omega) = 3 \cdot 2 \cdot 2 = 12$.
+
+b) **Sai.** Số kết quả có $2$ thẻ xanh là $1 \cdot 1 \cdot 2 = 2$ (lấy X ở hộp $1$ và $2$, tùy ý ở hộp $3$). Vậy có $12 - 2 = 10$ kết quả có nhiều nhất $1$ thẻ xanh, xác suất là $\dfrac{10}{12} = \dfrac{5}{6} \ne \dfrac{5}{7}$.
+
+c) **Đúng.** Tất cả đều màu đỏ có duy nhất $1$ kết quả, nên xác suất là $\dfrac{1}{12}$.
+
+d) **Sai.** Không có thẻ đỏ nào có $2 \cdot 1 \cdot 1 = 2$ kết quả, nên xác suất có ít nhất $1$ thẻ đỏ là $1 - \dfrac{2}{12} = \dfrac{5}{6} \ne \dfrac{5}{7}$.
+</Cau>
+
+<Cau so="39">
+
+Xếp $5$ nam (có Quyết) và $3$ nữ (có Tâm) vào bàn dài $8$ ghế.
+
+a) **Đúng.** Số cách sắp xếp là $8! = 40320$.
+
+b) **Đúng.** Coi $5$ nam là một khối ($5!$ cách hoán vị), xếp cùng $3$ nữ có $4!$ cách, nên xác suất là $\dfrac{4! \cdot 5!}{8!} = \dfrac{1}{14}$.
+
+c) **Đúng.** Xếp $5$ nam có $5!$ cách tạo $6$ khoảng trống; xếp $3$ nữ vào $3$ trong $6$ khoảng trống có $A_6^3$ cách. Xác suất là $\dfrac{5! \cdot A_6^3}{8!} = \dfrac{120}{336} = \dfrac{5}{14}$.
+
+d) **Sai.** Coi Tâm và Quyết là một khối ($2!$ cách), xếp cùng $6$ bạn còn lại có $7!$ cách, nên xác suất là $\dfrac{7! \cdot 2!}{8!} = \dfrac{1}{4} \ne \dfrac{3}{20}$.
+</Cau>
+
+<Cau so="40">
+
+Hộp có $7$ bi xanh và $5$ bi đỏ (tổng $12$ bi); lấy ngẫu nhiên $2$ bi.
+
+a) **Đúng.** Xác suất lấy ít nhất $1$ bi đỏ là $1 - \dfrac{C_7^2}{C_{12}^2} = 1 - \dfrac{21}{66} = \dfrac{15}{22}$.
+
+b) **Đúng.** Xác suất lấy $2$ bi xanh là $\dfrac{C_7^2}{C_{12}^2} = \dfrac{21}{66} = \dfrac{7}{22}$.
+
+c) **Sai.** Xác suất lấy $2$ bi khác màu là $\dfrac{7 \cdot 5}{66} = \dfrac{35}{66} \ne \dfrac{3}{13}$.
+
+d) **Đúng.** Số phần tử không gian mẫu là $n(\Omega) = C_{12}^2$.
+</Cau>
+
+<Cau so="41">
+
+Hộp I có $8$ thẻ ($1$ đến $8$), hộp II có $9$ thẻ ($1$ đến $9$). Lấy mỗi hộp $1$ thẻ.
+
+a) **Đúng.** Số phần tử không gian mẫu là $n(\Omega) = 8 \cdot 9 = 72$.
+
+b) **Sai.** Với mỗi chữ số hàng chục từ $1$ đến $8$, có đúng $3$ chữ số hàng đơn vị từ $1$ đến $9$ sao cho tổng hai chữ số chia hết cho $3$, nên có $8 \cdot 3 = 24$ số chia hết cho $3$. Xác suất là $\dfrac{24}{72} = \dfrac{1}{3} \ne \dfrac{3}{10}$.
+
+c) **Đúng.** Hai thẻ có số giống nhau gồm $8$ cặp $(1;1), \dots, (8;8)$, nên xác suất là $\dfrac{8}{72} = \dfrac{1}{9}$.
+
+d) **Sai.** Trong hộp I có $4$ số lẻ, hộp II có $5$ số lẻ, nên có $4 \cdot 5 = 20$ cặp cho tích lẻ. Xác suất tích chẵn là $1 - \dfrac{20}{72} = \dfrac{52}{72} = \dfrac{13}{18} \ne \dfrac{5}{18}$.
+</Cau>
+
+<Cau so="42">
+
+Có $12$ cuốn sách ($5$ Toán, $4$ Lý, $3$ Hóa); lấy $6$ cuốn tặng cho $6$ học sinh.
+
+a) **Đúng.** Số cách lấy $6$ cuốn và tặng cho $6$ học sinh là $A_{12}^6$.
+
+b) **Đúng.** Số cách lấy một tập $6$ cuốn chỉ gồm $2$ loại sách (Lý-Hóa từ $7$ cuốn, Toán-Hóa từ $8$ cuốn, Toán-Lý từ $9$ cuốn; không thể xảy ra trường hợp chỉ có $1$ loại vì mỗi loại đều có ít hơn $6$ cuốn) là $C_7^6 + C_8^6 + C_9^6$.
+
+c) **Sai.** Số cách lấy $6$ cuốn tặng cho $6$ học sinh sao cho mỗi loại còn lại ít nhất $1$ cuốn phải là $\left[C_{12}^6 - (C_7^6 + C_8^6 + C_9^6)\right] \cdot 6!$, không thể trừ trực tiếp tổ hợp $C_n^k$ từ chỉnh hợp $A_{12}^6$.
+
+d) **Đúng.** Không thể đồng thời hai loại sách đều hết (vì $5+4 > 6,\ 5+3 > 6,\ 4+3 > 6$), nên xác suất mỗi loại còn ít nhất $1$ cuốn là $1 - \dfrac{C_7^6 + C_8^6 + C_9^6}{C_{12}^6} = 1 - \dfrac{119}{924} = \dfrac{115}{132}$.
+</Cau>
+
+<Cau so="43">
+
+Tổ $1$ có $16$ bạn ($10$ TN, $6$ XH); tổ $2$ có $20$ bạn ($8$ TN, $12$ XH). Chọn mỗi tổ $1$ bạn.
+
+a) **Đúng.** Số cách chọn $2$ bạn cùng thi tổ hợp xã hội là $6 \cdot 12 = 72$.
+
+b) **Đúng.** Số phần tử không gian mẫu là $n(\Omega) = 16 \cdot 20 = 320$.
+
+c) **Sai.** Số cách chọn $2$ bạn cùng tổ hợp là $10 \cdot 8 + 6 \cdot 12 = 80 + 72 = 152$, nên xác suất là $\dfrac{152}{320} = \dfrac{19}{40} \ne \dfrac{21}{40}$.
+
+d) **Sai.** Xác suất $2$ bạn cùng thi tổ hợp tự nhiên là $\dfrac{80}{320} = \dfrac{1}{4} \ne \dfrac{1}{5}$.
+</Cau>
+
+<Cau so="44">
+
+Con ngựa bắt đầu ở ô $0$, cần đến ô $6$ sau tối đa $3$ lần gieo xúc xắc.
+
+a) **Đúng.** Về đích ở lần $1$ khi gieo được mặt $6$, xác suất là $\dfrac{1}{6}$.
+
+b) **Đúng.** Về đích ở lần $2$ khi lần $1$ ra $x \in \{1;2;3;4;5\}$ và lần $2$ ra $6 - x$, có $5$ cặp, xác suất là $\dfrac{5}{36}$.
+
+c) **Đúng.** Về đích ở lần $3$ và di chuyển trong cả $3$ lần ứng với $x_1 + x_2 + x_3 = 6$ ($x_i \ge 1$), có $C_5^2 = 10$ bộ, xác suất là $\dfrac{10}{216} = \dfrac{5}{108}$.
+
+d) **Sai.** Ngoài $10$ bộ di chuyển cả $3$ lần, còn trường hợp lần $2$ đứng yên ($x_1 + x_2 > 6$) rồi lần $3$ ra $6 - x_1$: với $x_1 \in \{1;2;3;4;5\}$ số giá trị $x_2$ thỏa mãn $x_2 > 6 - x_1$ lần lượt là $1, 2, 3, 4, 5$ (tổng $15$ cặp), mỗi cặp đi kèm $x_3 = 6 - x_1$. Vậy xác suất về đích sau nhiều nhất $3$ lần gieo là $\dfrac{36 + 30 + 10 + 15}{216} = \dfrac{91}{216} \ne \dfrac{19}{54}$.
+</Cau>
+
+<Cau so="45">
+
+Có $10$ học sinh gồm $2$ lớp $12A$, $3$ lớp $12B$ và $5$ lớp $12C$; chọn $4$ học sinh nên $n(\Omega) = C_{10}^4 = 210$.
+
+a) **Đúng.** Xác suất cả $4$ em đều ở lớp $12C$ là $\dfrac{C_5^4}{210} = \dfrac{5}{210} = \dfrac{1}{42}$.
+
+b) **Đúng.** Xác suất không có em nào ở lớp $12C$ (chọn từ $5$ em lớp $12A$ và $12B$) là $\dfrac{C_5^4}{210} = \dfrac{1}{42}$.
+
+c) **Đúng.** Có đủ cả $3$ lớp gồm các bộ số lượng $(2,1,1), (1,2,1), (1,1,2)$, tổng số cách là $C_2^2 C_3^1 C_5^1 + C_2^1 C_3^2 C_5^1 + C_2^1 C_3^1 C_5^2 = 15 + 30 + 60 = 105$. Xác suất là $\dfrac{105}{210} = \dfrac{1}{2}$.
+
+d) **Đúng.** Số cách chọn $4$ học sinh bất kỳ từ $10$ học sinh là $C_{10}^4$.
+</Cau>
+
+<Cau so="46">
+
+Tổ có $4$ nữ (gồm Bí thư) và $8$ nam (gồm Lớp trưởng), chia thành $3$ nhóm $4$ người sao cho mỗi nhóm có ít nhất $1$ nữ.
+
+a) **Đúng.** Có $4$ nữ chia vào $3$ nhóm, mỗi nhóm ít nhất $1$ nữ nên số nữ ở $3$ nhóm bắt buộc là $(2; 1; 1)$, tức nhóm nhiều nhất có $2$ nữ.
+
+b) **Sai.** Nếu $3$ nhóm không phân biệt thứ tự, số cách chia là $C_4^2 C_8^2 \cdot \dfrac{C_2^1 C_6^3}{2!} = 168 \cdot 20 = 3360$ (nếu có phân biệt thứ tự nhóm $1, 2, 3$ thì là $3 \cdot 6720 = 20160$), đều khác $6720$.
+
+c) **Sai.** Với $n(\Omega) = 3360$ (hoặc $20160$), số phần tử của $A$ tương ứng là $1050$ (hoặc $6300$), đều khác $2100$.
+
+d) **Sai.** Bí thư thuộc nhóm $2$ nữ với xác suất $\dfrac{2}{4} = \dfrac{1}{2}$ (khi đó Lớp trưởng cùng nhóm với xác suất $\dfrac{2}{8} = \dfrac{1}{4}$), hoặc thuộc nhóm $1$ nữ với xác suất $\dfrac{1}{2}$ (khi đó Lớp trưởng cùng nhóm với xác suất $\dfrac{3}{8}$). Vậy $P(A) = \dfrac{1}{2} \cdot \dfrac{1}{4} + \dfrac{1}{2} \cdot \dfrac{3}{8} = \dfrac{5}{16} \ne \dfrac{7}{32}$.
+</Cau>
+
+<Cau so="47">
+
+Từ $1$ đến $100$ có $50$ số chẵn, $50$ số lẻ; $33$ số chia hết cho $3$ và $67$ số không chia hết cho $3$; lấy $3$ thẻ nên $n(\Omega) = C_{100}^3 = 161700$.
+
+a) **Sai.** Xác suất $3$ thẻ đều chẵn là $\dfrac{C_{50}^3}{C_{100}^3} = \dfrac{19600}{161700} = \dfrac{4}{33} \ne \dfrac{49}{198}$.
+
+b) **Sai.** Xác suất đúng $1$ thẻ chẵn là $\dfrac{C_{50}^1 \cdot C_{50}^2}{C_{100}^3} = \dfrac{50 \cdot 1225}{161700} = \dfrac{25}{66} \ne \dfrac{1}{3}$.
+
+c) **Đúng.** Xác suất tích $3$ số là chẵn bằng $1 - \dfrac{C_{50}^3}{C_{100}^3} = 1 - \dfrac{4}{33} = \dfrac{29}{33}$.
+
+d) **Đúng.** Bình phương một số chia cho $3$ dư $0$ (nếu số đó chia hết cho $3$) hoặc dư $1$ (nếu không chia hết cho $3$). Tổng bình phương $3$ số chia hết cho $3$ khi cả $3$ số đều chia hết cho $3$ hoặc cả $3$ số đều không chia hết cho $3$. Vậy $P(D) = \dfrac{C_{33}^3 + C_{67}^3}{C_{100}^3} = \dfrac{5456 + 47905}{161700} = \dfrac{53361}{161700} = \dfrac{33}{100}$.
+</Cau>
+
+<Cau so="48">
+
+Hộp I có $5$ thẻ ($1$ đến $5$), hộp II có $7$ thẻ ($1$ đến $7$). Lấy mỗi hộp $1$ thẻ.
+
+a) **Sai.** Trong $35$ cặp số $(x; y)$ ($1 \le x \le 5,\ 1 \le y \le 7$), số cặp có $x + y$ chia hết cho $3$ là $12$ cặp, nên xác suất là $\dfrac{12}{35} \ne \dfrac{14}{35}$.
+
+b) **Sai.** Hai thẻ có số giống nhau gồm $5$ cặp $(1;1), \dots, (5;5)$, nên xác suất là $\dfrac{5}{35} = \dfrac{1}{7} \ne \dfrac{1}{5}$.
+
+c) **Đúng.** Số phần tử không gian mẫu là $n(\Omega) = 5 \cdot 7 = 35$.
+
+d) **Sai.** Hộp I có $3$ số lẻ, hộp II có $4$ số lẻ, nên có $3 \cdot 4 = 12$ cặp cho tích lẻ. Xác suất tích chẵn là $1 - \dfrac{12}{35} = \dfrac{23}{35} \ne \dfrac{6}{35}$.
+</Cau>
+
+<Cau so="49">
+
+Xưởng có $3$ kỹ sư, $3$ kỹ thuật viên và $12$ công nhân (tổng $18$ người), chia thành $3$ ca liên tiếp mỗi ca $6$ người.
+
+a) **Đúng.** Chọn $6$ người cho ca $1$ ($C_{18}^6$), $6$ người cho ca $2$ ($C_{12}^6$), còn lại cho ca $3$ ($1$ cách), nên có $C_{18}^6 \cdot C_{12}^6$ cách.
+
+b) **Đúng.** Ca đầu gồm toàn công nhân có $C_{12}^6$ cách chọn từ $12$ công nhân; $12$ người còn lại chia $2$ ca sau có $C_{12}^6$ cách, nên có $C_{12}^6 \cdot C_{12}^6$ cách.
+
+c) **Sai.** Để mỗi ca có đúng $1$ kỹ sư, $1$ kỹ thuật viên và $4$ công nhân, số cách phân chia phải là $(C_3^1 C_3^1 C_{12}^4)(C_2^1 C_2^1 C_8^4) \cdot 1$, khác $C_6^1 \cdot C_6^1 \cdot C_{12}^6$.
+
+d) **Đúng.** Xác suất cần tìm là $\dfrac{9 \cdot C_{12}^4 \cdot 4 \cdot C_8^4}{C_{18}^6 \cdot C_{12}^6} = \dfrac{9 \cdot 495 \cdot 4 \cdot 70}{18564 \cdot 924} = \dfrac{225}{3094}$.
+</Cau>
+
+<Cau so="50">
+
+Hộp có $4$ xanh, $3$ đỏ, $2$ vàng (tổng $9$ quả); lấy ngẫu nhiên $3$ quả.
+
+a) **Đúng.** Số cách lấy $3$ quả là $n(\Omega) = C_9^3 = 84$.
+
+b) **Đúng.** Số cách lấy $3$ quả không có màu đỏ (từ $6$ quả xanh và vàng) là $C_6^3 = 20$.
+
+c) **Sai.** Xác suất lấy $3$ quả không có màu đỏ là $\dfrac{20}{84} = \dfrac{5}{21} \ne \dfrac{1}{84}$.
+
+d) **Sai.** Xác suất có ít nhất $1$ quả màu đỏ là $1 - \dfrac{5}{21} = \dfrac{16}{21} \ne \dfrac{83}{84}$.
+</Cau>
+
+
+<DapAnNhanh title="Đáp án nhanh – Phần D (theo thứ tự a, b, c, d)">
+
+| Câu | Đáp án | Câu | Đáp án | Câu | Đáp án |
+|---|---|---|---|---|---|
+| 1 | **ĐĐSĐ** | 2 | **ĐSSS** | 3 | **SĐĐS** |
+| 4 | **ĐSĐS** | 5 | **ĐĐĐS** | 6 | **ĐĐSĐ** |
+| 7 | **ĐĐSS** | 8 | **ĐSSS** | 9 | **ĐSSĐ** |
+| 10 | **SĐSS** | 11 | **SĐĐS** | 12 | **ĐSSS** |
+| 13 | **ĐĐĐS** | 14 | **ĐSSĐ** | 15 | **SĐSĐ** |
+| 16 | **SĐĐĐ** | 17 | **ĐĐSĐ** | 18 | **ĐSĐĐ** |
+| 19 | **SĐSĐ** | 20 | **ĐSĐS** | 21 | **ĐSĐS** |
+| 22 | **SĐSĐ** | 23 | **ĐSSĐ** | 24 | **SĐĐS** |
+| 25 | **ĐĐĐS** | 26 | **ĐĐSS** | 27 | **ĐĐĐS** |
+| 28 | **ĐSSĐ** | 29 | **ĐSĐS** | 30 | **ĐĐSS** |
+| 31 | **ĐSĐĐ** | 32 | **ĐĐSS** | 33 | **ĐSĐS** |
+| 34 | **SSĐĐ** | 35 | **ĐĐSĐ** | 36 | **SĐĐĐ** |
+| 37 | **SĐĐĐ** | 38 | **ĐSĐS** | 39 | **ĐĐĐS** |
+| 40 | **ĐĐSĐ** | 41 | **ĐSĐS** | 42 | **ĐĐSĐ** |
+| 43 | **ĐĐSS** | 44 | **ĐĐĐS** | 45 | **ĐĐĐĐ** |
+| 46 | **ĐSSS** | 47 | **SSĐĐ** | 48 | **SSĐS** |
+| 49 | **ĐĐSĐ** | 50 | **ĐĐSS** |  |  |
+
+</DapAnNhanh>
+
+## E. Trả lời ngắn
+
+<DeBai trang="29" />
+
+<Cau so="1">
+
+**Đáp số: 0,93.** Số phần tử không gian mẫu là $n(\Omega) = C_{10}^4 = 210$. Số cách chọn $4$ học sinh toàn nam là $C_6^4 = 15$. Suy ra xác suất để có học sinh nữ là $P = 1 - \frac{15}{210} = \frac{13}{14} \approx 0{,}93$.
+</Cau>
+
+<Cau so="2">
+
+**Đáp số: 0,23.** Số phần tử không gian mẫu là $n(\Omega) = 8!$. Mỗi cặp ghế đối diện gồm $1$ nam và $1$ nữ: xếp $4$ nam vào $4$ cặp ghế đối diện có $4! \cdot 2^4$ cách, xếp $4$ nữ vào $4$ ghế còn lại có $4!$ cách. Xác suất cần tìm là $P = \frac{4! \cdot 2^4 \cdot 4!}{8!} = \frac{8}{35} \approx 0{,}23$.
+</Cau>
+
+<Cau so="3">
+
+**Đáp số: 0,9.** Tổng số bóng là $25$. Số phần tử không gian mẫu là $n(\Omega) = C_{25}^4 = 12650$. Số cách lấy $4$ quả không có màu vàng là $C_{15}^4 = 1365$. Xác suất cần tìm là $P = 1 - \frac{1365}{12650} = \frac{2257}{2530} \approx 0{,}9$.
+</Cau>
+
+<Cau so="4">
+
+**Đáp số: 1.** Tổng số bóng là $30$, nên $n(\Omega) = C_{30}^4 = 27405$. Số cách lấy $4$ quả cùng một màu là $C_9^4 + C_{10}^4 + C_{11}^4 = 126 + 210 + 330 = 666$. Xác suất có ít nhất hai màu là $P = 1 - \frac{666}{27405} = \frac{2971}{3045} \approx 1$.
+</Cau>
+
+<Cau so="5">
+
+**Đáp số: 0,1.** Số tam giác tạo thành là $n(\Omega) = C_{27}^3 = 2925$. Đa giác đều $27$ đỉnh có $\frac{27}{3} = 9$ tam giác đều. Mỗi đỉnh là đỉnh cân của $\frac{27 - 1}{2} = 13$ tam giác cân (kể cả $1$ tam giác đều), nên số tam giác cân không đều là $27 \cdot (13 - 1) = 324$. Xác suất cần tìm là $P = \frac{324}{2925} = \frac{36}{325} \approx 0{,}1$.
+</Cau>
+
+<Cau so="6">
+
+**Đáp số: 0,6.** Số phần tử không gian mẫu là $n(\Omega) = 8!$. Số cách xếp có ít nhất một cặp vợ chồng ngồi cạnh nhau là $2 \cdot 2! \cdot 7! - 2! \cdot 2! \cdot 6! = 17280$. Số cách xếp thỏa mãn là $8! - 17280 = 23040$, nên $P = \frac{23040}{40320} = \frac{4}{7} \approx 0{,}6$.
+</Cau>
+
+<Cau so="7">
+
+**Đáp số: 0,83.** Số phần tử không gian mẫu là $n(\Omega) = C_9^3 = 84$. Số cách chọn $3$ bông cùng một loại là $C_4^3 + C_5^3 = 4 + 10 = 14$. Xác suất cần tìm là $P = 1 - \frac{14}{84} = \frac{5}{6} \approx 0{,}83$.
+</Cau>
+
+<Cau so="8">
+
+**Đáp số: 1765.** Số phần tử không gian mẫu là $n(\Omega) = C_{17}^5 = 6188$. Số cách lấy $5$ bi toàn trắng là $C_7^5 = 21$. Xác suất cần tìm là $P = 1 - \frac{21}{6188} = \frac{881}{884}$. Suy ra $m = 881$, $n = 884$ và $m + n = 1765$.
+</Cau>
+
+<Cau so="9">
+
+**Đáp số: 0,55.** Số phần tử không gian mẫu là $n(\Omega) = C_{15}^5 = 3003$. Để có cả nam lẫn nữ và nam nhiều hơn nữ thì có thể chọn $4$ nam $1$ nữ hoặc $3$ nam $2$ nữ. Số cách chọn thuận lợi là $C_8^4 C_7^1 + C_8^3 C_7^2 = 490 + 1176 = 1666$. Xác suất là $P = \frac{1666}{3003} = \frac{238}{429} \approx 0{,}55$.
+</Cau>
+
+<Cau so="10">
+
+**Đáp số: 0,12.** Tập hợp có $15$ số, trong đó có $8$ số lẻ. Để tích $3$ số là số lẻ thì cả $3$ số đều lẻ. Xác suất cần tìm là $P = \frac{C_8^3}{C_{15}^3} = \frac{56}{455} = \frac{8}{65} \approx 0{,}12$.
+</Cau>
+
+<Cau so="11">
+
+**Đáp số: 0,75.** Xác suất mỗi lần gieo ra số lẻ là $\frac{3}{6} = \frac{1}{2}$. Tích hai lần gieo là số chẵn là biến cố đối của cả hai lần đều ra số lẻ, nên $P = 1 - \left(\frac{1}{2}\right)^2 = \frac{3}{4} = 0{,}75$.
+</Cau>
+
+<Cau so="12">
+
+**Đáp số: 521.** Tổng số tam giác tạo thành là $n(\Omega) = C_{15}^3 - C_6^3 - C_5^3 - C_4^3 = 455 - 20 - 10 - 4 = 421$. Số tam giác có đúng $2$ đỉnh màu xanh là $C_5^2 \cdot (6 + 4) = 100$. Xác suất là $\frac{100}{421}$, nên $a + b = 100 + 421 = 521$.
+</Cau>
+
+<Cau so="13">
+
+**Đáp số: 0,38.** Số phần tử không gian mẫu là $2^3 = 8$. Số kết quả có $2$ lần sấp và $1$ lần ngửa là $C_3^2 = 3$. Xác suất cần tìm là $P = \frac{3}{8} = 0{,}375 \approx 0{,}38$.
+</Cau>
+
+<Cau so="14">
+
+**Đáp số: 0,5.** Số phần tử không gian mẫu là $2^4 = 16$. Các trường hợp trả lời đúng ít nhất $2$ ý liên tiếp gồm: ĐĐSS, ĐĐSĐ, ĐĐĐS, ĐĐĐĐ, SĐĐS, SĐĐĐ, SSĐĐ, ĐSĐĐ (có $8$ trường hợp). Xác suất là $P = \frac{8}{16} = 0{,}5$.
+</Cau>
+
+<Cau so="15">
+
+**Đáp số: 0,92.** Số phần tử không gian mẫu là $n(\Omega) = C_{15}^8 = 6435$. Số sách còn lại là $7$ cuốn; do $4 + 5 = 9 > 8$ nên không thể lấy hết đồng thời hai môn. Số cách chọn $8$ cuốn làm thiếu ít nhất $1$ môn là $C_{11}^4 + C_{10}^3 + C_9^2 = 330 + 120 + 36 = 486$. Xác suất cần tìm là $P = 1 - \frac{486}{6435} = \frac{661}{715} \approx 0{,}92$.
+</Cau>
+
+<Cau so="16">
+
+**Đáp số: 0,08.** Số phần tử không gian mẫu là $n(\Omega) = 10!$. Xếp $6$ học sinh nam có $6!$ cách, tạo ra $7$ khoảng trống. Coi Mai và Đào là một khối (có $2!$ cách xếp), xếp khối này cùng $2$ bạn nữ còn lại vào $7$ khoảng trống có $A_7^3$ cách. Xác suất cần tìm là $P = \frac{6! \cdot 2! \cdot A_7^3}{10!} = \frac{1}{12} \approx 0{,}08$.
+</Cau>
+
+<Cau so="17">
+
+**Đáp số: 0,5.** Số phần tử của $S$ là $A_8^4 = 1680$. Tập $\{1,2,3,4,5,6,7,8\}$ có $4$ chữ số chẵn và $4$ chữ số lẻ. Số các số không có hai chữ số chẵn đứng cạnh nhau gồm: $4$ lẻ ($4! = 24$), $3$ lẻ $1$ chẵn ($C_4^3 C_4^1 \cdot 4! = 384$), và $2$ lẻ $2$ chẵn không kề nhau ($C_4^2 C_4^2 \cdot 2! \cdot C_3^2 \cdot 2! = 432$). Tổng cộng có $840$ số, nên xác suất là $\frac{840}{1680} = 0{,}5$.
+</Cau>
+
+<Cau so="18">
+
+**Đáp số: 0,83.** Trong các số từ $1$ đến $10$ có $3$ số chia hết cho $3$ là $3, 6, 9$ và $7$ số không chia hết cho $3$. Tích $4$ số chia hết cho $3$ khi có ít nhất $1$ số chia hết cho $3$. Xác suất là $P = 1 - \frac{C_7^4}{C_{10}^4} = 1 - \frac{35}{210} = \frac{5}{6} \approx 0{,}83$.
+</Cau>
+
+<Cau so="19">
+
+**Đáp số: 0,5.** Số phần tử không gian mẫu là $2^3 = 8$. Số kết quả có ít nhất $2$ lần mặt ngửa là $C_3^2 + C_3^3 = 4$. Xác suất là $P = \frac{4}{8} = 0{,}5$.
+</Cau>
+
+<Cau so="20">
+
+**Đáp số: 0,75.** Xác suất mặt xúc xắc lẻ là $\frac{1}{2}$ và đồng xu ngửa là $\frac{1}{2}$. Do độc lập, xác suất biến cố đối (xúc xắc lẻ và đồng xu ngửa) là $\frac{1}{4}$. Suy ra $P(A) = 1 - \frac{1}{4} = 0{,}75$.
+</Cau>
+
+<Cau so="21">
+
+**Đáp số: 0,28.** Số phần tử không gian mẫu là $C_{30}^3 = 4060$. Trong $30$ số có $15$ số lẻ, $7$ số chia hết cho $4$, và $8$ số chẵn không chia hết cho $4$. Để có đúng $1$ số lẻ và tích chia hết cho $8$, cần chọn $1$ số lẻ ($15$ cách) và $2$ số chẵn không cùng thuộc nhóm $8$ số không chia hết cho $4$: $15 \cdot (C_{15}^2 - C_8^2) = 15 \cdot 77 = 1155$. Xác suất là $\frac{1155}{4060} = \frac{33}{116} \approx 0{,}28$.
+</Cau>
+
+<Cau so="22">
+
+**Đáp số: 0,01.** Xem các học sinh cùng lớp giống nhau về vị trí lớp, có $\frac{7!}{3!2!2!} = 210$ cấu hình xếp hàng. Để $2$ học sinh lớp $C$ không ngồi cạnh nhau và không ngồi cạnh học sinh lớp $A$, chỉ có $3$ cấu hình hợp lệ là $CBCBAAA$, $AAABCBC$ và $CBAAABC$. Xác suất là $\frac{3}{210} = \frac{1}{70} \approx 0{,}01$.
+</Cau>
+
+<Cau so="23">
+
+**Đáp số: 0,33.** Số phần tử không gian mẫu là $16^3 = 4096$. Trong $[1; 16]$ có $5$ số chia hết cho $3$, $6$ số chia $3$ dư $1$, và $5$ số chia $3$ dư $2$. Số bộ ba có tổng chia hết cho $3$ là $5^3 + 6^3 + 5^3 + 6 \cdot 5 \cdot 6 \cdot 5 = 125 + 216 + 125 + 900 = 1366$. Xác suất là $\frac{1366}{4096} = \frac{683}{2048} \approx 0{,}33$.
+</Cau>
+
+<Cau so="24">
+
+**Đáp số: 0,88.** Tổng số bi là $35$, nên $n(\Omega) = C_{35}^4 = 52360$. Số cách lấy $4$ bi cùng màu là $C_{20}^4 + C_{15}^4 = 4845 + 1365 = 6210$. Xác suất có đủ hai màu là $P = 1 - \frac{6210}{52360} = \frac{4615}{5236} \approx 0{,}88$.
+</Cau>
+
+<Cau so="25">
+
+**Đáp số: 0,33.** Số các số tự nhiên $4$ chữ số lập từ $\{0,1,2,3,4,5\}$ là $5 \cdot 6^3 = 1080$. Vì tập chữ số chia thành $3$ nhóm đồng dư môđun $3$ đều có $2$ phần tử ($\{0,3\}$, $\{1,4\}$, $\{2,5\}$), với mọi lựa chọn $3$ chữ số đầu luôn có đúng $2$ cách chọn chữ số cuối để tổng chia hết cho $3$. Xác suất là $\frac{2}{6} = \frac{1}{3} \approx 0{,}33$.
+</Cau>
+
+<Cau so="26">
+
+**Đáp số: 0,2.** Xác suất để bạn $C$ ngồi vào vị trí chính giữa trong $5$ vị trí là $\frac{4!}{5!} = \frac{1}{5} = 0{,}2$.
+</Cau>
+
+<Cau so="27">
+
+**Đáp số: 323.** Trong $20$ số nguyên dương đầu tiên có $10$ số chẵn và $10$ số lẻ. Xác suất để có ít nhất $1$ số chẵn là $1 - \frac{C_{10}^3}{C_{20}^3} = 1 - \frac{120}{1140} = \frac{17}{19}$. Do $a = 17$ và $b = 19$ đều là số nguyên tố nên $ab = 17 \cdot 19 = 323$.
+</Cau>
+
+<Cau so="28">
+
+**Đáp số: 0,89.** Trong $26$ số từ $1$ đến $26$ có $13$ số lẻ. Xác suất để tích $3$ số là số chẵn là $1 - \frac{C_{13}^3}{C_{26}^3} = 1 - \frac{286}{2600} = \frac{89}{100} = 0{,}89$.
+</Cau>
+
+<Cau so="29">
+
+**Đáp số: 0,49.** Xác suất chọn được đúng $1$ bi xanh và $2$ bi đỏ là $P = \frac{C_5^1 C_{10}^2}{C_{15}^3} = \frac{5 \cdot 45}{455} = \frac{45}{91} \approx 0{,}49$.
+</Cau>
+
+<Cau so="30">
+
+**Đáp số: 0,5.** Tập $A$ có $3$ chữ số chẵn và $3$ chữ số lẻ. Do tính đối xứng của chữ số tận cùng, xác suất chọn được số chẵn là $\frac{3}{6} = 0{,}5$.
+</Cau>
+
+<Cau so="31">
+
+**Đáp số: 0,8.** Xác suất có ít nhất một học sinh nữ là $P = 1 - \frac{C_6^3}{C_{10}^3} = 1 - \frac{20}{120} = \frac{5}{6} \approx 0{,}8$.
+</Cau>
+
+<Cau so="32">
+
+**Đáp số: 0,9.** Tổng số bi là $18$. Xác suất lấy $3$ bi có ít nhất hai màu là $P = 1 - \frac{C_7^3 + C_6^3 + C_5^3}{C_{18}^3} = 1 - \frac{35 + 20 + 10}{816} = \frac{751}{816} \approx 0{,}9$.
+</Cau>
+
+<Cau so="33">
+
+**Đáp số: 0,02.** Xem các học sinh cùng lớp không phân biệt vị trí lớp, tổng số cấu hình là $\frac{10!}{2!3!5!} = 2520$. Xếp $5$ học sinh lớp $12C$ tạo ra $6$ vị trí (gồm $4$ khe giữa và $2$ đầu). Để không có $2$ học sinh $12C$ đứng cạnh nhau, $4$ khe giữa phải chứa ít nhất $1$ học sinh của $12A$ hoặc $12B$. Từ $2$ học sinh $12A$ và $3$ học sinh $12B$, đếm số cách xếp hợp lệ vào $6$ vị trí sao cho mỗi vị trí không có $2$ bạn cùng lớp kề nhau thu được $44$ cấu hình. Xác suất là $\frac{44}{2520} = \frac{11}{630} \approx 0{,}02$.
+</Cau>
+
+<Cau so="34">
+
+**Đáp số: 0,36.** Tập $A$ có $4$ số chẵn và $5$ số lẻ. Số phần tử của $S$ là $A_9^3 = 504$. Số các số có $2$ chữ số chẵn và $1$ chữ số lẻ là $C_4^2 C_5^1 \cdot 3! = 180$. Xác suất là $\frac{180}{504} = \frac{5}{14} \approx 0{,}36$.
+</Cau>
+
+<Cau so="35">
+
+**Đáp số: 0,2.** Có $5$ vé phát ngẫu nhiên cho $5$ bạn, xác suất để bạn Thịnh nhận đúng vé hàng $F$ là $\frac{1}{5} = 0{,}2$.
+</Cau>
+
+<Cau so="36">
+
+**Đáp số: 0,8.** Số phần tử không gian mẫu là $C_{10}^3 = 120$. Trong $10$ số từ $0$ đến $9$, mỗi lớp đồng dư môđun $5$ có đúng $2$ số. Số bộ $3$ số có tổng chia hết cho $5$ là $24$, suy ra xác suất tổng không chia hết cho $5$ là $1 - \frac{24}{120} = \frac{4}{5} = 0{,}8$.
+</Cau>
+
+<Cau so="37">
+
+**Đáp số: 0,06.** Số các số có $6$ chữ số khác nhau là $9 \cdot A_9^5 = 136080$. Coi $1, 2$ là một khối, xét các trường hợp khối này nằm ở cuối (bắt buộc là $12$, có $7 \cdot 7 \cdot 6 \cdot 5 = 1470$ số), ở đầu ($2 \cdot 4 \cdot 7 \cdot 6 \cdot 5 = 1680$ số), và ở giữa ($3 \cdot 2 \cdot (1 \cdot 7 \cdot 6 \cdot 5 + 3 \cdot 6 \cdot 6 \cdot 5) = 4500$ số). Tổng có $7650$ số thuận lợi. Xác suất là $\frac{7650}{136080} = \frac{85}{1512} \approx 0{,}06$.
+</Cau>
+
+<Cau so="38">
+
+**Đáp số: 0,44.** Số phần tử của $S$ là $9 \cdot A_9^5 = 136080$. Hai chữ số tận cùng đều chẵn có $12 \cdot 7 \cdot 7 \cdot 6 \cdot 5 + 8 \cdot 8 \cdot 7 \cdot 6 \cdot 5 = 31080$ số; đều lẻ có $20 \cdot 7 \cdot 7 \cdot 6 \cdot 5 = 29400$ số. Tổng có $60480$ số, nên $P = \frac{60480}{136080} = \frac{4}{9} \approx 0{,}44$.
+</Cau>
+
+<Cau so="39">
+
+**Đáp số: 0,03.** Số phần tử của $S$ là $6 \cdot A_6^5 = 4320$. Để $a_1 + a_2 = a_3 + a_4 = a_5 + a_6 = k$, tổng $6$ chữ số bằng $3k$ chia hết cho $3$, nên chữ số bị bỏ đi trong $\{0,1,2,3,4,5,6\}$ phải là $0, 3$ hoặc $6$. Xét từng trường hợp chia cặp cho ra $128$ số thỏa mãn. Xác suất là $\frac{128}{4320} = \frac{4}{135} \approx 0{,}03$.
+</Cau>
+
+<Cau so="40">
+
+**Đáp số: 231.** Số hình chữ nhật trên bàn cờ $8 \times 8$ là $C_9^2 \cdot C_9^2 = 1296$. Số hình vuông cạnh lớn hơn $4$ (gồm cạnh $5, 6, 7, 8$) là $4^2 + 3^2 + 2^2 + 1^2 = 30$. Xác suất là $\frac{30}{1296} = \frac{5}{216}$, suy ra $a = 5, b = 216$ và $T = 3 \cdot 5 + 216 = 231$.
+</Cau>
+
+<Cau so="41">
+
+**Đáp số: 0,36.** Mỗi người thử tối đa $2$ lần không lặp lại trong $10$ chữ số nên xác suất gọi đúng của mỗi người là $\frac{2}{10} = 0{,}2$. Xác suất ít nhất một người gọi đúng là $1 - (1 - 0{,}2)^2 = 0{,}36$.
+</Cau>
+
+<Cau so="42">
+
+**Đáp số: 347.** Xác suất thắng $1$ ván là $p = \frac{C_3^2 \cdot 5 + C_3^3}{6^3} = \frac{16}{216} = \frac{2}{27}$. Xác suất thắng ít nhất $3$ ván trong $4$ ván là $C_4^3 p^3 (1 - p) + p^4 = \frac{272}{177147}$. Suy ra $a = 272, b = 177147$ và $b - 650a = 177147 - 176800 = 347$.
+</Cau>
+
+<Cau so="43">
+
+**Đáp số: 0,6.** Từ $10$ đến $99$ có $90$ số tự nhiên, gồm $45$ số lẻ, $18$ số chia hết cho $5$ và $9$ số vừa lẻ vừa chia hết cho $5$. Xác suất cần tìm là $\frac{45 + 18 - 9}{90} = \frac{54}{90} = 0{,}6$.
+</Cau>
+
+<Cau so="44">
+
+**Đáp số: 0,92.** Số cách xếp $3$ học sinh lớp $10$ ngồi $3$ ghế liền nhau là $7 \cdot 3! \cdot 6!$. Xác suất để $3$ học sinh lớp $10$ không ngồi $3$ ghế liền nhau là $1 - \frac{7 \cdot 3! \cdot 6!}{9!} = 1 - \frac{7}{84} = \frac{11}{12} \approx 0{,}92$.
+</Cau>
+
+<Cau so="45">
+
+**Đáp số: 59.** Số kết quả gieo $3$ lần xúc xắc là $216$. Tổng lớn hơn $14$ gồm các tổng $15, 16, 17, 18$ với số cách lần lượt là $10, 6, 3, 1$, tổng cộng $20$ kết quả. Xác suất Nhung thắng là $\frac{20}{216} = \frac{5}{54}$, nên $a + b = 5 + 54 = 59$.
+</Cau>
+
+<Cau so="46">
+
+**Đáp số: 1255.** Số phần tử không gian mẫu là $C_{30}^3 = 4060$. Số cách lấy $3$ bi cùng màu là $C_6^3 + C_7^3 + C_8^3 + C_9^3 = 195$; số cách lấy $3$ bi khác màu đôi một là $6 \cdot 7 \cdot 8 + 6 \cdot 7 \cdot 9 + 6 \cdot 8 \cdot 9 + 7 \cdot 8 \cdot 9 = 1650$. Số cách lấy đúng $2$ màu là $4060 - 195 - 1650 = 2215$. Xác suất là $\frac{2215}{4060} = \frac{443}{812}$, nên $a + b = 443 + 812 = 1255$.
+</Cau>
+
+<Cau so="47">
+
+**Đáp số: 437.** Xác suất chọn được hình vuông cạnh lớn hơn $4$ là $\frac{30}{1296} = \frac{5}{216}$. Suy ra $a = 5, b = 216$ và $T = a + 2b = 5 + 432 = 437$.
+</Cau>
+
+<Cau so="48">
+
+**Đáp số: 0,92.** Xác suất để $3$ học sinh lớp $10$ không ngồi $3$ ghế liền nhau là $1 - \frac{7 \cdot 3! \cdot 6!}{9!} = \frac{11}{12} \approx 0{,}92$.
+</Cau>
+
+<Cau so="49">
+
+**Đáp số: 0,62.** Số phần tử không gian mẫu là $3^5 = 243$. Số cách để mỗi toa có ít nhất $1$ hành khách là $3^5 - C_3^1 \cdot 2^5 + C_3^2 \cdot 1^5 = 150$. Xác suất là $\frac{150}{243} = \frac{50}{81} \approx 0{,}62$.
+</Cau>
+
+<Cau so="50">
+
+**Đáp số: 0,78.** Lưới có kích thước $10 \times 12$, nên tổng số đường đi ngắn nhất từ $A$ đến $B$ là $C_{22}^{10} = 646646$. Điểm $C$ cách $A$ gồm $6$ bước sang phải và $3$ bước xuống dưới, nên số đường đi qua $C$ là $C_9^3 \cdot C_{13}^7 = 84 \cdot 1716 = 144144$. Xác suất không đi qua $C$ là $1 - \frac{144144}{646646} = \frac{251}{323} \approx 0{,}78$.
+</Cau>
+
+<Cau so="51">
+
+**Đáp số: 2063.** Số phần tử của $S$ là $8^5 = 32768$. Phân tích $2520 = 2^3 \cdot 3^2 \cdot 5 \cdot 7$. Các bộ $5$ chữ số từ $\{1,\dots,8\}$ có tích $2520$ phải chứa $5, 7$ và $3$ chữ số còn lại có tích $72$, chỉ có thể là $\{2,6,6\}$, $\{3,3,8\}$, $\{3,4,6\}$, tổng cộng $\frac{5!}{2!} + \frac{5!}{2!} + 5! = 60 + 60 + 120 = 240$ số. Xác suất là $\frac{240}{32768} = \frac{15}{2048}$, nên $a + b = 2063$.
+</Cau>
+
+<Cau so="52">
+
+**Đáp số: 1.** Số phần tử không gian mẫu là $C_{70}^4 = 916895$. Cấp số nhân $a, aq, aq^2, aq^3$ nguyên dương phân biệt có công bội nguyên $q \ge 2$ và $a q^3 \le 70$: với $q = 2$ có $8$ bộ ($1 \le a \le 8$); với $q = 3$ có $2$ bộ ($a = 1, 2$); với $q = 4$ có $1$ bộ ($a = 1$). Tổng có $11$ bộ. Suy ra $\frac{a}{b} = \frac{11}{916895}$ và $\frac{10^5 a}{b} \approx 1{,}20 \approx 1$.
+</Cau>
+
+<Cau so="53">
+
+**Đáp số: 0,91.** Tổng số sách là $16$. Xác suất để $3$ cuốn sách chọn ra không cùng một loại là $1 - \frac{C_5^3 + C_7^3 + C_4^3}{C_{16}^3} = 1 - \frac{10 + 35 + 4}{560} = \frac{73}{80} \approx 0{,}91$.
+</Cau>
+
+<Cau so="54">
+
+**Đáp số: 15.** Số phần tử không gian mẫu là $n!$. Để số ghế của An bằng trung bình cộng số ghế của Bình và Cường, hai ghế của Bình và Cường phải cùng tính chẵn lẻ. Xét hai trường hợp $n$ chẵn và $n$ lẻ, với $n = 15$ có $2(C_7^2 + C_8^2) \cdot 12!$ cách xếp thuận lợi, nên xác suất là $\frac{2(21 + 28)}{15 \cdot 14 \cdot 13} = \frac{98}{2730} = \frac{7}{195}$. Vậy $n = 15$.
+</Cau>
+
+<Cau so="55">
+
+**Đáp số: 0,95.** Lô $1$ lấy $2$ sản phẩm, lô $2$ lấy $3$ sản phẩm rồi chọn tiếp $2$ sản phẩm từ $5$ sản phẩm đó. Tính theo công thức xác suất toàn phần cho từng số chính phẩm $(k_1, k_2)$ lấy được ở bước $1$, xác suất để cả $2$ sản phẩm cuối cùng đều là phế phẩm là $\frac{37}{750}$. Suy ra xác suất có ít nhất một chính phẩm là $1 - \frac{37}{750} = \frac{713}{750} \approx 0{,}95$.
+</Cau>
+
+<Cau so="56">
+
+**Đáp số: 1250.** Số phần tử không gian mẫu là $C_{18}^3 = 816$. Chọn $1$ bi đỏ ($5$ cách), $1$ bi xanh khác số bi đỏ ($5$ cách), $1$ bi vàng khác $2$ số trên ($5$ cách), được $5 \cdot 5 \cdot 5 = 125$ bộ. Xác suất là $p = \frac{125}{816}$, suy ra $8160p = 1250$.
+</Cau>
+
+<Cau so="57">
+
+**Đáp số: 0,05.** Sau khi nghe $3$ bài đầu tiên và xáo trộn ngẫu nhiên $6$ bài hát, để nghe đủ $6$ bài khác nhau thì $3$ bài đầu trong danh sách mới phải là $3$ bài chưa nghe. Xác suất cần tìm là $\frac{1}{C_6^3} = \frac{1}{20} = 0{,}05$.
+</Cau>
+
+<Cau so="58">
+
+**Đáp số: 216.** Với $q \ge 2$ nguyên dương và $a(1 + q + q^2) = 91 = 7 \cdot 13$, ta có $3$ tập con tạo thành cấp số nhân là $\{13, 26, 52\}$ ($q=2$), $\{7, 21, 63\}$ ($q=3$) và $\{1, 9, 81\}$ ($q=9$). Tổng số tập con $3$ phần tử thuộc $\{1,\dots,100\}$ có tổng bằng $91$ là $645$ (bằng số nghiệm nguyên dương $1 \le x < y < z \le 100$ của $x+y+z=91$, tức là $645$). Xác suất là $\frac{3}{645} = \frac{1}{215}$, nên $m + n = 216$.
+</Cau>
+
+<Cau so="59">
+
+**Đáp số: 169.** Hiền có $A_6^2 = 30$ cách chọn $2$ môn theo thứ tự, Hòa có $A_5^2 = 20$ cách chọn $2$ môn theo thứ tự, nên không gian mẫu có $600$ phần tử. Hai môn chung là Sử và Anh. Số cách trùng đúng một môn ở cùng khung giờ là $76$, nên xác suất là $\frac{76}{600} = \frac{19}{150}$. Suy ra $a + b = 19 + 150 = 169$.
+</Cau>
+
+<Cau so="60">
+
+**Đáp số: 0,95.** Số phần tử không gian mẫu là $C_{16}^8 = 12870$. Số cách lấy $8$ cuốn làm thiếu ít nhất $1$ môn là $C_{12}^4 + C_{11}^3 + C_9^1 = 495 + 165 + 9 = 669$. Xác suất để số sách còn lại đủ cả $3$ môn là $1 - \frac{669}{12870} = \frac{4067}{4290} \approx 0{,}95$.
+</Cau>
+
+<Cau so="61">
+
+**Đáp số: 84.** Gọi số tự nhiên có $4$ chữ số là $\overline{abcd}$ với $a \ge 1$ và $a+b+c+d = 7$. Đặt $a' = a - 1 \ge 0$, ta có $a' + b + c + d = 6$. Số nghiệm nguyên không âm là $C_{6+3}^3 = C_9^3 = 84$.
+</Cau>
+
+<Cau so="62">
+
+**Đáp số: 0,18.** Không gian mẫu có $2^8 = 256$ kết quả. Đếm số dãy nhị phân vòng tròn độ dài $8$ không có hai số $1$ kề nhau: số dãy $0$ chữ số $1$ là $1$; $1$ chữ số $1$ là $8$; $2$ chữ số $1$ là $20$; $3$ chữ số $1$ là $16$; $4$ chữ số $1$ là $2$. Tổng cộng $47$ kết quả, nên $P = \frac{47}{256} \approx 0{,}18$.
+</Cau>
+
+<Cau so="63">
+
+**Đáp số: 663.** Từ $1$ đến $25$ có $13$ số lẻ ($n^2 \equiv 1 \pmod 4$) và $12$ số chẵn ($n^2 \equiv 0 \pmod 4$). Tổng bình phương $5$ số chia hết cho $4$ khi số lượng số lẻ là $0$ hoặc $4$. Xác suất là $\frac{C_{12}^5 + C_{13}^4 C_{12}^1}{C_{25}^5} = \frac{792 + 8580}{53130} = \frac{142}{805}$. Suy ra $S = 805 - 142 = 663$.
+</Cau>
+
+<Cau so="64">
+
+**Đáp số: 138.** Xếp $8$ học sinh lớp $11$ tạo ra $9$ khoảng trống, chọn $3$ khoảng trống xếp $3$ học sinh lớp $12$ để không có $2$ bạn lớp $12$ cạnh nhau. Xác suất là $\frac{C_9^3}{C_{11}^3} = \frac{84}{165} = \frac{28}{55}$. Suy ra $a + 2b = 28 + 110 = 138$.
+</Cau>
+
+<Cau so="65">
+
+**Đáp số: 0,27.** Gọi số bi hai hộp là $n_1 > n_2$ ($n_1 + n_2 = 15$) và số bi đen là $d_1 > d_2$. Từ $\frac{d_1 d_2}{n_1 n_2} = \frac{5}{28}$ và $n_1 n_2$ chia hết cho $28$, suy ra $n_1 = 8, n_2 = 7$, $d_1 d_2 = 10$ nên $d_1 = 5, d_2 = 2$. Khi đó số bi trắng lần lượt là $3$ và $5$, xác suất lấy $2$ bi trắng là $\frac{3 \cdot 5}{8 \cdot 7} = \frac{15}{56} \approx 0{,}27$.
+</Cau>
+
+<Cau so="66">
+
+**Đáp số: 169.** Không gian mẫu có $A_6^2 \cdot A_5^2 = 600$ kết quả. Số kết quả để Hiền và Hòa trùng đúng $1$ môn thi trong cùng một khung giờ là $76$. Xác suất là $\frac{76}{600} = \frac{19}{150}$, nên $a + b = 169$.
+</Cau>
+
+<Cau so="67">
+
+**Đáp số: 0,09.** Gọi số đoạn $2$ đốt và $5$ đốt lần lượt là $x, y$ ($2x + 5y = 100$). Vì $y$ chẵn và $0 \le y \le 20$, có $11$ cặp $(x, y)$ nguyên không âm thỏa mãn. Trường hợp $x - y = 1$ ứng với duy nhất cặp $(15, 14)$. Xác suất là $\frac{1}{11} \approx 0{,}09$.
+</Cau>
+
+<Cau so="68">
+
+**Đáp số: 62,5.** Gọi tỉ lệ học sinh nam của lớp là $x$, ta có $0{,}8x = 0{,}6 \Rightarrow x = 0{,}75$, suy ra tỉ lệ nữ là $0{,}25$. Trong $40\%$ học sinh tham gia văn nghệ có $25\%$ là nữ, nên xác suất cần tìm là $\frac{0{,}25}{0{,}4} = 62{,}5\%$.
+</Cau>
+
+<Cau so="69">
+
+**Đáp số: 0,27.** Lưới ô vuông có kích thước $4 \times 4$, mỗi rô bốt đi $8$ bước để tới đích, nên hai rô bốt chỉ có thể gặp nhau tại một trong các nút $(x, 4-x)$ ở bước thứ $4$. Tính xác suất đến từng nút $(x, 4-x)$ của mỗi rô bốt rồi lấy tổng tích thu được $P = \frac{35}{128} \approx 0{,}27$.
+</Cau>
+
+<Cau so="70">
+
+**Đáp số: 437.** Xác suất chọn được hình vuông cạnh lớn hơn $4$ trên bàn cờ $8 \times 8$ là $\frac{30}{1296} = \frac{5}{216}$, nên $a = 5, b = 216$ và $T = a + 2b = 437$.
+</Cau>
+
+<Cau so="71">
+
+**Đáp số: 0,33.** Từ $1$ đến $36$ có $12$ số chia hết cho $3$, $12$ số chia $3$ dư $1$ và $12$ số chia $3$ dư $2$. Xác suất tổng $3$ thẻ chia hết cho $3$ là $\frac{3 C_{12}^3 + 12^3}{C_{36}^3} = \frac{660 + 1728}{7140} = \frac{199}{595} \approx 0{,}33$.
+</Cau>
+
+<Cau so="72">
+
+**Đáp số: 0,31.** Gọi số bạn nhận cặp sách (Toán, Lý), (Lý, Hóa), (Toán, Hóa) lần lượt là $x, y, z$. Ta có $x+z=5$, $x+y=7$, $y+z=8$, giải được $x=2, y=5, z=3$. Xác suất Hưng và Thành nhận phần thưởng giống nhau là $\frac{C_2^2 + C_5^2 + C_3^2}{C_{10}^2} = \frac{1 + 10 + 3}{45} = \frac{14}{45} \approx 0{,}31$.
+</Cau>
+
+<Cau so="73">
+
+**Đáp số: 0,36.** Xác suất mỗi người gọi đúng trong tối đa $2$ lần thử là $\frac{2}{10} = 0{,}2$. Xác suất ít nhất một trong hai người gọi đúng là $1 - (1 - 0{,}2)^2 = 0{,}36$.
+</Cau>
+
+<Cau so="74">
+
+**Đáp số: 0,24.** Gọi số bạn nhận cặp (Đa thức, Tổ hợp), (Tổ hợp, Hình học), (Đa thức, Hình học) lần lượt là $x, y, z$. Ta có $x+z=4$, $x+y=5$, $y+z=5$, suy ra $x=2, y=3, z=2$. Xác suất Khoa và Dương nhận giống nhau là $\frac{C_2^2 + C_3^2 + C_2^2}{C_7^2} = \frac{5}{21} \approx 0{,}24$.
+</Cau>
+
+<Cau so="75">
+
+**Đáp số: 0,25.** Các hộp nguyên tố là $3, 5, 7$; hộp hợp số là $4, 6$. Để nhận được $25$ nghìn đồng, người đó có thể chọn ngay hộp $5$ (xác suất $\frac{1}{5}$) hoặc chọn hộp $4$ rồi chọn tiếp hộp $3$ (xác suất $\frac{1}{5} \cdot \frac{1}{4} = \frac{1}{20}$). Tổng xác suất là $\frac{1}{5} + \frac{1}{20} = 0{,}25$.
+</Cau>
+
+<Cau so="76">
+
+**Đáp số: 0,63.** Số cách sắp xếp $5$ địa điểm là $5! = 120$. Số hoán vị không có điểm cố định (không trùng vị trí nào với thứ tự của người kia) là $D_5 = 44$. Xác suất có ít nhất một địa điểm trùng vị trí là $1 - \frac{44}{120} = \frac{19}{30} \approx 0{,}63$.
+</Cau>
+
+<Cau so="77">
+
+**Đáp số: 0,3.** Xác suất lấy được đúng $2$ quả đỏ và $2$ quả trắng là $P = \frac{C_3^2 C_7^2}{C_{10}^4} = \frac{3 \cdot 21}{210} = \frac{3}{10} = 0{,}3$.
+</Cau>
+
+<Cau so="78">
+
+**Đáp số: 0,03.** Mỗi câu hỏi $4$ ý có $16$ khả năng trả lời, trong đó số cách được $0; 0{,}1; 0{,}25; 0{,}5; 1$ điểm lần lượt là $1, 4, 6, 4, 1$. Tổng số cách trả lời $4$ câu là $16^4 = 65536$. Tổ hợp điểm của $4$ câu có tổng bằng $2$ gồm $(1,1,0,0)$ với $C_4^2 \cdot 1^2 \cdot 1^2 = 6$ cách, $(1,0{,}5,0{,}5,0)$ với $12 \cdot 1 \cdot 4^2 \cdot 1 = 192$ cách, $(1,0{,}5,0{,}25,0{,}25)$ với $12 \cdot 1 \cdot 4 \cdot 6^2 = 1728$ cách, và $(0{,}5,0{,}5,0{,}5,0{,}5)$ với $4^4 = 256$ cách. Tổng có $2182$ cách, xác suất là $\frac{2182}{65536} = \frac{1091}{32768} \approx 0{,}03$.
+</Cau>
+
+
+<DapAnNhanh title="Đáp án nhanh – Phần E">
+
+| Câu | Đáp án | Câu | Đáp án | Câu | Đáp án | Câu | Đáp án | Câu | Đáp án |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | **0,93** | 2 | **0,23** | 3 | **0,9** | 4 | **1** | 5 | **0,1** |
+| 6 | **0,6** | 7 | **0,83** | 8 | **1765** | 9 | **0,55** | 10 | **0,12** |
+| 11 | **0,75** | 12 | **521** | 13 | **0,38** | 14 | **0,5** | 15 | **0,92** |
+| 16 | **0,08** | 17 | **0,5** | 18 | **0,83** | 19 | **0,5** | 20 | **0,75** |
+| 21 | **0,28** | 22 | **0,01** | 23 | **0,33** | 24 | **0,88** | 25 | **0,33** |
+| 26 | **0,2** | 27 | **323** | 28 | **0,89** | 29 | **0,49** | 30 | **0,5** |
+| 31 | **0,8** | 32 | **0,9** | 33 | **0,02** | 34 | **0,36** | 35 | **0,2** |
+| 36 | **0,8** | 37 | **0,06** | 38 | **0,44** | 39 | **0,03** | 40 | **231** |
+| 41 | **0,36** | 42 | **347** | 43 | **0,6** | 44 | **0,92** | 45 | **59** |
+| 46 | **1255** | 47 | **437** | 48 | **0,92** | 49 | **0,62** | 50 | **0,78** |
+| 51 | **2063** | 52 | **1** | 53 | **0,91** | 54 | **15** | 55 | **0,95** |
+| 56 | **1250** | 57 | **0,05** | 58 | **216** | 59 | **169** | 60 | **0,95** |
+| 61 | **84** | 62 | **0,18** | 63 | **663** | 64 | **138** | 65 | **0,27** |
+| 66 | **169** | 67 | **0,09** | 68 | **62,5** | 69 | **0,27** | 70 | **437** |
+| 71 | **0,33** | 72 | **0,31** | 73 | **0,36** | 74 | **0,24** | 75 | **0,25** |
+| 76 | **0,63** | 77 | **0,3** | 78 | **0,03** |  |  |  |  |
+
+</DapAnNhanh>
+
+## F. Bài tập nâng cao
+
+<DeBai trang="38" />
+
+<Cau so="1">
+
+Cố định vị trí cô giáo trên vòng tròn ($1$ cách). Chọn $2$ học sinh nam xếp vào hai bên cô giáo có $A_6^2 = 30$ cách. Xếp $9$ học sinh còn lại vào $9$ vị trí còn lại có $9!$ cách. Vậy có $30 \cdot 9! = 10886400$ cách xếp.
+</Cau>
+
+<Cau so="2">
+
+Trong tập $A = \{0;1;2;3;4;5;6;7\}$, chữ số duy nhất chia hết cho $6$ là $0$, nên chữ số ở vị trí thứ ba bắt buộc là $0$ ($1$ cách). Số cần lập là số lẻ nên chữ số tận cùng có $4$ cách chọn từ $\{1;3;5;7\}$. Bốn vị trí còn lại chọn từ $6$ chữ số còn lại có $A_6^4 = 360$ cách. Vậy có $4 \cdot 360 = 1440$ số.
+</Cau>
+
+<Cau so="3">
+
+Để giữa hai bạn nữ liền nhau có đúng một bạn nam, cần chọn $3$ bạn nam xếp vào $3$ khoảng giữa $4$ bạn nữ tạo thành một khối gồm $7$ người (có $4! \cdot A_5^3$ cách). Coi khối $7$ người này là một phần tử cùng với $2$ bạn nam còn lại, xếp $3$ phần tử này thành hàng ngang có $3!$ cách. Vậy có $4! \cdot A_5^3 \cdot 3! = 8640$ cách xếp.
+</Cau>
+
+<Cau so="4">
+
+Chọn $2$ nữ làm tổ trưởng và tổ phó có $A_{15}^2 = 210$ cách. Chọn $3$ người còn lại từ $18$ người còn lại sao cho có ít nhất $1$ nam có $C_{18}^3 - C_{13}^3 = 816 - 286 = 530$ cách. Vậy có $210 \cdot 530 = 111300$ cách lập tổ công tác.
+</Cau>
+
+<Cau so="5">
+
+Tổng số cách xếp $4$ nam và $4$ nữ xen kẽ nhau là $2 \cdot 4! \cdot 4! = 1152$ cách. Trong mỗi kiểu xen kẽ (nam đứng đầu hoặc nữ đứng đầu), Việt và An đứng cạnh nhau tại $7$ cặp vị trí kề nhau, với mỗi cặp có $3! \cdot 3!$ cách xếp các bạn còn lại. Số cách xếp mà Việt và An đứng cạnh nhau là $2 \cdot 7 \cdot 3! \cdot 3! = 504$. Vậy có $1152 - 504 = 648$ cách.
+</Cau>
+
+<Cau so="6">
+
+Chữ số đứng ở vị trí thứ ba chia hết cho $6$ nên bắt buộc là $0$. Chữ số tận cùng lẻ có $4$ cách chọn từ $\{1;3;5;7\}$, bốn vị trí còn lại có $A_6^4 = 360$ cách chọn từ $6$ chữ số còn lại. Vậy có $4 \cdot 360 = 1440$ số.
+</Cau>
+
+<Cau so="7">
+
+Tổng số cách chọn $6$ học sinh bất kỳ là $C_{15}^6 = 5005$. Số cách chọn thiếu ít nhất một khối là $C_9^6 + C_{11}^6 + C_{10}^6 - C_6^6 = 84 + 462 + 210 - 1 = 755$. Vậy số cách chọn để mỗi khối có ít nhất $1$ học sinh là $5005 - 755 = 4250$ cách.
+</Cau>
+
+<Cau so="8">
+
+Tập chữ số gồm $9$ chữ số $\{0;1;2;3;4;5;6;8;9\}$. Xét số tự nhiên $\overline{abcde} > 65000$: nếu $a \in \{8;9\}$ có $2 \cdot 9^4 = 13122$ số; nếu $a = 6$ thì $b \in \{5;6;8;9\}$ có $4 \cdot 9^3 = 2916$ số, trừ đi số $65000$ còn $2915$ số. Vậy có $13122 + 2915 = 16037$ số.
+</Cau>
+
+<Cau so="9">
+
+Số hoán vị của $10$ chữ số (với chữ số $5$ lặp $4$ lần, các chữ số khác mỗi số $1$ lần) kể cả trường hợp chữ số $0$ đứng đầu là $\frac{10!}{4!} = 151200$. Số các số bắt đầu bằng $0$ là $\frac{9!}{4!} = 15120$. Vậy lập được $151200 - 15120 = 136080$ số.
+</Cau>
+
+<Cau so="10">
+
+Số lẻ có $6$ chữ số khác nhau lớn hơn $500000$ có chữ số đầu $a_1 \in \{5;6;7;8;9\}$. Nếu $a_1 \in \{5;7;9\}$ ($3$ cách), chữ số cuối có $4$ cách chọn và $4$ chữ số giữa có $A_8^4$ cách, được $3 \cdot 4 \cdot A_8^4 = 20160$ số. Nếu $a_1 \in \{6;8\}$ ($2$ cách), chữ số cuối có $5$ cách chọn và $4$ chữ số giữa có $A_8^4$ cách, được $2 \cdot 5 \cdot A_8^4 = 16800$ số. Tổng cộng có $20160 + 16800 = 36960$ số.
+</Cau>
+
+<Cau so="11">
+
+Nếu chữ số tận cùng là $0$, có $4! = 24$ số. Nếu chữ số tận cùng là $2$ hoặc $4$ ($2$ cách), chữ số đầu khác $0$ có $3$ cách chọn, $3$ vị trí giữa có $3! = 6$ cách, được $2 \cdot 3 \cdot 6 = 36$ số. Vậy có $24 + 36 = 60$ số.
+</Cau>
+
+<Cau so="12">
+
+Số các dãy gồm $10$ chữ số (chữ số $2$ lặp $3$ lần, chữ số $4$ lặp $2$ lần, các chữ số khác $1$ lần) là $\frac{10!}{3!2!} = 302400$. Số dãy bắt đầu bằng $0$ là $\frac{9!}{3!2!} = 30240$. Vậy có $302400 - 30240 = 272160$ số.
+</Cau>
+
+<Cau so="13">
+
+Nếu chữ số tận cùng là $0$, có $A_7^4 = 840$ số. Nếu chữ số tận cùng thuộc $\{2;4;6\}$ ($3$ cách), chữ số đầu khác $0$ có $6$ cách chọn, $3$ vị trí giữa có $A_6^3 = 120$ cách, được $3 \cdot 6 \cdot 120 = 2160$ số. Tổng cộng có $840 + 2160 = 3000$ số.
+</Cau>
+
+<Cau so="14">
+
+Chữ số ở vị trí thứ tư chia hết cho $3$ nên thuộc $\{0;3;6\}$. Nếu vị trí thứ tư là $0$: chữ số cuối lẻ có $4$ cách, $4$ vị trí còn lại có $A_7^4$ cách, được $4 \cdot 840 = 3360$ số. Nếu vị trí thứ tư là $6$: chữ số cuối lẻ có $4$ cách, chữ số đầu khác $0$ có $6$ cách, $3$ vị trí còn lại có $A_6^3$ cách, được $4 \cdot 6 \cdot 120 = 2880$ số. Nếu vị trí thứ tư là $3$: chữ số cuối lẻ khác $3$ có $3$ cách, chữ số đầu khác $0$ có $6$ cách, $3$ vị trí còn lại có $A_6^3$ cách, được $3 \cdot 6 \cdot 120 = 2160$ số. Tổng cộng có $3360 + 2880 + 2160 = 8400$ số.
+</Cau>
+
+<Cau so="15">
+
+Xét chữ số đầu tiên $a_1 \in \{1;2;3\}$: nếu $a_1 = 3$ có $1$ số; nếu $a_1 = 2$ thì tổng $2019$ chữ số còn lại bằng $1$ nên có $2019$ số; nếu $a_1 = 1$ thì tổng $2019$ chữ số còn lại bằng $2$ nên có $C_{2019}^1 + C_{2019}^2 = C_{2020}^2 = 2039190$ số. Tổng cộng có $1 + 2019 + 2039190 = 2041210$ số.
+</Cau>
+
+<Cau so="16">
+
+Số các số nguyên dương không lớn hơn $2020$ chia hết cho $2$ là $\lfloor 2020/2 \rfloor = 1010$; chia hết cho $3$ là $\lfloor 2020/3 \rfloor = 673$; chia hết cho $6$ là $\lfloor 2020/6 \rfloor = 336$. Vậy số các số thỏa mãn là $1010 + 673 - 336 = 1347$.
+</Cau>
+
+<Cau so="17">
+
+Trên đường ngang ở giữa có $5$ điểm chung nối với đỉnh trên và đỉnh dưới. Số tam giác có đỉnh trên là $C_5^2 = 10$, số tam giác có đỉnh dưới là $C_5^2 = 10$. Do không có cạnh nối hai đỉnh trên dưới, tổng số tam giác là $10 + 10 = 20$.
+</Cau>
+
+<Cau so="18">
+
+Số cách xếp $6$ người tùy ý là $6! = 720$. Số cách xếp $A$ và $F$ ngồi cạnh nhau là $2! \cdot 5! = 240$. Vậy số cách xếp để $A$ và $F$ không ngồi cạnh nhau là $720 - 240 = 480$ cách.
+</Cau>
+
+<Cau so="19">
+
+Theo bài toán chia kẹo Euler, số cách chia $100$ viên bi giống nhau cho $30$ học sinh sao cho mỗi bạn có ít nhất $1$ viên bi là $C_{100-1}^{30-1} = C_{99}^{29}$.
+</Cau>
+
+<Cau so="20">
+
+Số chia hết cho $18$ khi và chỉ khi là số chẵn và có tổng các chữ số chia hết cho $9$. Tổng các chữ số trong $\{0;\dots;7\}$ là $28$, nên chọn $6$ chữ số có tổng chia hết cho $9$ tương đương bỏ đi $2$ chữ số có tổng bằng $1$ hoặc $10$: gồm $\{0,1\}$, $\{3,7\}$, $\{4,6\}$. Trường hợp bỏ $\{0,1\}$ (còn $\{2,3,4,5,6,7\}$): chữ số cuối chẵn có $3$ cách, $5$ chữ số đầu có $5!$ cách, được $3 \cdot 120 = 360$ số. Trường hợp bỏ $\{3,7\}$ (còn $\{0,1,2,4,5,6\}$): tận cùng $0$ có $5! = 120$ số; tận cùng thuộc $\{2,4,6\}$ có $3 \cdot 4 \cdot 4! = 288$ số, tổng $408$ số. Trường hợp bỏ $\{4,6\}$ (còn $\{0,1,2,3,5,7\}$): tận cùng $0$ có $5! = 120$ số; tận cùng là $2$ có $4 \cdot 4! = 96$ số, tổng $216$ số. Vậy có tất cả $360 + 408 + 216 = 984$ số.
+</Cau>
+
+<Cau so="21">
+
+Bàn cờ kích thước $5 \times 4$ đòi hỏi đi $5$ bước sang phải và $4$ bước lên trên để đến $B$ trong $9$ bước. Số cách đi là $C_9^4 = 126$.
+</Cau>
+
+<Cau so="22">
+
+Số tự nhiên có $3$ chữ số khác nhau nhỏ hơn $400$ có chữ số hàng trăm $a \in \{1;2;3\}$. Nếu $a = 2$: chữ số hàng đơn vị $c \in \{0;4\}$ ($2$ cách), $b$ có $3$ cách, được $6$ số. Nếu $a \in \{1;3\}$ ($2$ cách): $c \in \{0;2;4\}$ ($3$ cách), $b$ có $3$ cách, được $2 \cdot 3 \cdot 3 = 18$ số. Tổng cộng có $6 + 18 = 24$ số.
+</Cau>
+
+<Cau so="23">
+
+Chọn $5$ chữ số khác nhau từ $9$ chữ số còn lại $\{0;2;\dots;9\}$: nếu không chứa $0$, có $C_8^5 \cdot 5! \cdot C_6^2 = 56 \cdot 120 \cdot 15 = 100800$ số; nếu chứa $0$, có $C_8^4 \cdot (5! \cdot C_6^2 - 4! \cdot C_5^2) = 70 \cdot (1800 - 240) = 109200$ số. Tổng cộng có $100800 + 109200 = 210000$ số.
+</Cau>
+
+<Cau so="24">
+
+Gọi số học sinh nhận cặp (Toán, Lý), (Lý, Hóa), (Toán, Hóa) lần lượt là $x, y, z$. Ta có $x+z=7$, $x+y=6$, $y+z=5$, suy ra $x=4, y=2, z=3$. Số cách trao phần thưởng cho $9$ học sinh là $\frac{9!}{4!2!3!} = 1260$ cách.
+</Cau>
+
+<Cau so="25">
+
+Số chẵn gồm $5$ chữ số phân biệt từ $\{1;2;3;4;5;6;7;8\}$ có $4 \cdot A_7^4 = 4 \cdot 840 = 3360$ số. Số các số chẵn bắt đầu bởi $123$ có chữ số tận cùng thuộc $\{4;6;8\}$ ($3$ cách) và chữ số thứ tư chọn từ $4$ chữ số còn lại ($4$ cách), được $12$ số. Vậy có $3360 - 12 = 3348$ số.
+</Cau>
+
+<Cau so="26">
+
+Từ $1$ đến $20$ có $6$ số chia hết cho $3$, $7$ số chia $3$ dư $1$ và $7$ số chia $3$ dư $2$. Số cách lấy $3$ viên bi có tổng chia hết cho $3$ là $C_6^3 + C_7^3 + C_7^3 + 6 \cdot 7 \cdot 7 = 20 + 35 + 35 + 294 = 384$ cách.
+</Cau>
+
+<Cau so="27">
+
+Chọn $3$ toa trong $10$ toa để xếp lần lượt $2, 3, 6$ hành khách có $A_{10}^3 = 720$ cách. Phân chia $11$ hành khách vào $3$ toa đó có $C_{11}^2 C_9^3 C_6^6 = 55 \cdot 84 \cdot 1 = 4620$ cách. Vậy số kết quả thuận lợi là $720 \cdot 4620 = 3326400$.
+</Cau>
+
+<Cau so="28">
+
+Trong $30$ học sinh có $5$ cặp sinh đôi và $20$ học sinh không có anh em sinh đôi. Chọn $k$ cặp sinh đôi ($0 \le k \le 5$) và từ mỗi cặp chọn $1$ em, rồi chọn thêm $5 - k$ em từ $20$ em còn lại: $\sum_{k=0}^5 C_5^k \cdot 2^k \cdot C_{20}^{5-k} = 15504 + 48450 + 45600 + 15200 + 1600 + 32 = 126386$ cách.
+</Cau>
+
+<Cau so="29">
+
+Chọn $3$ chữ số chẵn từ $\{0;2;4;6\}$ và $2$ chữ số lẻ từ $\{1;3;5;7\}$, coi $2$ chữ số lẻ là một khối để xếp cùng $3$ chữ số chẵn có $C_4^3 C_4^2 \cdot 4! \cdot 2! = 1152$ dãy. Trừ đi các dãy bắt đầu bởi $0$ gồm $C_3^2 C_4^2 \cdot 3! \cdot 2! = 216$ dãy. Vậy có $1152 - 216 = 936$ số.
+</Cau>
+
+<Cau so="30">
+
+Từ $\{0;1;2;3;4;5\}$, các bộ $3$ chữ số có tổng chia hết cho $3$ gồm: $\{0,1,2\}, \{0,1,5\}, \{0,2,4\}, \{0,4,5\}$ ($4$ bộ chứa $0$, mỗi bộ tạo $2 \cdot 2! = 4$ số) và $\{1,2,3\}, \{1,3,5\}, \{2,3,4\}, \{3,4,5\}$ ($4$ bộ không chứa $0$, mỗi bộ tạo $3! = 6$ số). Tổng cộng có $4 \cdot 4 + 4 \cdot 6 = 40$ số.
+</Cau>
+
+<Cau so="31">
+
+Có $4 \cdot A_4^3 = 96$ số tự nhiên có $4$ chữ số khác nhau lập từ $\{0;1;2;3;4\}$. Mỗi chữ số $1, 2, 3, 4$ đứng ở hàng nghìn $A_4^3 = 24$ lần, đứng ở mỗi hàng còn lại $3 \cdot 3! = 18$ lần. Tổng tất cả các số là $(1+2+3+4) \cdot (24 \cdot 1000 + 18 \cdot 111) = 10 \cdot 25998 = 259980$.
+</Cau>
+
+<Cau so="32">
+
+Số tam giác tạo thành là $C_4^2 C_{11}^1 + C_4^1 C_{11}^2 = 6 \cdot 11 + 4 \cdot 55 = 286$ tam giác.
+</Cau>
+
+<Cau so="33">
+
+Tổng $6$ chữ số bằng $27$, nên tổng $3$ chữ số đầu là $13$ và tổng $3$ chữ số sau là $14$. Các bộ $3$ chữ số từ $\{2;3;4;5;6;7\}$ có tổng bằng $13$ gồm $\{2,4,7\}$, $\{2,5,6\}$, $\{3,4,6\}$ ($3$ bộ). Với mỗi bộ, $3$ chữ số đầu có $3!$ cách xếp và $3$ chữ số sau có $3!$ cách xếp. Vậy có $3 \cdot 3! \cdot 3! = 108$ số.
+</Cau>
+
+<Cau so="34">
+
+Xếp $6$ học sinh lớp $11A$ vào $6$ cặp ghế đối diện có $2^6 \cdot 6!$ cách, xếp $6$ học sinh lớp $11B$ vào $6$ ghế còn lại có $6!$ cách. Tổng số cách xếp là $2^6 \cdot (6!)^2 = 33177600$.
+</Cau>
+
+<Cau so="35">
+
+Xét số $\overline{abc} < 345$ từ $\{1;2;3;4;5;6;7;9\}$ ($8$ chữ số): nếu $a \in \{1;2\}$ có $2 \cdot A_7^2 = 84$ số; nếu $a = 3, b \in \{1;2\}$ có $2 \cdot 6 = 12$ số; nếu $a = 3, b = 4$ thì $c \in \{1;2\}$ có $2$ số. Tổng cộng có $84 + 12 + 2 = 98$ số.
+</Cau>
+
+<Cau so="36">
+
+Tổng các chữ số trong $A = \{0;2;3;5;6;7\}$ là $23$. Mỗi chữ số khác $0$ đứng ở hàng chục nghìn $A_5^4 = 120$ lần và đứng ở mỗi hàng còn lại $4 \cdot A_4^3 = 96$ lần. Tổng tất cả các số là $23 \cdot (120 \cdot 10000 + 96 \cdot 1111) = 23 \cdot 1306656 = 30053088$.
+</Cau>
+
+<Cau so="37">
+
+Ba số $2^a, 2^b, 2^c$ ($1 \le a < b < c \le 2020$) lập thành cấp số nhân tăng khi và chỉ khi $a + c = 2b$, tức là $a$ và $c$ cùng tính chẵn lẻ. Trong $\{1;\dots;2020\}$ có $1010$ số chẵn và $1010$ số lẻ, nên số tập con thỏa mãn là $C_{1010}^2 + C_{1010}^2 = 1019090$.
+</Cau>
+
+<Cau so="38">
+
+Các số tự nhiên lẻ có $6$ chữ số chia hết cho $9$ lập thành cấp số cộng từ $100017$ đến $999999$ với công sai $18$. Số lượng các số là $\frac{999999 - 100017}{18} + 1 = 50000$.
+</Cau>
+
+<Cau so="39">
+
+Tổng $6$ chữ số bằng $21$, nên tổng $3$ chữ số đầu là $10$ và tổng $3$ chữ số sau là $11$. Các bộ $3$ chữ số từ $\{1;2;3;4;5;6\}$ có tổng bằng $10$ gồm $\{1,3,6\}$, $\{1,4,5\}$, $\{2,3,5\}$ ($3$ bộ). Vậy có $3 \cdot 3! \cdot 3! = 108$ số.
+</Cau>
+
+<Cau so="40">
+
+Đếm trực tiếp các tam giác vuông trên lưới $4 \times 3$ điểm: gồm các tam giác vuông có cạnh góc vuông song song với trục tọa độ ($12 \cdot 3 \cdot 2 = 72$ tam giác) và các tam giác vuông có cạnh góc vuông nghiêng (cạnh huyền hoặc hai cạnh góc vuông tạo từ các vectơ vuông góc khác trục: $22$ tam giác). Tổng cộng có $94$ tam giác vuông.
+</Cau>
+
+<Cau so="41">
+
+Vì $63 = 1 + 2 + 4 + 8 + 16 + 32$ và mọi số nguyên $n \in [1;63]$ đều có biểu diễn nhị phân duy nhất, $6$ hộp bắt buộc phải chứa số bi là $1, 2, 4, 8, 16, 32$. Có $6!$ cách gán các kích thước này cho $6$ hộp khác nhau và $\frac{63!}{1!2!4!8!16!32!}$ cách chia $63$ viên bi khác nhau. Vậy có $6! \cdot \frac{63!}{1!2!4!8!16!32!}$ cách.
+</Cau>
+
+<Cau so="42">
+
+Mỗi tam giác tù có ba đỉnh cùng nằm trên một nửa đường tròn ngoại tiếp (không chứa hai đầu đường kính). Chọn một đỉnh làm đỉnh đầu theo chiều kim đồng hồ có $2n$ cách, hai đỉnh còn lại chọn từ $n - 1$ đỉnh kế tiếp theo chiều kim đồng hồ có $C_{n-1}^2$ cách. Mỗi tam giác tù được đếm đúng một lần, nên có $2n \cdot C_{n-1}^2 = n(n-1)(n-2)$ tam giác tù.
+</Cau>
+
+<Cau so="43">
+
+Vì có $7$ nữ và mỗi tỉnh có ít nhất $2$ nữ nên số nữ ở ba tỉnh chỉ có thể là $(2,2,3)$, $(2,3,2)$ hoặc $(3,2,2)$. Số cách phân công tương ứng là $C_7^2 C_5^2 \cdot C_5^2 C_3^3 \cdot 1 + C_7^2 C_5^2 \cdot C_5^3 C_3^2 \cdot 1 + C_7^3 C_5^1 \cdot C_4^2 C_4^3 \cdot 1 = 2100 + 6300 + 4200 = 12600$ cách.
+</Cau>
+
+<Cau so="44">
+
+Tổng số cách xếp $6$ chữ số (mỗi số $1, 2, 3$ xuất hiện $2$ lần) là $\frac{6!}{2!2!2!} = 90$. Dùng nguyên lý bù trừ cho $3$ cặp chữ số giống nhau đứng cạnh nhau: $90 - C_3^1 \cdot \frac{5!}{2!2!} + C_3^2 \cdot \frac{4!}{2!} - C_3^3 \cdot 3! = 90 - 90 + 36 - 6 = 30$ số.
+</Cau>
+
+<Cau so="45">
+
+Số chia hết cho $15$ khi và chỉ khi chia hết cho $5$ và cho $3$. Từ $\{1;\dots;9\}$, chữ số tận cùng bắt buộc là $5$ ($1$ cách). Chọn $3$ chữ số đầu bất kỳ có $9^3 = 729$ cách, trong đó đúng $\frac{1}{3}$ trường hợp có tổng $4$ chữ số chia hết cho $3$, tức là $\frac{729}{3} = 243$ số.
+</Cau>
+
+<Cau so="46">
+
+Chùm tia từ $U$ có $16$ tia, chùm tia từ $H$ có $9$ tia. Số tam giác có một đỉnh là $U$ (chọn $2$ tia từ $U$ và $1$ tia từ $H$ khác $HU$) là $C_{16}^2 \cdot 8 = 960$; số tam giác có một đỉnh là $H$ (chọn $2$ tia từ $H$ và $1$ tia từ $U$ khác $UH$) là $C_9^2 \cdot 15 = 540$. Các tam giác có cạnh $UH$ (chọn $1$ tia từ $U$ khác $UH$ và $1$ tia từ $H$ khác $HU$) bị đếm hai lần gồm $15 \cdot 8 = 120$ tam giác. Vậy có $960 + 540 - 120 = 1380$ tam giác.
+</Cau>
+
+<Cau so="47">
+
+Đoạn thẳng $AB$ có độ dài $5$ với tọa độ nguyên $0 \le x, y \le 9$ có vectơ $\overrightarrow{AB} = (\Delta x, \Delta y)$ thỏa $(\Delta x)^2 + (\Delta y)^2 = 25$. Các cặp $(\lvert \Delta x \rvert, \lvert \Delta y \rvert)$ gồm $(5,0)$, $(0,5)$, $(3,4)$ và $(4,3)$: với $(5,0)$ hoặc $(0,5)$ có $2 \cdot 10 \cdot 5 = 100$ đoạn; với $(3,4)$ hoặc $(4,3)$ có $2 \cdot 2 \cdot 7 \cdot 6 = 168$ đoạn. Tổng cộng có $268$ đoạn thẳng.
+</Cau>
+
+<Cau so="48">
+
+Trong $X = \{0;1;2;3;4;5;6;7\}$ có $3$ số chia hết cho $3$ ($\{0,3,6\}$), $3$ số chia $3$ dư $1$ ($\{1,4,7\}$), và $2$ số chia $3$ dư $2$ ($\{2,5\}$). Đếm các số có $4$ chữ số khác nhau có tổng chia $3$ dư $2$ (loại trừ trường hợp chữ số $0$ đứng đầu) thu được $462$ số.
+</Cau>
+
+<Cau so="49">
+
+Xét số $\overline{abc} < 526$ từ $\{0;1;2;3;5;6;8;9\}$ ($8$ chữ số): nếu $a \in \{1;2;3\}$ có $3 \cdot A_7^2 = 126$ số; nếu $a = 5, b \in \{0;1\}$ có $2 \cdot 6 = 12$ số; nếu $a = 5, b = 2$ thì $c \in \{0;1;3\}$ có $3$ số. Tổng cộng có $126 + 12 + 3 = 141$ số.
+</Cau>
+
+<Cau so="50">
+
+Số cách xếp $8$ người tùy ý là $8! = 40320$. Số cách xếp mà cả ông An và bà An đều không đứng ở đầu và cuối hàng là $A_6^2 \cdot 6! = 30 \cdot 720 = 21600$. Vậy số cách xếp thỏa mãn là $40320 - 21600 = 18720$ cách.
+</Cau>
+
+<Cau so="51">
+
+Coi hai chữ số $4, 5$ là một khối (chỉ xét $45$ hoặc $54$). Nếu khối nằm ở hai vị trí cuối thì bắt buộc là $54$ (để số chẵn), $2$ chữ số đầu có $A_7^2 = 42$ cách. Nếu khối nằm ở hai vị trí đầu ($2$ cách xếp), chữ số cuối chẵn khác $4$ có $3$ cách chọn, chữ số còn lại có $6$ cách, được $36$ số. Nếu khối nằm ở hai vị trí giữa ($2$ cách xếp), chữ số cuối chẵn khác $4$ có $3$ cách, chữ số đầu có $6$ cách, được $36$ số. Tổng cộng có $42 + 36 + 36 = 114$ số.
+</Cau>
+
+<Cau so="52">
+
+Có $2$ cách chọn giới tính đứng đầu hàng (nam hoặc nữ), sau đó xếp $4$ nam có $4!$ cách và $4$ nữ có $4!$ cách. Vậy có $2 \cdot 4! \cdot 4! = 1152$ cách.
+</Cau>
+
+<Cau so="53">
+
+Các trường hợp chọn $5$ học sinh sao cho khối nào cũng có và khối $12$ có ít nhất $2$ học sinh gồm: $(2,2,1)$ có $C_4^2 C_3^2 C_2^1 = 36$ cách; $(2,1,2)$ có $C_4^2 C_3^1 C_2^2 = 18$ cách; $(3,1,1)$ có $C_4^3 C_3^1 C_2^1 = 24$ cách. Tổng cộng có $36 + 18 + 24 = 78$ cách.
+</Cau>
+
+<Cau so="54">
+
+Tập $A$ có $4$ số lẻ $\{1,3,5,7\}$ và $3$ số chẵn $\{2,4,6\}$. Để có $8$ chữ số mà mỗi chữ số xuất hiện ít nhất $1$ lần, có đúng $1$ chữ số lặp $2$ lần. Nếu chữ số lặp là số lẻ ($4$ cách chọn): xếp $5$ số lẻ có $\frac{5!}{2!} = 60$ cách, rồi xếp $3$ số chẵn vào $6$ khoảng trống có $A_6^3 = 120$ cách, được $4 \cdot 60 \cdot 120 = 28800$ số. Nếu chữ số lặp là số chẵn ($3$ cách chọn): xếp $4$ số lẻ có $4! = 24$ cách, xếp $4$ số chẵn vào $5$ khoảng trống có $C_5^4 \cdot \frac{4!}{2!} = 60$ cách, được $3 \cdot 24 \cdot 60 = 4320$ số. Tổng cộng có $28800 + 4320 = 33120$ số.
+</Cau>
+
+<Cau so="55">
+
+Để hai học sinh ngồi cạnh nhau và đối diện nhau khác trường, dãy $1$ phải xếp xen kẽ $A-B-A-B-A$ hoặc $B-A-B-A-B$ ($2$ mẫu), và dãy $2$ tự động xác định tương ứng. Với mỗi mẫu, xếp $5$ học sinh trường $A$ có $5!$ cách và $5$ học sinh trường $B$ có $5!$ cách. Vậy có $2 \cdot 5! \cdot 5! = 28800$ cách.
+</Cau>
+
+<Cau so="56">
+
+Từ $7$ chữ số $\{1,2,4,6,7,8,9\}$, lập số có $9$ chữ số trong đó $6$ và $8$ lặp $2$ lần, các chữ số còn lại $1$ lần, số các số lập được là $\frac{9!}{2!2!} = 90720$ số.
+</Cau>
+
+<Cau so="57">
+
+Tổng số điểm là $30$, mỗi cạnh có $11$ điểm thẳng hàng. Số tam giác lập được là $C_{30}^3 - 3 C_{11}^3 = 4060 - 495 = 3565$ tam giác.
+</Cau>
+
+<Cau so="58">
+
+Số cấu hình vị trí lớp không có hai bạn cùng lớp đứng cạnh nhau là $44$. Với mỗi cấu hình, hoán vị các học sinh từng lớp có $2! \cdot 3! \cdot 5! = 1440$ cách. Vậy có $44 \cdot 1440 = 63360$ cách xếp.
+</Cau>
+
+<Cau so="59">
+
+Chữ số tận cùng phải là $5$ ($1$ cách). Trong $9^3 = 729$ cách chọn $3$ chữ số đầu từ $\{1;\dots;9\}$, có đúng $\frac{729}{3} = 243$ số chia hết cho $3$. Vậy có $243$ số chia hết cho $15$.
+</Cau>
+
+<Cau so="60">
+
+Nếu chữ số tận cùng là $0$, có $A_6^4 = 360$ số. Nếu chữ số tận cùng thuộc $\{2;4;6\}$ ($3$ cách), chữ số đầu khác $0$ có $5$ cách, $3$ chữ số giữa có $A_5^3 = 60$ cách, được $3 \cdot 5 \cdot 60 = 900$ số. Tổng cộng có $360 + 900 = 1260$ số.
+</Cau>
+
+<Cau so="61">
+
+a) Điều kiện $n \ge 2, n \in \mathbb{N}$. Phương trình trở thành $n(n - 1) - n = 3 \Leftrightarrow n^2 - 2n - 3 = 0 \Leftrightarrow n = 3$ (nhận) hoặc $n = -1$ (loại). b) Tương tự câu a, nghiệm là $n = 3$. c) Điều kiện $n \ge 3, n \in \mathbb{N}$. Phương trình $2(n(n-1)(n-2) + 3n(n-1)) = (n+1)n(n-1) \dots \Leftrightarrow 2(n+1) = (n+1)! / (n(n-1))$ hay rút gọn được $(n-2)! = 2 \Leftrightarrow n = 4$. d) Điều kiện $n \ge 2, n \in \mathbb{N}$. Phương trình $3n(n-1) - 2n(2n-1) + 42 = 0 \Leftrightarrow -n^2 - n + 42 = 0 \Leftrightarrow n = 6$. e) Điều kiện $x \ge 3, x \in \mathbb{N}$. Phương trình $x + \frac{x(x-1)}{2} + \frac{x(x-1)(x-2)}{6} = \frac{7}{2}x \Leftrightarrow x^2 - 12 = 4 \Leftrightarrow x = 4$. f) Điều kiện $x \ge 4, x \in \mathbb{N}$. Phương trình $\frac{(x+1)x(x-1)}{6} + \frac{2(x-1)(x-2)(x-3)}{6} = 7(x-1) \Leftrightarrow x^2 - 3x - 10 = 0 \Leftrightarrow x = 5$. g) Điều kiện $x \ge 2, x \in \mathbb{N}$. Phương trình $(x! - 6)(x(x-1) - 12) = 0 \Leftrightarrow x = 3$ hoặc $x = 4$.
+</Cau>
+
+<Cau so="62">
+
+a) Điều kiện $x \ge 2, x \in \mathbb{N}$. Bất phương trình $(x+1)x + 3x(x-1) < 30 \Leftrightarrow 4x^2 - 2x - 30 < 0 \Leftrightarrow -\frac{5}{2} < x < 3$, suy ra $x = 2$. b) Với biến là $x$ (ghi nhầm $n$ ở vế phải), điều kiện $x \ge 3, x \in \mathbb{N}$: $x(x-1)(x-2) + 15 < 15x \Leftrightarrow (x-1)(x(x-2) - 15) < 0 \Leftrightarrow x^2 - 2x - 15 < 0 \Leftrightarrow x < 5$, suy ra $x \in \{3; 4\}$. c) Điều kiện $n \ge 2, n \in \mathbb{N}$. Bất phương trình $\frac{(n+1)n(n-1)}{6} - \frac{(n+1)n}{2} \le 100 \Leftrightarrow n(n+1)(n-4) \le 600$, thử các giá trị nguyên thu được $n \in \{2; 3; 4; 5; 6; 7; 8; 9\}$.
+
+<CanKiemTra>Đề gốc có chỗ in nhầm hoặc thiếu dữ kiện (xem ghi chú trong lời giải); cần đối chiếu lại với tài liệu gốc.</CanKiemTra>
+</Cau>
+
+<Cau so="63">
+
+Điều kiện $x \ge 3, x \in \mathbb{N}$. Bất phương trình trở thành $\frac{1}{2} \cdot 2x(2x-1) - x(x-1) \le (x-1)(x-2) + 10 \Leftrightarrow x^2 \le x^2 - 3x + 12 \Leftrightarrow 3x \le 12 \Leftrightarrow x \le 4$. Kết hợp điều kiện, $x \in \{3; 4\}$.
+</Cau>
+
+<Cau so="64">
+
+Điều kiện $x \ge 4, x \in \mathbb{N}$. Phương trình $\frac{(x-1)(x-2)(x-3)}{6} - \frac{(x-1)(x-2)}{2} = \frac{2}{3}(x-2)(x-3)$. Rút gọn $(x-2)$ được $(x-1)(x-6) = 4(x-3) \Leftrightarrow x^2 - 11x + 18 = 0 \Leftrightarrow x = 9$ (nhận) hoặc $x = 2$ (loại).
+</Cau>
+
+<Cau so="65">
+
+Điều kiện $x \ge 4, x \in \mathbb{N}$. Sử dụng $C_{x+1}^{x-1} = \frac{(x+1)x}{2}$ và $C_{x-1}^{x-3} = \frac{(x-1)(x-2)}{2}$, phương trình trở thành $x(x-1)(x-2) + (x+1)x - \frac{3}{2}(x-1)(x-2) = 3x^2 + 720 + 159$. Rút gọn thu được $2x^3 - 13x^2 + 15x - 1764 = 0 \Leftrightarrow (x - 12)(2x^2 + 11x + 147) = 0 \Leftrightarrow x = 12$.
+</Cau>
+
+<Cau so="66">
+
+Điều kiện $n \ge 9, n \in \mathbb{N}$. Ta có $C_n^6 + 3C_n^7 + 3C_n^8 + C_n^9 = (C_n^6 + C_n^7) + 2(C_n^7 + C_n^8) + (C_n^8 + C_n^9) = C_{n+1}^7 + 2C_{n+1}^8 + C_{n+1}^9 = C_{n+2}^8 + C_{n+2}^9 = C_{n+3}^9$. Phương trình trở thành $C_{n+3}^9 = 2C_{n+2}^8 \Leftrightarrow \frac{n+3}{9} = 2 \Leftrightarrow n = 15$.
+</Cau>
+
+<Cau so="67">
+
+Điều kiện $x \ge 6, x \in \mathbb{N}$. Ta có $C_x^4 + C_x^5 - C_x^6 = \frac{2}{x!}$. Với mọi $x \ge 6$, vế trái là số nguyên còn $0 < \frac{2}{x!} \le \frac{2}{720} < 1$ không phải là số nguyên. Vậy phương trình vô nghiệm.
+</Cau>
+
+<Cau so="68">
+
+Điều kiện $x \ge 3, x \in \mathbb{N}$. Phương trình $2\left(\frac{x(x-1)}{2} + \frac{x(x-1)(x-2)}{6}\right) = 3x^2 - 5x$. Chia hai vế cho $x > 0$ thu được $x^2 - 9x + 14 = 0 \Leftrightarrow x = 7$ (nhận) hoặc $x = 2$ (loại).
+</Cau>
+
+<Cau so="69">
+
+Điều kiện $x \ge 2, x \in \mathbb{N}$. Phương trình $2x(x-1) = x + 23x \Leftrightarrow 2x^2 - 26x = 0 \Leftrightarrow x = 13$ (nhận) hoặc $x = 0$ (loại).
+</Cau>
+
+<Cau so="70">
+
+Điều kiện $x \ge 1, 0 \le y \le x$ và $x, y \in \mathbb{N}$. Ta có $\frac{A_{x+1}^{y+1} \cdot P_{x-y}}{P_{x-1}} = \frac{(x+1)!}{(x-y)!} \cdot \frac{(x-y)!}{(x-1)!} = x(x+1)$. Phương trình trở thành $x(x+1) = 72 \Leftrightarrow x^2 + x - 72 = 0 \Leftrightarrow x = 8$ (nhận) hoặc $x = -9$ (loại). Vậy nghiệm là $x = 8$ và $y \in \mathbb{N}$ với $0 \le y \le 8$.
+</Cau>
+
+<Cau so="71">
+
+Điều kiện $x \ge y + 1, y \ge 1$ và $x, y \in \mathbb{N}$. Từ $5 C_{x+1}^y = 6 C_x^{y+1}$ và $2 C_x^{y+1} = 5 C_x^{y-1}$, rút gọn tỉ số giai thừa thu được $\frac{(x+1)(y+1)}{(x-y+1)(x-y)} = \frac{6}{5}$ và $\frac{(x-y+1)(x-y)}{(y+1)y} = \frac{5}{2}$. Nhân hai phương trình vế theo vế thu được $\frac{x+1}{y} = 3 \Leftrightarrow x = 3y - 1$. Thay vào phương trình thứ hai giải ra $y = 3, x = 8$.
+</Cau>

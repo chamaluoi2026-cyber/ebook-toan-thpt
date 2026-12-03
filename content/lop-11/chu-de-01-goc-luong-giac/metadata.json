@@ -1,0 +1,36 @@
+{
+  "id": "toan11-chu-de-01",
+  "grade": 11,
+  "topicNumber": 1,
+  "slug": "goc-luong-giac",
+  "title": "Góc lượng giác",
+  "description": "Kiến thức cần nhớ, bài tập tự luận theo dạng, trắc nghiệm nhiều lựa chọn, trắc nghiệm đúng sai và trả lời ngắn: Góc lượng giác.",
+  "subject": "Toán học",
+  "chapter": "Chương 1. Hàm số lượng giác và phương trình lượng giác",
+  "type": "chuyen-de",
+  "level": [
+    "Cơ bản",
+    "Vận dụng",
+    "Nâng cao"
+  ],
+  "sections": [
+    "A. KIẾN THỨC CẦN NHỚ",
+    "B. BÀI TẬP TỰ LUẬN",
+    "C. BÀI TẬP TRẮC NGHIỆM",
+    "D. TRẮC NGHIỆM ĐÚNG SAI",
+    "E. TRẢ LỜI NGẮN",
+    "F. BÀI TẬP NÂNG CAO"
+  ],
+  "source": {
+    "file": "Toán 11.pdf",
+    "pages": [
+      4,
+      40
+    ]
+  },
+  "cover": "",
+  "order": 1,
+  "status": "published",
+  "featured": true,
+  "updatedAt": "2026-11-30"
+}

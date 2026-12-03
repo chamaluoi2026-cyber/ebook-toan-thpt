@@ -1,0 +1,36 @@
+{
+  "id": "toan11-chu-de-39",
+  "grade": 11,
+  "topicNumber": 39,
+  "slug": "quy-tac-tinh-dao-ham",
+  "title": "Các quy tắc tính đạo hàm – Đạo hàm cấp hai",
+  "description": "Kiến thức cần nhớ, bài tập tự luận theo dạng, trắc nghiệm nhiều lựa chọn, trắc nghiệm đúng sai và trả lời ngắn: Các quy tắc tính đạo hàm – Đạo hàm cấp hai.",
+  "subject": "Toán học",
+  "chapter": "Chương 9. Đạo hàm",
+  "type": "chuyen-de",
+  "level": [
+    "Cơ bản",
+    "Vận dụng",
+    "Nâng cao"
+  ],
+  "sections": [
+    "A. KIẾN THỨC CẦN NHỚ",
+    "B. TỰ LUẬN",
+    "C. TRẮC NGHIỆM KHÁCH QUAN",
+    "D. TRẮC NGHIỆM ĐÚNG SAI",
+    "E. TRẢ LỜI NGẮN",
+    "F. BÀI TẬP NÂNG CAO"
+  ],
+  "source": {
+    "file": "Toán 11.pdf",
+    "pages": [
+      1122,
+      1163
+    ]
+  },
+  "cover": "",
+  "order": 39,
+  "status": "published",
+  "featured": false,
+  "updatedAt": "2026-11-30"
+}

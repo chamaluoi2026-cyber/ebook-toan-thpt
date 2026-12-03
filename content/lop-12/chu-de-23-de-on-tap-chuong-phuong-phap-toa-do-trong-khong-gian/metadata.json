@@ -1,0 +1,31 @@
+{
+  "id": "toan12-chu-de-23",
+  "grade": 12,
+  "topicNumber": 23,
+  "slug": "de-on-tap-chuong-phuong-phap-toa-do-trong-khong-gian",
+  "title": "3 đề ôn tập chương Phương pháp tọa độ trong không gian",
+  "description": "Đề kiểm tra ôn tập theo cấu trúc mới (trắc nghiệm, đúng sai, trả lời ngắn) — 3 đề ôn tập chương Phương pháp tọa độ trong không gian.",
+  "subject": "Toán học",
+  "chapter": "Chương 5. Phương pháp tọa độ trong không gian",
+  "type": "de-on-tap",
+  "level": [
+    "Ôn tập"
+  ],
+  "sections": [
+    "Đề số 1",
+    "Đề số 2",
+    "Đề số 3"
+  ],
+  "source": {
+    "file": "Toán 12.pdf",
+    "pages": [
+      1061,
+      1109
+    ]
+  },
+  "cover": "",
+  "order": 23,
+  "status": "published",
+  "featured": false,
+  "updatedAt": "2026-11-30"
+}

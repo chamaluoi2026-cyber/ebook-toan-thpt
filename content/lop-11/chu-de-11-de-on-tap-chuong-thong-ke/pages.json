@@ -1,0 +1,126 @@
+{
+  "outline": [
+    {
+      "level": 1,
+      "title": "Đề số 1",
+      "page": 1
+    },
+    {
+      "level": 2,
+      "title": "Phần 1. Câu trắc nghiệm nhiều phương án chọn.",
+      "page": 1
+    },
+    {
+      "level": 2,
+      "title": "Phần 2. Câu trắc nghiệm đúng sai.",
+      "page": 3
+    },
+    {
+      "level": 2,
+      "title": "Phần 3. Câu trả lời ngắn.",
+      "page": 4
+    },
+    {
+      "level": 1,
+      "title": "Đề số 2",
+      "page": 7
+    },
+    {
+      "level": 2,
+      "title": "Phần 1. Câu trắc nghiệm nhiều phương án chọn.",
+      "page": 7
+    },
+    {
+      "level": 2,
+      "title": "Phần 2. Câu trắc nghiệm đúng sai.",
+      "page": 8
+    },
+    {
+      "level": 2,
+      "title": "Phần 3. Câu trả lời ngắn.",
+      "page": 9
+    }
+  ],
+  "pages": [
+    {
+      "n": 1,
+      "bookPage": 368,
+      "image": "pages/001.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "ĐỀ SỐ 1 Phần 1. Câu trắc nghiệm nhiều phương án chọn. Thí sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi thí sinh chỉ chọn một phương án đúng nhất. Câu 1. Doanh thu bán hàng trong 20 ngày được lựa chọn ngẫu nhiên của một cửa hàng được ghi lại ở bảng sau (đơn vị: triệu đồng): Số trung bình của mẫu số liệu trên thuộc khoảng nào trong các khoảng dưới đây? A. [7; 9). B. [9; 11) . C. [11; 13). D. [13; 15). Câu 2. Khảo sát thời gian tập thể dục của một số học sinh khối 11 thu được mẫu số liệu ghép nhóm sau: Thời gian (phút) [0; 20) [20;40) [40;60) [60;80) [80;100) Số học sinh 5 9 12 10 6 Nhóm chứa trung vị của mẫu số liệu trên là A. [40;60). B. [20;40) . C. [60;80) . D. [80;100) . Câu 3. Khảo sát thời gian tập thể dục của một số học sinh khối 11 thu được mẫu số liệu ghép nhóm sau: Giá trị đại diện của nhóm [20; 40) là A. 10. B. 20 . C. 30. D. 40 . Câu 4. Tìm hiểu thời gian xem điện thoại thông minh trong tuần trước (đơn vị: giờ) của một số học sinh thu được kết quả sau: Thời gian (giờ) [0;5) [5;10) [10;15) [15;20) [20;25) Số học sinh 8 16 4 3 2 Có bao nhiêu học sinh có thời gian xem điện thoại thông minh từ 15 giờ đến dưới 20 giờ trong tuần trước? A. 5. B. 4. C. 3. D. 2. Câu 5. Điều tra về chiều cao của học sinh khối lớp 10 của trường THPT C, ta được mẫu số liệu sau: Chiều cao Số học sinh [150;152) 5 [152;154) 18 [154;156) 40 [156;158) 26 [158;160) 8 [160;162) 3 Mẫu số liệu ghép nhóm đã cho có bao nhiêu nhóm? A. 5. B. 6. C. 7. D. 12. Câu 6. Khảo sát thời gian chạy bộ trong một ngày của một số học sinh khối 11 của trường THPT B thu được mẫu số liệu ghép nhóm sau: 368 368"
+    },
+    {
+      "n": 2,
+      "bookPage": 369,
+      "image": "pages/002.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Thời gian (phút) [0;20) [20;40) [40;60) [60;80) [80;100) Số học sinh 5 9 12 10 6 Nhóm chứa tứ phân vị thứ nhất là A. [0;20). B. [20;40) . C. [40;60). D. [60;80) . Câu 7. Kết quả khảo sát cân nặng của 27 quả táo ở lô hàng E được cho ở bảng sau: Cân nặng (g) [150;155) [155;160) [160;165) [165;170) [170;175) Số quả cam ở lô hàng E 2 3 7 11 4 Nhóm chứa mốt là nhóm nào A. [150;155) . B. [155;160) . C. [165;170) . D. [170;175) . Câu 8. Cân nặng của 28 học sinh nam lớp 10 của trường THPT A được cho như sau: 55, 4 62,6 54, 2 56,8 58,8 59,4 60,7 58 59,5 63,6 61,8 52,3 63, 4 57,9 49,7 45,1 56, 2 63, 2 46,1 49,6 59,1 55,3 55,8 45,5 46,8 54 49, 2 52,6 Số trung bình của mẫu số liệu ghép nhóm trên xấp xỉ bằng A. 55,6. B. 65,5. C. 48,8. D. 57,7. Câu 9. Người ta tiến hành phỏng vấn 40 người về một nhãn hàng nước hoa. Người điều tra yêu cầu cho điểm nhãn hàng nước hoa đó theo thang điểm là 100. Kết quả được trình bày trong bảng ghép nhóm sau: Nhóm [50;60) [60;70) [70;80) [80;90) [90;100) Tần số 4 5 23 6 2 N = 40 Trung vị của mẫu số liệu ghép nhóm trên gần nhất với giá trị A. 74 . B. 75. C. 76. D. 77. Câu 10. Cho mẫu số liệu ghép nhóm sau về số lượng khách hàng ra vào một cửa hàng mỗi ngày trong 60 ngày Số khách hàng [0;10) [10;20) [20;30) [30;40) [40;50) [50;60) Số ngày 1 n 8 20 15 7 6 n Biết trung vị của mẫu số liệu ghép nhóm này là 28,5 . Tính số ngày cửa hàng này có ít nhất 30 người khách ra vào mỗi ngày. A. 20 . B. 30 . C. 28 . D. 27 . Câu 11. Cân nặng của 28 học sinh nam ở lớp 11 được cho ở bảng sau Cân nặng [45;49) [49;53) [53;57) [57;61) [61;65) Số học sinh 4 5 7 7 5 Tần số tích lũy của nhóm [53;57) là bao nhiêu? A. 7 . B. 9. C. 16. D. 28 . Câu 12. Một thư viện thống kê số người đến đọc sách vào buổi tối trong 30 ngày của một tháng như sau 369 369"
+    },
+    {
+      "n": 3,
+      "bookPage": 370,
+      "image": "pages/003.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "26 35 68 84 33 84 62 45 57 46 35 29 28 50 26 34 75 74 43 49 54 55 83 82 81 54 27 36 41 52 Bạn An lập bảng tần số ghép nhóm mẫu số liệu trên như sau Nhóm [25;35) [35;45) [45;55) [55;65) [65;75) [75;85) Tần số 7 4 7 3 3 6 n = 30 Bạn Khuê lập bảng tần số ghép nhóm mẫu số liệu trên như sau Nhóm [23;31) [31;39) [39;47) [47;55) [55;63) [63;71) [71;79) [79;87) Tần số 5 5 4 5 3 1 2 5 n = 30 Hỏi bảng tần số của bạn nào đúng? A. Bảng tần số của bạn An. B. Bảng tần số của bạn Khuê. C. Cả hai bạn đều đúng. D. Cả hai bạn đều sai. Phần 2. Câu trắc nghiệm đúng sai. Thí sinh trả lời từ câu 1 đến câu 4. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai Câu 1. Cho mẫu số liệu dưới dạng bảng tần số ghép nhóm như sau: Nhóm Tần số [0;5) 11 [5;10) 31 [10;15) 45 [15;20) 21 [20;25) 12 n =120 Các mệnh đề sau đúng hay sai? a) Số trung vị của mẫu số liệu là 12. Me = b) Tứ phân vị thứ ba của mẫu số liệu là 3 Q =1, 43. c) Mốt của mẫu số liệu là 11,84. Mo = d) Số trung bình của mẫu số liệu là x =12,17. Câu 2. Thời gian (phút) truy cập Internet mỗi buổi tối của một số học sinh được cho trong bảng sau: Xét tính đúng sai của các mệnh đề sau: a) Cỡ mẫu là n = 55. 370 370"
+    },
+    {
+      "n": 4,
+      "bookPage": 371,
+      "image": "pages/004.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "b) Trung vị của mẫu số liệu ghép nhóm này là 18,1. c) Mốt của mẫu số liệu ghép nhóm này là 19, 2 . d) Tứ phân vị thứ nhất 1 Q = 15, 25 và tứ phân vị thứ ba 3 Q = 20,1. Câu 3. Trong một cuộc thi bơi lội 50m tự do năm 2024, kết quả thời gian bơi của các vận động viên được thống kê lại như sau: Thời gian (giây) [25; 27) [27; 29) [29;31) [31;33) [33;35) [35;37) Số vận động viên 2 5 15 9 6 3 Các mệnh đề sau đây đúng hay sai? a) Nhóm chứa mốt là nửa khoảng [29;31). b) Thời gian bơi trung bình của các vận động viên là 31,00 giây. c) Tứ phân vị thứ nhất Q1 của mẫu nhỏ hơn 29,5. d) Ban tổ chức muốn chọn ra một nửa số vận động viên có thành tích tốt để tiếp tục tham gia vào vòng trong cuộc thi. Một vận động viên có thời gian bơi là 31 giây vẫn có khả năng được chọn vào vòng trong. Câu 4. Điều tra về chiều cao (cm) của các học sinh nữa khối 12 của một trường THPT, người ta thu được một bảng số liệu như sau Chiều cao (cm) [145; 150) [150; 155) [155; 160) [160; 165) [165; 170) [170; 175) Số học sinh 20 45 50 38 40 4 Xét tính đúng sai của các khẳng định sau: a) Nhóm chứa số trung vị là nhóm 3. b) Chiều các trung bình của các học sinh nữ là 160cm . c) Số học sinh có chiều cao khoảng 156,5cm là nhiều nhất. d) Một nửa số học sinh nữ của trường này có chiều cao dao động trong khoảng từ 153,25 cm đến 164,31 cm. Phần 3. Câu trả lời ngắn. Thí sinh trả lời đáp án từ câu 1 đến câu 6. Câu 1. Khảo sát về chiều cao của 30 học sinh nữ lớp 11 D thu được mẫu số liệu ghép nhóm sau: Chiều cao (cm) Số học sinh [150;153) 2 [153;156) 6 [156;159) 8 [159;162) 6 [162;165) 5 [165;168) 3 Tính mốt của mẫu số liệu ghép nhóm trên. ( kết quả làm tròn đến hàng đơn vị) Câu 2. Khảo sát về chiều cao của 30 học sinh nữ lớp 11 D thu được mẫu số liệu ghép nhóm sau: Chiều cao (cm) Số học sinh 371 371"
+    },
+    {
+      "n": 5,
+      "bookPage": 372,
+      "image": "pages/005.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "[150;153) 2 [153;156) 6 [156;159) 8 [159;162) 6 [162;165) 5 [165;168) 3 Tính chiều cao trung bình của học sinh nữ lớp 11D. Câu 3. Kết quả thi khảo sát cuối kì 1 môn Toán của 45 học sinh lớp 11A ở trường THPT X được cho như bảng sau Điểm thi [3;5) [5;7) [7;9) Số học sinh 10 22 13 Tìm số trung vị của mẫu số liệu ghép nhóm trên ( làm tròn đến hàng phần trăm). Câu 4. Thống kê mức tiêu thụ điện trong tháng 7 năm 2024 ở khu dân cư X ta được bảng như sau Điện tiêu thụ Kw/h [100;200) [200;300) [300;400) [400;500) Số hộ dân 60 70 50 30 Tính tổng các tứ phân vị của mẫu số liệu ghép nhóm ở trên ( Làm tròn đến hàng đơn vị) Câu 5. Đo chiều cao của học sinh hai lớp 10A và 10B ta có bảng sau Chiều cao ( cm) [145;150) [150;155) [155;160) [160;165) [165;170) [170;175) Lớp 10A 5 15 10 9 4 2 Lớp 10B 4 17 13 7 5 3 Chiều cao trung bình của lớp 10B hơn chiều cao trung bình của lớp 10A là 1 3 1 a aa cm với a∈{1;2;...8;9}. Tính giá trị của 2 a a + . Câu 6. Khảo sát thời gian tập thể dục trong ngày của 42 học sinh 11 A thu được mẫu số liệu ghép nhóm sau Thời gian( phút) Số học sinh 5 9 12 10 6 Tìm sự chênh lệch giữa tứ phân vị thứ ba và tứ phân vị thứ hai của mẫu số liệu ghép nhóm trên. (kết quả làm tròn đến hàng phần mười) [0;20) [20;40) [40;60) [60;80) [80;100) 372 372"
+    },
+    {
+      "n": 6,
+      "bookPage": 373,
+      "image": "pages/006.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "PHIẾU TRẢ LỜI 373 373"
+    },
+    {
+      "n": 7,
+      "bookPage": 374,
+      "image": "pages/007.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "BÀI KIỂM TRA KIẾN THỨC BÀI HỌC ÔN TẬP CHƯƠNG THỐNG KÊ Phần 1. Câu trắc nghiệm nhiều phương án chọn. Thí sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi thí sinh chỉ chọn một phương án đúng nhất. Câu 1. Nhóm số liệu rời rạc 1 2 k k − với 1 2 1 2 k k k k , , ∈ < ∞ là nhóm gồm các giá trị A. 1 k và 2 k . B. 1 2 k k + …1, , . C. 1 2 k k , , 1 … + . D. 1 1 2 k k k , 1, , + … . Câu 2. Giá trị đại diện của nhóm [a a i i ; +1 ) là A. i a . B. i 1 a + . C. 1 2 i i a a + − . D. 1 2 i i a a + + . Câu 3. Số a thoả mãn có 25% giá trị trong mẫu số liệu nhỏ hơn a và 75% giá trị trong mẫu số liệu lớn hơn a là A. số trung bình. B. trung vị. C. tứ phân vị thứ nhất. D. tứ phân vị thứ ba. Câu 4. Số a thoả mãn có 75% giá trị trong mẫu số liệu nhỏ hơn a và 25% giá trị trong mẫu số liệu lớn hơn a là A. số trung bình. B. trung vị. C. tứ phân vị thứ nhất. D. tứ phân vị thứ ba. Câu 5. Cho mẫu số liệu ghép nhóm về tuổi thọ (đơn vị tính là năm) của một loại bóng đèn mới như sau. Tuổi thọ [2;3,5) [3,5;5) [5;6,5) [6,5;8) Số bóng đèn 8 22 35 15 Số trung bình của mẫu số liệu là A. 5,0. B. 5,32. C. 5,75. D. 6,5. Câu 6. Cho mẫu số liệu ghép nhóm về tuổi thọ (đơn vị tính là năm) của một loại bóng đèn mới như sau. Tuổi thọ [2;3,5) [3,5;5) [5;6,5) [6,5;8) Số bóng đèn 8 22 35 15 Nhóm chứa trung vị của mẫu số liệu là A. [2;3,5) . B. [3,5;5) . C. [5;6,5) . D. [6,5;8). Câu 7. Cho mẫu số liệu ghép nhóm về tuổi thọ (đơn vị tính là năm) của một loại bóng đèn mới như sau. Tuổi thọ [2;3,5) [3,5;5) [5;6,5) [6,5;8) Số bóng đèn 8 22 35 15 Nhóm chứa tứ phân vị thứ nhất của mẫu số liệu là A. [2;3,5) . B. [3,5;5) . C. [5;6,5) . D. [6,5;8). Câu 8. Cho mẫu số liệu ghép nhóm về tuổi thọ (đơn vị tính là năm) của một loại bóng đèn mới như sau. Tuổi thọ [2;3,5) [3,5;5) [5;6,5) [6,5;8) Số bóng đèn 8 22 35 15 Nhóm chứa tứ phân vị thứ ba của mẫu số liệu là A. [2;3,5) . B. [3,5;5) . C. [5;6,5) . D. [6,5;8). Câu 9. Cho mẫu số liệu ghép nhóm về tuổi thọ (đơn vị tính là năm) của một loại bóng đèn mới như sau. Tuổi thọ [2;3,5) [3,5;5) [5;6,5) [6,5;8) Số bóng đèn 8 22 35 15 374 374"
+    },
+    {
+      "n": 8,
+      "bookPage": 375,
+      "image": "pages/008.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Nhóm chứa mốt của mẫu số liệu là A. [2;3,5) . B. [3,5;5) . C. [5;6,5) . D. [6,5;8). Câu 10. Cho mẫu số liệu ghép nhóm về tuổi thọ (đơn vị tính là năm) của một loại bóng đèn mới như sau. Tuổi thọ [2;3,5) [3,5;5) [5;6,5) [6,5;8) Số bóng đèn 8 22 35 15 Số mốt của mẫu số liệu ghép nhóm này là A. 0. B. 1. C. 2. D. 3. Câu 11. Đo chiều cao (tính bằng cm ) của 500 học sinh trong một trường THPT ta thu được kết quả như sau: Chiều cao [150;154) [154;158) [158;162) [162;166) [166;170) Số học sinh 25 50 200 175 50 Giá trị đại diện của nhóm [154;158) là A. 158 . B. 156 . C. 152 . D. 164 . Câu 12. Doanh thu bán hàng trong 20 ngày được lựa chọn ngẫu nhiên của một cửa hàng được ghi lại ở bảng sau (đơn vị: triệu đồng). Doanh thu [5;7) [7;9) [9;11) [11;13) [13;15) Số ngày 2 7 7 3 1 Tứ phân vị thứ nhất của mẫu số liệu trên gần nhất với giá trị nào trong các giá trị sau? A. 8. B. 11. C. 6. D. 7. Phần 2. Câu trắc nghiệm đúng sai. Thí sinh trả lời từ câu 1 đến câu 4. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai Câu 1. Người ta tiến hành phỏng vấn 30 người về một bộ phim mới chiếu trên truyền hình. Người điều tra yêu cầu cho điểm bộ phim (thang điểm là 100). Kết quả được trình bày trong bảng phân bố tần số ghép lớp sau đây: Số điểm [50;60) [60;70) [70;80) [80;90) [90;100) Số người 2 6 10 8 4 a) Ước lượng số trung bình của mẫu ghép là: 77. b) Giá trị đại diện của nhóm [90;100) là 95 c) Nhóm chứa mốt của mẫu số liệu trên là nhóm [80;90). d) Mốt của mẫu số liệu là: 74,67. Câu 2. Chiều cao của 35 cây bạch đàn sinh trưởng của 12 tháng được ghi lại ở bảng sau (đơn vị: mét): 6,6 7,5 8,2 8,2 7,8 7,9 9,0 8,9 8,2 7,2 7,5 8,3 7,4 8,7 7,7 7,0 9,4 8,7 8,0 7,7 7,8 8,3 8,6 8,1 8,1 9,5 6,9 8,0 7,6 7,9 7,3 8,5 8,4 8,0 8,8 a) Chiều cao sinh trưởng trung bình của mỗi tháng của cây bạch đàn là: 8,05 m b) Tổng hợp lại kết quả chiều cao của cây bạch đàn vào bảng tần số ghép nhóm theo mẫu sau: Chiều cao ( ) m [6,5; 7,0) [7, 0;7,5) [7,5;8) [8;8,5) [8,5;9,0) [9, 0;9,5) 375 375"
+    },
+    {
+      "n": 9,
+      "bookPage": 376,
+      "image": "pages/009.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Số cây 2 4 9 11 6 3 c) Ước lượng chiều cao trung bình mỗi tháng của cây bạch đàn từ bảng tần số ghép nhóm ở ý b) là: ≈ 8,09( ) m d) Chiều cao tăng trưởng của cây bạch đàn được 8,18 m là cao nhất. Câu 3. Kiểm tra điện lượng của một số viên pin tiểu do một hãng sản xuất thu được kết quả sau: Điện lượng (Nghìn mAh) [0,9;0,95) [0,95;1,0) [1,0;1,05) [1,05;1,1) [1,1;1,15) Số pin 10 20 35 15 5 a) Số trung bình của dãy số liệu là: 1,016. b) Nhóm chứa mốt của dãy số liệu là [1,05;1,1) c) Tứ phân vị thứ nhất của mẫu số liệu nhóm là: 1 Q = 0,98 . d) Tứ phân vị thứ ba của mẫu số liệu nhóm là: 3 Q =1,248 . Câu 4. Thống kê điểm trung bình môn Toán của một số học sinh lớp 11 được cho ở bảng sau: Khoảng điểm [6,5;7) [7;7,5) [7,5;8) [8;8,5) [8,5;9) [9;9,5) [9,5;10) Số học sinh 8 10 16 24 13 7 4 a) Cỡ mẫu của mẫu số liệu là n = 80 . b) Tứ phân vị thứ nhất của mẫu số liệu ghép nhóm là: 1 Q = 7,58. c) Tứ phân vị thứ hai của mẫu số liệu ghép nhóm là: 2 Q = 8,15 . d) Tứ phân vị thứ ba của mẫu số liệu ghép nhóm là: 3 Q = 8,63 Phần 3. Câu trả lời ngắn. Thí sinh trả lời đáp án từ câu 1 đến câu 6. Câu 1. Cơ cấu dân số Việt Nam năm 2020 theo độ tuổi được cho trong bảng sau: Độ tuổi Dưới 5 tuổi 5 14 − 15 24 − 25 64 − Trên 65 Số người (triệu) 7,89 14,68 13,32 53,78 7,66 (Theo: http:/lourworldindata.org) Chọn 80 là giá trị đại diện cho nhóm trên 65 tuổi. Tính tuổi trung bình của người Việt Nam năm 2020. (làm tròn kết quả đến hàng phần mười) Câu 2. Người ta ghi lại tuổi thọ của một số con ong cho kết quả như sau: Tuổi thọ (ngày) [0;20) [20;40) [40;60) [60;80) [80;100) Số lượng 5 12 23 31 29 Tìm mốt của mẫu số liệu. Câu 3. Một bảng xếp hạng đã tính điểm chuẩn hoá cho chỉ số nghiên cứu của một số trường đại học ở Việt Nam và thu được kết quả sau: Điềm Dưới 20 [20;30) [30;40) [40;60) [60;80) [80;100) Số trường 4 19 6 2 3 1 Xác định điểm ngưỡng để đưa ra danh sách 25% trường đại học có chỉ số nghiên cứu tốt nhất Việt Nam. (làm tròn kết quả đến hàng phần mười) Câu 4. Mức thưởng tết (triệu đồng) mà các công nhân một nhà máy nhận được như sau: Mức thưởng [5;10) [10;15) [15;20) [20;25] Só công nhân 13 35 47 25 376 376"
+    },
+    {
+      "n": 10,
+      "bookPage": 377,
+      "image": "pages/010.webp",
+      "width": 1105,
+      "height": 1430,
+      "text": "Tìm mốt của mẫu số liệu ghép nhóm. (làm tròn kết quả đến hàng phần mười) Câu 5. Lương tháng của một số nhân viên một văn phòng được ghi lại như sau (đơn vị: triệu đồng): Lương tháng (triệu đồng) [6;8) [8;10) [10;12) [12;14) Số nhân viên 3 6 8 7 Tìm tứ phân vị thứ nhất của dãy số liệu trên. Câu 6. Chiều cao của 200 cây keo được thống kê như bảng sau: Mốt của mẫu số liệu trên là PHIẾU TRẢ LỜI 377 377"
+    }
+  ]
+}

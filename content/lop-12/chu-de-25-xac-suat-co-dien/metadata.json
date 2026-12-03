@@ -1,0 +1,36 @@
+{
+  "id": "toan12-chu-de-25",
+  "grade": 12,
+  "topicNumber": 25,
+  "slug": "xac-suat-co-dien",
+  "title": "Ôn tập xác suất cổ điển",
+  "description": "Kiến thức cần nhớ, bài tập tự luận theo dạng, trắc nghiệm nhiều lựa chọn, trắc nghiệm đúng sai và trả lời ngắn: Ôn tập xác suất cổ điển.",
+  "subject": "Toán học",
+  "chapter": "Chương 6. Xác suất có điều kiện",
+  "type": "chuyen-de",
+  "level": [
+    "Cơ bản",
+    "Vận dụng",
+    "Nâng cao"
+  ],
+  "sections": [
+    "A. KIẾN THỨC CẦN NHỚ",
+    "B. TỰ LUẬN",
+    "C. TRẮC NGHIỆM KHÁCH QUAN",
+    "D. TRẮC NGHIỆM ĐÚNG SAI",
+    "E. TRẢ LỜI NGẮN",
+    "F. BÀI TẬP NÂNG CAO"
+  ],
+  "source": {
+    "file": "Toán 12.pdf",
+    "pages": [
+      1154,
+      1195
+    ]
+  },
+  "cover": "",
+  "order": 25,
+  "status": "published",
+  "featured": false,
+  "updatedAt": "2026-11-30"
+}

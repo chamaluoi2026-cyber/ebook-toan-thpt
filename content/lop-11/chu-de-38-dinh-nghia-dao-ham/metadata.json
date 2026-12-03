@@ -1,0 +1,35 @@
+{
+  "id": "toan11-chu-de-38",
+  "grade": 11,
+  "topicNumber": 38,
+  "slug": "dinh-nghia-dao-ham",
+  "title": "Định nghĩa và ý nghĩa của đạo hàm",
+  "description": "Kiến thức cần nhớ, bài tập tự luận theo dạng, trắc nghiệm nhiều lựa chọn, trắc nghiệm đúng sai và trả lời ngắn: Định nghĩa và ý nghĩa của đạo hàm.",
+  "subject": "Toán học",
+  "chapter": "Chương 9. Đạo hàm",
+  "type": "chuyen-de",
+  "level": [
+    "Cơ bản",
+    "Vận dụng",
+    "Nâng cao"
+  ],
+  "sections": [
+    "A. KIẾN THỨC CẦN NHỚ",
+    "B. TỰ LUẬN",
+    "C. TRẮC NGHIỆM KHÁCH QUAN",
+    "D. TRẮC NGHIỆM ĐÚNG SAI",
+    "E. TRẢ LỜI NGẮN"
+  ],
+  "source": {
+    "file": "Toán 11.pdf",
+    "pages": [
+      1102,
+      1121
+    ]
+  },
+  "cover": "",
+  "order": 38,
+  "status": "published",
+  "featured": false,
+  "updatedAt": "2026-11-30"
+}

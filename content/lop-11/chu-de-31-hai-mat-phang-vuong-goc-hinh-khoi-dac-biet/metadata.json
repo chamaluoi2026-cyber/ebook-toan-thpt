@@ -1,0 +1,36 @@
+{
+  "id": "toan11-chu-de-31",
+  "grade": 11,
+  "topicNumber": 31,
+  "slug": "hai-mat-phang-vuong-goc-hinh-khoi-dac-biet",
+  "title": "Hai mặt phẳng vuông góc – Hình khối đặc biệt",
+  "description": "Kiến thức cần nhớ, bài tập tự luận theo dạng, trắc nghiệm nhiều lựa chọn, trắc nghiệm đúng sai và trả lời ngắn: Hai mặt phẳng vuông góc – Hình khối đặc biệt.",
+  "subject": "Toán học",
+  "chapter": "Chương 7. Quan hệ vuông góc trong không gian",
+  "type": "chuyen-de",
+  "level": [
+    "Cơ bản",
+    "Vận dụng",
+    "Nâng cao"
+  ],
+  "sections": [
+    "A. KIẾN THỨC CẦN NHỚ",
+    "B. TỰ LUẬN",
+    "C. TRẮC NGHIỆM KHÁCH QUAN",
+    "D. TRẮC NGHIỆM ĐÚNG SAI",
+    "E. TRẢ LỜI NGẮN",
+    "F. BÀI TẬP NÂNG CAO"
+  ],
+  "source": {
+    "file": "Toán 11.pdf",
+    "pages": [
+      892,
+      926
+    ]
+  },
+  "cover": "",
+  "order": 31,
+  "status": "published",
+  "featured": false,
+  "updatedAt": "2026-11-30"
+}

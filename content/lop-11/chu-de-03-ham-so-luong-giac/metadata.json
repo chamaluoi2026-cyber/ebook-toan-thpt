@@ -1,0 +1,35 @@
+{
+  "id": "toan11-chu-de-03",
+  "grade": 11,
+  "topicNumber": 3,
+  "slug": "ham-so-luong-giac",
+  "title": "Hàm số lượng giác",
+  "description": "Kiến thức cần nhớ, bài tập tự luận theo dạng, trắc nghiệm nhiều lựa chọn, trắc nghiệm đúng sai và trả lời ngắn: Hàm số lượng giác.",
+  "subject": "Toán học",
+  "chapter": "Chương 1. Hàm số lượng giác và phương trình lượng giác",
+  "type": "chuyen-de",
+  "level": [
+    "Cơ bản",
+    "Vận dụng",
+    "Nâng cao"
+  ],
+  "sections": [
+    "A. KIẾN THỨC CẦN NHỚ",
+    "B. BÀI TẬP TỰ LUẬN",
+    "D. TRẮC NGHIỆM ĐÚNG SAI",
+    "F. TRẢ LỜI NGẮN",
+    "B. BÀI TẬP TỰ LUẬN"
+  ],
+  "source": {
+    "file": "Toán 11.pdf",
+    "pages": [
+      76,
+      154
+    ]
+  },
+  "cover": "",
+  "order": 3,
+  "status": "published",
+  "featured": false,
+  "updatedAt": "2026-11-30"
+}

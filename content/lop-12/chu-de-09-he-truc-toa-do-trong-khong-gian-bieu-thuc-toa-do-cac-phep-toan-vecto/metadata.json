@@ -1,0 +1,35 @@
+{
+  "id": "toan12-chu-de-09",
+  "grade": 12,
+  "topicNumber": 9,
+  "slug": "he-truc-toa-do-trong-khong-gian-bieu-thuc-toa-do-cac-phep-toan-vecto",
+  "title": "Hệ trục tọa độ trong không gian – Biểu thức tọa độ các phép toán vectơ",
+  "description": "Kiến thức cần nhớ, bài tập tự luận theo dạng, trắc nghiệm nhiều lựa chọn, trắc nghiệm đúng sai và trả lời ngắn: Hệ trục tọa độ trong không gian – Biểu thức tọa độ các phép toán vectơ.",
+  "subject": "Toán học",
+  "chapter": "Chương 2. Vectơ và hệ trục tọa độ trong không gian",
+  "type": "chuyen-de",
+  "level": [
+    "Cơ bản",
+    "Vận dụng",
+    "Nâng cao"
+  ],
+  "sections": [
+    "A. LÝ THUYẾT",
+    "B. BÀI TẬP TỰ LUẬN",
+    "C. BÀI TẬP TRẮC NGHIỆM",
+    "D. TRẮC NGHIỆM ĐÚNG SAI",
+    "E. TRẢ LỜI NGẮN"
+  ],
+  "source": {
+    "file": "Toán 12.pdf",
+    "pages": [
+      349,
+      405
+    ]
+  },
+  "cover": "",
+  "order": 9,
+  "status": "published",
+  "featured": false,
+  "updatedAt": "2026-11-30"
+}

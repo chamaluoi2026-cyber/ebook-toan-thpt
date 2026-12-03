@@ -1,0 +1,35 @@
+{
+  "id": "toan11-chu-de-30",
+  "grade": 11,
+  "topicNumber": 30,
+  "slug": "goc-nhi-dien",
+  "title": "Góc nhị diện",
+  "description": "Kiến thức cần nhớ, bài tập tự luận theo dạng, trắc nghiệm nhiều lựa chọn, trắc nghiệm đúng sai và trả lời ngắn: Góc nhị diện.",
+  "subject": "Toán học",
+  "chapter": "Chương 7. Quan hệ vuông góc trong không gian",
+  "type": "chuyen-de",
+  "level": [
+    "Cơ bản",
+    "Vận dụng",
+    "Nâng cao"
+  ],
+  "sections": [
+    "A. LÝ THUYẾT",
+    "B. TỰ LUẬN",
+    "C. TRẮC NGHIỆM KHÁCH QUAN",
+    "D. TRẮC NGHIỆM ĐÚNG SAI",
+    "E. TRẢ LỜI NGẮN"
+  ],
+  "source": {
+    "file": "Toán 11.pdf",
+    "pages": [
+      872,
+      891
+    ]
+  },
+  "cover": "",
+  "order": 30,
+  "status": "published",
+  "featured": false,
+  "updatedAt": "2026-11-30"
+}
