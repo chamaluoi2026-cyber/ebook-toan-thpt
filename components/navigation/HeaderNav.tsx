@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Home } from "lucide-react";
+import { CalendarDays, Home } from "lucide-react";
 
 export function HeaderNav({ grades }: { grades: number[] }) {
   const pathname = usePathname() || "/";
@@ -65,6 +65,19 @@ export function HeaderNav({ grades }: { grades: number[] }) {
           </Link>
         );
       })}
+
+      <Link
+        href="/lich-hoc"
+        aria-current={pathname.startsWith("/lich-hoc") ? "page" : undefined}
+        className={`group relative inline-flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-sm font-medium transition-all duration-200 ${
+          pathname.startsWith("/lich-hoc")
+            ? "bg-brand text-white shadow-sm shadow-brand/30 dark:bg-blue-600 dark:text-white"
+            : "text-soft hover:bg-surface-2 hover:text-ink dark:hover:text-white"
+        }`}
+      >
+        <CalendarDays className="h-3.5 w-3.5 opacity-75 transition-transform duration-200 group-hover:scale-110" />
+        <span>Lịch học</span>
+      </Link>
     </nav>
   );
 }

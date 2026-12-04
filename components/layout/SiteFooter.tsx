@@ -21,7 +21,9 @@ export function SiteFooter() {
         <div>
           <h3 className="text-sm font-semibold">Công cụ</h3>
           <ul className="mt-3 space-y-2 text-sm text-soft">
+            <li><Link className="hover:text-brand" href="/lich-hoc">Đăng ký lịch học</Link></li>
             <li><Link className="hover:text-brand" href="/search">Tìm kiếm nội dung</Link></li>
+            <li><Link className="hover:text-brand" href="/chinh-sach-bao-mat">Chính sách bảo mật</Link></li>
           </ul>
         </div>
       </div>

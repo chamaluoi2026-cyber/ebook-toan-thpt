@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowRight, BookOpenCheck, Calculator, MoonStar, Search, Smartphone, Sigma } from "lucide-react";
 import { getAllEbooks, getEbooksByGrade, getGrades } from "@/lib/content";
 import { EbookCard } from "@/components/ebook/EbookCard";
+import { OpenClasses } from "@/components/lop-hoc/OpenClasses";
 import { InteractiveMathHero } from "@/components/home/InteractiveMathHero";
 import { MathematicianQuote } from "@/components/home/MathematicianQuote";
 import { MathFormulaTicker, MathMotionLab } from "@/components/home/MathMotionLab";
@@ -84,15 +85,23 @@ export default function HomePage() {
               <Sigma className="h-3.5 w-3.5 text-accent" /> Chương trình GDPT 2018 · Tương tác trực quan
             </span>
             <h1 className="mt-5 text-4xl font-bold leading-[1.12] tracking-tight sm:text-5xl">
-              Học Toán THPT <br className="hidden sm:block" />
+              Lớp Toán Thầy Thế <br className="hidden sm:block" />
               <span className="bg-gradient-to-r from-brand via-blue-600 to-accent bg-clip-text text-transparent dark:from-blue-400 dark:via-sky-300 dark:to-amber-300">
-                theo từng chủ đề
+                Học Toán THPT theo từng chủ đề
               </span>
             </h1>
             <p className="mt-5 max-w-xl text-lg leading-relaxed text-soft">
               Ebook Toán 10, 11, 12 đọc trực tiếp trên web: kiến thức cần nhớ, bài tập tự luận theo dạng, trắc nghiệm, đúng sai và trả lời ngắn.
             </p>
-            <form action="/search" className="mt-7 flex max-w-xl gap-2.5">
+            <div className="mt-6 flex flex-wrap gap-3">
+              <Link href="/lich-hoc" className="inline-flex h-12 items-center gap-2 rounded-xl bg-brand px-6 font-semibold text-white shadow-md shadow-brand/20 transition-all hover:-translate-y-0.5 hover:bg-brand-dark hover:shadow-lg">
+                Đăng ký ca học <ArrowRight className="h-4 w-4" />
+              </Link>
+              <Link href="/lich-hoc#lich-cua-em" className="inline-flex h-12 items-center rounded-xl border border-line bg-card px-6 font-semibold transition-all hover:-translate-y-0.5 hover:bg-surface-2">
+                Xem lịch học của em
+              </Link>
+            </div>
+            <form action="/search" className="mt-6 flex max-w-xl gap-2.5">
               <div className="group relative flex-1">
                 <Search className="pointer-events-none absolute left-3.5 top-1/2 h-5 w-5 -translate-y-1/2 text-soft transition-colors group-focus-within:text-brand" />
                 <input
@@ -146,6 +155,9 @@ export default function HomePage() {
 
       {/* Dải băng chuyền Công thức Toán học THPT chuyển động liên tục */}
       <MathFormulaTicker />
+
+      {/* Ca học đang mở (mục 8.1 đặc tả) */}
+      <OpenClasses />
 
       {/* Chọn lớp */}
       <section className="mx-auto max-w-7xl px-4 py-14 sm:px-6">

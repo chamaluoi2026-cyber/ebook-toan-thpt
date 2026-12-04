@@ -4,6 +4,7 @@ import { Logo } from "./Logo";
 import { ThemeToggle } from "./ThemeToggle";
 import { HeaderNav } from "@/components/navigation/HeaderNav";
 import { MobileNav } from "@/components/navigation/MobileNav";
+import { UserMenu } from "@/components/auth/UserMenu";
 import { getGrades } from "@/lib/content";
 
 export function SiteHeader() {
@@ -32,6 +33,7 @@ export function SiteHeader() {
             <Search className="h-4 w-4" />
           </Link>
           <ThemeToggle />
+          <UserMenu />
           <MobileNav grades={gradeNumbers} />
         </div>
       </div>

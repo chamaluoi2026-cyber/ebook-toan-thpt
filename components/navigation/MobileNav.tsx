@@ -2,8 +2,9 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Menu, X, Home, Search, BookOpen } from "lucide-react";
+import { Menu, X, Home, Search, BookOpen, CalendarDays } from "lucide-react";
 import { useState } from "react";
+import { UserMenu } from "@/components/auth/UserMenu";
 
 export function MobileNav({ grades }: { grades: number[] }) {
   const [open, setOpen] = useState(false);
@@ -72,6 +73,19 @@ export function MobileNav({ grades }: { grades: number[] }) {
           })}
 
           <Link
+            href="/lich-hoc"
+            onClick={() => setOpen(false)}
+            className={`flex items-center justify-between rounded-xl px-3.5 py-2.5 text-sm font-medium transition-colors ${
+              pathname.startsWith("/lich-hoc") ? "bg-brand text-white shadow-xs dark:bg-blue-600" : "hover:bg-surface-2"
+            }`}
+          >
+            <span className="inline-flex items-center gap-2">
+              <CalendarDays className="h-4 w-4" />
+              <span>Lịch học</span>
+            </span>
+          </Link>
+
+          <Link
             href="/search"
             onClick={() => setOpen(false)}
             aria-current={isSearchActive ? "page" : undefined}
@@ -87,6 +101,10 @@ export function MobileNav({ grades }: { grades: number[] }) {
             </span>
             {isSearchActive && <span className="h-2 w-2 rounded-full bg-amber-300" />}
           </Link>
+
+          <div className="mt-2 border-t border-line pt-2">
+            <UserMenu variant="mobile" onNavigate={() => setOpen(false)} />
+          </div>
         </div>
       )}
     </div>
