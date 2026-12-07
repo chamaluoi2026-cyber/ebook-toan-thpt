@@ -4,6 +4,7 @@ import { LogoMark } from "@/components/layout/Logo";
 import { AuthForm } from "@/components/auth/AuthForm";
 import { createClient } from "@/lib/supabase/server";
 import { safeNext } from "@/lib/lop-hoc/next";
+import { getSiteSettings } from "@/lib/site-settings";
 
 export const metadata: Metadata = { title: "Đăng nhập", robots: { index: false } };
 export const dynamic = "force-dynamic";
@@ -16,15 +17,16 @@ export default async function LoginPage({ searchParams }: { searchParams: Promis
     data: { user },
   } = await supabase.auth.getUser();
   if (user) redirect(next);
+  const settings = await getSiteSettings();
 
   return (
     <div className="grid-paper border-b border-line">
       <div className="mx-auto flex max-w-7xl justify-center px-4 py-12 sm:py-16">
         <div className="w-full max-w-md rounded-2xl border border-line bg-card p-6 shadow-sm sm:p-8">
           <div className="mb-6 flex items-center gap-3">
-            <LogoMark className="h-10 w-10" />
+            <LogoMark className="h-10 w-10" src={settings.logo_url} />
             <div>
-              <h1 className="text-xl font-bold leading-tight">Lớp Toán Thầy Thế</h1>
+              <h1 className="text-xl font-bold leading-tight">{settings.site_name}</h1>
               <p className="text-sm text-soft">Đăng nhập để đăng ký lớp và xem lịch học</p>
             </div>
           </div>

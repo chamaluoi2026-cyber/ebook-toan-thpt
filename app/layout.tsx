@@ -16,14 +16,21 @@ import "./globals.css";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SITE } from "@/lib/site";
+import { getSiteSettings } from "@/lib/site-settings";
 
-export const metadata: Metadata = {
-  metadataBase: new URL(SITE.url),
-  title: { default: SITE.name, template: `%s | ${SITE.name}` },
-  description: SITE.tagline,
-  openGraph: { siteName: SITE.name, locale: "vi_VN", type: "website" },
-  icons: { icon: "/logos/logo.svg" },
-};
+/** Logo, tên trang, chân trang lấy từ "Cài đặt trang" – làm mới tối đa sau 60 giây. */
+export const revalidate = 60;
+
+export async function generateMetadata(): Promise<Metadata> {
+  const { site_name } = await getSiteSettings();
+  return {
+    metadataBase: new URL(SITE.url),
+    title: { default: site_name, template: `%s | ${site_name}` },
+    description: SITE.tagline,
+    openGraph: { siteName: site_name, locale: "vi_VN", type: "website" },
+    icons: { icon: "/logos/logo.svg" },
+  };
+}
 
 export const viewport: Viewport = {
   width: "device-width",

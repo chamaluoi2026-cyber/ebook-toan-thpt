@@ -6,15 +6,17 @@ import { HeaderNav } from "@/components/navigation/HeaderNav";
 import { MobileNav } from "@/components/navigation/MobileNav";
 import { UserMenu } from "@/components/auth/UserMenu";
 import { getGrades } from "@/lib/content";
+import { getSiteSettings } from "@/lib/site-settings";
 
-export function SiteHeader() {
+export async function SiteHeader() {
+  const settings = await getSiteSettings();
   const grades = getGrades();
   const gradeNumbers = grades.map((g) => g.grade);
 
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-surface/90 backdrop-blur supports-[backdrop-filter]:bg-surface/75">
       <div className="mx-auto flex h-16 max-w-7xl items-center gap-4 px-4 sm:px-6">
-        <Logo />
+        <Logo name={settings.site_name} subtitle={settings.logo_subtitle} src={settings.logo_url} />
         <HeaderNav grades={gradeNumbers} />
         <div className="ml-auto flex items-center gap-2">
           <form action="/search" className="relative hidden sm:block">

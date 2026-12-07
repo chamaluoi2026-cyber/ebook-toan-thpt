@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { SITE } from "@/lib/site";
+import { getSiteSettings } from "@/lib/site-settings";
 
 export const metadata: Metadata = {
   title: "Chính sách bảo mật",
@@ -7,14 +8,14 @@ export const metadata: Metadata = {
 };
 
 // Facebook và Google yêu cầu web có trang này (kèm hướng dẫn xóa dữ liệu) để bật đăng nhập.
-// Thầy thay các chỗ [ ... ] bằng thông tin liên hệ thật trước khi đưa lên.
-const CONTACT = "[SĐT/Zalo của thầy]";
-
-export default function PrivacyPage() {
+// Số liên hệ lấy từ web quản lý → Cài đặt trang (Zalo, nếu trống thì Số điện thoại).
+export default async function PrivacyPage() {
+  const s = await getSiteSettings();
+  const CONTACT = s.zalo || s.phone || "thầy qua thông tin ở chân trang";
   return (
     <article className="mx-auto max-w-3xl px-4 py-12 sm:px-6">
       <h1 className="text-3xl font-bold">Chính sách bảo mật</h1>
-      <p className="mt-2 text-sm text-soft">Áp dụng cho website {SITE.name}.</p>
+      <p className="mt-2 text-sm text-soft">Áp dụng cho website {s.site_name}.</p>
 
       <div className="mt-8 space-y-6 leading-relaxed">
         <section>
@@ -40,7 +41,7 @@ export default function PrivacyPage() {
         </section>
         <section>
           <h2 className="text-xl font-semibold">5. Liên hệ</h2>
-          <p className="mt-2">Mọi câu hỏi về thông tin cá nhân: {CONTACT}.</p>
+          <p className="mt-2">Mọi câu hỏi về thông tin cá nhân: {CONTACT}{s.email ? ` hoặc email ${s.email}` : ""}.</p>
         </section>
       </div>
     </article>

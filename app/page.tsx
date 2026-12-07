@@ -6,6 +6,7 @@ import { OpenClasses } from "@/components/lop-hoc/OpenClasses";
 import { InteractiveMathHero } from "@/components/home/InteractiveMathHero";
 import { MathematicianQuote } from "@/components/home/MathematicianQuote";
 import { MathFormulaTicker, MathMotionLab } from "@/components/home/MathMotionLab";
+import { getSiteSettings } from "@/lib/site-settings";
 
 const FLOATING_SYMBOLS = [
   { char: "∫", top: "12%", left: "6%", size: "text-3xl", delay: "0s" },
@@ -18,7 +19,8 @@ const FLOATING_SYMBOLS = [
   { char: "sin²α + cos²α = 1", top: "88%", left: "78%", size: "text-xs", delay: "0.5s" },
 ];
 
-export default function HomePage() {
+export default async function HomePage() {
+  const settings = await getSiteSettings();
   const grades = getGrades();
   const all = getAllEbooks();
   const featured = all.filter((e) => e.featured).slice(0, 6);
@@ -85,13 +87,13 @@ export default function HomePage() {
               <Sigma className="h-3.5 w-3.5 text-accent" /> Chương trình GDPT 2018 · Tương tác trực quan
             </span>
             <h1 className="mt-5 text-4xl font-bold leading-[1.12] tracking-tight sm:text-5xl">
-              Lớp Toán Thầy Thế <br className="hidden sm:block" />
+              {settings.site_name} <br className="hidden sm:block" />
               <span className="bg-gradient-to-r from-brand via-blue-600 to-accent bg-clip-text text-transparent dark:from-blue-400 dark:via-sky-300 dark:to-amber-300">
                 Học Toán THPT theo từng chủ đề
               </span>
             </h1>
             <p className="mt-5 max-w-xl text-lg leading-relaxed text-soft">
-              Ebook Toán 10, 11, 12 đọc trực tiếp trên web: kiến thức cần nhớ, bài tập tự luận theo dạng, trắc nghiệm, đúng sai và trả lời ngắn.
+              {settings.hero_intro}
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               <Link href="/lich-hoc" className="inline-flex h-12 items-center gap-2 rounded-xl bg-brand px-6 font-semibold text-white shadow-md shadow-brand/20 transition-all hover:-translate-y-0.5 hover:bg-brand-dark hover:shadow-lg">

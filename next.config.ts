@@ -1,11 +1,11 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  // Toàn bộ trang được dựng tĩnh lúc build; không đưa ảnh trang sách vào serverless function.
-  // Hàm mở khoá lời giải (server action của trang ebook) cần đọc file nội dung (.mdx, .json) và mã băm mật khẩu lúc chạy.
-  // Các trang chạy lúc có người truy cập (lịch học, tài khoản, đăng nhập...) vẫn dùng thanh menu đọc content/grades.json.
+  // Trang được dựng sẵn lúc build và tự làm mới mỗi phút (để nhận "Cài đặt trang" của thầy),
+  // nên máy chủ cần đọc được file nội dung (.mdx, .json). Ảnh trang sách thì không đưa vào.
   outputFileTracingIncludes: {
-    "*": ["./content/grades.json"],
+    "*": ["./content/**/*.json", "./content/**/*.mdx"],
+    // Hàm mở khoá lời giải cần thêm mã băm mật khẩu.
     "/ebook/[slug]": ["./content/**/*.mdx", "./content/**/*.json", "./lib/khoa-loi-giai.json"],
   },
   outputFileTracingExcludes: {
