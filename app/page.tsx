@@ -281,16 +281,16 @@ export default async function HomePage() {
               <Link
                 key={e.urlSlug}
                 href={`/ebook/${e.urlSlug}`}
-                className="group flex items-center gap-4 rounded-xl border border-line bg-card p-3.5 transition-all duration-300 hover:-translate-y-0.5 hover:border-brand/45 hover:shadow-md"
+                className="group flex min-w-0 items-center gap-4 rounded-xl border border-line bg-card p-3.5 transition-all duration-300 hover:-translate-y-0.5 hover:border-brand/45 hover:shadow-md"
               >
                 <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-brand font-serif text-lg font-bold text-white transition-transform duration-300 group-hover:scale-105">
                   {String(e.topicNumber).padStart(2, "0")}
                 </div>
-                <div className="min-w-0">
+                <div className="min-w-0 flex-1">
                   <div className="truncate font-semibold transition-colors group-hover:text-brand dark:group-hover:text-blue-300">
                     {e.title}
                   </div>
-                  <div className="text-xs text-soft">Toán {e.grade} · {e.chapter} · {e.pageCount} trang</div>
+                  <div className="truncate text-xs text-soft">Toán {e.grade} · {e.chapter} · {e.pageCount} trang</div>
                 </div>
                 <ArrowRight className="ml-auto h-4 w-4 shrink-0 text-soft transition-transform duration-300 group-hover:translate-x-1 group-hover:text-brand" />
               </Link>
