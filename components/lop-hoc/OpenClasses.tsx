@@ -3,7 +3,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { ArrowRight } from "lucide-react";
 import { createClient, supabaseConfigured } from "@/lib/supabase/client";
-import { MODE_LABEL, SEMESTER_LABEL, dmy, scheduleText } from "@/lib/lop-hoc/format";
+import { MODE_LABEL, MODE_PILL, SEMESTER_LABEL, dmy, scheduleText } from "@/lib/lop-hoc/format";
 import type { ClassRow } from "@/lib/lop-hoc/types";
 
 type Item = ClassRow & { left: number };
@@ -50,7 +50,7 @@ export function OpenClasses() {
               <span className="text-soft">
                 Toán {c.grade} · {SEMESTER_LABEL[c.semester]}
               </span>
-              <span className={`rounded-full px-2.5 py-0.5 text-xs font-semibold ${c.mode === "online" ? "bg-blue-100 text-blue-900 dark:bg-blue-500/15 dark:text-blue-200" : "bg-violet-100 text-violet-900 dark:bg-violet-500/15 dark:text-violet-200"}`}>
+              <span className={`rounded-full px-2.5 py-0.5 text-xs font-semibold ${MODE_PILL[c.mode]}`}>
                 {MODE_LABEL[c.mode]}
               </span>
             </div>

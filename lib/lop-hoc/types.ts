@@ -1,6 +1,6 @@
 export type Grade = 10 | 11 | 12;
 export type Semester = "HK1" | "HK2" | "CA_NAM";
-export type Mode = "online" | "offline";
+export type Mode = "online" | "offline" | "hybrid";
 export type RegStatus = "pending" | "approved" | "rejected" | "cancelled";
 export type LoginMethod = "google" | "facebook" | "phone";
 

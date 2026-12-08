@@ -3,9 +3,9 @@ import Link from "next/link";
 import { FileText, MapPin, Users, Video } from "lucide-react";
 import { createClient } from "@/lib/supabase/server";
 import { RegisterButton } from "@/components/lop-hoc/RegisterButton";
-import { DAYS, MODE_LABEL, SEMESTER_LABEL, STATUS_LABEL, dayLong, dmy, hhmm, scheduleText } from "@/lib/lop-hoc/format";
+import { DAYS, MODE_LABEL, MODE_PILL, SEMESTER_LABEL, STATUS_LABEL, dayLong, dmy, hhmm, hasOffline, hasOnline, scheduleText } from "@/lib/lop-hoc/format";
 import { addDays, ddmm, mondayOf, todayVN } from "@/lib/lop-hoc/dates";
-import type { ClassPrivate, ClassRow, Profile, Registration, Session } from "@/lib/lop-hoc/types";
+import type { ClassPrivate, ClassRow, Mode, Profile, Registration, Session } from "@/lib/lop-hoc/types";
 import { cancelAction } from "./actions";
 
 export const metadata: Metadata = {
@@ -84,7 +84,7 @@ export default async function LichHocPage({ searchParams }: { searchParams: Prom
         <form method="get" className="flex flex-wrap items-end gap-3 rounded-2xl border border-line bg-card p-4">
           <Select name="khoi" label="Khối" value={khoi} options={[["", "Tất cả"], ["10", "Lớp 10"], ["11", "Lớp 11"], ["12", "Lớp 12"]]} />
           <Select name="hoc_ky" label="Học kỳ" value={sp.hoc_ky ?? ""} options={[["", "Tất cả"], ["HK1", "HK1"], ["HK2", "HK2"], ["CA_NAM", "Cả năm"]]} />
-          <Select name="hinh_thuc" label="Hình thức" value={sp.hinh_thuc ?? ""} options={[["", "Tất cả"], ["online", "Online"], ["offline", "Offline"]]} />
+          <Select name="hinh_thuc" label="Hình thức" value={sp.hinh_thuc ?? ""} options={[["", "Tất cả"], ["online", "Online"], ["offline", "Offline"], ["hybrid", "Online + Offline"]]} />
           <label className="flex h-10 items-center gap-2 text-sm">
             <input type="checkbox" name="con_cho" value="1" defaultChecked={!!sp.con_cho} className="h-4 w-4" /> Chỉ lớp còn chỗ
           </label>
@@ -231,7 +231,7 @@ async function MySchedule({ regs, them }: { regs: RegWithClass[]; them: number }
               <div className="text-sm text-soft">
                 Toán {c.grade} · {c.title} · {scheduleText(c)}
               </div>
-              {c.mode === "online" ? (
+              {hasOnline(c.mode) && (
                 <>
                   <div className="mt-1 text-xs text-soft">Link học cố định · Google Meet</div>
                   <div className="break-all text-lg font-semibold">{p?.meeting_link ?? "Thầy chưa cập nhật link học"}</div>
@@ -241,7 +241,8 @@ async function MySchedule({ regs, them }: { regs: RegWithClass[]; them: number }
                     </div>
                   )}
                 </>
-              ) : (
+              )}
+              {hasOffline(c.mode) && (
                 <>
                   <div className="mt-1 text-xs text-soft">Địa chỉ phòng học</div>
                   <div className="text-lg font-semibold">{p?.location ?? "Thầy chưa cập nhật địa chỉ"}</div>
@@ -258,12 +259,12 @@ async function MySchedule({ regs, them }: { regs: RegWithClass[]; them: number }
               {p?.private_note && <p className="mt-1 text-sm text-soft">{p.private_note}</p>}
             </div>
             <div className="flex flex-wrap gap-2">
-              {c.mode === "online" && p?.meeting_link && (
+              {hasOnline(c.mode) && p?.meeting_link && (
                 <a href={p.meeting_link} target="_blank" rel="noreferrer" className="inline-flex h-12 items-center gap-2 rounded-xl bg-green-700 px-6 font-bold text-white hover:bg-green-800">
                   <Video className="h-5 w-5" /> Vào lớp ngay
                 </a>
               )}
-              {c.mode === "offline" && p?.map_link && (
+              {hasOffline(c.mode) && p?.map_link && (
                 <a href={p.map_link} target="_blank" rel="noreferrer" className="inline-flex h-12 items-center gap-2 rounded-xl bg-green-700 px-6 font-bold text-white hover:bg-green-800">
                   <MapPin className="h-5 w-5" /> Chỉ đường
                 </a>
@@ -415,9 +416,9 @@ function SessionCell({ s, today, cls, meet, multi, left }: { s: Session; today: 
   );
 }
 
-function ModeTag({ mode }: { mode: "online" | "offline" }) {
+function ModeTag({ mode }: { mode: Mode }) {
   return (
-    <span className={`rounded-full px-2.5 py-0.5 text-xs font-semibold ${mode === "online" ? "bg-blue-100 text-blue-900 dark:bg-blue-500/15 dark:text-blue-200" : "bg-violet-100 text-violet-900 dark:bg-violet-500/15 dark:text-violet-200"}`}>
+    <span className={`rounded-full px-2.5 py-0.5 text-xs font-semibold ${MODE_PILL[mode]}`}>
       {MODE_LABEL[mode]}
     </span>
   );

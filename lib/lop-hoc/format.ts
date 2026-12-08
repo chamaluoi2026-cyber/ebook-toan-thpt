@@ -15,7 +15,16 @@ export const STATUS_STYLE: Record<RegStatus, string> = {
 };
 
 export const SEMESTER_LABEL: Record<Semester, string> = { HK1: "HK1", HK2: "HK2", CA_NAM: "Cả năm" };
-export const MODE_LABEL: Record<Mode, string> = { online: "Online", offline: "Offline" };
+export const MODE_LABEL: Record<Mode, string> = { online: "Online", offline: "Offline", hybrid: "Online + Offline" };
+/** Màu nhãn hình thức học: Online xanh dương, Offline tím, Kết hợp xanh lá. */
+export const MODE_PILL: Record<Mode, string> = {
+  online: "bg-blue-100 text-blue-900 dark:bg-blue-500/15 dark:text-blue-200",
+  offline: "bg-violet-100 text-violet-900 dark:bg-violet-500/15 dark:text-violet-200",
+  hybrid: "bg-emerald-100 text-emerald-900 dark:bg-emerald-500/15 dark:text-emerald-200",
+};
+/** Lớp có học Online (cần link Meet) / có học Offline (cần địa chỉ). */
+export const hasOnline = (m: Mode) => m !== "offline";
+export const hasOffline = (m: Mode) => m !== "online";
 export const LOGIN_LABEL: Record<LoginMethod, string> = { google: "Google", facebook: "Facebook", phone: "SĐT + mật khẩu" };
 
 /** 2..7 = Thứ 2..Thứ 7, 8 = Chủ nhật */
